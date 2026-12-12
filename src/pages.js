@@ -5,6 +5,7 @@ import {
   page, crumbsLd, facts, doc, hero, lineChart, cols, faq, faqLd, tbl, chg, tabs, calcBlock,
   esc, n0, n2, DOM,
 } from "./html.js";
+import { renderHome } from "./home.js";
 
 const MAX_PAGES_PER_RUN = 60;
 const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
@@ -51,6 +52,7 @@ const fmtD = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]
 const fmtDY = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
 const dow = (iso) => DAY[isoToDate(iso).getUTCDay()];
 const addDays = (iso, n) => new Date(isoToDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+const weekKey = (iso) => { const d = isoToDate(iso); const k = new Date(d.getTime() - ((d.getUTCDay() + 6) % 7) * 864e5); return k.toISOString().slice(0, 10); };
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : "");
 const lc = (s) => String(s || "").toLowerCase();
 const pct = (a, b) => (a && b ? Math.round(((a - b) / b) * 100) : null);
@@ -171,7 +173,7 @@ export async function renderPages(env, changed) {
      SELECT DISTINCT s.page, 1 FROM sources s WHERE s.active = 1 AND s.last_report_date IS NOT NULL`
   ).run();
   const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
-  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p]);
+  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/");
   const done = [];
   for (const path of leaf) {
     try {
@@ -199,10 +201,25 @@ export async function renderPages(env, changed) {
       }
     }
   }
+  const homeRow = await env.DB.prepare("SELECT html IS NOT NULL h FROM pages WHERE path = '/'").first();
+  if (done.length || !homeRow || !homeRow.h) {
+    try {
+      const out = await renderHome(env, await stripInfo(env));
+      if (out) {
+        await env.DB.prepare(
+          `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES ('/',?,?,'home',?,0)
+           ON CONFLICT(path) DO UPDATE SET html=excluded.html, meta=excluded.meta, kind=excluded.kind, updated_at=excluded.updated_at, dirty=0`
+        ).bind(out.html, JSON.stringify(out.meta), new Date().toISOString()).run();
+        done.push("/");
+      }
+    } catch (e) {
+      done.push("/ error " + (e && e.message));
+    }
+  }
   return done.length ? `rendered ${done.length}: ${done.join(", ")}${pending.n ? ` | ${pending.n} left` : ""}` : "";
 }
 
-async function stripInfo(env) {
+export async function stripInfo(env) {
   const r = await env.DB.prepare("SELECT MAX(last_report_date) d, COUNT(DISTINCT page) n FROM sources WHERE active = 1 AND last_report_date IS NOT NULL").first();
   if (!r || !r.d) return {};
   return {
@@ -228,7 +245,7 @@ function reportTable(rows, { compare = null } = {}) {
   // rows from one class group, one date
   const cwt = rows.some(perCwt);
   const sorted = [...rows].sort((a, b) => (a.wbl ?? a.w ?? 0) - (b.wbl ?? b.w ?? 0) || (b.hc - a.hc));
-  const head = ["DESCRIPTION", "HEAD", "WT RANGE", "AVG WT", "PRICE RANGE", cwt ? "AVG $/CWT" : "AVG $/HEAD"];
+  const head = ["DESCRIPTION", "HEAD", "WT RANGE", "AVG WT", "PRICE RANGE", cwt ? "AVG $/CWT" : "AVG $/HEAD", ...(cwt ? ["≈ $/HEAD"] : [])];
   const body = sorted.map((r) => {
     const d = [r.fr && r.mg ? `${r.fr} ${r.mg}` : r.fr || r.qg, r.qg && r.fr ? r.qg : "", r.dr ? `${lc(r.dr)} dressing` : "", r.yg ? `YG ${r.yg}` : "", r.age, r.preg, r.lot].filter(Boolean).join(" · ");
     const wl = weightLabel(r);
@@ -239,9 +256,10 @@ function reportTable(rows, { compare = null } = {}) {
       r.w != null ? n0(r.w) : "–",
       r.pmin != null ? (r.pmin === r.pmax ? n2(r.pmin) : `${n2(r.pmin)}–${n2(r.pmax)}`) : "–",
       [r.p != null ? n2(r.p) : "–", "avg"],
+      ...(cwt ? [perCwt(r) && r.p != null && r.w != null ? "$" + n0((r.p * r.w) / 100) : "–"] : []),
     ];
   });
-  return tbl(head, body);
+  return tbl(head, body, cwt ? { foot: "≈ $/head = average weight × average price ÷ 100, before commission and shrink." } : {});
 }
 
 function groupClasses(rows) {
@@ -287,6 +305,94 @@ function salesBlock(sd, what) {
   return `<ul class="slist"><li><b>${sd.day}</b><span><strong>${sd.n} of the last ${sd.total} ${what}</strong>Worked out from the dates of USDA reports since ${fmtD(sd.dates0)}.</span></li>
 <li><b>Last report</b><span><strong>${dow(sd.last)}, ${fmtDY(sd.last)}</strong>The newest USDA report we have for this market.</span></li>
 ${sd.next ? `<li><b>Next</b><span><strong>${dow(sd.next)}, ${fmtD(sd.next)} (expected)</strong>Expected from the weekly pattern. Holiday weeks often skip a sale, so check the market's own site before you haul.</span></li>` : ""}</ul>`;
+}
+
+// ---------- extra shared pieces (added after competitor review) ----------
+
+const inW = (r, lo, hi) => (r.wbl != null && r.wbh != null ? r.wbl >= lo && r.wbh <= hi : r.w != null && r.w >= lo && r.w < hi);
+const feeder = (cls, lo, hi) => (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === cls && inW(r, lo, hi);
+const BOARD = [
+  ["Steers 500–600 lb", feeder("Steers", 500, 600)],
+  ["Steers 700–800 lb", feeder("Steers", 700, 800)],
+  ["Heifers 500–600 lb", feeder("Heifers", 500, 600)],
+  ["Heifers 700–800 lb", feeder("Heifers", 700, 800)],
+  ["Cull cows, lean", (r) => perCwt(r) && /slaughter/i.test(r.com) && r.cls === "Cows" && /lean/i.test(r.qg)],
+  ["Slaughter bulls", (r) => perCwt(r) && /slaughter/i.test(r.com) && r.cls === "Bulls"],
+];
+// [label, head, low, high, avg, change] for the homepage board.
+function boardRows(rows, prevRows) {
+  const out = [];
+  for (const [label, f] of BOARD) {
+    const rs = rows.filter(f); const hc = rs.reduce((s, r) => s + r.hc, 0);
+    if (!rs.length || !hc) continue;
+    const p = wavg(rs); if (p == null) continue;
+    const pp = prevRows ? wavg(prevRows.filter(f)) : null;
+    out.push([label, hc, Math.min(...rs.map((r) => r.pmin ?? r.p)), Math.max(...rs.map((r) => r.pmax ?? r.p)), +p.toFixed(2), pp != null ? +(p - pp).toFixed(2) : null]);
+  }
+  return out;
+}
+const bq = (rows, f) => { const rs = rows.filter(f); const hc = rs.reduce((s, r) => s + r.hc, 0); const p = wavg(rs); return p == null ? null : [+p.toFixed(2), hc]; };
+
+// Supply mix: what share of the offering was steers, heifers, heavy feeders, slaughter.
+function supplyMix(rows) {
+  const tot = rows.reduce((s, r) => s + r.hc, 0);
+  if (tot < 20) return "";
+  const sum = (f) => rows.filter(f).reduce((s, r) => s + r.hc, 0);
+  const fd = sum((r) => /feeder/i.test(r.com));
+  const st = sum((r) => /feeder/i.test(r.com) && r.cls === "Steers");
+  const hf = sum((r) => /feeder/i.test(r.com) && r.cls === "Heifers");
+  const heavy = sum((r) => /feeder/i.test(r.com) && ((r.wbl ?? r.w ?? 0) >= 600));
+  const sl = sum((r) => /slaughter/i.test(r.com));
+  const items = [
+    fd ? ["FEEDER CATTLE", Math.round((fd / tot) * 100) + "%", `${n0(fd)} of ${n0(tot)} head`, true] : null,
+    st + hf ? ["STEERS · HEIFERS", `${Math.round((st / (st + hf)) * 100)} · ${Math.round((hf / (st + hf)) * 100)}`, "% of feeder steers and heifers", false] : null,
+    fd ? ["OVER 600 LB", Math.round((heavy / fd) * 100) + "%", "of feeder cattle", false] : null,
+    sl ? ["SLAUGHTER CLASSES", Math.round((sl / tot) * 100) + "%", "cows and bulls", false] : null,
+  ].filter(Boolean);
+  return items.length >= 2 ? facts(items) : "";
+}
+
+// Price slide: drop in $/cwt and value of added gain between weight breaks.
+function slideTable(br) {
+  const rows = br.filter((x) => x.k >= 300 && x.k < 1000 && x.p && x.w);
+  if (rows.length < 3) return "";
+  const body = rows.map((x, i) => {
+    const nx = rows[i + 1];
+    const ph = (x.p * x.w) / 100;
+    const drop = nx ? ((x.p - nx.p) / ((nx.w - x.w) / 100)) : null;
+    const vog = nx ? ((nx.p * nx.w - x.p * x.w) / 100) / (nx.w - x.w) : null;
+    return [`${n0(x.k)}–${n0(x.wbh)} lb`, n2(x.p), "$" + n0(ph), drop != null && isFinite(drop) ? "$" + n2(drop) : "–", vog != null && isFinite(vog) ? ["$" + n2(vog), vog < 0.9 ? "chg down" : "avg"] : "–"];
+  });
+  return tbl(["WEIGHT", "AVG $/CWT", "≈ $/HEAD", "SLIDE PER 100 LB", "VALUE OF GAIN, $/LB"], body, { foot: "Slide = how much $/cwt drops per 100 lb of added weight to the next break. Value of gain = extra dollars per head ÷ extra pounds. Compare it with your cost of gain." });
+}
+
+const HOW_CATTLE = `<div class="prose"><p><b>$/cwt</b> is dollars per hundredweight, or per 100 lb of live weight. A 550 lb steer at $390/cwt brings about $2,145 before commission.</p>
+<p><b>Frame and muscle grade</b> describe the cattle: medium and large frame, muscle grade 1 is the thick, typical feeder most reports quote. Smaller frames and grade 2 or 3 bring less.</p>
+<p><b>Dressing</b> on slaughter cows is the expected carcass share: high-dressing cows bring more per pound than low-dressing cows of the same grade.</p>
+<p>A state or barn average shows the trend, not the price for your own cattle. Weight, fill, health program, lot size and the buyers at that day's sale all move the bid.</p></div>`;
+const HOW_SLIDE = `<div class="prose"><p>Lighter calves bring more per pound because buyers pay for the cheap gain still ahead of them. Each extra 100 lb usually takes several dollars off the price per cwt, and the drop is steeper when prices are high or feed is dear.</p>
+<p>That is why the <b>value of gain</b> matters more than the price per cwt: if it costs you less to add a pound than the market pays for it, keeping calves longer pays. If not, selling lighter does.</p>
+<p>Heifers usually sell a few dollars under steers of the same weight, and the gap widens when buyers expect fewer heifers to be kept for breeding.</p></div>`;
+const HAY_GRADES = tbl(["GRADE", "ADF %", "NDF %", "RFV", "CRUDE PROTEIN %"], [
+  ["<b>Supreme</b><span>alfalfa, pre-bloom, very leafy</span>", "under 27", "under 34", "over 185", "over 22"],
+  ["<b>Premium</b><span>early bloom, 40–50% leaves</span>", "27–29", "34–36", "170–185", "20–22"],
+  ["<b>Good</b><span>early to mid bloom</span>", "29–32", "36–40", "150–170", "18–20"],
+  ["<b>Fair</b><span>full bloom, coarse stems</span>", "32–35", "40–44", "130–150", "16–18"],
+  ["<b>Utility</b><span>heavy stems, may be weathered</span>", "over 35", "over 44", "under 130", "under 16"],
+], { foot: "USDA AMS hay quality guidelines for alfalfa and alfalfa-grass mixes, 100% dry matter. Grass hay is graded on crude protein: Premium over 13%, Good 9–13%, Fair 5–9%, Utility under 5%." });
+const HOW_HAY = `<div class="prose"><p>USDA hay prices are <b>F.O.B.</b>: the price at the stack or the auction, before freight. Hauling often adds $20–$60 a ton depending on distance.</p>
+<p>Prices are <b>per ton unless marked per bale</b>. To compare a bale price with a ton price, divide the bale price by the bale weight in pounds and multiply by 2,000. A 4×5 round bale often weighs 800–1,000 lb; small squares 45–70 lb.</p>
+<p>These are reported sales, not asking prices. Ads and listings usually ask more than hay actually brings, and a forage test changes what a load is worth.</p></div>`;
+
+// Grade × package matrix for a set of hay rows (per ton only).
+const QORDER = ["Supreme", "Premium", "Good", "Fair", "Utility"];
+const PKGS = [["SMALL SQ", (p) => /small/i.test(p)], ["LARGE SQ", (p) => /large\s*square|3x|4x4|mid/i.test(p) && !/round/i.test(p)], ["LARGE RND", (p) => /round/i.test(p)]];
+function gradeMatrix(rows, caption) {
+  const cell = (q, f) => { const rs = rows.filter((r) => /ton/i.test(r.pu) && r.p != null && f(r.pkg || "") && (r.q || "").split("/")[0].trim() === q); if (!rs.length) return null; return wavg(rs, "p", "qty") ?? rs.reduce((s, r) => s + r.p, 0) / rs.length; };
+  const body = QORDER.map((q) => [`<b>${q}</b>`, ...PKGS.map(([, f]) => { const v = cell(q, f); return v != null ? ["$" + n0(v), "avg"] : "–"; })]);
+  const filled = body.filter((r) => r.slice(1).some((c) => c !== "–")).length;
+  if (filled < 2) return "";
+  return tbl(["GRADE", ...PKGS.map((x) => x[0])], body, { foot: caption });
 }
 
 // ---------- barn ----------
@@ -349,6 +455,14 @@ async function renderBarn(env, path, sources, strip) {
     if (calcOpts.length >= 6) break;
   }
 
+  // Past sales archive (newest first).
+  const arch = [...main.ss].reverse().slice(0, 14);
+  const archHtml = arch.length >= 2 ? tbl(["SALE", "HEAD", "VS LAST SALE", bench ? bench.short : "HEADLINE", "CHANGE"], arch.map((x, i) => {
+    const v = benchVal(bench, x.rows), pv = arch[i + 1] ? benchVal(bench, arch[i + 1].rows) : null;
+    return [`${fmtDY(x.date)}<span>${dow(x.date)}</span>`, x.receipts ? n0(x.receipts) : "–", x.receipts && x.wk ? sgn(x.receipts - x.wk) : "–", v != null ? [n2(v), "avg"] : "–", chg(v != null && pv != null ? v - pv : null)];
+  }), { foot: "Every USDA-reported sale we hold for this barn. $/cwt, head-weighted." }) : "";
+  const prevSale = main.ss.at(-2);
+
   const qs = [];
   if (sd) qs.push([`When is the ${esc(name)} sale?`, `USDA reports for this barn have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports${sd.next ? `, so the next sale is likely ${dow(sd.next)}, ${fmtD(sd.next)}` : ""}. Start times, special sales and holiday breaks are set by the barn, so check its own website before you haul.`]);
   if (latest.receipts) qs.push([`How many cattle sold at the last ${esc(name)} sale?`, `The ${fmtDY(latest.date)} report counted ${n0(latest.receipts)} head${latest.wk ? `, against ${n0(latest.wk)} at the sale before` : ""}${latest.yr ? ` and ${n0(latest.yr)} a year ago` : ""}.`]);
@@ -369,9 +483,12 @@ async function renderBarn(env, path, sources, strip) {
     ["says", "What the report says", (narrBlock(latest.narrative, `USDA AMS reporter's comments, ${fmtD(latest.date)} sale`) + mixBar(groupClasses(latest.rows))), null, "The reporter's comments are copied from the USDA report. Head counts by class are added up from the report rows."],
     ["trend", "Price trend", trend, "Head-weighted average for the headline class, sale by sale."],
     ["receipts", "Head count by sale", receiptsHtml],
+    ["supply", "What came to town", supplyMix(latest.rows), `Share of the ${fmtD(latest.date)} offering by class, from the head counts in the USDA report.`],
+    ["archive", "Past sales", archHtml, "One line per USDA-reported sale, newest first."],
     ["schedule", "Sale days", salesBlock(sd, "reports"), "Worked out from the dates of USDA reports for this barn.", "Sale days can change; the barn's own site has the final word."],
     ["nearby", `Other ${esc(stateName)} sale barns`, nearHtml, `Other barns we track in ${esc(stateName)}, from their latest USDA report.`],
     ["value", "What your cattle would bring", calcBlock(calcOpts), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your cattle.`],
+    ["read", "How to read this report", HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${srcList}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
   ];
@@ -381,7 +498,7 @@ async function renderBarn(env, path, sources, strip) {
     desc: `Latest ${name} (${town}, ${st}) market report from USDA: prices by class and weight, head counts and sale days.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip,
   });
-  return { html, meta: { kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))) } };
+  return { html, meta: { kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };
 }
 
 // ---------- state cattle ----------
@@ -412,12 +529,14 @@ async function renderStateCattle(env, path, src, strip) {
   const wkEnd = latest.raw0.report_end_date || "";
   const steers = weightTable(latest.rows, prev?.rows, "Steers");
   const heif = weightTable(latest.rows, prev?.rows, "Heifers");
-  const H = ["WEIGHT", "HEAD", "AVG WT", "AVG $/CWT", "$/HEAD", "WEEK"];
-  const rowsOf = (b) => b.map((x) => [`${n0(x.k)}–${n0(x.wbh)} lb`, n0(x.hc), n0(x.w), [n2(x.p), "avg"], "$" + n0((x.p * x.w) / 100), chg(x.ch)]);
+  const back4 = ss.length >= 5 ? ss.at(-5) : null;
+  const s4 = back4 ? weightTable(back4.rows, null, "Steers") : [], h4 = back4 ? weightTable(back4.rows, null, "Heifers") : [];
+  const H = ["WEIGHT", "HEAD", "AVG WT", "AVG $/CWT", "$/HEAD", "WEEK", ...(back4 ? ["4 WEEKS"] : [])];
+  const rowsOf = (b, b4) => b.map((x) => { const o = (b4 || []).find((y) => y.k === x.k); return [`${n0(x.k)}–${n0(x.wbh)} lb`, n0(x.hc), n0(x.w), [n2(x.p), "avg"], "$" + n0((x.p * x.w) / 100), chg(x.ch), ...(back4 ? [chg(o ? x.p - o.p : null)] : [])]; });
   const foot = `Head-weighted average of all ${esc(stName)} auctions in the USDA weekly summary · medium and large 1`;
   const panels = [];
-  if (steers.length) panels.push(["st", "Feeder steers", tbl(H, rowsOf(steers), { foot })]);
-  if (heif.length) panels.push(["hf", "Feeder heifers", tbl(H, rowsOf(heif), { foot })]);
+  if (steers.length) panels.push(["st", "Feeder steers", tbl(H, rowsOf(steers, s4), { foot })]);
+  if (heif.length) panels.push(["hf", "Feeder heifers", tbl(H, rowsOf(heif, h4), { foot })]);
 
   const b56 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)));
   const b78 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)));
@@ -471,17 +590,23 @@ async function renderStateCattle(env, path, src, strip) {
   const blocks = [
     ["prices", "Prices by weight", tabs("Cattle class", panels), `Week of ${fmtDY(latest.date)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. $/cwt = dollars per 100 lb live weight.`, `Source: USDA AMS ${esc(title)}.`],
     ["weight", "Price by weight and per head", slide],
+    ["slide", "Price slide and value of gain", slideTable(steers), "What each extra 100 lb did to the steer price this week, and what the added pounds were worth.", "Worked out from this week's USDA weight-break averages; the idea follows university extension price-slide guides."],
+    ["supply", "What came to town", supplyMix(latest.rows), `Share of this week's ${esc(stName)} auction offering by class.`],
     ["says", "What moved the market", narrBlock(latest.narrative, `USDA AMS ${esc(title)}, week of ${fmtD(latest.date)}`) + mixBar(groupClasses(latest.rows))],
     ["trend", "Price trend", pts.length >= 3 ? lineChart("ch1", `Steers 500–600 lb, ${esc(stName)} weekly average`, pts.map((x) => fmtD(x.d)), [["Steers 500–600 lb", pts.map((x) => +x.v.toFixed(2))]], { note: "Move across the chart for each week." }) : "", "Medium and large 1 steers, 500–600 lb, week by week."],
     ["cows", "Cull cows and bulls", cowsHtml, "Slaughter classes, weekly state average."],
     ["barns", `${esc(stName)} sale barns`, barnsHtml, "Barns we track with their own USDA report page."],
     ["value", "What your cattle would bring", calcBlock(calcOpts), `Uses this week's ${esc(stName)} averages. Your barn may differ.`],
+    ["slides", "How price slides work", HOW_SLIDE],
+    ["read", "How to read this report", HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Weekly prices are head-weighted averages of the rows in the USDA AMS ${esc(title)}. Per-head values are average weight times average price.</p><p>We do not show futures or private cash bids.</p></div>`],
   ];
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
   const html = page({ title: `${stName} Cattle Prices This Week: Steers, Heifers & Cows | BarnTicker`, desc: `${stName} cattle market report from USDA: feeder steer and heifer prices by weight, cull cows, head counts and trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip });
-  return { html, meta: { kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78 } };
+  return { html, meta: { kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78,
+    narr: String(latest.narrative || "").slice(0, 700), wk: latest.wk,
+    series: ss.map((x) => ({ d: x.date, rc: x.receipts, s56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), s78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), h56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), h78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), cl: bq(x.rows, BOARD[4][1]), bu: bq(x.rows, BOARD[5][1]) })) } };
 }
 
 // ---------- hay (direct state reports and hay auctions) ----------
@@ -554,6 +679,11 @@ async function renderHay(env, path, src, kind, strip) {
     if (pts.length >= 3) trend = lineChart("ch1", `${cap(bLabel)}, avg $/ton by ${isAuction ? "sale" : "report"}`, pts.map((x) => fmtD(x.d)), [[cap(bLabel), pts.map((x) => +x.v.toFixed(2))]], { note: `Last ${pts.length} reports.` });
   }
   const vols = dates.filter((d) => d.vol && d.vol.tons);
+  const matrix = gradeMatrix(latest.rows.filter((r) => /alfalfa/i.test(r.cls)), `Alfalfa, ${fmtDY(latest.date)} · weighted average $/ton by grade and bale · F.O.B.`);
+  const gmatrix = gradeMatrix(latest.rows.filter((r) => /grass/i.test(r.cls)), `Grass hay, ${fmtDY(latest.date)} · weighted average $/ton · F.O.B.`);
+  const lvx = latest.vol;
+  const loadsHtml = isAuction && lvx && lvx.tons ? facts([["THIS SALE", n0(lvx.tons), "tons", true], lvx.last ? ["LAST SALE", n0(lvx.last), "tons", false] : null, lvx.yr ? ["YEAR AGO", n0(lvx.yr), "tons", false] : null, lvx.last ? ["CHANGE", sgn(Math.round(((lvx.tons - lvx.last) / lvx.last) * 100)) + "%", "vs last sale", false] : null]) : "";
+  const straw = latest.rows.filter((r) => /straw|stalk|stover/i.test(r.cls + " " + r.desc));
   const volHtml = isAuction && vols.length >= 2 ? `<div class="panel" style="padding:18px"><h3 style="margin:0;font-size:16px">Tons sold per sale</h3>${cols(vols.map((x) => fmtD(x.date)), vols.map((x) => x.vol.tons))}</div>` : "";
   const sd = saleDays(dates.map((d) => d.date)); if (sd) sd.dates0 = dates[0].date;
 
@@ -588,11 +718,16 @@ async function renderHay(env, path, src, kind, strip) {
   });
   const blocks = [
     ["results", isAuction ? "Latest hay auction results" : "Hay prices by type and quality", resultsHtml, `${dow(latest.date)}, ${fmtDY(latest.date)}.`, `Source: USDA AMS ${esc(title)}.`],
+    ["grades", "Prices by grade and bale", (matrix || gmatrix) ? `${matrix}${gmatrix ? (matrix ? '<div style="height:14px"></div>' : "") + gmatrix : ""}` : "", "Same report, laid out by USDA quality grade and bale type so you can find your hay fast."],
+    ["volume", "Tons this sale vs last sale and a year ago", loadsHtml, "From the volume section of the USDA auction report."],
+    ["straw", "Straw and stalks", straw.length ? tbl(["TYPE", "PRICE RANGE", "AVG"], straw.map((r) => [`${esc(hayLabel(r))}${r.desc ? `<span>${esc(r.desc)}</span>` : ""}`, r.pmin != null ? `${n2(r.pmin)}–${n2(r.pmax)}` : "–", [`${n2(r.p)}${/bale/i.test(r.pu) ? "<span>per bale</span>" : ""}`, "avg"]])) : "", "Bedding and roughage reported in the same report."],
     ["notes", "Market notes", narrBlock(narr, `USDA AMS report, ${fmtD(latest.date)}`)],
     ["trend", "Price trend", trend],
     ["loads", "Tons sold", volHtml],
     ["schedule", isAuction ? "Sale days" : "Report days", salesBlock(sd, "reports"), "Worked out from the dates of USDA reports."],
     ["nearby", isAuction ? "Other hay auctions" : "Hay prices in other states", nearHtml],
+    ["qual", "USDA hay quality grades", HAY_GRADES, "What Supreme, Premium, Good, Fair and Utility mean in a forage test."],
+    ["read", "How to read hay prices", HOW_HAY],
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${esc(title)}. Averages are weighted by the quantity USDA reports for each row. We link to the market's own website and do not copy its schedule or photos.</p></div>`],
   ];
@@ -602,7 +737,7 @@ async function renderHay(env, path, src, kind, strip) {
     desc: isAuction ? `Latest ${name} results from USDA: alfalfa and grass hay prices per ton by bale and quality, with the price trend.` : `${stName} hay prices from the USDA direct hay report: alfalfa, grass and mixed hay per ton by quality and bale type.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip,
   });
-  return { html, meta: { kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]) } };
+  return { html, meta: { kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]), grassRows: grass.slice(0, 30).map((r) => [r.q, r.pkg, r.p, r.pu]), narr: String(narr || "").slice(0, 500), prevAlf: prev ? (() => { const a = prev.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu)); return a.length ? wavg(a, "p", "qty") ?? a[0].p : null; })() : null } };
 }
 
 // ---------- hubs ----------
@@ -631,6 +766,7 @@ async function renderHub(env, path, kind) {
     const byState = new Map(); for (const o of barns) { const s = STATES[o.m.state] || o.m.state; if (!byState.has(s)) byState.set(s, []); byState.get(s).push(o); }
     blocks = [
       ["latest", "Latest sales", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], barns.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." }), "Newest report first."],
+      ["days", "Sale barns by sale day", (() => { const by = new Map(); for (const o of barns) { const d = o.m.sday || dow(o.m.last); if (!by.has(d)) by.set(d, []); by.get(d).push(o); } const order = DAY.filter((d) => by.has(d)); return order.length ? tbl(["DAY", "SALE BARNS", "NEXT EXPECTED"], order.map((d) => [`<b>${d}</b>`, by.get(d).map((o) => `<a href="${o.path}">${esc(o.m.name)}</a> <span style="display:inline">${esc(o.m.state)}</span>`).join("<br>"), by.get(d).map((o) => (o.m.next ? fmtD(o.m.next) : "–")).join("<br>")]), { foot: "Sale day worked out from each barn's USDA report dates. Holiday weeks often skip a sale." }) : ""; })(), "Find a sale on the day you can haul."],
       ["states", "Sale barns by state", `<ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ")}</small></li>`).join("")}</ul>`],
       ["sources", "Sources and method", '<div class="prose"><p>Each barn page is built from the USDA AMS Market News report for that barn. Averages are weighted by head count.</p></div>'],
     ];
@@ -645,7 +781,10 @@ async function renderHub(env, path, kind) {
     factsHtml = facts([hi ? ["HIGHEST, STEERS 5–6", "$" + n2(hi.m.bench.v), esc(hi.m.name), true] : null, lo ? ["LOWEST, STEERS 5–6", "$" + n2(lo.m.bench.v), esc(lo.m.name), false] : null, ["STATES TRACKED", String(states.length), "USDA weekly summaries", false]]);
     blocks = [
       ["bystate", "Prices by state", tbl(["STATE", "STEERS 5–6", "STEERS 7–8", "HEAD THIS WEEK", "WEEK"], states.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a><span>week of ${fmtD(o.m.last)}</span>`, o.m.bench ? [n2(o.m.bench.v), "avg"] : "–", o.m.st78 != null ? n2(o.m.st78) : "–", o.m.head ? n0(o.m.head) : "–", chg(o.m.bench?.chg)]), { foot: "$/cwt, medium and large 1, head-weighted state averages from USDA AMS weekly summaries." }), "Highest steer price first."],
+      ["receipts", "Head sold this week by state", tbl(["STATE", "THIS WEEK", "WEEK AGO", "CHANGE"], states.filter((o) => o.m.head).sort((a, b) => b.m.head - a.m.head).map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a>`, n0(o.m.head), o.m.wk ? n0(o.m.wk) : "–", o.m.wk ? [sgn(Math.round(((o.m.head - o.m.wk) / o.m.wk) * 100)) + "%", "chg"] : "–"]), { foot: "Receipts from each state's USDA weekly auction summary." }), "Big runs often mean softer prices."],
+      ["trend", "All-state steer average, week by week", (() => { const wk = new Map(); for (const o of states) for (const x of o.m.series || []) { if (!x.s56) continue; const k = weekKey(x.d); const e = wk.get(k) || { s: 0, n: 0 }; e.s += x.s56[0] * x.s56[1]; e.n += x.s56[1]; wk.set(k, e); } const ks = [...wk.keys()].sort().slice(-12).filter((k) => wk.get(k).n); return ks.length >= 3 ? lineChart("ch1", "Steers 500–600 lb, all tracked states", ks.map(fmtD), [["Steers 500–600 lb", ks.map((k) => +(wk.get(k).s / wk.get(k).n).toFixed(2))]], { note: "Head-weighted across the state summaries we track." }) : ""; })(), "Medium and large 1 steers, head-weighted across states."],
       ["barns", "Latest sale barn reports", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], barns.slice(0, 12).map(barnRow), { foot: `<a href="/livestock-auctions/">All ${barns.length} sale barns →</a>` })],
+      ["slides", "How price slides work", HOW_SLIDE],
       ["sources", "Sources and method", '<div class="prose"><p>State prices are head-weighted averages from the USDA AMS weekly cattle auction summary for each state. We do not show futures or private cash bids.</p></div>'],
     ];
   } else if (kind === "hub_hay" || kind === "hub_alfalfa") {
@@ -660,13 +799,21 @@ async function renderHub(env, path, kind) {
     factsHtml = facts([["NEWEST REPORT", latestOf(src) ? fmtD(latestOf(src)) : "–", "", true], ["STATE REPORTS", String(hayS.length), "USDA direct hay", false], ["HAY AUCTIONS", String(hayA.length), "USDA-reported", false]]);
     const alfRows = [];
     if (alf) for (const o of alfAll) for (const [q, pkg, p, pu] of o.m.alfRows || []) if (/ton/i.test(pu)) alfRows.push([`<a href="${o.path}">${esc(o.m.name)}</a><span>${esc(q || "")}${pkg ? " · " + esc(lc(pkg)) : ""}</span>`, fmtD(o.m.last), [n2(p), "avg"]]);
+    const allAlf = src.flatMap((o) => (o.m.alfRows || []).map(([q, pkg, p, pu]) => ({ q, pkg, p, pu, qty: 0 })));
+    const natMatrix = gradeMatrix(allAlf, "Alfalfa, simple average of the latest report from each market we track · $/ton · F.O.B.");
     blocks = alf ? [
+      ["grades", "Alfalfa by grade and bale", natMatrix, "Across all states and auctions we track."],
       ["alfalfa", "Alfalfa prices by market", tbl(["MARKET", "LAST REPORT", "$/TON"], alfRows.slice(0, 60), { foot: "Per ton, F.O.B., from the latest USDA report of each market." })],
       ["markets", "Average across all grades", tbl(["MARKET", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], alfAll.map(hayRowH))],
+      ["qual", "USDA hay quality grades", HAY_GRADES],
+      ["read", "How to read hay prices", HOW_HAY],
       ["sources", "Sources and method", '<div class="prose"><p>From USDA AMS direct hay reports and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
     ] : [
       ["states", "Hay prices by state", tbl(["STATE", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], hayS.map(hayRowH), { foot: "All grades, weighted by quantity · per ton" })],
       ["auctions", "Hay auctions", tbl(["HAY AUCTION", "LAST SALE", "ALFALFA $/TON", "GRASS $/TON"], hayA.map(hayRowH))],
+      ["grades", "Alfalfa by grade and bale", natMatrix, "Across all states and auctions we track."],
+      ["qual", "USDA hay quality grades", HAY_GRADES],
+      ["read", "How to read hay prices", HOW_HAY],
       ["more", "Alfalfa prices", '<ul class="rel"><li><a href="/hay-prices/alfalfa/">Alfalfa hay prices by market and grade</a></li></ul>'],
       ["sources", "Sources and method", '<div class="prose"><p>From USDA AMS direct hay reports (by state) and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
     ];

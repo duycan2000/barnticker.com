@@ -14,9 +14,10 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "barnticker", "database_id": "b1e26804-6db2-45da-81fc-e76c989700b7" }
   ],
-  // Backfill phase: every 10 minutes until all sources are loaded once.
-  // Each run only calls USDA for sources that are due, so idle runs cost
-  // a few D1 reads and no subrequests.
+  // 5 runs a day, in UTC: 22:20, 00:20, 02:20, 04:20 (4:20 PM to 10:20 PM
+  // US Central, when sale reports come out) and 14:20 (8:20 AM Central, for
+  // morning and weekly summaries). A run only calls USDA for sources whose
+  // next report could be out, so most runs make a handful of requests.
   "triggers": { "crons": ["*/10 * * * *"] },
   "workers_dev": true,
   "preview_urls": false,

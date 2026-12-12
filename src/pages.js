@@ -6,7 +6,7 @@ import {
   esc, n0, n2, DOM,
 } from "./html.js";
 
-const MAX_PAGES_PER_RUN = 12;
+const MAX_PAGES_PER_RUN = 60;
 const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
 const HUBS = {
   "/livestock-auctions/": "hub_auctions",
@@ -73,7 +73,7 @@ function wavg(rows, price = "p", w = "hc") {
 function lsRow(r) {
   return {
     com: r.commodity || "", cls: r.class || "", fr: r.frame || "", mg: r.muscle_grade || "",
-    qg: r.quality_grade_name || "", lot: r.lot_desc && r.lot_desc !== "None" ? r.lot_desc : "",
+    qg: r.quality_grade_name && r.quality_grade_name !== "N/A" ? r.quality_grade_name : "", lot: r.lot_desc && r.lot_desc !== "None" ? r.lot_desc : "",
     dr: r.dressing || "", yg: r.yield_grade || "", age: r.age || "", preg: r.pregnancy_stage || "",
     hc: num(r.head_count) || 0, wmin: num(r.avg_weight_min), wmax: num(r.avg_weight_max), w: num(r.avg_weight),
     pmin: num(r.avg_price_min), pmax: num(r.avg_price_max), p: num(r.avg_price),
@@ -108,7 +108,7 @@ const perCwt = (r) => /cwt/i.test(r.pu);
 // The headline price for a set of livestock rows from one report date.
 // Feeder steers 500–600 lb, medium and large 1, when the report has them.
 const BENCH = [
-  { key: "st56", label: "Steers 500–600 lb", short: "STEERS 5–6 CWT", f: (r) => /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl === 500 && r.wbh === 600 && /1/.test(r.mg) && /large/i.test(r.fr) },
+  { key: "st56", label: "Steers 500–600 lb", short: "STEERS 5–6 CWT", f: (r) => /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr) },
   { key: "st56a", label: "Steers 500–600 lb", short: "STEERS 5–6 CWT", f: (r) => /feeder/i.test(r.com) && r.cls === "Steers" && r.w >= 500 && r.w < 600 },
   { key: "st", label: "Feeder steers", short: "FEEDER STEERS", f: (r) => /feeder/i.test(r.com) && r.cls === "Steers" },
   { key: "boner", label: "Boner cows", short: "BONER COWS", f: (r) => /slaughter/i.test(r.com) && r.cls === "Cows" && /boner/i.test(r.qg) },
@@ -419,8 +419,8 @@ async function renderStateCattle(env, path, src, strip) {
   if (steers.length) panels.push(["st", "Feeder steers", tbl(H, rowsOf(steers), { foot })]);
   if (heif.length) panels.push(["hf", "Feeder heifers", tbl(H, rowsOf(heif), { foot })]);
 
-  const b56 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl === 500 && /1/.test(r.mg) && /large/i.test(r.fr)));
-  const b78 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl === 700 && /1/.test(r.mg) && /large/i.test(r.fr)));
+  const b56 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)));
+  const b78 = (rows) => wavg(rows.filter((r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)));
   const pts = ss.map((x) => ({ d: x.date, v: b56(x.rows) })).filter((x) => x.v != null);
   const now56 = b56(latest.rows), prev56 = prev ? b56(prev.rows) : null;
   const now78 = b78(latest.rows), prev78 = prev ? b78(prev.rows) : null;

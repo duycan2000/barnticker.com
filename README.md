@@ -5,7 +5,7 @@ US livestock and hay market data site (BarnTicker). All numbers on the pages are
 ## Layout
 - `public/` – what gets deployed: homepage (`index.html`), page templates (`templates/`), logo + favicon (`logo/`).
 - `design/templates-src/` – Python sources that generate `public/templates/` (not deployed).
-- `src/index.js` – minimal Worker script (holds the `AMS_API_KEY` secret; cron job added later). Page views never reach it.
+- `src/index.js` – Worker script: cron that pulls USDA AMS (MyMarketNews) data into D1 `barnticker`. Key comes only from the `AMS_API_KEY` secret. Page views never reach it.
 - `wrangler.jsonc` – Cloudflare Worker config (static assets served first).
 
 ## Deploy (Cloudflare only, no GitHub Actions)

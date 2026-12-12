@@ -10,6 +10,12 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "barnticker", "database_id": "b1e26804-6db2-45da-81fc-e76c989700b7" }
+  ],
+  // Setup phase: every 10 min, but each run only calls AMS for sources that
+  // are due (min_hours per source) and refreshes the report list weekly.
+  "triggers": { "crons": ["*/10 * * * *"] },
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": false }

@@ -1,20 +1,22 @@
 {
-  // BarnTicker: static assets first. Page views are served from Cloudflare's
-  // asset store and never run Worker code. src/index.js only holds secrets
-  // and (later) the USDA AMS cron job.
+  // BarnTicker. Static files in ./public are served first and never run the
+  // Worker. Data pages are rendered by the cron into D1; src/index.js serves
+  // them with one D1 read. The USDA AMS key lives only in the AMS_API_KEY secret.
   "name": "barnticker",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "none"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "barnticker", "database_id": "b1e26804-6db2-45da-81fc-e76c989700b7" }
   ],
-  // Setup phase: every 10 min, but each run only calls AMS for sources that
-  // are due (min_hours per source) and refreshes the report list weekly.
+  // Backfill phase: every 10 minutes until all sources are loaded once.
+  // Each run only calls USDA for sources that are due, so idle runs cost
+  // a few D1 reads and no subrequests.
   "triggers": { "crons": ["*/10 * * * *"] },
   "workers_dev": true,
   "preview_urls": false,

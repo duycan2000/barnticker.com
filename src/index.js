@@ -1,17 +1,22 @@
 // BarnTicker Worker.
-// Pages are served from ./public as static assets *before* this code runs,
-// so normal page views never invoke the Worker.
+// Static files in ./public are served before this code runs, so they never
+// invoke the Worker. Data pages are rendered by the cron into D1 and served
+// by fetch() below with one D1 read and a cache header.
 // The cron below pulls USDA AMS MyMarketNews (MARS API) data into D1.
 // The API key is read only from the AMS_API_KEY secret. Never log or store it.
 
+import { renderPages, servePage } from "./pages.js";
+
 const API = "https://marsapi.ams.usda.gov/services/v1.2";
 const CATALOG_MAX_AGE_DAYS = 7;   // refresh the report list weekly
-const MAX_SOURCES_PER_RUN = 8;    // keep each run short and cheap
-const LOOKBACK_DAYS = 35;         // how much history each fetch pulls
+const MAX_SOURCES_PER_RUN = 12;   // keep each run short and cheap
+const FIRST_LOOKBACK_DAYS = 98;   // first fetch of a source: ~14 weeks for trends
+const LOOKBACK_DAYS = 15;         // later fetches only need the last two weeks
 
 export default {
-  async fetch() {
-    return new Response("Not found", { status: 404 });
+  // Only runs when no static file matches (data pages and 404s).
+  async fetch(request, env) {
+    return servePage(request, env);
   },
 
   async scheduled(event, env, ctx) {
@@ -38,7 +43,9 @@ async function run(env, cron) {
   const log = [];
   try {
     log.push(await refreshCatalog(env));
-    log.push(await fetchDueSources(env));
+    const f = await fetchDueSources(env);
+    log.push(f.note);
+    log.push(await renderPages(env, f.changed));
   } catch (e) {
     log.push("error: " + (e && e.message ? e.message : e));
   }
@@ -73,18 +80,28 @@ async function refreshCatalog(env) {
   return `catalog ${rows.length}`;
 }
 
+// A source is due when it has never been fetched, or when min_hours have
+// passed AND its next report could be out (gap_days after the last report
+// date: 5 for weekly sales, 10 for weekly state summaries, 12 for biweekly
+// direct hay). A weekly safety refetch catches USDA corrections. So most
+// runs call USDA only for the few markets that just held a sale.
 async function fetchDueSources(env) {
   const { results } = await env.DB.prepare(
-    `SELECT slug_id, min_hours FROM sources
-     WHERE active = 1 AND (last_fetch IS NULL OR (julianday('now') - julianday(last_fetch)) * 24 >= min_hours)
+    `SELECT slug_id, min_hours, last_fetch, page FROM sources
+     WHERE active = 1 AND (
+       last_fetch IS NULL
+       OR ((julianday('now') - julianday(last_fetch)) * 24 >= min_hours
+           AND (last_report_date IS NULL OR date('now') >= date(last_report_date, '+' || gap_days || ' days')))
+       OR (julianday('now') - julianday(last_fetch)) >= 7)
      ORDER BY last_fetch IS NOT NULL, last_fetch LIMIT ?`
   ).bind(MAX_SOURCES_PER_RUN).all();
-  if (!results.length) return "";
+  if (!results.length) return { note: "", changed: new Set() };
   const end = new Date();
-  const start = new Date(end.getTime() - LOOKBACK_DAYS * 864e5);
-  const q = `report_begin_date=${mdy(start)}:${mdy(end)}`;
   const out = [];
+  const changed = new Set();
   for (const s of results) {
+    const days = s.last_fetch ? LOOKBACK_DAYS : FIRST_LOOKBACK_DAYS;
+    const q = `report_begin_date=${mdy(new Date(end.getTime() - days * 864e5))}:${mdy(end)}`;
     let status = "ok", latest = null;
     try {
       const res = await fetch(`${API}/reports/${encodeURIComponent(s.slug_id)}?allSections=true&q=${q}`, { headers: auth(env) });
@@ -100,7 +117,7 @@ async function fetchDueSources(env) {
         const groups = new Map();
         for (const sec of sections) {
           for (const r of sec.rows) {
-            const d = r.report_date || r.report_begin_date || r.published_date || "unknown";
+            const d = r.report_date || r.report_Date || r.report_begin_date || r.published_date || "unknown";
             const key = d + "\u0000" + sec.name;
             if (!groups.has(key)) groups.set(key, { d, name: sec.name, rows: [] });
             groups.get(key).rows.push(r);
@@ -115,10 +132,12 @@ async function fetchDueSources(env) {
         for (const g of groups.values()) {
           const iso = toIso(g.d);
           if (!latest || iso > latest) latest = iso;
-          batch.push(ins.bind(s.slug_id, iso, g.name, JSON.stringify(g.rows), now));
+          const body = JSON.stringify(compact(g.rows));
+          batch.push(ins.bind(s.slug_id, iso, g.name, body, now));
         }
         for (let i = 0; i < batch.length; i += 50) await env.DB.batch(batch.slice(i, i + 50));
         status = `ok ${groups.size} groups`;
+        if (groups.size) changed.add(s.page);
       }
     } catch (e) {
       status = "error " + (e && e.message ? e.message : e);
@@ -128,7 +147,26 @@ async function fetchDueSources(env) {
     ).bind(new Date().toISOString(), status.slice(0, 300), latest, s.slug_id).run();
     out.push(`${s.slug_id}:${status}`);
   }
-  return out.join(", ");
+  return { note: out.join(", "), changed };
+}
+
+// Keys that say nothing a page needs.
+const DROP = new Set(["slug_name", "office_code", "office_city", "office_state", "group", "category",
+  "market_type_category", "report_end_date", "comments_commodity", "offspring_weight_est"]);
+
+// Store a report as { h: keys shared by every row, c: other keys, r: rows of values }.
+// Cuts the stored size several times over without guessing at the schema,
+// which differs between cattle, hay auction and direct hay reports.
+function compact(rows) {
+  const keys = new Set();
+  for (const r of rows) for (const k of Object.keys(r)) if (!DROP.has(k)) keys.add(k);
+  const h = {}, c = [];
+  for (const k of keys) {
+    const v0 = JSON.stringify(rows[0][k] ?? null);
+    if (rows.every((r) => JSON.stringify(r[k] ?? null) === v0)) { if (rows[0][k] != null) h[k] = rows[0][k]; }
+    else c.push(k);
+  }
+  return { h, c, r: rows.map((r) => c.map((k) => r[k] ?? null)) };
 }
 
 // "12/05/2026" -> "2026-12-05"; anything else returned as-is.

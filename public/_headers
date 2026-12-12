@@ -1,0 +1,3 @@
+# Sample data only: keep search engines out until launch.
+/*
+  X-Robots-Tag: noindex, nofollow

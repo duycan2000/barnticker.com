@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en" data-scheme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cattle Auction &amp; Hay Prices by State | BarnTicker</title>
+<meta name="claude:search" content="BarnTicker homepage template: US cattle auction prices, sale barn results and hay prices by state, elevator-board style with light and dark mode, sample data">
+<meta name="description" content="Weekly cattle auction results, sale barn reports and hay prices for every U.S. state, built from USDA AMS Market News. Compare $/cwt and $/ton before you sell or buy.">
+<!-- TODO: replace https://barnticker.com with the real domain before launch -->
+<link rel="canonical" href="https://barnticker.com/">
+<meta name="theme-color" content="#F2EDE0" id="tc">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BarnTicker">
+<meta property="og:title" content="Cattle Auction &amp; Hay Prices by State">
+<meta property="og:description" content="Sale barn results and hay prices for every U.S. state, from USDA AMS Market News.">
+<meta property="og:url" content="https://barnticker.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='translate(5.6 0) scale(.72) rotate(-7 17 22)'%3E%3Cpath fill-rule='evenodd' fill='%23FFB020' d='M13 0H21Q24 0 24 3V9L32 14Q34 15.2 34 17.5V39Q34 44 29 44H5Q0 44 0 39V17.5Q0 15.2 2 14L10 9V3Q10 0 13 0ZM19.6 5.2A2.6 2.6 0 1 0 14.4 5.2A2.6 2.6 0 1 0 19.6 5.2Z'/%3E%3C/g%3E%3Cpath transform='translate(10.60 27.6) rotate(-7)' fill='%231B1C18' d='M1.03 0.0V-13.03H7.12Q8.19 -13.03 8.95 -12.63Q9.71 -12.24 10.13 -11.52Q10.54 -10.81 10.54 -9.88Q10.54 -8.91 10.21 -8.29Q9.88 -7.68 9.36 -7.33Q8.83 -6.99 8.25 -6.82V-6.73Q8.7 -6.63 9.16 -6.42Q9.61 -6.21 10 -5.84Q10.39 -5.47 10.62 -4.89Q10.85 -4.31 10.85 -3.48Q10.85 -2.47 10.39 -1.68Q9.94 -0.89 9.13 -0.45Q8.32 0.0 7.24 0.0ZM3.91 -2.43H6.35Q6.82 -2.43 7.14 -2.65Q7.47 -2.87 7.63 -3.23Q7.79 -3.59 7.79 -3.99Q7.79 -4.5 7.6 -4.85Q7.41 -5.19 7.08 -5.36Q6.75 -5.53 6.35 -5.53H3.91ZM3.91 -7.79H6.14Q6.55 -7.79 6.87 -7.97Q7.18 -8.15 7.35 -8.5Q7.52 -8.85 7.52 -9.31Q7.52 -10.07 7.17 -10.42Q6.82 -10.77 6.21 -10.77H3.91Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Chivo:wght@400;500;700;800&family=Chivo+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://barnticker.com/#website","url":"https://barnticker.com/","name":"BarnTicker","potentialAction":{"@type":"SearchAction","target":"https://barnticker.com/search/?q={search_term_string}","query-input":"required name=search_term_string"}},
+{"@type":"Organization","@id":"https://barnticker.com/#org","name":"BarnTicker","url":"https://barnticker.com/"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Where do the cattle auction prices come from?","acceptedAnswer":{"@type":"Answer","text":"From USDA AMS Market News livestock auction reports. Each sale barn page links to the report it was built from and shows the report date."}},
+{"@type":"Question","name":"How often are hay prices updated?","acceptedAnswer":{"@type":"Answer","text":"Most state hay reports from USDA AMS come out weekly or every two weeks. Each state page shows the date of the latest report."}},
+{"@type":"Question","name":"What does $/cwt mean?","acceptedAnswer":{"@type":"Answer","text":"Price per hundredweight, or per 100 pounds of live weight. A 750 lb steer at $330/cwt brings about $2,475."}},
+{"@type":"Question","name":"Why do lighter calves bring more per cwt?","acceptedAnswer":{"@type":"Answer","text":"Buyers pay for the pounds they can still put on. A 450 lb calf has more cheap gain ahead of it than an 850 lb feeder, so it brings more per hundredweight but less per head."}},
+{"@type":"Question","name":"What is a price slide?","acceptedAnswer":{"@type":"Answer","text":"An agreed drop in price per hundredweight for each 100 pounds cattle weigh over a base weight. It keeps a contract fair when cattle come in heavier than planned."}},
+{"@type":"Question","name":"Should I compare hay by the bale or by the ton?","acceptedAnswer":{"@type":"Answer","text":"By the ton. Bale weights vary from seller to seller, so a cheaper bale can cost more per ton. Divide the bale price by its weight in pounds and multiply by 2,000."}}
+]},
+{"@type": "DefinedTermSet", "@id": "https://barnticker.com/#glossary", "name": "Words you hear at the sale", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "$/cwt", "description": "Price per hundredweight, or per 100 lb of live weight. A 550 lb calf at $390/cwt brings $2,145."}, {"@type": "DefinedTerm", "name": "Price slide", "description": "How much the price per cwt drops for each 100 lb over an agreed weight. Common on contracted and video sales."}, {"@type": "DefinedTerm", "name": "Shrink", "description": "Weight cattle lose from fill and hauling. Direct sales often take a set 2–3% off the scale weight."}, {"@type": "DefinedTerm", "name": "Weigh-up cows", "description": "Cull cows sold by the pound for beef, graded breaker, boner or lean by how much fat they carry."}, {"@type": "DefinedTerm", "name": "Dressing percent", "description": "Carcass weight as a share of live weight. Reports split cull cows into high, average and low dressing."}, {"@type": "DefinedTerm", "name": "Preconditioned", "description": "Calves weaned and vaccinated before the sale, often 45 days. They usually bring a premium."}, {"@type": "DefinedTerm", "name": "Pairs and breds", "description": "A cow sold with her calf at side, or a cow confirmed pregnant. Priced per head, not per cwt."}, {"@type": "DefinedTerm", "name": "Receipts", "description": "The number of head sold at a sale or across a week. Big receipts often mean a softer market."}, {"@type": "DefinedTerm", "name": "RFV", "description": "Relative Feed Value, a hay quality score from a forage test. Full-bloom alfalfa is 100; supreme hay tops 185."}, {"@type": "DefinedTerm", "name": "Lot", "description": "A group of cattle sold together in the ring, priced at one bid for all of them."}]}
+]}
+</script>
+<style>
+:root{--mono:'Chivo Mono',ui-monospace,Menlo,monospace;--sans:'Chivo',system-ui,-apple-system,'Segoe UI',sans-serif;--disp:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;--tag:#FFB020;--tagink:#1B1C18}
+[data-scheme=dark]{--bg:#121310;--panel:#1B1D19;--sunk:#292B25;--line:#31332C;--line2:#484A41;--ink:#ECE8DC;--soft:#C6C1B2;--mute:#9D998B;--hot:#FFB020;--straw:#CDB774;--up:#82CBA9;--down:#F2907C;--hdr:rgba(18,19,16,.95);--ph:#6E6B61;--strip:#0C0D0B}
+[data-scheme=light]{--bg:#F2EDE0;--panel:#FFFDF6;--sunk:#E4DDCB;--line:#DAD2BE;--line2:#BDB49D;--ink:#1A1B17;--soft:#45433A;--mute:#686457;--hot:#8A4F00;--straw:#8E7B30;--up:#2B7553;--down:#AE3F29;--hdr:rgba(242,237,224,.95);--ph:#8C887B;--strip:#1A1B17}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;transition:background-color .2s,color .2s}
+a{color:var(--ink);text-decoration:none}
+a:hover{color:var(--hot)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+svg{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--tag);color:var(--tagink);padding:10px 14px;border-radius:4px;font-weight:700;z-index:9}
+.skip:focus{left:8px}
+.up{color:var(--up)}.down{color:var(--down)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.note{font-family:var(--mono);font-size:12px;color:var(--mute);margin:0}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--hot);margin:0}
+
+/* header */
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--hdr);backdrop-filter:blur(6px);z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;margin-right:auto}
+.mark{width:28px;height:35px;flex:none}
+.word{display:flex;flex-direction:column;line-height:1.05}
+.word b{font-weight:800;font-size:16px;letter-spacing:-.005em}
+.word small{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.nav{display:flex;gap:2px;font-size:14px;font-weight:500}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;border-radius:4px}
+.strip{background:var(--strip);color:#C6C1B2;font-family:var(--mono);font-size:12px}
+.strip .wrap{display:flex;gap:18px;align-items:center;min-height:32px;white-space:nowrap;overflow:hidden}
+.strip b{color:#FFB020;font-weight:500}
+.strip a{color:#C6C1B2;margin-left:auto;border-bottom:1px solid #484A41}
+.strip a:hover{color:#FFB020}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:22px;padding:3px;gap:2px}
+.seg button{display:inline-flex;align-items:center;gap:7px;min-height:38px;min-width:38px;padding:0 12px;border:0;border-radius:18px;background:transparent;color:var(--mute);font-family:var(--mono);font-size:12px;cursor:pointer}
+.seg button i{width:12px;height:12px;border-radius:50%;flex:none;border:1.5px solid currentColor}
+.seg .d i{background:#121310}.seg .l i{background:#F2EDE0}
+.seg button[aria-pressed=true]{background:var(--sunk);color:var(--ink)}
+.seg button:hover{color:var(--ink)}
+.menu{display:none;position:static}
+.menu summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line2);border-radius:4px;font-family:var(--mono);font-size:12px}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] summary{color:var(--hot);border-color:var(--hot)}
+.menu summary{min-width:76px;justify-content:center}
+.menu .x{display:none}.menu[open] .o{display:none}.menu[open] .x{display:inline}
+.mpanel{position:absolute;left:0;right:0;top:100%;height:calc(100vh - 64px);height:calc(100dvh - 64px);overflow-y:auto;overscroll-behavior:contain;background:var(--bg);border-top:1px solid var(--line);padding:8px 16px 28px;display:flex;flex-direction:column;gap:22px}
+.mpanel .mlab{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--mute);margin:14px 0 2px}
+.mnav{display:flex;flex-direction:column}
+.mnav a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:0 10px;min-height:68px;padding:8px 0;border-bottom:1px solid var(--line)}
+.mnav a .n{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.mnav a b{font-family:var(--disp);font-size:30px;font-weight:800;line-height:1.05;display:block}
+.mnav a small{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.mnav a::after{content:"→";font-family:var(--mono);color:var(--mute)}
+.mnav a:hover b,.mnav a:active b{color:var(--hot)}
+.mstates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mstates a{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--panel);font-weight:500;font-size:15px}
+.mstates a small{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.mfoot{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:auto;padding-top:16px;border-top:1px dashed var(--line2)}
+.mfoot a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--soft)}
+.mfoot p{flex-basis:100%;margin:4px 0 0}
+html.menu-open,html.menu-open body{overflow:hidden}
+
+/* hero */
+.hero{padding:52px 0 44px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:56px;align-items:start}
+.hero h1{margin:14px 0 24px;font-family:var(--disp);font-size:clamp(46px,7vw,86px);line-height:1;font-weight:800;letter-spacing:-.005em;max-width:9.5em}
+.hero h1 em{font-style:normal;color:var(--hot);font-weight:700;display:block;margin-top:.3em;font-size:.6em;line-height:1.05}
+.lede{margin:0 0 28px;font-size:17px;color:var(--soft);max-width:31em}
+.search label{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);margin-bottom:8px}
+.field{display:flex;gap:8px;max-width:560px}
+#find .field{max-width:none;width:100%;max-width:600px;background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:6px;gap:6px}
+#find .field:focus-within{border-color:var(--hot)}
+#find .field input{height:64px;border:0;background:transparent;font-size:20px;padding:0 14px}
+#find .field input:focus-visible{outline:0}
+#find .btn{height:64px;padding:0 26px;font-size:17px}
+.field input{-webkit-appearance:none;appearance:none;flex:1;min-width:0;width:100%;height:50px;background:var(--panel);border:1px solid var(--line2);color:var(--ink);padding:0 14px;font-family:var(--mono);font-size:16px;border-radius:4px}
+.field input::placeholder{color:var(--ph)}
+.field input::-webkit-search-decoration,.field input::-webkit-search-cancel-button{-webkit-appearance:none}
+.btn{height:50px;padding:0 20px;border:0;border-radius:4px;background:var(--tag);color:var(--tagink);font-family:var(--sans);font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#FFC24D}
+.msg{min-height:20px;margin:10px 0 0;font-family:var(--mono);font-size:13px;color:var(--soft)}
+.quick{margin:14px 0 0;font-size:15px;line-height:1.9;color:var(--mute)}
+.quick a{color:var(--soft);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:4px;padding:8px 0}
+.quick a:hover{text-decoration-color:var(--hot)}
+
+/* sale sheet board */
+.board{position:relative;padding:4px 4px 2px;margin-top:10px}
+.tag{position:absolute;right:22px;top:-26px;width:58px;height:74px;transform:rotate(6deg);transform-origin:50% 8px;filter:drop-shadow(0 2px 0 rgba(0,0,0,.18))}
+.board-head{padding:14px 14px 4px;padding-right:96px}
+.board-head h2{margin:0;font-size:16px;font-weight:700}
+.board-head p{margin:2px 0 0}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;font-family:var(--mono)}
+.tbl th,.tbl td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;font-weight:400;vertical-align:baseline}
+.tbl thead th{font-size:11px;letter-spacing:.08em;color:var(--mute);border-bottom:1px solid var(--line2)}
+.tbl tbody tr:last-child>*{border-bottom:0}
+.tbl .r{text-align:right}
+.tbl tbody th{font-family:var(--sans);font-size:15px;font-weight:500}
+.tbl tbody th span{display:block;font-family:var(--mono);font-size:12px;color:var(--mute);font-weight:400}
+.big{font-size:26px;color:var(--hot);font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.chg{font-size:14px;white-space:nowrap}
+.rng{width:118px}
+.rb{position:relative;display:block;height:6px;border-radius:3px;background:var(--sunk);margin:4px 0 6px}
+.rb i{position:absolute;top:-4px;width:3px;height:14px;margin-left:-1.5px;background:var(--hot);border-radius:1px}
+.rt{display:block;font-size:11px;color:var(--mute)}
+.pick{display:flex;gap:10px;align-items:center;padding:0 14px 8px}
+.pick label{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--mute)}
+.pick select{-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px!important;flex:1;min-width:0;height:44px;background-color:var(--bg);color:var(--ink);border:1px solid var(--line2);border-radius:4px;padding:0 10px;font-family:var(--sans);font-size:16px}
+.board-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 14px;border-top:1px dashed var(--line2)}
+.board-foot a{color:var(--hot);font-weight:700;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+
+/* section heads: a rule that runs to the edge, title sits on it */
+.sec{padding:60px 0}
+.rule{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;margin-bottom:28px}
+.rule::after{content:"";grid-column:2;grid-row:1;height:1px;background:var(--line2)}
+.rule h2{grid-column:1;grid-row:1;margin:0;font-family:var(--disp);font-size:clamp(30px,3.6vw,44px);line-height:1.04;font-weight:800}
+.rule a{grid-column:3;grid-row:1;color:var(--hot);font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.sub{margin:-14px 0 26px;color:var(--soft);max-width:38em}
+
+/* week in three lines + sale week */
+.week{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.lines{list-style:none;margin:0;padding:0;counter-reset:l}
+.lines li{counter-increment:l;display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line);font-size:19px;line-height:1.4}
+.lines li:last-child{border-bottom:1px solid var(--line)}
+.lines li::before{content:counter(l);font-family:var(--mono);font-size:13px;color:var(--mute);padding-top:5px}
+.lines b{font-family:var(--mono);font-weight:500;color:var(--hot);white-space:nowrap}
+.days{padding:18px 18px 14px}
+.days h3,.chart h3,.hay h3{margin:0;font-size:16px;font-weight:700}
+.dgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end;height:150px;margin:18px 0 8px;border-bottom:1px solid var(--line2)}
+.dgrid div{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;gap:6px}
+.dgrid span{font-family:var(--mono);font-size:11px;color:var(--soft);text-align:center}
+.dgrid i{display:block;background:var(--sunk);border-radius:2px 2px 0 0}
+.dgrid .on i{background:var(--tag)}
+.dlab{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;font-family:var(--mono);font-size:12px;color:var(--mute);text-align:center}
+.dlab .on{color:var(--hot);font-weight:700}
+
+.split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;margin-top:40px}
+.chart{padding:18px;margin:0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 14px;font-family:var(--mono);font-size:12px;color:var(--soft)}
+.legend i{display:inline-block;width:18px;height:0;border-top:2px solid var(--hot);vertical-align:middle;margin-right:6px}
+.legend i.avg{border-top:2px dashed var(--mute)}
+.plot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px}
+.yax{display:flex;flex-direction:column;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--mute);text-align:right;height:200px}
+.plot svg{width:100%;height:200px}
+.g{stroke:var(--sunk)}.area{fill:var(--hot);fill-opacity:.12}.avg5{stroke:var(--mute)}.cur{stroke:var(--hot)}
+.xax{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--mute);margin:6px 0 0 38px}
+.pbox{position:relative}
+.dotx{position:absolute;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--hot);border:2px solid var(--panel);pointer-events:none}
+.vline{position:absolute;top:0;bottom:0;width:1px;background:var(--line2);pointer-events:none;display:none}
+.read{min-height:22px;margin:4px 0 10px;font-family:var(--mono);font-size:13px;color:var(--soft)}
+.read b{color:var(--hot);font-weight:500}
+.plot svg{touch-action:pan-y;cursor:crosshair}
+
+.hay{padding:18px}
+.bars{list-style:none;margin:14px 0 6px;padding:0;display:grid;gap:9px}
+.bars li{display:grid;grid-template-columns:92px minmax(0,1fr) 44px;align-items:center;gap:10px;font-size:14px}
+.bars a{color:var(--soft)}
+.bar{height:10px;background:var(--sunk);border-radius:2px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--straw);border-radius:2px}
+.bars b{font-family:var(--mono);font-weight:500;text-align:right}
+.hay .more{color:var(--hot);font-weight:700;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+
+/* barns */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.barns{min-width:640px}
+.barns .big{font-size:20px}
+.day{display:inline-block;min-width:38px;font-size:12px;padding:2px 6px;border:1px solid var(--line2);border-radius:3px;text-align:center;color:var(--soft)}
+
+/* markets index (sale-bill list, not cards) */
+.idx{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 48px}
+.idx li:first-child{grid-row:span 3}
+.idx a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px 12px;padding:22px 0;border-top:1px solid var(--line);height:100%}
+.idx a:hover h3{color:var(--hot)}
+.idx .n{grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--mute);padding-top:.5em}
+.idx h3{margin:0;font-size:21px;font-weight:800;color:var(--ink)}
+.idx p{margin:0;color:var(--soft);font-size:15px}
+.idx li:first-child h3{font-family:var(--disp);font-size:clamp(34px,4.2vw,52px);line-height:1.02;padding-bottom:4px}
+.idx li:first-child p{font-size:17px;max-width:26em;margin-top:8px;line-height:1.55}
+.idx li:first-child .cta{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:13px;color:var(--hot)}
+.idx .later h3{color:var(--mute)}
+
+/* states */
+.lead-states{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0 0 22px;padding:0;list-style:none}
+.lead-states a{font-family:var(--disp);font-size:clamp(26px,3vw,36px);font-weight:800;display:inline-flex;align-items:baseline;gap:8px;min-height:44px}
+.lead-states small{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute)}
+.states{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 18px}
+.states a{display:flex;justify-content:space-between;align-items:center;min-height:42px;border-bottom:1px solid var(--line);font-size:15px;color:var(--soft)}
+.states abbr{font-family:var(--mono);font-size:12px;color:var(--mute);text-decoration:none}
+.states a:hover{color:var(--hot)}
+
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.guides h3{margin:0 0 4px;font-size:15px;font-weight:700;color:var(--mute)}
+.guides ul{list-style:none;margin:0 0 28px;padding:0}
+.guides a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:50px;border-bottom:1px solid var(--line);font-size:17px}
+.guides a::after{content:"→";font-family:var(--mono);color:var(--mute)}
+.guides a:hover::after{color:var(--hot)}
+
+/* faq + sources */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.two h2{margin:0 0 18px;font-family:var(--disp);font-size:clamp(30px,3.6vw,44px);line-height:1.04;font-weight:800}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px;font-weight:700;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--hot);font-size:20px}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 18px;color:var(--soft)}
+.src{list-style:none;margin:0;padding:0}
+.src li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.src b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--hot)}
+.src span{color:var(--soft);font-size:15px}
+
+/* signup: tear-off sheet */
+.signup{padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:28px;align-items:center;border-top:2px dashed var(--line2);border-radius:0 0 6px 6px}
+.signup h2{margin:8px 0 10px;font-family:var(--disp);font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1.04}
+.signup p{margin:0;color:var(--soft)}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding:40px 0 48px;margin-top:60px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot h2{margin:0 0 10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--mute);font-weight:400}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li a{display:flex;align-items:center;min-height:36px;font-size:14px;color:var(--soft)}
+.foot p{margin:10px 0 0;color:var(--mute);font-size:13px;max-width:30em}
+
+@media (max-width:1020px){
+ .nav{display:none}.menu{display:block}
+ .hero .wrap,.week,.split,.two,.signup,.idx{grid-template-columns:minmax(0,1fr)}
+ .idx li:first-child{grid-row:auto}
+ .states{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero .wrap{gap:40px}
+ .board{margin-top:16px}
+}
+@media (max-width:600px){
+ .wrap{padding:0 16px}
+ .word small{display:none}
+ .hero{padding:30px 0 28px}
+ .hero h1{margin:12px 0 20px}
+ .idx a{padding:20px 0;grid-template-columns:36px minmax(0,1fr)}
+ .rule{margin-bottom:20px}
+ .sub{margin:-6px 0 20px}
+ .lede{font-size:16px}
+ .field{flex-direction:column}
+ .btn,#find .btn{width:100%}
+ .field input{flex:0 0 auto;height:56px}
+ #find .field input{flex:0 0 auto;min-height:72px;height:72px;font-size:20px}
+ #find .btn{height:60px}
+ #find label{font-size:13px}
+ .tbl th,.tbl td{padding:10px 10px}
+ .big{font-size:22px}
+ .tag{right:12px;width:50px;height:64px}
+ .board-head{padding-right:76px}
+ .lines li{font-size:17px}
+ .dgrid,.dlab{gap:6px}
+ .strip{display:none}
+ .word b{font-size:14px;max-width:6.6em;line-height:1.05}
+ .seg button{padding:0;width:38px;justify-content:center}
+ .seg button b{display:none}
+ .rng{display:none}
+ .barns{min-width:0}
+ .barns thead{display:none}
+ .barns tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 14px;border-bottom:1px solid var(--line)}
+ .barns tbody tr:last-child{border-bottom:0}
+ .barns tbody th,.barns tbody td{padding:0;border:0}
+ .barns tbody th{grid-column:1;grid-row:1 / span 2}
+ .barns td.big{grid-column:2;grid-row:1;text-align:right}
+ .barns td.chg{grid-column:2;grid-row:2;text-align:right}
+ .barns td.when{grid-column:1;grid-row:3;font-size:12px;color:var(--mute)}
+ .barns td.hd{grid-column:2;grid-row:3;text-align:right;font-size:12px;color:var(--mute)}
+ .barns td.hd::after{content:" head"}
+ .rule{grid-template-columns:minmax(0,1fr) auto}
+ .rule::after{display:none}
+ .rule a{grid-column:2}
+ .guides{grid-template-columns:minmax(0,1fr)}
+ .states{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bars li{grid-template-columns:84px minmax(0,1fr) 40px}
+ .sec{padding:46px 0}
+ .signup{padding:20px}
+}
+/* market notes + compare */
+.notes{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+.mnote{padding:20px 0 22px;border-top:1px solid var(--line)}
+.mnote:first-child{border-top:0;padding-top:0}
+.mnote .kick{display:flex;gap:10px;align-items:baseline}
+.mnote h3{margin:6px 0 8px;font-family:var(--disp);font-size:clamp(26px,2.6vw,32px);font-weight:800;line-height:1.06}
+.mnote p{margin:0;color:var(--soft);font-size:16px;line-height:1.6;max-width:36em}
+.mnote .from{margin-top:10px}
+.by{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:6px 0 0;padding-top:16px;border-top:1px dashed var(--line2);font-size:14px;color:var(--mute)}
+.by b{color:var(--ink);font-weight:700}
+.cmp caption{caption-side:top;text-align:left;padding:16px 14px 8px;font-family:var(--sans);font-size:16px;font-weight:700;color:var(--ink)}
+.cmp td{font-size:15px;font-variant-numeric:tabular-nums}
+.cmp td.now{color:var(--hot);font-weight:500}
+.cmp tbody th{font-size:14px}
+.cmp tr.sep>*{border-top:1px solid var(--line2)}
+
+/* sale calendar */
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.cal>li{list-style:none;padding:14px 14px 18px;border-left:1px solid var(--line);min-width:0}
+.cal>li:first-child{border-left:0}
+.cal{margin:0;padding:0}
+.cal h3{margin:0 0 12px;display:flex;align-items:baseline;gap:8px;font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute);letter-spacing:.06em}
+.cal h3 b{font-family:var(--disp);font-size:34px;font-weight:800;color:var(--ink);letter-spacing:0;line-height:1}
+.cal li.today h3 b{color:var(--hot)}
+.cal ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cal ul a{display:block;font-weight:700;font-size:14px;line-height:1.3}
+.cal ul span{display:block;font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:2px}
+.cal .sp{display:inline-flex;align-items:center;gap:5px;color:var(--hot)}
+.cal .sp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tag)}
+
+/* calculator: sale sheet */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:40px;align-items:start}
+.cform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.cform .full{grid-column:1 / -1}
+.cform label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--mute);margin-bottom:6px}
+.cform input,.cform select{-webkit-appearance:none;appearance:none;width:100%;height:52px;background-color:var(--panel);border:1px solid var(--line2);border-radius:4px;color:var(--ink);padding:0 14px;font-family:var(--mono);font-size:18px}
+.cform select{font-family:var(--sans);font-size:16px;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.cform input:focus,.cform select:focus{border-color:var(--hot);outline:0}
+.cform .hint{margin:6px 0 0;font-size:13px;color:var(--mute);line-height:1.4}
+.sheet{padding:22px 22px 18px;font-family:var(--mono);border-top:2px dashed var(--line2);border-radius:0 0 6px 6px}
+.sheet .kick{margin-bottom:12px}
+.sheet dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0}
+.sheet dt,.sheet dd{margin:0;padding:9px 0;border-bottom:1px dotted var(--line2);font-size:14px}
+.sheet dt{color:var(--soft)}
+.sheet dd{text-align:right;font-variant-numeric:tabular-nums}
+.sheet .tot{font-size:15px;color:var(--ink);font-weight:700;border-bottom:0;padding-top:14px}
+.sheet dd.tot{font-family:var(--disp);font-size:38px;color:var(--hot);line-height:1;letter-spacing:.01em}
+.sheet .slide{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-family:var(--sans);font-size:14px;color:var(--soft);line-height:1.5}
+.sheet .slide b{font-family:var(--mono);font-weight:500;color:var(--hot)}
+
+/* hay grades */
+.haygrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:start}
+.grades caption{caption-side:top;text-align:left;padding:16px 14px 8px;font-family:var(--sans);font-size:16px;font-weight:700;color:var(--ink)}
+.grades tbody th b{display:block;font-family:var(--sans);font-size:15px;font-weight:700}
+.grades td{font-size:16px;font-variant-numeric:tabular-nums}
+.grades td.top{color:var(--straw)}
+.conv{padding:18px}
+.conv h3,.buy h3{margin:0 0 12px;font-size:16px;font-weight:700}
+.conv .cform{gap:12px}
+.conv output{display:flex;align-items:baseline;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line2);font-family:var(--mono);color:var(--soft);font-size:14px}
+.conv output b{font-family:var(--disp);font-size:38px;color:var(--straw);line-height:1;font-weight:800}
+.buy{padding:18px;margin-top:14px}
+.buy ol{margin:0;padding-left:22px;display:grid;gap:8px;color:var(--soft);font-size:15px}
+.buy ol b{color:var(--ink)}
+.snotes{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px}
+.snotes li{padding:14px 0;border-top:2px solid var(--straw)}
+.snotes h3{margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:var(--disp);font-size:24px;font-weight:800}
+.snotes h3 small{font-family:var(--mono);font-size:11px;font-weight:400;color:var(--mute)}
+.snotes p{margin:6px 0 10px;font-size:14px;color:var(--soft);line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:11px;padding:2px 7px;border:1px solid var(--line2);border-radius:3px;color:var(--soft)}
+
+/* seasonal index */
+.season{padding:20px 20px 16px}
+.season .head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.season h3{margin:0;font-size:16px;font-weight:700}
+.toggle{display:inline-flex;border:1px solid var(--line2);border-radius:4px;overflow:hidden}
+.toggle button{min-height:40px;padding:0 14px;border:0;background:transparent;color:var(--mute);font-family:var(--mono);font-size:12px;cursor:pointer}
+.toggle button+button{border-left:1px solid var(--line2)}
+.toggle button[aria-pressed=true]{background:var(--sunk);color:var(--ink)}
+.mgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;height:220px;margin:22px 0 8px;position:relative}
+.mgrid::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line2)}
+.mcol{position:relative;height:100%}
+.mcol i{position:absolute;left:12%;right:12%;background:var(--sunk);border-radius:2px}
+.mcol.hi i{background:var(--up);opacity:.75}
+.mcol.lo i{background:var(--down);opacity:.75}
+.mcol.now i{outline:2px solid var(--hot);outline-offset:2px}
+.mcol span{position:absolute;left:0;right:0;text-align:center;font-family:var(--mono);font-size:11px;color:var(--soft)}
+.mlabs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;font-family:var(--mono);font-size:11px;color:var(--mute);text-align:center}
+.mlabs .now{color:var(--hot);font-weight:700}
+.sread{margin:14px 0 0;font-size:16px;color:var(--soft)}
+.sread b{color:var(--ink)}
+
+/* glossary */
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin:0}
+.gloss div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.gloss dt{font-weight:800;font-size:16px}
+.gloss dd{margin:0;color:var(--soft);font-size:15px;line-height:1.55}
+
+/* faq full width */
+.faqw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+
+/* how it's made */
+.made{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.made .lead{margin:0 0 18px;font-size:18px;line-height:1.55;color:var(--soft);max-width:30em}
+.made .lead b{color:var(--ink)}
+.made .by{margin:0 0 22px}
+.wk{list-style:none;margin:0;padding:0;position:relative}
+.wk li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;padding:0 0 18px;position:relative}
+.wk li::before{content:"";position:absolute;left:96px;top:6px;bottom:-6px;border-left:1px solid var(--line2)}
+.wk li:last-child::before{display:none}
+.wk b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--hot);padding-top:1px}
+.wk span{padding-left:22px;position:relative;color:var(--soft);font-size:15px}
+.wk span::before{content:"";position:absolute;left:-4px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--hot)}
+.wk span strong{display:block;color:var(--ink);font-weight:700}
+
+@media (max-width:1020px){
+ .notes,.calc,.haygrid,.made{grid-template-columns:minmax(0,1fr)}
+ .cal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cal>li:nth-child(4){border-left:0}
+ .cal>li:nth-child(n+4){border-top:1px solid var(--line)}
+ .snotes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .faqw{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+ .cal{grid-template-columns:minmax(0,1fr)}
+ .cal>li{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px}
+ .cal>li:first-child{border-top:0}
+ .cal h3{flex-direction:column;gap:2px;margin:0}
+ .cform{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .sheet{padding:18px 16px}
+ .snotes{grid-template-columns:minmax(0,1fr)}
+ .mgrid{gap:3px;height:180px}
+ .mlabs{gap:3px;font-size:10px}
+ .mcol span{font-size:9px}
+ .gloss{grid-template-columns:minmax(0,1fr)}
+ .gloss div{grid-template-columns:minmax(0,1fr);gap:4px}
+ .wk li{grid-template-columns:70px minmax(0,1fr);gap:10px}
+ .wk li::before{left:80px}
+ .mnote p{font-size:15px}
+}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="strip" role="note"><div class="wrap"><span>USDA report week <b>Dec 7</b></span><span><b>412</b> sales</span><span><b>186,000</b> head</span><span>next big sale <b>Mon Dec 14</b></span><a href="/about/data/">How we report</a></div></div>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="BarnTicker home">
+   <svg class="mark" viewBox="-2 -1 38 47" aria-hidden="true"><g transform="rotate(-7 17 22)"><path fill-rule="evenodd" d="M13 0H21Q24 0 24 3V9L32 14Q34 15.2 34 17.5V39Q34 44 29 44H5Q0 44 0 39V17.5Q0 15.2 2 14L10 9V3Q10 0 13 0ZM19.4 5.2A2.4 2.4 0 1 0 14.6 5.2A2.4 2.4 0 1 0 19.4 5.2Z" fill="#FFB020"/><path transform="translate(8.50 34)" d="M0.81 0.0V-10.29H5.62Q6.46 -10.29 7.06 -9.97Q7.67 -9.66 7.99 -9.1Q8.32 -8.54 8.32 -7.8Q8.32 -7.04 8.06 -6.55Q7.8 -6.06 7.39 -5.79Q6.97 -5.52 6.51 -5.38V-5.31Q6.87 -5.23 7.23 -5.07Q7.59 -4.91 7.9 -4.61Q8.21 -4.32 8.38 -3.86Q8.56 -3.4 8.56 -2.75Q8.56 -1.95 8.21 -1.33Q7.84 -0.7 7.21 -0.35Q6.57 0.0 5.71 0.0ZM3.09 -1.92H5.01Q5.38 -1.92 5.64 -2.09Q5.89 -2.27 6.02 -2.55Q6.15 -2.83 6.15 -3.15Q6.15 -3.55 6.0 -3.82Q5.85 -4.09 5.59 -4.23Q5.33 -4.37 5.01 -4.37H3.09ZM3.09 -6.15H4.84Q5.17 -6.15 5.42 -6.29Q5.67 -6.43 5.8 -6.71Q5.94 -6.99 5.94 -7.35Q5.94 -7.95 5.66 -8.23Q5.38 -8.5 4.91 -8.5H3.09Z M11.27 0.0V-8.31H8.42V-10.29H16.59V-8.31H13.75V0.0Z" fill="#1B1C18"/></g></svg>
+   <span class="word"><b>BarnTicker</b><small>sale barns · hay · by state</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+   <a href="/cattle-prices/">Cattle prices</a>
+   <a href="/livestock-auctions/">Sale barns</a>
+   <a href="/hay-prices/">Hay prices</a>
+   <a href="/states/">States</a>
+   <a href="/learn/">Guides</a>
+  </nav>
+  <div class="seg" role="group" aria-label="Background"><button type="button" class="d" data-s="dark" aria-pressed="false" aria-label="Dark background"><i aria-hidden="true"></i><b>Dark</b></button><button type="button" class="l" data-s="light" aria-pressed="true" aria-label="Light background"><i aria-hidden="true"></i><b>Light</b></button></div>
+  <details class="menu" id="mmenu">
+   <summary aria-label="Open menu"><span class="o">Menu</span><span class="x">Close</span></summary>
+   <div class="mpanel">
+    <p class="mlab">MARKETS</p>
+    <nav class="mnav" aria-label="Main (mobile)">
+     <a href="/cattle-prices/"><span class="n">01</span><span><b>Cattle prices</b><small>By state, class and weight</small></span></a>
+     <a href="/livestock-auctions/"><span class="n">02</span><span><b>Sale barns</b><small>Results from every reporting barn</small></span></a>
+     <a href="/hay-prices/"><span class="n">03</span><span><b>Hay prices</b><small>Alfalfa, grass and mixed hay, $/ton</small></span></a>
+     <a href="/learn/"><span class="n">04</span><span><b>Guides</b><small>Plain answers for cattle and hay</small></span></a>
+    </nav>
+    <div>
+     <p class="mlab">POPULAR STATES</p>
+     <div class="mstates">
+      <a href="/states/texas/">Texas <small>TX</small></a>
+      <a href="/states/nebraska/">Nebraska <small>NE</small></a>
+      <a href="/states/kansas/">Kansas <small>KS</small></a>
+      <a href="/states/oklahoma/">Oklahoma <small>OK</small></a>
+      <a href="/states/missouri/">Missouri <small>MO</small></a>
+      <a href="/states/">All 50 states <small>→</small></a>
+     </div>
+    </div>
+    <div class="mfoot">
+     <a href="/about/data/">Our data</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+     <p class="note">USDA report week Dec 7 · 412 sales · 186,000 head</p>
+    </div>
+   </div>
+  </details>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap">
+  <div>
+   <p class="kick">Week of Dec 7, 2026 · from USDA AMS reports</p>
+   <h1 id="h1">Cattle auction and hay prices, <em>before you load the trailer.</em></h1>
+   <p class="lede">What feeder steers, heifers and cull cows brought at the sale barns near you this week, and what hay is going for by the ton. Every number shows the report it came from.</p>
+   <form class="search" role="search" action="/search/" id="find">
+    <label for="q">ZIP CODE, TOWN OR SALE BARN</label>
+    <div class="field">
+     <input id="q" name="q" type="search" autocomplete="postal-code" placeholder="64801 or Joplin" required>
+     <button class="btn" type="submit">Find nearby prices</button>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+   </form>
+   <p class="quick">People near you look up <a href="/cattle-prices/missouri/">Missouri cattle</a>, <a href="/cattle-prices/oklahoma/">Oklahoma cattle</a> and <a href="/hay-prices/texas/">Texas hay</a>.</p>
+  </div>
+
+  <section class="panel board" aria-labelledby="board-h">
+   <svg class="tag" viewBox="0 0 58 74" aria-hidden="true"><path d="M19 2h20a6 6 0 0 1 6 6v9l9 7v40a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8V24l9-7V8a6 6 0 0 1 6-6z" fill="#FFB020"/><circle cx="29" cy="11" r="4" fill="var(--panel)"/><text x="29" y="44" text-anchor="middle" font-family="Chivo Mono,monospace" font-size="9" font-weight="700" fill="#1B1C18" letter-spacing=".5">SAMPLE</text><text x="29" y="60" text-anchor="middle" font-family="Chivo Mono,monospace" font-size="13" font-weight="700" fill="#1B1C18">0412</text></svg>
+   <div class="board-head">
+    <h2 id="board-h">Monday sale, Southwest Missouri</h2>
+    <p class="note" id="bmeta">Dec 7 · 4,218 head</p>
+   </div>
+   <form class="pick" id="pick"><label for="barn">BARN</label><select id="barn" name="barn"><option value="sw-mo">Southwest Missouri · Mon</option><option value="c-ok">Central Oklahoma · Mon</option><option value="w-ne">Western Nebraska · Sat</option></select></form>
+   <table class="tbl">
+    <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Sample auction results: price range and weighted average per hundredweight</caption>
+    <thead><tr><th scope="col">CLASS</th><th scope="col" class="rng">RANGE</th><th scope="col" class="r">AVG $/CWT</th><th scope="col" class="r">WEEK</th></tr></thead>
+    <tbody id="brows">
+     <tr><th scope="row">Steers 500–600 lb<span>418 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:56%"></i></span><span class="rt">360–418</span></td><td class="r big">392.50</td><td class="r chg up">▲ 6.25</td></tr>
+     <tr><th scope="row">Steers 700–800 lb<span>655 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:62%"></i></span><span class="rt">318–356</span></td><td class="r big">341.75</td><td class="r chg up">▲ 3.80</td></tr>
+     <tr><th scope="row">Heifers 500–600 lb<span>372 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:60%"></i></span><span class="rt">332–375</span></td><td class="r big">358.00</td><td class="r chg up">▲ 2.10</td></tr>
+     <tr><th scope="row">Heifers 700–800 lb<span>290 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:61%"></i></span><span class="rt">298–331</span></td><td class="r big">318.25</td><td class="r chg down">▼ 1.40</td></tr>
+     <tr><th scope="row">Cull cows, lean<span>311 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:57%"></i></span><span class="rt">128–171</span></td><td class="r big">152.50</td><td class="r chg down">▼ 2.75</td></tr>
+     <tr><th scope="row">Slaughter bulls<span>64 head</span></th><td class="rng"><span class="rb" aria-hidden="true"><i style="left:61%"></i></span><span class="rt">158–204</span></td><td class="r big">186.00</td><td class="r chg up">▲ 0.50</td></tr>
+    </tbody>
+   </table>
+   <div class="board-foot">
+    <p class="note">Sample figures for the template</p>
+    <a href="/livestock-auctions/">Every sale barn →</a>
+   </div>
+  </section>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="week-h">
+ <div class="wrap">
+  <div class="rule"><h2 id="week-h">The week in three lines</h2><a href="/cattle-prices/">National prices →</a></div>
+  <div class="week">
+   <ol class="lines">
+    <li><span>Feeder steers 750–800 lb averaged <b>$342/cwt</b>, about $4 better than last week.</span></li>
+    <li><span>Cull cows slipped to <b>$153/cwt</b> as more came to town ahead of winter.</span></li>
+    <li><span>Premium alfalfa held near <b>$228/ton</b>; grass hay was steady to $5 higher.</span></li>
+   </ol>
+   <figure class="panel days" style="margin:0">
+    <h3>Sale week: head sold by day</h3>
+    <p class="note" style="margin-top:4px">412 reported sales · 186,000 head</p>
+    <div class="dgrid" aria-hidden="true">
+     <div class="on"><span>48.3k</span><i style="height:100%"></i></div>
+     <div><span>33.9k</span><i style="height:70%"></i></div>
+     <div><span>29.1k</span><i style="height:60%"></i></div>
+     <div><span>41.7k</span><i style="height:86%"></i></div>
+     <div><span>24.8k</span><i style="height:51%"></i></div>
+     <div><span>8.2k</span><i style="height:17%"></i></div>
+    </div>
+    <div class="dlab" aria-hidden="true"><span class="on">Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <figcaption class="note" style="margin-top:12px">Most barns sell on the same day every week. Monday is the big one. Sample data.</figcaption>
+   </figure>
+  </div>
+
+  <div class="split">
+   <figure class="panel chart">
+    <h3>Feeder steers 750–800 lb, last 12 weeks</h3>
+    <div class="legend"><span><i></i>2026, $/cwt</span><span><i class="avg"></i>5-year average</span></div>
+    <p class="read" id="read" aria-live="polite">Dec 7: <b>$342.00</b>/cwt, up $30 since Sep 21 and $62 over the 5-year average</p>
+    <div class="plot">
+     <div class="yax" aria-hidden="true"><span>350</span><span>325</span><span>300</span><span>275</span><span>250</span></div>
+     <div class="pbox" id="pbox"><span class="vline" id="vl"></span><span class="dotx" id="dot" style="left:100%;top:16px"></span>
+     <svg viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-labelledby="ct cd" id="plot">
+      <title id="ct">Feeder steer price trend</title>
+      <desc id="cd">Weighted average price for 750 to 800 pound feeder steers rose from about $312 to $342 per hundredweight over 12 weeks, well above the 5-year average near $280. Sample data.</desc>
+      <g class="g" stroke-width="1"><line x1="0" y1="50" x2="600" y2="50" vector-effect="non-scaling-stroke"/><line x1="0" y1="100" x2="600" y2="100" vector-effect="non-scaling-stroke"/><line x1="0" y1="150" x2="600" y2="150" vector-effect="non-scaling-stroke"/></g>
+      <path class="area" d="M0.0,76.0 L54.5,70.0 L109.1,78.0 L163.6,64.0 L218.2,56.0 L272.7,60.0 L327.3,48.0 L381.8,38.0 L436.4,42.0 L490.9,30.0 L545.5,24.0 L600.0,16.0 L600,200 L0,200 Z"/>
+      <polyline class="avg5" points="0.0,164.0 54.5,160.0 109.1,158.0 163.6,156.0 218.2,152.0 272.7,154.0 327.3,150.0 381.8,148.0 436.4,146.0 490.9,144.0 545.5,142.0 600.0,140.0" fill="none" stroke-width="1.5" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
+      <polyline class="cur" points="0.0,76.0 54.5,70.0 109.1,78.0 163.6,64.0 218.2,56.0 272.7,60.0 327.3,48.0 381.8,38.0 436.4,42.0 490.9,30.0 545.5,24.0 600.0,16.0" fill="none" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+     </svg></div>
+    </div>
+    <div class="xax" aria-hidden="true"><span>Sep 21</span><span>Oct 19</span><span>Nov 16</span><span>Dec 7</span></div>
+    <figcaption class="note" style="margin-top:12px">Move across the chart to read each week · sample data shaped like the USDA AMS national feeder &amp; stocker summary</figcaption>
+   </figure>
+
+   <section class="panel hay" aria-labelledby="hay-h">
+    <h3 id="hay-h">Premium alfalfa, $/ton</h3>
+    <p class="note" style="margin-top:4px">Large squares, latest report per state · sample</p>
+    <ul class="bars">
+     <li><a href="/hay-prices/california/">California</a><span class="bar" aria-hidden="true"><span style="width:92%"></span></span><b>310</b></li>
+     <li><a href="/hay-prices/texas/">Texas</a><span class="bar" aria-hidden="true"><span style="width:78%"></span></span><b>262</b></li>
+     <li><a href="/hay-prices/idaho/">Idaho</a><span class="bar" aria-hidden="true"><span style="width:73%"></span></span><b>245</b></li>
+     <li><a href="/hay-prices/colorado/">Colorado</a><span class="bar" aria-hidden="true"><span style="width:71%"></span></span><b>240</b></li>
+     <li><a href="/hay-prices/oklahoma/">Oklahoma</a><span class="bar" aria-hidden="true"><span style="width:68%"></span></span><b>230</b></li>
+     <li><a href="/hay-prices/kansas/">Kansas</a><span class="bar" aria-hidden="true"><span style="width:64%"></span></span><b>215</b></li>
+     <li><a href="/hay-prices/nebraska/">Nebraska</a><span class="bar" aria-hidden="true"><span style="width:61%"></span></span><b>205</b></li>
+     <li><a href="/hay-prices/south-dakota/">South Dakota</a><span class="bar" aria-hidden="true"><span style="width:56%"></span></span><b>190</b></li>
+     <li><a href="/hay-prices/missouri/">Missouri</a><span class="bar" aria-hidden="true"><span style="width:48%"></span></span><b>160</b></li>
+    </ul>
+    <a class="more" href="/hay-prices/">Hay prices in every state →</a>
+   </section>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="notes-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="notes-h">Why prices moved this week</h2><a href="/market-notes/">Past notes →</a></div>
+  <div class="notes">
+   <div>
+    <article class="mnote">
+     <p class="kick">FEEDERS <span class="up">▲ $4–$8</span></p>
+     <h3>Buyers kept chasing light calves</h3>
+     <p>Steer calves under 600 lb sold $4 to $8 higher at most Monday sales, and weaned, vaccinated calves led the gain. Heavier feeders were steady to $3 higher. Fewer calves came to town than in November, and buyers with wheat pasture ahead stayed active.</p>
+     <p class="note from">From the USDA AMS national feeder &amp; stocker summary, Dec 7</p>
+    </article>
+    <article class="mnote">
+     <p class="kick">COWS <span class="down">▼ $2–$4</span></p>
+     <h3>More cows came to town before winter</h3>
+     <p>Lean cull cows slipped $2 to $4 as producers sold open and older cows rather than feed them hay until spring. Slaughter cow numbers at auction were up about a fifth on the week. Bulls held steady.</p>
+     <p class="note from">From the USDA AMS weekly auction summaries, Dec 7</p>
+    </article>
+    <article class="mnote">
+     <p class="kick">HAY <span>STEADY</span></p>
+     <h3>Quality, not supply, set the hay price</h3>
+     <p>Premium and supreme alfalfa traded steady with good demand from dairies and horse owners. Fair and utility hay moved slowly, and some sellers cut prices to clear it. Large rounds of grass hay were steady to $5 higher where a dry fall cut grazing short.</p>
+     <p class="note from">From USDA AMS state hay reports, Dec 2–4</p>
+    </article>
+    <p class="by"><span>Written by <b>[Editor name]</b></span><span>Dec 8, 2026</span><span>Checked against the reports named under each note</span></p>
+   </div>
+   <div class="panel scroll">
+    <table class="tbl cmp">
+     <caption>How this week compares</caption>
+     <thead><tr><th scope="col">$/CWT</th><th scope="col" class="r">THIS WK</th><th scope="col" class="r">LAST WK</th><th scope="col" class="r">YEAR AGO</th><th scope="col" class="r">5-YR AVG</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">Steers 500–600 lb</th><td class="r now">389.00</td><td class="r">384.00</td><td class="r">338.00</td><td class="r">312.00</td></tr>
+      <tr><th scope="row">Steers 750–800 lb</th><td class="r now">342.00</td><td class="r">338.00</td><td class="r">296.00</td><td class="r">280.00</td></tr>
+      <tr><th scope="row">Heifers 500–600 lb</th><td class="r now">356.00</td><td class="r">353.00</td><td class="r">309.00</td><td class="r">285.00</td></tr>
+      <tr><th scope="row">Cull cows, lean</th><td class="r now">153.00</td><td class="r">156.00</td><td class="r">134.00</td><td class="r">112.00</td></tr>
+      <tr><th scope="row">Slaughter bulls</th><td class="r now">186.00</td><td class="r">185.00</td><td class="r">158.00</td><td class="r">132.00</td></tr>
+      <tr class="sep"><th scope="row">Alfalfa, premium <span>$/ton</span></th><td class="r now">228</td><td class="r">228</td><td class="r">241</td><td class="r">236</td></tr>
+      <tr><th scope="row">Grass hay, rounds <span>$/ton</span></th><td class="r now">142</td><td class="r">138</td><td class="r">150</td><td class="r">145</td></tr>
+     </tbody>
+    </table>
+    <div class="board-foot"><p class="note">National weighted averages · sample</p><a href="/cattle-prices/">Full history →</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="barns-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="barns-h">Latest sale barn reports</h2><a href="/livestock-auctions/">All barns →</a></div>
+  <p class="sub">Each barn gets its own page with every class, weight and price from its USDA report, plus its regular sale day.</p>
+  <div class="panel scroll">
+   <table class="tbl barns">
+    <thead><tr><th scope="col">SALE BARN</th><th scope="col">SALE</th><th scope="col" class="r">HEAD</th><th scope="col" class="r">STEERS 5–6 CWT</th><th scope="col" class="r">WEEK</th></tr></thead>
+    <tbody>
+     <tr><th scope="row"><a href="/livestock-auctions/sample-auction-missouri/">Sample Livestock Auction</a><span>Missouri</span></th><td class="when"><span class="day">Mon</span> Dec 7</td><td class="r hd">4,218</td><td class="r big">392.50</td><td class="r chg up">▲ 6.25</td></tr>
+     <tr><th scope="row"><a href="/livestock-auctions/sample-stockyards-oklahoma/">Sample Stockyards</a><span>Oklahoma</span></th><td class="when"><span class="day">Mon</span> Dec 7</td><td class="r hd">6,940</td><td class="r big">388.00</td><td class="r chg up">▲ 4.10</td></tr>
+     <tr><th scope="row"><a href="/livestock-auctions/sample-cattle-market-nebraska/">Sample Cattle Market</a><span>Nebraska</span></th><td class="when"><span class="day">Sat</span> Dec 5</td><td class="r hd">3,105</td><td class="r big">401.25</td><td class="r chg up">▲ 2.75</td></tr>
+     <tr><th scope="row"><a href="/livestock-auctions/sample-livestock-exchange-kansas/">Sample Livestock Exchange</a><span>Kansas</span></th><td class="when"><span class="day">Fri</span> Dec 4</td><td class="r hd">2,480</td><td class="r big">385.75</td><td class="r chg down">▼ 1.50</td></tr>
+     <tr><th scope="row"><a href="/livestock-auctions/sample-regional-sale-south-dakota/">Sample Regional Sale</a><span>South Dakota</span></th><td class="when"><span class="day">Thu</span> Dec 3</td><td class="r hd">5,310</td><td class="r big">404.00</td><td class="r chg up">▲ 3.00</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note" style="margin-top:10px">Barn names and figures are placeholders for the template.</p>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="cal-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="cal-h">Coming up at the barns</h2><a href="/livestock-auctions/calendar/">Full calendar →</a></div>
+  <p class="sub">Regular and special sales for the week of Dec 14. Call the barn before you haul, since specials fill up and holiday weeks change.</p>
+  <ol class="cal">
+   <li class="today"><h3><b>14</b>MON</h3><ul>
+    <li><a href="/livestock-auctions/sample-auction-missouri/">Sample Livestock Auction</a><span>MO · regular · 11 AM</span></li>
+    <li><a href="/livestock-auctions/sample-stockyards-oklahoma/">Sample Stockyards</a><span>OK · regular · 9 AM</span></li>
+    <li><a href="/livestock-auctions/sample-sale-barn-arkansas/">Sample Sale Barn</a><span class="sp">AR · weaned calf special</span></li>
+   </ul></li>
+   <li><h3><b>15</b>TUE</h3><ul>
+    <li><a href="/livestock-auctions/sample-livestock-market-kansas/">Sample Livestock Market</a><span>KS · regular · noon</span></li>
+    <li><a href="/livestock-auctions/sample-cattle-company-texas/">Sample Cattle Co.</a><span class="sp">TX · bred cows &amp; pairs</span></li>
+   </ul></li>
+   <li><h3><b>16</b>WED</h3><ul>
+    <li><a href="/livestock-auctions/sample-regional-sale-south-dakota/">Sample Regional Sale</a><span>SD · regular · 10 AM</span></li>
+    <li><a href="/livestock-auctions/sample-auction-iowa/">Sample Auction</a><span class="sp">IA · feeder special</span></li>
+   </ul></li>
+   <li><h3><b>17</b>THU</h3><ul>
+    <li><a href="/livestock-auctions/sample-livestock-exchange-nebraska/">Sample Livestock Exchange</a><span>NE · regular · 11 AM</span></li>
+    <li><a href="/livestock-auctions/sample-sale-barn-missouri/">Sample Sale Barn</a><span>MO · regular · 1 PM</span></li>
+   </ul></li>
+   <li><h3><b>18</b>FRI</h3><ul>
+    <li><a href="/livestock-auctions/sample-livestock-exchange-kansas/">Sample Livestock Exchange</a><span>KS · regular · 10 AM</span></li>
+    <li><a href="/livestock-auctions/sample-auction-kentucky/">Sample Auction</a><span class="sp">KY · holiday special</span></li>
+   </ul></li>
+   <li><h3><b>19</b>SAT</h3><ul>
+    <li><a href="/livestock-auctions/sample-cattle-market-nebraska/">Sample Cattle Market</a><span>NE · regular · 10 AM</span></li>
+   </ul></li>
+  </ol>
+  <p class="note" style="margin-top:10px">Many barns skip sales between Dec 21 and Jan 1. Each barn page shows its holiday dates. Barns and times are placeholders.</p>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="calc-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="calc-h">What will they bring?</h2><a href="/learn/cattle-prices/what-does-cwt-mean/">How $/cwt works →</a></div>
+  <p class="sub">Turn a $/cwt price into dollars per head and a check for the whole lot. Pick a class to start from this week's sample average.</p>
+  <div class="calc">
+   <form class="cform" id="calc" action="/tools/cattle-value/">
+    <div class="full"><label for="c-class">CLASS</label><select id="c-class" name="class">
+     <option value="392.50|550">Steers 500–600 lb · $392.50</option>
+     <option value="341.75|750">Steers 700–800 lb · $341.75</option>
+     <option value="358.00|550">Heifers 500–600 lb · $358.00</option>
+     <option value="318.25|750">Heifers 700–800 lb · $318.25</option>
+     <option value="152.50|1250">Cull cows, lean · $152.50</option>
+     <option value="186.00|1900">Slaughter bulls · $186.00</option>
+    </select></div>
+    <div><label for="c-head">HEAD</label><input id="c-head" name="head" type="number" inputmode="numeric" min="1" max="2000" value="20"></div>
+    <div><label for="c-wt">AVG WEIGHT, LB</label><input id="c-wt" name="weight" type="number" inputmode="numeric" min="100" max="2500" step="5" value="550"></div>
+    <div><label for="c-pr">PRICE, $/CWT</label><input id="c-pr" name="price" type="number" inputmode="decimal" min="0" step="0.25" value="392.50"></div>
+    <div><label for="c-sh">SHRINK, %</label><input id="c-sh" name="shrink" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="0"><p class="hint">Use 0 at the sale barn. Direct sales often take 2–3%.</p></div>
+    <div class="full"><label for="c-cm">BARN COMMISSION, %</label><input id="c-cm" name="commission" type="number" inputmode="decimal" min="0" max="10" step="0.25" value="2.5"><p class="hint">Rates differ by barn and by class. Yardage and trucking are not included.</p></div>
+   </form>
+   <div class="panel sheet" aria-live="polite">
+    <p class="kick">SALE SHEET · ESTIMATE</p>
+    <dl>
+     <dt>Pay weight</dt><dd id="o-pw">550 lb</dd>
+     <dt>Per head</dt><dd id="o-ph">$2,158.75</dd>
+     <dt>Lot, before costs</dt><dd id="o-gross">$43,175.00</dd>
+     <dt>Commission</dt><dd id="o-cm">−$1,079.38</dd>
+     <dt>Beef checkoff, $1/head</dt><dd id="o-ck">−$20.00</dd>
+     <dt class="tot">Net to you</dt><dd class="tot" id="o-net">$42,075.63</dd>
+    </dl>
+    <p class="slide" id="o-slide">Heavier is not always better. Add 100 lb at a typical $10/cwt price slide and each head brings about <b>$328</b> more, not $393.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="hayg-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="hayg-h">Hay by grade and bale</h2><a href="/hay-prices/">Hay prices by state →</a></div>
+  <p class="sub">Hay sells on quality. USDA reports grade alfalfa by Relative Feed Value from a forage test, so two loads that look alike can be $100 a ton apart.</p>
+  <div class="haygrid">
+   <div class="panel scroll">
+    <table class="tbl grades">
+     <caption>Alfalfa, $/ton by grade and bale</caption>
+     <thead><tr><th scope="col">GRADE · RFV</th><th scope="col" class="r">SMALL SQ</th><th scope="col" class="r">LARGE SQ</th><th scope="col" class="r">LARGE RND</th></tr></thead>
+     <tbody>
+      <tr><th scope="row"><b>Supreme</b>over 185</th><td class="r top">285</td><td class="r top">265</td><td class="r">–</td></tr>
+      <tr><th scope="row"><b>Premium</b>170–185</th><td class="r">255</td><td class="r">235</td><td class="r">205</td></tr>
+      <tr><th scope="row"><b>Good</b>150–170</th><td class="r">215</td><td class="r">195</td><td class="r">170</td></tr>
+      <tr><th scope="row"><b>Fair</b>130–150</th><td class="r">175</td><td class="r">160</td><td class="r">140</td></tr>
+      <tr><th scope="row"><b>Utility</b>under 130</th><td class="r">140</td><td class="r">125</td><td class="r">110</td></tr>
+     </tbody>
+    </table>
+    <div class="board-foot"><p class="note">Midpoint of reported ranges, 9 states · sample</p><a href="/learn/hay-prices/hay-quality-grades/">What RFV means →</a></div>
+   </div>
+   <div>
+    <div class="panel conv">
+     <h3>Price per bale to price per ton</h3>
+     <form class="cform" id="conv" action="/tools/hay-price-per-ton/">
+      <div><label for="h-pr">$ PER BALE</label><input id="h-pr" name="price" type="number" inputmode="decimal" min="0" step="1" value="70"></div>
+      <div><label for="h-wt">BALE WEIGHT, LB</label><input id="h-wt" name="weight" type="number" inputmode="numeric" min="20" max="2500" step="10" value="1000"></div>
+     </form>
+     <output id="h-out" for="h-pr h-wt"><b>$140</b> per ton</output>
+     <p class="hint" style="margin:8px 0 0;font-size:13px;color:var(--mute)">A 4×5 round bale often weighs 800–1,000 lb and a 5×6 up to 1,500 lb. Weigh a few when you can.</p>
+    </div>
+    <div class="panel buy">
+     <h3>Before you buy hay</h3>
+     <ol>
+      <li><b>Ask for a forage test.</b> RFV and crude protein tell you more than color or smell.</li>
+      <li><b>Compare by the ton.</b> Bale size and weight vary a lot from one seller to the next.</li>
+      <li><b>Ask how it was stored.</b> Bales left outside lose feed off the outer layer.</li>
+      <li><b>Check fire ant rules.</b> Hay from quarantined areas in the South needs a certificate.</li>
+      <li><b>Get freight in writing.</b> Hauling can add a big share to the price per ton.</li>
+     </ol>
+    </div>
+   </div>
+  </div>
+  <ul class="snotes" aria-label="Hay market notes by state">
+   <li><h3>Nebraska <small>Dec 4</small></h3><p>Alfalfa in large rounds $5 higher. Ground and delivered hay firm.</p><div class="chips"><span>Demand: very good</span><span>Supply: moderate</span></div></li>
+   <li><h3>Oklahoma <small>Dec 3</small></h3><p>Movement moderate. Carryover is short after a dry fall, so buyers are booking early.</p><div class="chips"><span>Demand: good</span><span>Supply: light</span></div></li>
+   <li><h3>Texas <small>Dec 4</small></h3><p>Prices steady. Most trade is grass hay in large rounds for cow herds.</p><div class="chips"><span>Demand: moderate</span><span>Supply: moderate</span></div></li>
+   <li><h3>Missouri <small>Dec 3</small></h3><p>Plenty of fescue hay on hand. Good alfalfa is hard to find.</p><div class="chips"><span>Demand: light</span><span>Supply: moderate</span></div></li>
+   <li><h3>Colorado <small>Dec 2</small></h3><p>Trade light. Horse-quality small squares draw the most interest.</p><div class="chips"><span>Demand: good</span><span>Supply: light</span></div></li>
+  </ul>
+  <p class="note" style="margin-top:10px">Shaped like USDA AMS state hay reports. Sample text.</p>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="season-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="season-h">When cattle bring the most</h2><a href="/learn/cattle-prices/best-time-to-sell-calves/">Best time to sell →</a></div>
+  <p class="sub">Prices follow the calendar. Calves are cheapest in the fall run, when most come to town, and cull cows bottom out in November.</p>
+  <figure class="panel season" style="margin:0">
+   <div class="head">
+    <div><h3 id="s-title">Steer calves 500–600 lb, by month</h3><p class="note" style="margin-top:4px">10-year index · 100 = the yearly average · sample</p></div>
+    <div class="toggle" role="group" aria-label="Cattle class"><button type="button" aria-pressed="true" data-k="calf">Steer calves</button><button type="button" aria-pressed="false" data-k="cow">Cull cows</button></div>
+   </div>
+   <div class="mgrid" id="mgrid" aria-hidden="true"></div>
+   <div class="mlabs" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span class="now">Dec</span></div>
+   <figcaption class="sread" id="s-read">Steer calves usually bring <b>6% over</b> their yearly average in March and <b>6% under</b> in October. December sits about 1% under.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="hubs-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="hubs-h">Start with what you sell or buy</h2></div>
+  <ul class="idx">
+   <li><a href="/cattle-prices/"><span class="n">01</span><h3>Cattle prices by state, class and weight</h3><p>Feeder, stocker and slaughter cattle, every weight break from 300 to 1,000 lb, week over week and against the 5-year average.<br><span class="cta">Open cattle prices →</span></p></a></li>
+   <li><a href="/livestock-auctions/"><span class="n">02</span><h3>Sale barns</h3><p>Every barn that reports to USDA, with its sale day and head count.</p></a></li>
+   <li><a href="/hay-prices/"><span class="n">03</span><h3>Hay prices</h3><p>Alfalfa, grass and mixed hay by bale type and quality grade.</p></a></li>
+   <li><a href="/cattle-prices/slaughter-cows/"><span class="n">04</span><h3>Cull cows &amp; bulls</h3><p>What culls bring at auction, by dressing percent.</p></a></li>
+   <li class="later"><a href="/about/data/"><span class="n">05</span><h3>Crops, land &amp; soil</h3><p>Planting progress, farmland values and soil data come later.</p></a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="states-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="states-h">Pick your state</h2><a href="/states/">All states →</a></div>
+  <ul class="lead-states" aria-label="Largest cattle states">
+   <li><a href="/states/texas/">Texas <small>TX</small></a></li>
+   <li><a href="/states/nebraska/">Nebraska <small>NE</small></a></li>
+   <li><a href="/states/kansas/">Kansas <small>KS</small></a></li>
+   <li><a href="/states/oklahoma/">Oklahoma <small>OK</small></a></li>
+   <li><a href="/states/missouri/">Missouri <small>MO</small></a></li>
+   <li><a href="/states/south-dakota/">South Dakota <small>SD</small></a></li>
+  </ul>
+  <ul class="states">
+   <li><a href="/states/alabama/">Alabama<abbr title="Alabama">AL</abbr></a></li>
+   <li><a href="/states/alaska/">Alaska<abbr title="Alaska">AK</abbr></a></li>
+   <li><a href="/states/arizona/">Arizona<abbr title="Arizona">AZ</abbr></a></li>
+   <li><a href="/states/arkansas/">Arkansas<abbr title="Arkansas">AR</abbr></a></li>
+   <li><a href="/states/california/">California<abbr title="California">CA</abbr></a></li>
+   <li><a href="/states/colorado/">Colorado<abbr title="Colorado">CO</abbr></a></li>
+   <li><a href="/states/connecticut/">Connecticut<abbr title="Connecticut">CT</abbr></a></li>
+   <li><a href="/states/delaware/">Delaware<abbr title="Delaware">DE</abbr></a></li>
+   <li><a href="/states/florida/">Florida<abbr title="Florida">FL</abbr></a></li>
+   <li><a href="/states/georgia/">Georgia<abbr title="Georgia">GA</abbr></a></li>
+   <li><a href="/states/hawaii/">Hawaii<abbr title="Hawaii">HI</abbr></a></li>
+   <li><a href="/states/idaho/">Idaho<abbr title="Idaho">ID</abbr></a></li>
+   <li><a href="/states/illinois/">Illinois<abbr title="Illinois">IL</abbr></a></li>
+   <li><a href="/states/indiana/">Indiana<abbr title="Indiana">IN</abbr></a></li>
+   <li><a href="/states/iowa/">Iowa<abbr title="Iowa">IA</abbr></a></li>
+   <li><a href="/states/kansas/">Kansas<abbr title="Kansas">KS</abbr></a></li>
+   <li><a href="/states/kentucky/">Kentucky<abbr title="Kentucky">KY</abbr></a></li>
+   <li><a href="/states/louisiana/">Louisiana<abbr title="Louisiana">LA</abbr></a></li>
+   <li><a href="/states/maine/">Maine<abbr title="Maine">ME</abbr></a></li>
+   <li><a href="/states/maryland/">Maryland<abbr title="Maryland">MD</abbr></a></li>
+   <li><a href="/states/massachusetts/">Massachusetts<abbr title="Massachusetts">MA</abbr></a></li>
+   <li><a href="/states/michigan/">Michigan<abbr title="Michigan">MI</abbr></a></li>
+   <li><a href="/states/minnesota/">Minnesota<abbr title="Minnesota">MN</abbr></a></li>
+   <li><a href="/states/mississippi/">Mississippi<abbr title="Mississippi">MS</abbr></a></li>
+   <li><a href="/states/missouri/">Missouri<abbr title="Missouri">MO</abbr></a></li>
+   <li><a href="/states/montana/">Montana<abbr title="Montana">MT</abbr></a></li>
+   <li><a href="/states/nebraska/">Nebraska<abbr title="Nebraska">NE</abbr></a></li>
+   <li><a href="/states/nevada/">Nevada<abbr title="Nevada">NV</abbr></a></li>
+   <li><a href="/states/new-hampshire/">New Hampshire<abbr title="New Hampshire">NH</abbr></a></li>
+   <li><a href="/states/new-jersey/">New Jersey<abbr title="New Jersey">NJ</abbr></a></li>
+   <li><a href="/states/new-mexico/">New Mexico<abbr title="New Mexico">NM</abbr></a></li>
+   <li><a href="/states/new-york/">New York<abbr title="New York">NY</abbr></a></li>
+   <li><a href="/states/north-carolina/">North Carolina<abbr title="North Carolina">NC</abbr></a></li>
+   <li><a href="/states/north-dakota/">North Dakota<abbr title="North Dakota">ND</abbr></a></li>
+   <li><a href="/states/ohio/">Ohio<abbr title="Ohio">OH</abbr></a></li>
+   <li><a href="/states/oklahoma/">Oklahoma<abbr title="Oklahoma">OK</abbr></a></li>
+   <li><a href="/states/oregon/">Oregon<abbr title="Oregon">OR</abbr></a></li>
+   <li><a href="/states/pennsylvania/">Pennsylvania<abbr title="Pennsylvania">PA</abbr></a></li>
+   <li><a href="/states/rhode-island/">Rhode Island<abbr title="Rhode Island">RI</abbr></a></li>
+   <li><a href="/states/south-carolina/">South Carolina<abbr title="South Carolina">SC</abbr></a></li>
+   <li><a href="/states/south-dakota/">South Dakota<abbr title="South Dakota">SD</abbr></a></li>
+   <li><a href="/states/tennessee/">Tennessee<abbr title="Tennessee">TN</abbr></a></li>
+   <li><a href="/states/texas/">Texas<abbr title="Texas">TX</abbr></a></li>
+   <li><a href="/states/utah/">Utah<abbr title="Utah">UT</abbr></a></li>
+   <li><a href="/states/vermont/">Vermont<abbr title="Vermont">VT</abbr></a></li>
+   <li><a href="/states/virginia/">Virginia<abbr title="Virginia">VA</abbr></a></li>
+   <li><a href="/states/washington/">Washington<abbr title="Washington">WA</abbr></a></li>
+   <li><a href="/states/west-virginia/">West Virginia<abbr title="West Virginia">WV</abbr></a></li>
+   <li><a href="/states/wisconsin/">Wisconsin<abbr title="Wisconsin">WI</abbr></a></li>
+   <li><a href="/states/wyoming/">Wyoming<abbr title="Wyoming">WY</abbr></a></li>
+  
+  
+  </ul>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="guides-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="guides-h">Questions people ask at the sale</h2><a href="/learn/">All guides →</a></div>
+  <div class="guides">
+   <div>
+    <h3>Cattle</h3>
+    <ul>
+     <li><a href="/learn/cattle-prices/what-is-a-cull-cow/">What is a cull cow?</a></li>
+     <li><a href="/learn/cattle-prices/when-to-wean-calves/">When to wean calves</a></li>
+     <li><a href="/learn/cattle-prices/how-many-calves-can-a-cow-have/">How many calves can a cow have?</a></li>
+     <li><a href="/learn/cattle-prices/what-is-cattle-feeding/">What is cattle feeding?</a></li>
+     <li><a href="/learn/cattle-prices/what-does-cwt-mean/">What does $/cwt mean?</a></li>
+    </ul>
+   </div>
+   <div>
+    <h3>Hay</h3>
+    <ul>
+     <li><a href="/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/">How much does a round bale weigh?</a></li>
+     <li><a href="/learn/hay-prices/difference-between-hay-and-straw/">Hay vs straw: what's the difference?</a></li>
+     <li><a href="/learn/hay-prices/alfalfa-vs-timothy-hay/">Alfalfa vs timothy hay</a></li>
+     <li><a href="/learn/hay-prices/how-many-bales-of-hay-per-acre/">How many bales of hay per acre?</a></li>
+     <li><a href="/learn/hay-prices/do-cows-eat-hay/">How much hay does a cow eat?</a></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="gloss-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="gloss-h">Words you hear at the sale</h2><a href="/learn/glossary/">Full glossary →</a></div>
+  <dl class="gloss">
+   <div><dt>$/cwt</dt><dd>Price per hundredweight, or per 100 lb of live weight. A 550 lb calf at $390/cwt brings $2,145.</dd></div>
+   <div><dt>Price slide</dt><dd>How much the price per cwt drops for each 100 lb over an agreed weight. Common on contracted and video sales.</dd></div>
+   <div><dt>Shrink</dt><dd>Weight cattle lose from fill and hauling. Direct sales often take a set 2–3% off the scale weight.</dd></div>
+   <div><dt>Weigh-up cows</dt><dd>Cull cows sold by the pound for beef, graded breaker, boner or lean by how much fat they carry.</dd></div>
+   <div><dt>Dressing percent</dt><dd>Carcass weight as a share of live weight. Reports split cull cows into high, average and low dressing.</dd></div>
+   <div><dt>Preconditioned</dt><dd>Calves weaned and vaccinated before the sale, often 45 days. They usually bring a premium.</dd></div>
+   <div><dt>Pairs and breds</dt><dd>A cow sold with her calf at side, or a cow confirmed pregnant. Priced per head, not per cwt.</dd></div>
+   <div><dt>Receipts</dt><dd>The number of head sold at a sale or across a week. Big receipts often mean a softer market.</dd></div>
+   <div><dt>RFV</dt><dd>Relative Feed Value, a hay quality score from a forage test. Full-bloom alfalfa is 100; supreme hay tops 185.</dd></div>
+   <div><dt>Lot</dt><dd>A group of cattle sold together in the ring, priced at one bid for all of them.</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="faq-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="faq-h">Common questions</h2></div>
+  <div class="faq faqw">
+   <div>
+    <details><summary>Where do the cattle auction prices come from?</summary><p>From USDA AMS Market News livestock auction reports. Each sale barn page links to the report it was built from and shows the report date.</p></details>
+    <details><summary>How often are hay prices updated?</summary><p>Most state hay reports from USDA AMS come out weekly or every two weeks. Each state page shows the date of the latest report.</p></details>
+    <details><summary>What does $/cwt mean?</summary><p>Price per hundredweight, or per 100 pounds of live weight. A 750 lb steer at $330/cwt brings about $2,475.</p></details>
+   </div>
+   <div>
+    <details><summary>Why do lighter calves bring more per cwt?</summary><p>Buyers pay for the pounds they can still put on. A 450 lb calf has more cheap gain ahead of it than an 850 lb feeder, so it brings more per hundredweight but less per head.</p></details>
+    <details><summary>What is a price slide?</summary><p>An agreed drop in price per hundredweight for each 100 pounds cattle weigh over a base weight. It keeps a contract fair when cattle come in heavier than planned.</p></details>
+    <details><summary>Should I compare hay by the bale or by the ton?</summary><p>By the ton. Bale weights vary from seller to seller, so a cheaper bale can cost more per ton. Divide the bale price by its weight in pounds and multiply by 2,000.</p></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="made-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="made-h">How this page is put together</h2><a href="/about/data/">Data &amp; methods →</a></div>
+  <div class="made">
+   <div>
+    <p class="lead"><b>We don't buy or sell cattle or hay, and no sale barn pays to be listed.</b> Every number on this site comes from a public USDA report, shows the date of that report and links back to it.</p>
+    <p class="by"><span>Edited by <b>[Editor name]</b></span><span>Last checked Dec 8, 2026, 9:40 PM CT</span><a href="/contact/" style="color:var(--hot);font-weight:700">Report a mistake</a></p>
+    <ul class="src">
+     <li><b>USDA AMS</b><span>Market News livestock auction, feeder cattle and hay reports, updated as each one is released.</span></li>
+     <li><b>USDA NASS</b><span>Cattle inventory and hay production by state, for yearly context.</span></li>
+     <li><b>Our rule</b><span>Every figure shows its report date and a link to the source. Nothing is estimated or filled in.</span></li>
+    </ul>
+   </div>
+   <ol class="wk" aria-label="Our publishing week">
+    <li><b>Sale day</b><span><strong>Barn reports</strong>Each barn's results go up the night its USDA report comes out.</span></li>
+    <li><b>Midweek</b><span><strong>State hay reports</strong>Hay prices update as each state releases its weekly or biweekly report.</span></li>
+    <li><b>Friday</b><span><strong>National summaries</strong>Weekly feeder, stocker and slaughter cattle averages, with the 5-year comparison.</span></li>
+    <li><b>Monday</b><span><strong>Market notes</strong>An editor writes up what moved and why, and checks each figure against its report.</span></li>
+    <li><b>Monday night</b><span><strong>The Monday sheet</strong>Your state's prices by email, after the big Monday sales close.</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section aria-labelledby="sign-h">
+ <div class="wrap">
+  <div class="panel signup">
+   <div>
+    <p class="kick">The Monday sheet</p>
+    <h2 id="sign-h">Your state's cattle and hay prices, every Monday night.</h2>
+    <p>One short email after the big Monday sales. Unsubscribe any time.</p>
+   </div>
+   <form id="signup" class="search" action="/subscribe/">
+    <label for="em">EMAIL</label>
+    <div class="field">
+     <input id="em" name="email" type="email" autocomplete="email" placeholder="you@farm.com" required>
+     <button class="btn" type="submit">Sign up</button>
+    </div>
+    <p class="msg" id="msg2" role="status" aria-live="polite"></p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div>
+   <a class="brand" href="/"><svg class="mark" viewBox="-2 -1 38 47" aria-hidden="true"><g transform="rotate(-7 17 22)"><path fill-rule="evenodd" d="M13 0H21Q24 0 24 3V9L32 14Q34 15.2 34 17.5V39Q34 44 29 44H5Q0 44 0 39V17.5Q0 15.2 2 14L10 9V3Q10 0 13 0ZM19.4 5.2A2.4 2.4 0 1 0 14.6 5.2A2.4 2.4 0 1 0 19.4 5.2Z" fill="#FFB020"/><path transform="translate(8.50 34)" d="M0.81 0.0V-10.29H5.62Q6.46 -10.29 7.06 -9.97Q7.67 -9.66 7.99 -9.1Q8.32 -8.54 8.32 -7.8Q8.32 -7.04 8.06 -6.55Q7.8 -6.06 7.39 -5.79Q6.97 -5.52 6.51 -5.38V-5.31Q6.87 -5.23 7.23 -5.07Q7.59 -4.91 7.9 -4.61Q8.21 -4.32 8.38 -3.86Q8.56 -3.4 8.56 -2.75Q8.56 -1.95 8.21 -1.33Q7.84 -0.7 7.21 -0.35Q6.57 0.0 5.71 0.0ZM3.09 -1.92H5.01Q5.38 -1.92 5.64 -2.09Q5.89 -2.27 6.02 -2.55Q6.15 -2.83 6.15 -3.15Q6.15 -3.55 6.0 -3.82Q5.85 -4.09 5.59 -4.23Q5.33 -4.37 5.01 -4.37H3.09ZM3.09 -6.15H4.84Q5.17 -6.15 5.42 -6.29Q5.67 -6.43 5.8 -6.71Q5.94 -6.99 5.94 -7.35Q5.94 -7.95 5.66 -8.23Q5.38 -8.5 4.91 -8.5H3.09Z M11.27 0.0V-8.31H8.42V-10.29H16.59V-8.31H13.75V0.0Z" fill="#1B1C18"/></g></svg><span class="word"><b>BarnTicker</b></span></a>
+   <p>Weekly U.S. livestock and hay market data from public USDA reports. Not financial advice. All figures on this template are sample data.</p>
+  </div>
+  <div><h2>Markets</h2><ul><li><a href="/cattle-prices/">Cattle prices</a></li><li><a href="/livestock-auctions/">Sale barns</a></li><li><a href="/hay-prices/">Hay prices</a></li></ul></div>
+  <div><h2>Learn</h2><ul><li><a href="/learn/">All guides</a></li><li><a href="/learn/cattle-prices/">Cattle guides</a></li><li><a href="/learn/hay-prices/">Hay guides</a></li></ul></div>
+  <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/about/data/">Data &amp; methods</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+ </div>
+</footer>
+
+<script>
+{
+ const root=document.documentElement,tc=document.getElementById('tc'),segs=document.querySelectorAll('.seg button');
+ const set=s=>{root.setAttribute('data-scheme',s);segs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===s)));tc.setAttribute('content',s==='light'?'#F2EDE0':'#121310');};
+ let saved=null;try{saved=localStorage.getItem('adh-theme')}catch(e){}
+ set(saved==='dark'?'dark':'light');
+ segs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.s);try{localStorage.setItem('adh-theme',b.dataset.s)}catch(e){}}));
+
+ const B={"sw-mo": {"t": "Monday sale, Southwest Missouri", "m": "Dec 7 · 4,218 head", "rows": ["<tr><th scope=\"row\">Steers 500–600 lb<span>418 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:56%\"></i></span><span class=\"rt\">360–418</span></td><td class=\"r big\">392.50</td><td class=\"r chg up\">▲ 6.25</td></tr>", "<tr><th scope=\"row\">Steers 700–800 lb<span>655 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:62%\"></i></span><span class=\"rt\">318–356</span></td><td class=\"r big\">341.75</td><td class=\"r chg up\">▲ 3.80</td></tr>", "<tr><th scope=\"row\">Heifers 500–600 lb<span>372 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:60%\"></i></span><span class=\"rt\">332–375</span></td><td class=\"r big\">358.00</td><td class=\"r chg up\">▲ 2.10</td></tr>", "<tr><th scope=\"row\">Heifers 700–800 lb<span>290 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:61%\"></i></span><span class=\"rt\">298–331</span></td><td class=\"r big\">318.25</td><td class=\"r chg down\">▼ 1.40</td></tr>", "<tr><th scope=\"row\">Cull cows, lean<span>311 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:57%\"></i></span><span class=\"rt\">128–171</span></td><td class=\"r big\">152.50</td><td class=\"r chg down\">▼ 2.75</td></tr>", "<tr><th scope=\"row\">Slaughter bulls<span>64 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:61%\"></i></span><span class=\"rt\">158–204</span></td><td class=\"r big\">186.00</td><td class=\"r chg up\">▲ 0.50</td></tr>"]}, "c-ok": {"t": "Monday sale, Central Oklahoma", "m": "Dec 7 · 6,940 head", "rows": ["<tr><th scope=\"row\">Steers 500–600 lb<span>802 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:62%\"></i></span><span class=\"rt\">352–410</span></td><td class=\"r big\">388.00</td><td class=\"r chg up\">▲ 4.10</td></tr>", "<tr><th scope=\"row\">Steers 700–800 lb<span>1120 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:61%\"></i></span><span class=\"rt\">322–349</span></td><td class=\"r big\">338.50</td><td class=\"r chg up\">▲ 2.60</td></tr>", "<tr><th scope=\"row\">Heifers 500–600 lb<span>640 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:58%\"></i></span><span class=\"rt\">325–368</span></td><td class=\"r big\">349.75</td><td class=\"r chg up\">▲ 1.85</td></tr>", "<tr><th scope=\"row\">Heifers 700–800 lb<span>515 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:49%\"></i></span><span class=\"rt\">301–328</span></td><td class=\"r big\">314.00</td><td class=\"r chg down\">▼ 0.90</td></tr>", "<tr><th scope=\"row\">Cull cows, lean<span>488 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:52%\"></i></span><span class=\"rt\">131–168</span></td><td class=\"r big\">150.25</td><td class=\"r chg down\">▼ 3.10</td></tr>", "<tr><th scope=\"row\">Slaughter bulls<span>92 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:57%\"></i></span><span class=\"rt\">161–199</span></td><td class=\"r big\">182.50</td><td class=\"r chg down\">▼ 1.25</td></tr>"]}, "w-ne": {"t": "Saturday sale, Western Nebraska", "m": "Dec 5 · 3,105 head", "rows": ["<tr><th scope=\"row\">Steers 500–600 lb<span>355 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:55%\"></i></span><span class=\"rt\">372–425</span></td><td class=\"r big\">401.25</td><td class=\"r chg up\">▲ 2.75</td></tr>", "<tr><th scope=\"row\">Steers 700–800 lb<span>610 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:61%\"></i></span><span class=\"rt\">325–361</span></td><td class=\"r big\">347.00</td><td class=\"r chg up\">▲ 4.50</td></tr>", "<tr><th scope=\"row\">Heifers 500–600 lb<span>298 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:56%\"></i></span><span class=\"rt\">340–382</span></td><td class=\"r big\">363.50</td><td class=\"r chg up\">▲ 3.25</td></tr>", "<tr><th scope=\"row\">Heifers 700–800 lb<span>277 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:57%\"></i></span><span class=\"rt\">305–336</span></td><td class=\"r big\">322.75</td><td class=\"r chg up\">▲ 1.10</td></tr>", "<tr><th scope=\"row\">Cull cows, lean<span>190 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:54%\"></i></span><span class=\"rt\">135–174</span></td><td class=\"r big\">156.00</td><td class=\"r chg down\">▼ 1.50</td></tr>", "<tr><th scope=\"row\">Slaughter bulls<span>41 head</span></th><td class=\"rng\"><span class=\"rb\" aria-hidden=\"true\"><i style=\"left:59%\"></i></span><span class=\"rt\">166–207</span></td><td class=\"r big\">190.25</td><td class=\"r chg up\">▲ 1.75</td></tr>"]}};
+ const sel=document.getElementById('barn');
+ document.getElementById('pick').addEventListener('submit',e=>e.preventDefault());
+ sel.addEventListener('change',()=>{const d=B[sel.value];document.getElementById('board-h').textContent=d.t;document.getElementById('bmeta').textContent=d.m;document.getElementById('brows').innerHTML=d.rows.join('');});
+
+ const W=['Sep 21','Sep 28','Oct 5','Oct 12','Oct 19','Oct 26','Nov 2','Nov 9','Nov 16','Nov 23','Nov 30','Dec 7'];
+ const C=[312,315,311,318,322,320,326,331,329,335,338,342],A=[268,270,271,272,274,273,275,276,277,278,279,280];
+ const box=document.getElementById('pbox'),svg=document.getElementById('plot'),dot=document.getElementById('dot'),vl=document.getElementById('vl'),rd=document.getElementById('read');
+ const show=i=>{const x=i/11*100,y=200-(C[i]-250)/100*200;dot.style.left=x+'%';dot.style.top=y+'px';vl.style.left=x+'%';vl.style.display='block';
+  const d=C[i]-C[Math.max(i-1,0)];rd.innerHTML=W[i]+': <b>$'+C[i].toFixed(2)+'</b>/cwt'+(i?', '+(d>=0?'up $':'down $')+Math.abs(d)+' on the week':'')+' · 5-yr avg $'+A[i];};
+ const idx=e=>{const r=svg.getBoundingClientRect();return Math.max(0,Math.min(11,Math.round((e.clientX-r.left)/r.width*11)))};
+ svg.addEventListener('pointermove',e=>show(idx(e)));
+ svg.addEventListener('pointerdown',e=>show(idx(e)));
+ svg.setAttribute('tabindex','0');
+ let cur=11;svg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){cur=Math.max(0,cur-1);show(cur);e.preventDefault()}if(e.key==='ArrowRight'){cur=Math.min(11,cur+1);show(cur);e.preventDefault()}});
+ svg.addEventListener('pointerleave',()=>{show(11);vl.style.display='none'});
+ const f=document.getElementById('find'),m=document.getElementById('msg');
+ f.addEventListener('submit',e=>{e.preventDefault();const v=f.q.value.trim();m.textContent=v?'Template only: a search for "'+v+'" would open nearby sale barns and hay reports.':'';});
+ const s=document.getElementById('signup'),m2=document.getElementById('msg2');
+ s.addEventListener('submit',e=>{e.preventDefault();m2.textContent='Template only: no email was sent or saved.';s.reset();});
+ const $=id=>document.getElementById(id),usd=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+ const cf=$('calc'),cc=$('c-class'),num=(id,d)=>{const v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:d};
+ const calc=()=>{const h=Math.round(num('c-head',0)),w=num('c-wt',0),pr=num('c-pr',0),sh=Math.min(num('c-sh',0),10),cm=Math.min(num('c-cm',0),10);
+  const pw=w*(1-sh/100),ph=pw*pr/100,g=ph*h,c=g*cm/100,k=h*1,net=g-c-k;
+  $('o-pw').textContent=Math.round(pw).toLocaleString('en-US')+' lb';$('o-ph').textContent=usd(ph);$('o-gross').textContent=usd(g);
+  $('o-cm').textContent='−'+usd(c);$('o-ck').textContent='−'+usd(k);$('o-net').textContent=usd(net);
+  const more=(pw+100)*Math.max(pr-10,0)/100-ph;
+  $('o-slide').hidden=w>1000;$('o-slide').innerHTML='Heavier is not always better. Add 100 lb at a typical $10/cwt price slide and each head brings about <b>$'+Math.round(more).toLocaleString('en-US')+'</b> more, not $'+Math.round(pr).toLocaleString('en-US')+'.';};
+ cc.addEventListener('change',()=>{const [p,w]=cc.value.split('|');$('c-pr').value=p;$('c-wt').value=w;calc();});
+ cf.addEventListener('input',calc);cf.addEventListener('submit',e=>e.preventDefault());calc();
+
+ const hc=()=>{const p=num('h-pr',0),w=num('h-wt',0);$('h-out').innerHTML='<b>'+(w>0?'$'+Math.round(p/w*2000).toLocaleString('en-US'):'–')+'</b> per ton';};
+ $('conv').addEventListener('input',hc);$('conv').addEventListener('submit',e=>e.preventDefault());hc();
+
+ const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+ const S={calf:{t:'Steer calves 500–600 lb, by month',n:'Steer calves',v:[103,105,106,105,103,101,100,99,97,94,95,99]},cow:{t:'Cull cows, by month',n:'Cull cows',v:[97,99,102,104,105,104,103,101,99,96,93,94]}};
+ const mg=$('mgrid'),pct=v=>Math.abs(v-100)+'% '+(v>=100?'over':'under');
+ const draw=k=>{const d=S[k],v=d.v,R=8;mg.innerHTML=v.map((x,i)=>{const h=Math.abs(x-100)/R*50,up=x>=100;
+   return '<div class="mcol '+(x>100?'hi':x<100?'lo':'')+(i===11?' now':'')+'"><i style="'+(up?'bottom:50%':'top:50%')+';height:'+Math.max(h,1)+'%"></i><span style="'+(up?'bottom:calc(50% + '+h+'% + 4px)':'top:calc(50% + '+h+'% + 4px)')+'">'+x+'</span></div>'}).join('');
+  const hi=v.indexOf(Math.max(...v)),lo=v.indexOf(Math.min(...v));
+  $('s-title').textContent=d.t;
+  $('s-read').innerHTML=d.n+' usually bring <b>'+pct(v[hi])+'</b> their yearly average in '+M[hi]+' and <b>'+pct(v[lo])+'</b> in '+M[lo]+'. December sits about '+pct(v[11])+'.';
+  document.querySelectorAll('.toggle button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));};
+ document.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click',()=>draw(b.dataset.k)));draw('calf');
+ const mm=document.getElementById('mmenu');
+ mm.addEventListener('toggle',()=>{root.classList.toggle('menu-open',mm.open);mm.querySelector('summary').setAttribute('aria-label',mm.open?'Close menu':'Open menu');});
+ mm.querySelectorAll('.mpanel a').forEach(a=>a.addEventListener('click',()=>mm.removeAttribute('open')));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.open){mm.removeAttribute('open');mm.querySelector('summary').focus();}});
+ matchMedia('(min-width:1021px)').addEventListener('change',e=>{if(e.matches)mm.removeAttribute('open')});
+}
+</script>
+</body>
+</html>

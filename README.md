@@ -5,7 +5,8 @@ US livestock and hay market data site (BarnTicker). All numbers on the pages are
 ## Layout
 - `public/` – what gets deployed: homepage (`index.html`), page templates (`templates/`), logo + favicon (`logo/`).
 - `design/templates-src/` – Python sources that generate `public/templates/` (not deployed).
-- `wrangler.jsonc` – Cloudflare Worker config (static assets only, no Worker script).
+- `src/index.js` – minimal Worker script (holds the `AMS_API_KEY` secret; cron job added later). Page views never reach it.
+- `wrangler.jsonc` – Cloudflare Worker config (static assets served first).
 
 ## Deploy (Cloudflare only, no GitHub Actions)
 Cloudflare Workers Builds is connected to this repo. Every push to `main` builds and deploys on Cloudflare:

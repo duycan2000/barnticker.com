@@ -1,7 +1,9 @@
 {
-  // BarnTicker: static-assets-only Worker. No main script, so page views
-  // are served from Cloudflare's asset store and never run Worker code.
+  // BarnTicker: static assets first. Page views are served from Cloudflare's
+  // asset store and never run Worker code. src/index.js only holds secrets
+  // and (later) the USDA AMS cron job.
   "name": "barnticker",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",

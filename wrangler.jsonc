@@ -18,7 +18,7 @@
   // US Central, when sale reports come out) and 14:20 (8:20 AM Central, for
   // morning and weekly summaries). A run only calls USDA for sources whose
   // next report could be out, so most runs make a handful of requests.
-  "triggers": { "crons": ["20 0,2,4,14,22 * * *", "5 6 13 12 *"] },
+  "triggers": { "crons": ["20 0,2,4,14,22 * * *", "40 6 13 12 *"] },
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": false }

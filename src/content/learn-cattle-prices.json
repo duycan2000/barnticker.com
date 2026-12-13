@@ -1,0 +1,162 @@
+{
+  "path": "/learn/cattle-prices/",
+  "kind": "blog_category",
+  "kw": "what are feeder cattle",
+  "title": "What Are Feeder Cattle? Simple Grades and Price Math",
+  "desc": "What are feeder cattle? How USDA grades them by frame and muscle, how $/cwt prices work with a worked example, and how feeders differ from stockers.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ]
+  ],
+  "kick": "CATTLE PRICE GUIDES",
+  "h1": "What are feeder cattle?",
+  "em": "Grades, classes and the price math",
+  "h1plain": "What are feeder cattle? Grades, classes and the price math",
+  "lede": "What are feeder cattle? They are calves and yearlings, usually 600 lb and up, sold to feedlots or growers to be finished on grain, and they are priced in dollars per hundredweight. This page shows how USDA grades them, how the $/cwt math works, and how they differ from stocker, slaughter and replacement cattle, then links our cattle price guides and live auction data.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From USDA and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "what-are-feeder-cattle",
+      "title": "What are feeder cattle?",
+      "html": "<div class=\"prose\"><p>Feeder cattle are calves and yearlings that are heavy enough, and carry enough flesh, to go into a feedlot and be finished on a high-grain ration. That is the definition Oklahoma State economists Derrell Peel and Clement Ward use in the <a href=\"https://www.iowabeefcenter.org/bch/FeederCattleProduction.pdf\" target=\"_blank\" rel=\"noopener\">Beef Cattle Handbook</a>. Their rule of thumb: an animal over 600 lb, especially a fleshy one, will be treated as a feeder. Lighter, thinner calves usually spend some time on grass or in a backgrounding lot first.</p><p>So what are feeder cattle in the sale barn sense? They are the steers and heifers that sell by the hundredweight to a feedlot or to a grower who will put more pounds on them. They are not yet slaughter cattle. A feedlot keeps them anywhere from 90 to 300 days and they gain about 2.5 to 4 lb a day there, according to <a href=\"https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance\" target=\"_blank\" rel=\"noopener\">USDA Economic Research Service</a>.</p></div>"
+    },
+    {
+      "id": "grades",
+      "title": "How USDA grades feeder cattle: frame and muscle",
+      "html": "<div class=\"prose\"><p>The <a href=\"https://www.ams.usda.gov/sites/default/files/media/Feeder_Cattle_Standard[1].pdf\" target=\"_blank\" rel=\"noopener\">U.S. Standards for Grades of Feeder Cattle</a> (effective October 1, 2000) grade a calf on two things: frame size and thickness, which buyers call muscle. The standards cover cattle under 36 months old. Frame tells a buyer roughly how heavy the animal will be when it finishes. Thickness tells how much muscle it carries.</p></div><div class=\"tbl\"><table><thead><tr><th>Frame grade</th><th>What it looks like</th><th>Steers expected to grade Choice at</th><th>Heifers expected to grade Choice at</th></tr></thead><tbody><tr><td>Large (L)</td><td>Tall and long bodied for their age</td><td>over 1,250 lb</td><td>over 1,150 lb</td></tr><tr><td>Medium (M)</td><td>Slightly tall and slightly long bodied</td><td>1,100 to 1,250 lb</td><td>1,000 to 1,150 lb</td></tr><tr><td>Small (S)</td><td>Shorter bodied and not as tall</td><td>under 1,100 lb</td><td>under 1,000 lb</td></tr></tbody></table></div><div class=\"prose\"><p>Thickness runs from No. 1 to No. 4. A No. 1 is moderately thick throughout and usually shows mostly beef breeding. A No. 2 is slightly thick. A No. 3 is thin through the forequarter and the middle of the round. A No. 4 has less thickness than that. Cattle that are not expected to perform normally, double-muscled cattle included, grade Inferior.</p><p>On a USDA auction report the two grades are written together, so \"Medium and Large 1\" means medium or large frame, No. 1 muscle. That is the class most report lines quote. Cornell beef specialist Michael Baker notes in his guide to <a href=\"https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf\" target=\"_blank\" rel=\"noopener\">reading a USDA market news report</a> that small-frame cattle and No. 3 cattle are generally not priced on the report, apart from Holsteins.</p></div>"
+    },
+    {
+      "id": "cwt",
+      "title": "How $/cwt works, with a worked example",
+      "html": "<div class=\"prose\"><p>Feeder cattle sell by the hundredweight (cwt), which is 100 lb of live weight. To get the price of one animal, divide its weight by 100 and multiply by the $/cwt price. To get a whole lot, multiply by the head count.</p><p><b>Price per head = weight in lb ÷ 100 × $/cwt.</b></p><p>Say a pen of ten steers averages 550 lb and the bid is $300/cwt. (That is a round number for the math, not a market quote.) One steer is 5.5 cwt × $300 = $1,650. The pen of ten is $16,500. A bid that moves $5/cwt changes each steer by $27.50 and the pen by $275, which is why a few dollars a hundred matter.</p><p>The report gives each weight bracket a range and a weighted average. Baker explains the weighted average this way: total dollars paid in the bracket divided by total pounds sold, put back on a per-cwt basis. A big lot pulls the average more than a single head does.</p><p>Lighter calves bring more per cwt than heavy feeders. University of Missouri Extension's <a href=\"https://extension.missouri.edu/publications/g2095\" target=\"_blank\" rel=\"noopener\">backgrounding guide</a> shows this with Kansas City averages from 1980 to 1987: 400 to 500 lb calves averaged $73.60/cwt, 600 to 700 lb feeders $67.25 and 700 to 800 lb feeders $65.52. Those prices are decades old, but the pattern holds and is called the price slide. A heavier calf still brings more dollars per head, just fewer per pound.</p></div>"
+    },
+    {
+      "id": "classes",
+      "title": "Feeder, stocker, slaughter and replacement cattle",
+      "html": "<div class=\"prose\"><p>The same calf can change class as it grows and as its owner's plans change. Here is how the terms line up on a report.</p></div><div class=\"tbl\"><table><thead><tr><th>Class</th><th>What it is</th><th>Who buys it</th></tr></thead><tbody><tr><td>Stocker</td><td>A weaned calf grown on forage to make a feeder</td><td>Stocker and backgrounding operators</td></tr><tr><td>Feeder</td><td>Heavy and fleshy enough to finish on grain, often 600 lb and up</td><td>Feedlots</td></tr><tr><td>Slaughter (fed cattle)</td><td>Finished steers and heifers ready for harvest</td><td>Packers</td></tr><tr><td>Replacement</td><td>Heifers or cows kept or bought for breeding</td><td>Cow-calf producers</td></tr></tbody></table></div><div class=\"prose\"><p><b>Stockers.</b> The Beef Cattle Handbook calls stockers cattle used in a forage-heavy growing program to produce feeder cattle. USDA ERS says stocker calves graze for 3 to 4 months before a feedlot, or are backgrounded for 90 to 120 days on hay, silage and grain. Missouri Extension describes a typical program that buys 400 to 450 lb calves in the fall and sells them at 650 to 800 lb.</p><p><b>Slaughter cattle.</b> Feedlots aim for a carcass that grades USDA Select or better, says ERS. Slaughter steers and heifers trade on the fed cattle market, which ERS tracks with the five-area steer price, also quoted per cwt. Cull cows sold for beef are slaughter cattle too; see the cull cow guide below.</p><p><b>Replacements.</b> <a href=\"https://www.lsuagcenter.com/articles/page1758297154466\" target=\"_blank\" rel=\"noopener\">LSU AgCenter</a> notes that cow-calf operations keep some heifers as replacements instead of selling them. Penn State targets dairy heifers to calve at about 24 months, and ERS notes that a retained beef heifer has her first calf at about 2 years old, so a replacement is valued for the calves ahead of her.</p></div>"
+    },
+    {
+      "id": "dairy-calves",
+      "title": "What happens to dairy calves?",
+      "html": "<div class=\"prose\"><p>Most dairy heifer calves are raised as replacements for the milking herd. Penn State's <a href=\"https://animalscience.psu.edu/files/pdf/385.pdf/@@download/file/385.pdf\" target=\"_blank\" rel=\"noopener\">heifer management circular</a> sets targets of breeding at 13 to 15 months and calving at about 24 months, and notes that surplus heifers can be sold to other farmers.</p><p>What happens to dairy cows' calves that are bulls is a different story. <a href=\"https://extension.psu.edu/dairy-beef-production\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> says Holstein bull calves were historically bought at local auctions at two to five days old and raised as dairy-beef steers. Fed a ration over 60 percent grain, those steers are marketed at 12 to 14 months and 1,150 to 1,450 lb. The same page says the supply of Holstein bull calves for beef has grown as the veal market declined.</p><p>More dairies now breed part of the herd to beef bulls. In a 2021 survey of 40 Wisconsin dairy farms, written up by <a href=\"https://livestock.extension.wisc.edu/articles/beef-x-dairy-crossbreeding-and-calf-management-practices-on-wisconsin-dairy-farms-part-2\" target=\"_blank\" rel=\"noopener\">UW-Madison Extension</a>, 75 percent marketed most of their beef-on-dairy calves at 2 weeks old or younger, and 60 percent sold through auction barns.</p></div>"
+    },
+    {
+      "id": "prices",
+      "title": "How long will cattle prices stay high?",
+      "html": "<div class=\"prose\"><p>No one can tell you that, and we will not try. What you can watch is the thing that moves feeder prices over years: the size of the cow herd. USDA ERS, in a <a href=\"https://ers.usda.gov/amber-waves/2025/march/livestock-production-cycles-affect-long-term-price-outlook-for-cattle-hogs-and-chickens\" target=\"_blank\" rel=\"noopener\">March 2025 Amber Waves article</a>, says cattle numbers, prices and beef production tend to follow a cycle of about 10 years, ranging from 8 to 12 depending on drought and feed costs.</p><p>The cycle is slow because of biology. A heifer kept back for breeding has her first calf at about 2 years old, and that calf needs about another 18 months to reach slaughter weight. Keeping heifers to rebuild the herd also takes them off the market, so supply tightens in the short run before it grows. Prices move opposite to herd numbers: expansion goes on until supply pushes prices down, then producers cut back.</p><p>Week to week, the best check is the latest sale. The pages below come straight from USDA auction reports.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Cattle price guides",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\"><p class=\"kick\">CATTLE PRICES</p><h3>How many calves can a cow have?</h3><p>How many calves a cow has each year and over her working life, and how to put a dollar value on them.</p><p class=\"meta\"><span>Cow herd</span><span>Calving</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/when-to-wean-calves/\"><p class=\"kick\">CATTLE PRICES</p><h3>When to wean calves</h3><p>Weaning age, three weaning methods, and how weaned and preconditioned calves sell at the sale barn, and how the timing changes what your calves bring at the sale.</p><p class=\"meta\"><span>Weaning</span><span>Calf weights</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/what-is-a-cull-cow/\"><p class=\"kick\">CATTLE PRICES</p><h3>What is a cull cow?</h3><p>Why cows leave the herd, how slaughter cows are graded, and how they are priced at auction.</p><p class=\"meta\"><span>Slaughter cows</span><span>Grades</span></p></a></li></ul><div class=\"prose\"><p>For hay costs, see the <a href=\"/learn/hay-prices/\">hay price guides</a>. Back to <a href=\"/learn/\">all guides</a>.</p></div>"
+    },
+    {
+      "id": "data",
+      "title": "Live cattle price pages",
+      "html": "<ul class=\"rel\"><li><a href=\"/cattle-prices/\">Cattle prices by state<small>{{cattleStates}} states</small></a></li><li><a href=\"/livestock-auctions/\">Livestock auctions<small>{{barns}} sale barns</small></a></li><li><a href=\"/cattle-prices/texas/\">Texas cattle prices<small>state report</small></a></li><li><a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices<small>state report</small></a></li><li><a href=\"/cattle-prices/missouri/\">Missouri cattle prices<small>state report</small></a></li><li><a href=\"/cattle-prices/iowa/\">Iowa cattle prices<small>state report</small></a></li><li><a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices<small>state report</small></a></li><li><a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices<small>state report</small></a></li></ul><div class=\"prose\"><p>State pages summarize USDA cattle auction reports, so you can run the $/cwt math above on this week's numbers. The latest report we have is from {{lastReport}}.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What are feeder cattle?",
+      "Steers and heifers heavy and fleshy enough to go into a feedlot and finish on grain, often 600 lb and up. They sell by the hundredweight to feedlots or growers."
+    ],
+    [
+      "What is the difference between stocker and feeder cattle?",
+      "A stocker is a lighter weaned calf grown on grass or forage. A feeder has reached the weight and flesh to go on a grain finishing ration. Stockers become feeders."
+    ],
+    [
+      "How many calves can a cow have?",
+      "It depends on how long she stays in the herd. A heifer usually has her first calf at about 2 years old, per USDA ERS. Our guide on how many calves a cow can have works through the rest."
+    ],
+    [
+      "What does $/cwt mean on a cattle report?",
+      "Dollars per hundredweight, or per 100 lb of live weight. A 550 lb steer at $300/cwt is 5.5 × $300 = $1,650."
+    ],
+    [
+      "What happens to dairy calves?",
+      "Most heifers become dairy replacements. Bull calves and beef-on-dairy calves are usually sold young, often at auction, and many are raised as dairy-beef steers."
+    ]
+  ],
+  "faqTitle": "Feeder cattle questions",
+  "sources": [
+    {
+      "name": "USDA AMS, United States Standards for Grades of Feeder Cattle (effective Oct 1, 2000)",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/Feeder_Cattle_Standard[1].pdf",
+      "note": "frame and thickness grades, Choice weights"
+    },
+    {
+      "name": "Derrell S. Peel and Clement E. Ward, Oklahoma State University, Feeder Cattle Production, Beef Cattle Handbook BCH-8550",
+      "url": "https://www.iowabeefcenter.org/bch/FeederCattleProduction.pdf",
+      "note": "feeder and stocker definitions, 600 lb rule of thumb"
+    },
+    {
+      "name": "University of Missouri Extension G2095, Backgrounding Calves Part 1 (1993, reviewed 2017)",
+      "url": "https://extension.missouri.edu/publications/g2095",
+      "note": "backgrounding weights, price slide example"
+    },
+    {
+      "name": "Michael J. Baker, Cornell University, Interpreting a USDA Market News Report",
+      "url": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf",
+      "note": "grade groups on reports, weighted averages"
+    },
+    {
+      "name": "USDA ERS, Cattle and Beef Sector at a Glance (updated May 22, 2025)",
+      "url": "https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance",
+      "note": "stocker and feedlot phases, feedlot days and gains"
+    },
+    {
+      "name": "USDA ERS Amber Waves, Livestock Production Cycles Affect Long-Term Price Outlook (Mar 17, 2025)",
+      "url": "https://ers.usda.gov/amber-waves/2025/march/livestock-production-cycles-affect-long-term-price-outlook-for-cattle-hogs-and-chickens",
+      "note": "cattle cycle"
+    },
+    {
+      "name": "Penn State Extension, Dairy-Beef Production (June 20, 2017)",
+      "url": "https://extension.psu.edu/dairy-beef-production",
+      "note": "Holstein bull calves and dairy-beef steers"
+    },
+    {
+      "name": "Penn State Extension Circular 385, Management of Dairy Heifers",
+      "url": "https://animalscience.psu.edu/files/pdf/385.pdf/@@download/file/385.pdf",
+      "note": "heifer breeding and calving targets"
+    },
+    {
+      "name": "UW-Madison Extension, Beef x Dairy Crossbreeding and Calf Management Practices on Wisconsin Dairy Farms, Part 2",
+      "url": "https://livestock.extension.wisc.edu/articles/beef-x-dairy-crossbreeding-and-calf-management-practices-on-wisconsin-dairy-farms-part-2",
+      "note": "beef-on-dairy calf marketing"
+    },
+    {
+      "name": "LSU AgCenter, Segments of the Beef Cattle Industry (2025)",
+      "url": "https://www.lsuagcenter.com/articles/page1758297154466",
+      "note": "replacement heifers"
+    }
+  ],
+  "images": [
+    "feeder-calves-at-auction",
+    "cattle-auction-bidding",
+    "feeder-cattle-feedlot-texas"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "list": [
+    "/learn/cattle-prices/how-many-calves-can-a-cow-have/",
+    "/learn/cattle-prices/when-to-wean-calves/",
+    "/learn/cattle-prices/what-is-a-cull-cow/"
+  ]
+}

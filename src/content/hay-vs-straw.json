@@ -1,0 +1,150 @@
+{
+  "path": "/learn/hay-prices/difference-between-hay-and-straw/",
+  "kind": "article",
+  "kw": "what is the difference between hay and straw",
+  "title": "What Is the Difference Between Hay and Straw? | BarnTicker",
+  "desc": "What is the difference between hay and straw? Hay is cut green as feed; straw is the stalk left after grain harvest. Protein, cost per ton, uses, how to tell.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Hay vs straw",
+      "/learn/hay-prices/difference-between-hay-and-straw/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "What is the difference between hay and straw?",
+  "h1plain": "What is the difference between hay and straw?",
+  "lede": "What is the difference between hay and straw? Hay is grass or alfalfa cut green and dried to feed livestock, while straw is the dry stalk left in the field after wheat, barley or oats are harvested for grain. Hay carries the protein and energy; straw carries little of either, so it ends up as bedding, mulch and erosion control. Below are the nutrient numbers, current hay prices per ton, feeding limits for straw and how to tell the two apart.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "What is the difference between hay and straw?",
+      "html": "<div class=\"prose\"><p>Hay is a feed crop. Straw is a leftover. A hay field of grass, alfalfa or clover is cut while the plants are still green and leafy, dried and baled so livestock can eat it through the winter. Straw is the dry stalk left standing after a grain crop such as wheat, barley or oats has been combined for its seed. University of Arkansas horticulture professor Mike Richardson put it this way in an <a href=\"https://agronomy.org/news/media-releases/releases/2018/1008/1043\" target=\"_blank\" rel=\"noopener\">American Society of Agronomy release</a>: straw is the plant material left over after grains like wheat and barley are harvested, while making hay means making something an animal can eat.</p><p>That one difference in purpose drives everything else: what the bale is worth, what it feeds, and where it ends up. The table puts the two side by side.</p><div class=\"tbl\"><table><thead><tr><th></th><th>Hay</th><th>Straw</th></tr></thead><tbody><tr><td>Made from</td><td>Whole grass or legume plants (alfalfa, clover, bermudagrass, fescue, ryegrass)</td><td>Stems of wheat, barley, oats, rye and other small grains after the grain is removed</td></tr><tr><td>When it is cut</td><td>Green, before the plant gets too mature</td><td>Dead ripe, after grain harvest</td></tr><tr><td>Crude protein (dry matter)</td><td>About 11 to 23% in the Mississippi State samples below</td><td>About 3.6 to 7% by NDSU, and most of it is not digestible</td></tr><tr><td>Energy (TDN)</td><td>About 51 to 59%</td><td>About 37 to 51%</td></tr><tr><td>Main job</td><td>Livestock feed</td><td>Bedding, mulch, erosion control, limited filler roughage</td></tr><tr><td>How it sells at auction</td><td>By the ton or by the bale, priced by quality</td><td>Often listed separately as bedding</td></tr></tbody></table></div><p>So if someone asks whether hay and straw are the same thing, the answer is no. They can look alike stacked in a shed, and both come in small squares, large squares and big rounds. Inside the bale they are very different products.</p></div>"
+    },
+    {
+      "id": "made-from",
+      "title": "What hay and straw are made from",
+      "html": "<div class=\"prose\"><p><b>Hay</b> is a crop grown for its leaves and stems. The farmer cuts the whole plant, lets it dry in the windrow, rakes it and bales it. Common hays include alfalfa, clover, bermudagrass, bahiagrass, tall fescue, ryegrass, timothy and mixed grass. Small grains such as oats, rye, triticale and wheat can be made into hay too, but only when they are cut green, before the head fills with grain.</p><p>Timing matters for hay quality. Mississippi State University Extension's <a href=\"https://extension.msstate.edu/publications/hay-quality-and-how-it-affects-your-feeding-program\" target=\"_blank\" rel=\"noopener\">hay quality publication</a> sums it up: as the plant matures, fiber increases while protein, rate of digestion and digestibility go down. That is why hay growers chase an early cutting and why the same field can test very differently from one cutting to the next.</p><p><b>Straw</b> is a by-product. The small grain is grown for the seed, combined, and what comes out the back of the combine is the stem with the grain threshed off. University of Kentucky's <a href=\"https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/straw.pdf\" target=\"_blank\" rel=\"noopener\">Cereal Straw Production</a> bulletin describes straw as a secondary product of winter small grains, mostly wheat and barley, that are grown mainly for grain. Oat, rye, flax and soybean straw also show up, and Midwest auctions sell baled corn stalks in the same bedding category.</p><p>Because straw is cut dead ripe, it has already lost most of what made the plant nutritious. The leaves are gone or dried out, and the grain is in the bin. What is left is fiber.</p></div>"
+    },
+    {
+      "id": "nutrition",
+      "title": "Is hay the same as straw for feeding cattle?",
+      "html": "<div class=\"prose\"><p>No. Hay is fed to meet an animal's protein and energy needs. Straw mostly fills the rumen. North Dakota State University's <a href=\"https://www.ndsu.edu/agriculture/node/607\" target=\"_blank\" rel=\"noopener\">Feeding Straw</a> guide says only about 10% of the crude protein in mature grain straw is digestible, so you should assume straw supplies no usable protein. The one exception NDSU names is millet straw.</p><p>Here are NDSU's straw values next to hay values from Mississippi State forage samples. All numbers are percent of dry matter.</p><div class=\"tbl\"><table><thead><tr><th>Forage</th><th>Crude protein %</th><th>TDN %</th></tr></thead><tbody><tr><td>Alfalfa hay (MSU)</td><td>22.8</td><td>59.4</td></tr><tr><td>Tall fescue hay (MSU)</td><td>14.0</td><td>57.6</td></tr><tr><td>Bermudagrass hay (MSU)</td><td>13.5</td><td>56.3</td></tr><tr><td>Bahiagrass hay (MSU)</td><td>11.0</td><td>50.7</td></tr><tr><td>Millet straw (NDSU)</td><td>7.0</td><td>51</td></tr><tr><td>Oat straw (NDSU)</td><td>4.5</td><td>47</td></tr><tr><td>Barley straw (NDSU)</td><td>4.1</td><td>43</td></tr><tr><td>Wheat straw (NDSU)</td><td>3.6</td><td>43</td></tr><tr><td>Flax straw (NDSU)</td><td>4.3</td><td>37</td></tr></tbody></table></div><p>Utah State University's <a href=\"https://extension.usu.edu/behave/files/Nutrient-Value-Straw.pdf\" target=\"_blank\" rel=\"noopener\">straw nutrient summary</a> lands in the same place: averages of 4.4% crude protein for barley straw, 4.8% for oat and 4.6% for wheat, with TDN between about 38 and 43%. Even the weakest hay in the Mississippi table carries more than twice the protein of wheat straw.</p><p>Put those numbers in a ton. A ton of alfalfa hay at 22.8% protein holds about 456 lb of crude protein on a dry basis. A ton of wheat straw at 3.6% holds about 72 lb, and NDSU says only about a tenth of that is digestible. Those two bales are not substitutes, even if they cost the same.</p><p class=\"note\">These are averages. Hay in particular varies widely by cutting and maturity, so test the hay you actually buy before you balance a ration on it.</p></div>"
+    },
+    {
+      "id": "feeding-straw",
+      "title": "How much straw cows can eat",
+      "html": "<div class=\"prose\"><p>Straw still has a place in a beef ration as cheap roughage, if you respect its limits. NDSU gives these ceilings as a share of the diet:</p><ul><li><b>Pregnant beef cows through the second trimester:</b> up to 50% straw, mixed with higher-protein hay.</li><li><b>Last trimester:</b> use straw more sparingly.</li><li><b>Lactating cows:</b> straw cannot meet energy and protein needs above 25% of the diet.</li><li><b>Pregnant two-year-old heifers:</b> up to 25%.</li><li><b>Growing and backgrounding cattle:</b> grain straw can replace good hay up to 20% with only a modest drop in gain.</li></ul><p>NDSU says straw should not be fed without supplementation, and natural protein sources work better than urea in high-straw rations. Grinding straw and mixing it with better hay is the ideal. Without a grinder, feeding good roughage and straw on alternate days is an option, since straw needs at least three days to digest fully.</p><p>The risk of getting it wrong is impaction. Too much straw with too little protein and energy can plug the digestive tract, even when the straw is ground. NDSU says the risk climbs after 10 or more days of bitter cold and in older, toothless or low-ranking cows.</p><p>A worked example: a dry, mid-gestation cow eating 30 lb of dry matter a day could take up to 15 lb of it as straw under the 50% ceiling, with the other 15 lb from good hay and a protein supplement. Once she calves, the straw share drops to 7.5 lb or less.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "Hay vs straw cost per ton",
+      "sub": "Hay prices are live USDA Market News averages for large round bales",
+      "html": "<div class=\"prose\"><p>Hay is priced as feed, so better quality brings more money. At the {{rvName}} on {{rvDate}}, large round alfalfa averaged <b>{{rvAlfRound}} a ton</b> and grass hay {{rvGrassRound}}. At the {{psName}} on {{psDate}}, alfalfa rounds averaged {{psAlfRound}} and grass {{psGrassRound}}, with grass lots running from {{psGrassRoundLo}} to {{psGrassRoundHi}}.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Alfalfa $/ton</th><th>Grass $/ton</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>{{rvAlfRound}}</td><td>{{rvGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>{{dkAlfRound}}</td><td>{{dkGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>{{psAlfRound}}</td><td>{{psGrassRound}}</td></tr></tbody></table></div><p>Straw is priced as bedding, and its price follows supply from the grain harvest and demand from horse barns and garden buyers more than feed value. The Kentucky straw bulletin (2013) put good straw at $2.50 to $5 a bale at auction or off the farm, with some bales retailing for $6 or more for landscaping or bedding. It also gave $200 to $400 a ton. Those two ranges do not line up: at the bulletin's own 50 lb bale, 40 bales make a ton, so $2.50 to $5 a bale is $100 to $200 a ton.</p><p>That gap is the lesson. Straw is often sold by the small square bale, and a per-bale price means nothing until you know the weight. Weigh a few bales or ask for a price per ton, then compare. The same math works for hay; the <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> shows how to turn a price per ton into a price per bale.</p><p>The cheapest roughage is the one with the lowest cost per pound of nutrient you need. If straw costs half as much per ton as grass hay but carries a third of the protein, it is not a bargain feed. It can still be a bargain bedding.</p></div>"
+    },
+    {
+      "id": "uses",
+      "title": "Uses for hay and straw: feed, bedding, mulch and erosion control",
+      "html": "<div class=\"prose\"><p><b>Feed.</b> Hay is the winter feed for cattle, horses, sheep and goats. Straw is a filler roughage at best, within the NDSU limits above.</p><p><b>Bedding.</b> Straw is the classic bedding, especially for horses, according to the Kentucky bulletin. It is dry, hollow-stemmed and cheap compared with feed. Ohio State Extension's <a href=\"https://agcrops.osu.edu/newsletter/corn-newsletter/2019-09/what-are-your-bedding-options-keeping-thin-wheat-stand-worth-it\" target=\"_blank\" rel=\"noopener\">bedding options article</a> lists wheat, rye, barley and oat straw alongside corn stalks, soybean stubble, sawdust, shavings and shredded paper. It gives absorbency factors of 2.1 for wheat straw, 2.5 for corn stalks and 2.6 for soybean residue, so wheat straw holds a little less water per pound than the other residues. Ohio State also warns that straw bought from out of state can bring in herbicide-resistant weeds.</p><p>Hay is a poor bedding choice. Animals will eat it, it costs more, and leafy hay packs down and holds moisture.</p><p><b>Mulch.</b> Kentucky lists straw as mulch for gardens, newly seeded turf, strawberries and roadsides. Hay cut from a grass or weedy field can carry seed into a garden, and straw can too, so ask the grower how clean the field was. The EPA sheet below asks for straw that is free of weeds.</p><p><b>Erosion control.</b> The EPA's <a href=\"https://www.epa.gov/system/files/documents/2021-11/bmp-mulching.pdf\" target=\"_blank\" rel=\"noopener\">stormwater mulching fact sheet</a> lists straw at 1 to 2 tons per acre for construction sites. It asks for straw that is dry, unchopped, unweathered and free of weeds, tied down with netting, disking, crimping or a tackifier so wind and water do not carry it off. The same sheet cites Minnesota data that hay mulch at 0.5 ton per acre cut soil loss by 75%, and at 2 tons per acre by 98%. Kentucky also lists straw bales as erosion barriers at construction sites.</p><p><b>Other uses.</b> Kentucky adds growing media for some gourmet mushrooms and dried ornamental arrangements. Barley with long awns is the favorite for decorations.</p></div>"
+    },
+    {
+      "id": "tell-apart",
+      "title": "How to tell hay and straw apart",
+      "html": "<div class=\"prose\"><p>When both are baled and stacked, these checks follow from how each one is made:</p><ol><li><b>Color.</b> Straw is cut ripe and dry, so it is pale gold to tan all the way through. Hay put up well keeps some green inside the bale, even if the outside has bleached in the sun.</li><li><b>Leaves.</b> Pull a flake apart. Hay has leaves attached to the stems, and alfalfa hay has small round leaflets. Straw is mostly bare stems.</li><li><b>Stems.</b> Small grain straw stems are hollow tubes with joints. Grass hay stems are usually finer and carry more leaf.</li><li><b>Heads.</b> Straw has empty heads or none, since the grain went to the combine. Oat or wheat hay cut green may still show soft, unfilled heads.</li><li><b>Smell and feel.</b> Good hay smells sweet and is soft enough that cattle pull at it. Straw feels stiff and dry.</li><li><b>The tag or ticket.</b> At an auction the lot is listed by product. If you buy private treaty and are unsure, ask for a forage test. A straw bale will show crude protein in the single digits.</li></ol><p>A forage test is the only sure answer for feed decisions. Mississippi State asks producers to label each sample with the stage of maturity, because two loads from the same field can differ a lot.</p></div>"
+    },
+    {
+      "id": "alfalfa-vs-hay",
+      "title": "Difference between alfalfa and hay",
+      "html": "<div class=\"prose\"><p>People also ask about alfalfa vs hay, and this one is a trick question. Alfalfa is not separate from hay. It is one kind of hay, a legume, while hay is the general word for any forage cut and dried for feed. \"Grass hay\" means hay made from grasses like timothy, bromegrass, bermudagrass or fescue.</p><p>The practical difference is protein. In the Mississippi State samples, alfalfa averaged 22.8% crude protein against 13.5% for bermudagrass and 11.0% for bahiagrass. Auctions price them separately for that reason. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton against {{rvGrassRound}} for grass.</p><p>For more on picking between them, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>, or check current <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a>.</p></div>"
+    },
+    {
+      "id": "where-straw-sells",
+      "title": "Where to buy and sell straw",
+      "html": "<div class=\"prose\"><p>Straw moves through the same channels as hay: private sales, feed stores, garden centers and hay auctions. Some auctions carry straw in their name. The <a href=\"/hay-auctions/pipestone-mn/\">Pipestone Hay &amp; Straw Auction</a> in Minnesota is one. Its USDA Market News report shows what hay is bringing there each sale, and the <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a> and <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota</a> sales are reported the same way.</p><p>State pages such as <a href=\"/hay-prices/iowa/\">Iowa hay prices</a> cover buying in that state, and every state with a hay report is on the main <a href=\"/hay-prices/\">hay prices</a> page.</p><p>If you grow wheat or barley, straw can be a second paycheck. Kentucky figured one acre of winter wheat can yield about 2 tons of straw, or about 80 bales at 50 lb. Baling takes about 2 hours an acre, and the bulletin put total cost near $3.30 a bale with fixed costs included. Returns to management could top $3 a bale when hauling and handling stay cheap. Ohio State notes that baling crop residue also removes nutrients from the field; it valued them at about $10.87 a ton for wheat straw, which belongs in the math.</p><p>Those Kentucky figures date from 2013, so update the costs with your own fuel, twine and labor before you plan on them.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What's the difference between straw and hay?",
+      "Hay is a whole grass or legume plant cut green and dried as livestock feed. Straw is the dry stem left after a grain crop like wheat or barley is harvested for seed. Hay feeds animals; straw is mostly bedding and mulch."
+    ],
+    [
+      "Is straw and hay the same thing?",
+      "No. They can look alike in a bale, but straw has had its grain removed and was cut dead ripe. NDSU puts wheat straw at 3.6% crude protein, while alfalfa hay in Mississippi State samples averaged 22.8%."
+    ],
+    [
+      "Can cows live on straw instead of hay?",
+      "Not on straw alone. NDSU says to assume straw supplies no usable protein and not to feed it without supplementation. Dry cows can take up to 50% straw in mid-gestation; lactating cows no more than 25%."
+    ],
+    [
+      "Is straw cheaper than hay?",
+      "Usually per ton, because it is sold as bedding, not feed. Compare by weight, not by the bale, and remember that cheap straw is expensive feed once you pay for the protein it lacks."
+    ],
+    [
+      "Is hay or straw better for garden mulch?",
+      "Straw is the usual pick. Kentucky Extension lists straw as mulch for gardens, new turf and strawberries. Either one can carry weed seed, so ask the seller how clean the field was."
+    ]
+  ],
+  "faqTitle": "Hay and straw questions",
+  "sources": [
+    {
+      "name": "American Society of Agronomy, news release on hay vs straw quoting Mike Richardson, University of Arkansas (Oct 8, 2018): definitions",
+      "url": "https://agronomy.org/news/media-releases/releases/2018/1008/1043"
+    },
+    {
+      "name": "North Dakota State University Extension, Feeding Straw (modified Dec 14, 2022): straw protein and TDN, feeding limits, supplementation, impaction",
+      "url": "https://www.ndsu.edu/agriculture/node/607"
+    },
+    {
+      "name": "Utah State University, Nutrient value of straw: barley, oat and wheat straw averages",
+      "url": "https://extension.usu.edu/behave/files/Nutrient-Value-Straw.pdf"
+    },
+    {
+      "name": "Mississippi State University Extension, Hay Quality and How It Affects Your Feeding Program (P2895): hay protein and TDN, maturity",
+      "url": "https://extension.msstate.edu/publications/hay-quality-and-how-it-affects-your-feeding-program"
+    },
+    {
+      "name": "University of Kentucky Cooperative Extension, Cereal Straw Production (June 2013): straw yield, price, cost, uses",
+      "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/straw.pdf"
+    },
+    {
+      "name": "Ohio State University Extension, C.O.R.N. Newsletter, What are your bedding options: absorbency, nutrient value of residue",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2019-09/what-are-your-bedding-options-keeping-thin-wheat-stand-worth-it"
+    },
+    {
+      "name": "US EPA, Stormwater Best Management Practice: Mulching (Dec 2021): straw rates and anchoring for erosion control",
+      "url": "https://www.epa.gov/system/files/documents/2021-11/bmp-mulching.pdf"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up, usually the same evening or the next morning. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "small-square-hay-bales",
+    "loading-small-square-bales",
+    "hay-field-round-bales",
+    "baling-round-hay-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

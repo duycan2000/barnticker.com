@@ -1,0 +1,159 @@
+{
+  "path": "/learn/hay-prices/alfalfa-vs-timothy-hay/",
+  "kind": "article",
+  "kw": "alfalfa vs timothy hay",
+  "title": "Alfalfa vs Timothy Hay: Protein, Calcium and Price",
+  "desc": "Alfalfa vs timothy hay: alfalfa is a legume with about twice the protein and three times the calcium. Which animals need it, grades, RFV and live prices.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Alfalfa vs timothy hay",
+      "/learn/hay-prices/alfalfa-vs-timothy-hay/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "Alfalfa vs timothy hay",
+  "em": "what the difference means for your animals and your wallet",
+  "h1plain": "Alfalfa vs timothy hay: what the difference means for your animals and your wallet",
+  "lede": "Alfalfa vs timothy hay comes down to legume vs grass. Mid-bloom alfalfa carries about 19.5% crude protein and 1.38% calcium, while timothy runs about 9.4% protein and 0.42% calcium, per Kansas State feed tables. Below: the nutrient numbers, which livestock suit each hay, how USDA grades and RFV work, and what each one costs at the hay auctions we track.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "difference",
+      "title": "Alfalfa vs timothy hay: the short answer",
+      "html": "<div class=\"prose\"><p>Alfalfa is a legume. Timothy is a grass. That one fact explains most of the difference between timothy and alfalfa hay: the legume carries about twice the protein and three times the calcium, while the grass carries more fiber and fewer calories per pound.</p><p>Penn State Extension describes <a href=\"https://extension.psu.edu/common-equine-pasture-forages-timothy\" target=\"_blank\" rel=\"noopener\">timothy</a> as a perennial, bunch-type, shallow-rooted, cool-season grass with a dense, cylindrical seed head. It is an excellent hay crop, and it matures later than orchardgrass, so it holds its quality later into spring. USDA AMS writes its detailed hay grades around alfalfa.</p><p>Here is the side-by-side, using Kansas State's beef cattle feed tables. All numbers are on a dry matter basis.</p><div class=\"tbl\"><table><thead><tr><th>Hay (dry matter basis)</th><th>Crude protein</th><th>TDN</th><th>NDF</th><th>Calcium</th><th>Phosphorus</th></tr></thead><tbody><tr><td>Alfalfa, early bloom</td><td>22.5%</td><td>61.0%</td><td>40.7%</td><td>1.52%</td><td>0.22%</td></tr><tr><td>Alfalfa, mid bloom</td><td>19.5%</td><td>59.0%</td><td>48.1%</td><td>1.38%</td><td>0.23%</td></tr><tr><td>Alfalfa, late bloom</td><td>14.5%</td><td>52.5%</td><td>54.0%</td><td>1.19%</td><td>0.24%</td></tr><tr><td>Timothy hay</td><td>9.4%</td><td>57.0%</td><td>63.8%</td><td>0.42%</td><td>0.21%</td></tr><tr><td>Bromegrass, mid bloom</td><td>14.4%</td><td>56.0%</td><td>57.7%</td><td>0.29%</td><td>0.28%</td></tr></tbody></table></div><p>Read the table by column. Mid-bloom alfalfa has about twice the crude protein of timothy (19.5% vs 9.4%) and over three times the calcium (1.38% vs 0.42%). Timothy's NDF is far higher, at 63.8%. NDF is the bulky cell-wall fiber, and the higher it climbs, the less an animal can eat in a day. Phosphorus is close to even across both.</p><p>Notice too that late-bloom alfalfa (14.5% protein) is closer to good grass hay than to early-bloom alfalfa. Cutting date matters almost as much as species. A buyer comparing two loads should compare test results, not just the name on the sale bill.</p></div>",
+      "src": "Source: Kansas State University Research and Extension, MF3648, Oct 2023"
+    },
+    {
+      "id": "what-is-alfalfa",
+      "title": "What is alfalfa hay?",
+      "html": "<div class=\"prose\"><p>Alfalfa hay is alfalfa plants cut, dried in the field and baled, usually at the bud to early bloom stage. Oregon State's <a href=\"https://extension.oregonstate.edu/catalog/pub/ec-1249-horse-owners-guide-buying-hay\" target=\"_blank\" rel=\"noopener\">horse owner guide to buying hay</a> says alfalfa is at its highest quality in the bud to early bloom stage. After that, the plant gets stemmier and quality falls.</p><p>Leaves are the value. Oregon State notes that about two-thirds of the plant's protein sits in the leaves. Good-quality alfalfa hay runs 50 to 60% leaves, and poor hay as little as 10 to 15%. Alfalfa leaves shatter off the stem much more easily than grass leaves do, so rough raking, baling too dry, or a lot of handling costs real feed value. When you look at a bale, check for leaves that are still attached and green, not a pile of stems with leaf dust in the bottom of the trailer.</p><p>Is alfalfa hay just \"hay\"? Yes. Hay is any forage cut and dried for storage. People who search \"alfalfa vs hay\" usually mean alfalfa vs grass hay, which is the comparison on this page. Sale barns list them separately for that reason: the {{rvName}} report, for example, splits large round bales into alfalfa and grass lots.</p><p>Most fields are not pure. USDA's alfalfa grade table only applies to hay with no more than 10% grass. Mixed alfalfa-grass hay is common, and Penn State recommends timothy as a good grass to plant with alfalfa or red clover because it competes less with the legume than other tall grasses.</p></div>"
+    },
+    {
+      "id": "is-timothy-alfalfa",
+      "title": "Is timothy hay alfalfa?",
+      "html": "<div class=\"prose\"><p>No. Timothy hay is grass hay. It belongs with orchardgrass, bromegrass and other cool-season grasses, not with alfalfa or clover. The two sometimes show up in the same bale because growers seed them together, and a bale sold as \"alfalfa-timothy mix\" is exactly that: two different plants.</p><p>How to tell them apart in a bale:</p><ul><li><b>Leaves.</b> Alfalfa leaves are broad legume leaves on branching stems. Timothy has long, narrow grass blades.</li><li><b>Heads.</b> Timothy grows a dense, cylinder-shaped seed head, which Penn State lists as its signature trait. Alfalfa shows flowers instead, and the amount of bloom tells you roughly how mature it was when cut.</li><li><b>Feel.</b> Leafy early-cut hay of either kind is soft. Coarse stems with few leaves mean late cutting and lower protein.</li></ul><p>If a seller says a bale is \"mostly timothy,\" pull a flake apart. A heavy share of alfalfa raises the protein and calcium, which matters if you bought it for an easy-keeping horse or a buck goat.</p></div>"
+    },
+    {
+      "id": "nutrition",
+      "title": "Timothy hay vs alfalfa hay: protein, energy and calcium",
+      "html": "<div class=\"prose\"><p>University of California's <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf\" target=\"_blank\" rel=\"noopener\">alfalfa livestock chapter</a> gives a horse-focused comparison. Early-bloom alfalfa averages 19.3% crude protein and 1.41% calcium. Timothy runs 7.8 to 10.8% crude protein and 0.38 to 0.51% calcium. Acceptable alfalfa for horses sits around 17 to 19% protein.</p><p>Oregon State's table shows the same pattern by maturity for legumes and grasses in general:</p><div class=\"tbl\"><table><thead><tr><th>Stage</th><th>Crude protein</th><th>NDF</th><th>DE (Mcal/lb DM)</th></tr></thead><tbody><tr><td>Grass, vegetative</td><td>18%</td><td>50%</td><td>1.07</td></tr><tr><td>Grass, early heading</td><td>13%</td><td>58%</td><td>0.98</td></tr><tr><td>Grass, mature</td><td>11%</td><td>69%</td><td>0.93</td></tr><tr><td>Legume, pre-bloom</td><td>21%</td><td>36%</td><td>1.19</td></tr><tr><td>Legume, early bloom</td><td>20%</td><td>43%</td><td>1.10</td></tr><tr><td>Legume, full bloom</td><td>18%</td><td>51%</td><td>1.00</td></tr></tbody></table></div><p>Three practical takeaways:</p><ul><li><b>Protein.</b> Even full-bloom legume hay (18%) beats mid-maturity grass (13%). Grass hay only gets near alfalfa protein when it is cut young and leafy.</li><li><b>Energy.</b> Legume hay carries more digestible energy per pound. That is why alfalfa puts weight on thin animals and why it can make an idle horse fat.</li><li><b>Calcium and phosphorus.</b> Mid-bloom alfalfa in the Kansas State table has a calcium to phosphorus ratio of about 6:1 (1.38 ÷ 0.23). Timothy is about 2:1 (0.42 ÷ 0.21). UC notes alfalfa's ratio is always above 2:1 and sometimes 6:1 or 8:1. Oregon State says most grass hays are low in both minerals.</li></ul><p>The University of Kentucky's equine program <a href=\"https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa\" target=\"_blank\" rel=\"noopener\">adds</a> that alfalfa tends to have fewer nonstructural carbohydrates (sugars and starches) than grass hay. That surprises many owners who assume grass hay is always the low-sugar choice. Only a hay test tells you for sure.</p></div>",
+      "src": "Sources: UC ANR Publication 8303 (2008); Oregon State EC 1249 (2024)"
+    },
+    {
+      "id": "livestock",
+      "title": "Which livestock should get alfalfa or timothy hay?",
+      "html": "<div class=\"prose\"><p>The right hay depends on what the animal needs to do. A dry cow in midwinter and a fresh dairy cow need very different feed. Here is what the extension sources say, by species.</p><p><b>Beef cattle.</b> UC's chapter says good-quality grass hay usually supplies enough energy and protein to winter beef cows. Alfalfa earns its place with growing cattle: UC reports stockers on alfalfa pasture gaining 1.75 to 2 lb a day. A common approach is grass hay for the cow herd and alfalfa saved for calves, thin cows and late gestation, though UC warns that feeding large amounts of very high-quality alfalfa near calving in dairy cows can lead to milk fever.</p><p><b>Dairy cattle.</b> This is alfalfa's main market. UC estimates dairies use 75 to 80% of the alfalfa in the major dairy states. Early-lactation cows need hay at 19 to 24% crude protein and 38 to 42% NDF, a range timothy cannot reach. Lactating cows typically eat 14 to 16 lb of alfalfa hay a day as fed.</p><p><b>Horses.</b> Grass hay such as timothy suits most idle and lightly worked horses because its lower energy, protein and calcium match their needs. Alfalfa suits working horses, growing horses, lactating mares and hard keepers. Kentucky's article reports there is no scientific basis for the idea that alfalfa makes horses \"hot\"; the extra energy simply shows up in a horse that is not exercised. UC adds that a large majority of horses treated for enteroliths had been fed diets of at least 50% alfalfa. A 1,100 lb horse eats roughly 11 to 22 lb of hay a day.</p><p><b>Goats.</b> Goats eat about 3 to 4% of body weight a day, and forage should be half the diet or more. UC flags one hazard: bucks fed only alfalfa hay, or a lot of grain, are at higher risk of urinary stones (urolithiasis). Keep alfalfa for does in milk and growing kids, give bucks grass hay as the base, and offer free-choice loose salt.</p><p><b>Sheep.</b> UC lists crude protein needs of about 9.5% for mature ewes, 15% for lactating ewes and 14.5% for feeder lambs. Timothy at 9.4% roughly covers a dry ewe. A lactating ewe needs alfalfa or a supplement.</p><p><b>Rabbits and other small pets.</b> Timothy is widely sold as pet hay. Pet feeding needs differ from livestock, so ask your veterinarian which hay fits your animal.</p></div>"
+    },
+    {
+      "id": "grades",
+      "title": "How hay grades and RFV work",
+      "html": "<div class=\"prose\"><p>USDA AMS grades alfalfa on fiber and protein, and grades grass hay on protein only. These are the <a href=\"https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf\" target=\"_blank\" rel=\"noopener\">USDA AMS hay quality guidelines</a> that market reporters use:</p><div class=\"tbl\"><table><thead><tr><th>Alfalfa grade</th><th>ADF</th><th>NDF</th><th>RFV</th><th>Crude protein</th></tr></thead><tbody><tr><td>Supreme</td><td>under 27%</td><td>under 34%</td><td>over 185</td><td>over 22%</td></tr><tr><td>Premium</td><td>27 to 29%</td><td>34 to 36%</td><td>170 to 185</td><td>20 to 22%</td></tr><tr><td>Good</td><td>29 to 32%</td><td>36 to 40%</td><td>150 to 170</td><td>18 to 20%</td></tr><tr><td>Fair</td><td>32 to 35%</td><td>40 to 44%</td><td>130 to 150</td><td>16 to 18%</td></tr><tr><td>Utility</td><td>over 35%</td><td>over 44%</td><td>under 130</td><td>under 16%</td></tr></tbody></table></div><div class=\"tbl\"><table><thead><tr><th>Grass hay grade</th><th>Crude protein</th></tr></thead><tbody><tr><td>Premium</td><td>over 13%</td></tr><tr><td>Good</td><td>9 to 13%</td></tr><tr><td>Fair</td><td>5 to 9%</td></tr><tr><td>Utility</td><td>under 5%</td></tr></tbody></table></div><p>The alfalfa table applies to hay with no more than 10% grass. By the Kansas State numbers, typical timothy at 9.4% protein lands in the Good grass grade, while mid-bloom alfalfa at 19.5% is Good alfalfa. Same word, very different hay.</p><p><b>Relative feed value (RFV)</b> is an index built from ADF and NDF. ADF tracks digestibility and NDF tracks how much an animal will eat. NDSU gives the digestibility step as <b>DDM = 88.9 − (ADF% × 0.779)</b>, so hay at 30% ADF works out to 88.9 − 23.4 = 65.5% digestible dry matter. NDSU also notes that hay at 41% ADF and 53% NDF scores an RFV of 100. Minnesota Extension says <a href=\"https://extension.umn.edu/forage-harvest-and-storage/measuring-forage-quality\" target=\"_blank\" rel=\"noopener\">RFV works well for alfalfa</a> but is a weaker predictor for grass, because grasses carry more digestible fiber. For grass hay, ask the lab for relative feed quality (RFQ), which accounts for fiber digestibility.</p></div>",
+      "src": "Source: USDA AMS hay quality guidelines; NDSU AS1251"
+    },
+    {
+      "id": "price",
+      "title": "How much is alfalfa hay compared with grass hay?",
+      "html": "<div class=\"prose\"><p>Alfalfa usually sells for more per ton than grass hay, but the gap moves from sale to sale with quality and supply. Here are the latest USDA Market News averages for large round bales at the three auctions BarnTicker tracks:</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Alfalfa $/ton</th><th>Alfalfa range</th><th>Grass $/ton</th><th>Grass range</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> ({{rvDate}})</td><td>{{rvAlfRound}}</td><td>{{rvAlfRoundLo}} to {{rvAlfRoundHi}}</td><td>{{rvGrassRound}}</td><td>{{rvGrassRoundLo}} to {{rvGrassRoundHi}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a> ({{dkDate}})</td><td>{{dkAlfRound}}</td><td>{{dkAlfRoundLo}} to {{dkAlfRoundHi}}</td><td>{{dkGrassRound}}</td><td>{{dkGrassRoundLo}} to {{dkGrassRoundHi}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> ({{psDate}})</td><td>{{psAlfRound}}</td><td>{{psAlfRoundLo}} to {{psAlfRoundHi}}</td><td>{{psGrassRound}}</td><td>{{psGrassRoundLo}} to {{psGrassRoundHi}}</td></tr></tbody></table></div><p class=\"note\">Simple average of large round bale lots in each auction's latest USDA AMS report. Grass lots are mixed grass hay, not only timothy.</p><p>Look at the ranges, not just the averages. At most sales the cheapest alfalfa lot goes for less than the best grass lot. A rained-on, stemmy alfalfa bale can be worth less than leafy grass hay. Test results drive the top of each range.</p><p>Per bale, a 1,100 lb round bale of alfalfa at {{rvName}} works out to about {{rvAlfBale1100}}, and the same size grass bale to about {{rvGrassBale1100}}. The <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> shows how to adjust for your real bale weight. For the national picture, see the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page and the full <a href=\"/hay-prices/\">hay prices</a> table by state.</p></div>",
+      "sub": "Live USDA Market News averages, large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    },
+    {
+      "id": "cost-per-protein",
+      "title": "Price per pound of protein: is alfalfa worth the premium?",
+      "html": "<div class=\"prose\"><p>Price per ton hides what you are paying for. If you buy hay for protein, divide the price by the pounds of protein in a ton:</p><p><b>$ per lb of protein = price per ton ÷ (2,000 × dry matter % × crude protein %)</b></p><p>A worked example with round numbers, using the Kansas State composition values:</p><ol><li>Mid-bloom alfalfa at $200 a ton, 91% dry matter, 19.5% protein: 2,000 × 0.91 × 0.195 = 355 lb of protein. $200 ÷ 355 = <b>$0.56 per lb</b>.</li><li>Timothy at $160 a ton, 87.8% dry matter, 9.4% protein: 2,000 × 0.878 × 0.094 = 165 lb of protein. $160 ÷ 165 = <b>$0.97 per lb</b>.</li></ol><p>In that example alfalfa costs 25% more per ton but about 42% less per pound of protein. Plug in the live auction averages above, and your own hay test, to run it for this week.</p><p>The math flips when protein is not the limiting nutrient. A dry beef cow or an easy-keeping horse does not need 19% protein, and the extra calories can be a problem. For those animals, the cheaper grass hay that meets the requirement is the better buy. A common middle path is a base of grass hay with a few pounds of alfalfa for the animals that need it, such as growing calves, lactating does or a thin horse.</p><p>Moisture belongs in the math too. Hay sold at higher moisture carries more water per ton, so compare loads on a dry matter basis. Our guides on <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">bale sizes</a> and <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">flakes per bale</a> help turn a ton into a feeding plan.</p></div>"
+    },
+    {
+      "id": "buying",
+      "title": "Difference between timothy and alfalfa hay when you buy",
+      "html": "<div class=\"prose\"><p>A checklist for comparing the two at the sale barn or the neighbor's shed:</p><ul><li><b>Ask for the test.</b> Crude protein, ADF, NDF and, for alfalfa, RFV. Without a test, you are guessing at the grade.</li><li><b>Ask for the cutting.</b> Kentucky's article notes blister beetles are more common in late-summer alfalfa, while first cutting, and sometimes second, almost never carries them. Horse owners in particular should know which cutting they are buying.</li><li><b>Check leaves.</b> Alfalfa should be leafy and green with leaves still attached. Timothy should be fine-stemmed with few seed heads if it was cut early.</li><li><b>Check the mix.</b> Pull apart a flake and estimate how much is legume and how much is grass. It changes the protein and calcium.</li><li><b>Compare per ton, not per bale.</b> Weigh a few bales. A light bale at a fair-looking price can be the most expensive hay on the lot.</li></ul><p>If you are still deciding between hay and bedding, the <a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">hay vs straw guide</a> covers the difference. More guides are under <a href=\"/learn/hay-prices/\">hay prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is the difference between timothy and alfalfa hay?",
+      "Timothy is a cool-season grass and alfalfa is a legume. Alfalfa has roughly twice the crude protein, three times the calcium and less fiber, so it suits growing, working and milking animals. Timothy suits idle horses, dry cows and other animals with lower needs."
+    ],
+    [
+      "Is alfalfa or timothy hay better for horses?",
+      "For most idle or lightly worked adult horses, grass hay such as timothy is the better base. Alfalfa fits hard keepers, working horses, growing horses and lactating mares. Many owners feed grass hay with a little alfalfa added."
+    ],
+    [
+      "How much is alfalfa hay per ton?",
+      "At the latest {{rvName}} report ({{rvDate}}), large round alfalfa averaged {{rvAlfRound}} a ton, with lots from {{rvAlfRoundLo}} to {{rvAlfRoundHi}}. Grass rounds averaged {{rvGrassRound}}."
+    ],
+    [
+      "Can you mix alfalfa and timothy hay?",
+      "Yes. Growers often plant them together, and Penn State lists timothy as a good grass partner for alfalfa. Feeding a mix, or grass hay plus some alfalfa, raises protein and calcium without going to straight legume hay."
+    ],
+    [
+      "Is alfalfa hay safe for goats?",
+      "For does and kids, yes, and it is a good protein source. UC research notes bucks fed only alfalfa hay or heavy grain are at higher risk of urinary stones, so give bucks grass hay as the base and free-choice loose salt."
+    ]
+  ],
+  "faqTitle": "Alfalfa and timothy hay questions",
+  "sources": [
+    {
+      "name": "Kansas State University Research and Extension, Warner, Nutritional composition of feedstuffs for beef cattle, MF3648 (Oct 2023): alfalfa, timothy and bromegrass composition",
+      "url": "https://bookstore.ksre.ksu.edu/download/nutritional-composition-of-feedstuffs-for-beef-cattle_MF3648"
+    },
+    {
+      "name": "University of California ANR, Alfalfa utilization for livestock, Publication 8303 (July 2008): species needs, horse comparison, goat and sheep notes",
+      "url": "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf"
+    },
+    {
+      "name": "Oregon State University Extension, Horse owner's guide to buying hay, EC 1249 (rev. March 2024): legume vs grass by maturity, leaves",
+      "url": "https://extension.oregonstate.edu/catalog/pub/ec-1249-horse-owners-guide-buying-hay"
+    },
+    {
+      "name": "USDA AMS, Hay quality guidelines: alfalfa and grass hay grades",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+    },
+    {
+      "name": "NDSU Extension, Hoppe and Carlson, Quality forage series: interpreting composition, AS1251 (reviewed Aug 2023): DDM formula, RFV 100",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/quality-forage-series-interpreting-composition-and-determining-market-value"
+    },
+    {
+      "name": "University of Minnesota Extension, Measuring forage quality (reviewed 2023): RFV and RFQ",
+      "url": "https://extension.umn.edu/forage-harvest-and-storage/measuring-forage-quality"
+    },
+    {
+      "name": "Penn State Extension, Common equine pasture forages: timothy: plant description, mixes with alfalfa",
+      "url": "https://extension.psu.edu/common-equine-pasture-forages-timothy"
+    },
+    {
+      "name": "University of Kentucky Ag Equine Programs, All about feeding horses alfalfa: myths, sugars, blister beetles",
+      "url": "https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "alfalfa-hay-windrows",
+    "alfalfa-field-cutting",
+    "swathing-alfalfa-hay",
+    "small-square-hay-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

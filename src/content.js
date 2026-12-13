@@ -15,8 +15,17 @@ import DATA from "./content/about-data.json";
 import AUTHOR from "./content/author.json";
 import CONTACT from "./content/contact.json";
 import PRIVACY from "./content/privacy.json";
+import HAY_VS_STRAW from "./content/hay-vs-straw.json";
+import HAY_BALES_PER_ACRE from "./content/hay-bales-per-acre.json";
+import ALFALFA_VS_TIMOTHY from "./content/alfalfa-vs-timothy.json";
+import FLAKES_PER_BALE from "./content/flakes-per-bale.json";
+import BALE_SIZE from "./content/bale-size.json";
+import CALVES_PER_COW from "./content/calves-per-cow.json";
+import WEAN_CALVES from "./content/wean-calves.json";
+import CULL_COW from "./content/cull-cow.json";
+import LEARN_CATTLE_PRICES from "./content/learn-cattle-prices.json";
 
-const SPECS = [BLOG, HAYCAT, BALE, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
+const SPECS = [BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
 export const CONTENT = Object.fromEntries(SPECS.map((s) => [s.path, s]));
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

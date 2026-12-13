@@ -1,0 +1,166 @@
+{
+  "path": "/learn/hay-prices/how-many-bales-of-hay-per-acre/",
+  "kind": "article",
+  "kw": "how many bales of hay per acre",
+  "title": "How Many Bales of Hay per Acre? Chart by Yield and Crop",
+  "desc": "How many bales of hay per acre? The US average of 2.48 tons makes about 4.5 5x5 round bales or 90 small squares. Chart by yield, state and crop.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Bales of hay per acre",
+      "/learn/hay-prices/how-many-bales-of-hay-per-acre/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How many bales of hay per acre?",
+  "h1plain": "How many bales of hay per acre?",
+  "lede": "How many bales of hay per acre? At the 2024 US average yield of 2.48 tons, an acre makes about 4.5 round bales of 5x5 size or about 90 small square bales for the season. Good alfalfa or bermudagrass can double that, and a dry grass meadow may make half. Below is the math, a chart by yield, state numbers from USDA and what an acre is worth at current hay auction prices.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "Yields from USDA NASS, prices from USDA AMS",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "quick-answer",
+      "title": "How many bales of hay per acre: the short answer",
+      "html": "<div class=\"prose\"><p>The bale count is just the field's yield divided by the weight of one bale. USDA puts the average US hay yield at 2.48 tons per acre for 2024, up from 2.25 tons in 2023, in the <a href=\"https://nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf\" target=\"_blank\" rel=\"noopener\">Crop Production 2024 Summary</a>. Alfalfa and alfalfa mixtures averaged 3.41 tons an acre. All other hay, which is mostly grass, averaged 2.09 tons.</p><p>Turn those tons into bales with one line of math:</p><p><b>Bales per acre = tons per acre x 2,000 ÷ bale weight in lb</b></p><p>Using the US averages and the bale weights from our <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a>:</p><div class=\"tbl\"><table><thead><tr><th>Hay type (US 2024 yield)</th><th>Small squares, 55 lb</th><th>4x5 round, 880 lb</th><th>5x5 round, 1,100 lb</th><th>5x6 round, 1,584 lb</th></tr></thead><tbody><tr><td>All hay (2.48 t/ac)</td><td>90</td><td>5.6</td><td>4.5</td><td>3.1</td></tr><tr><td>Alfalfa (3.41 t/ac)</td><td>124</td><td>7.8</td><td>6.2</td><td>4.3</td></tr><tr><td>Other hay, mostly grass (2.09 t/ac)</td><td>76</td><td>4.8</td><td>3.8</td><td>2.6</td></tr></tbody></table></div><p>These are totals for the whole season, every cutting added together, not one pass across the field. A grass hay meadow that is cut once and a dryland alfalfa stand that is cut three times both land in this table. The next sections break the number down by crop, state and cutting so you can find the row that fits your ground.</p></div>",
+      "src": "Source: USDA NASS, Crop Production 2024 Summary (Jan 2025)"
+    },
+    {
+      "id": "what-is-a-bale",
+      "title": "What is a bale of hay, and why the size changes the count",
+      "html": "<div class=\"prose\"><p>A bale of hay is cut, dried forage packed tight by a baler and tied with twine, wire or net wrap so it can be stacked, hauled and fed. On US farms it comes in three main shapes, and the bale count per acre depends almost entirely on which one you make.</p><ul><li><b>Small square bales.</b> In a 2018 grower survey reported by UGA forage specialist <a href=\"https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf\" target=\"_blank\" rel=\"noopener\">Dennis Hancock in Progressive Forage</a>, most two-string bales were 14 by 18 inches and 30 to 40 inches long. They averaged 55.5 lb, and over 70% of growers said theirs weighed 40 to 60 lb. That works out to about 36 bales per ton.</li><li><b>Large round bales.</b> Sized width by diameter. Texas A&amp;M AgriLife's <a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">bale weight paper</a> estimates a 4x5 at 880 lb, a 5x5 at 1,100 lb and a 5x6 at 1,584 lb. That is 2.3, 1.8 and 1.3 bales per ton.</li><li><b>Large square bales.</b> Common in the West and for export hay. They are sold almost entirely by the ton, so few people count them per acre.</li></ul><p>So the same 3-ton field gives you about 109 small squares or about 5.5 5x5 rounds. Neither number is wrong. They are the same hay in different packages. For more on dimensions, see <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big is a bale of hay</a>, and for feeding small squares by the slice, <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes in a bale of hay</a>.</p></div>"
+    },
+    {
+      "id": "chart",
+      "title": "Hay bales per acre chart by yield",
+      "sub": "Season total, all cuttings combined",
+      "html": "<div class=\"prose\"><p>Find your yield in tons per acre on the left and read across. If you do not know your yield, start with your state average from the next section, then adjust after you count your own bales for a season.</p><div class=\"tbl\"><table><thead><tr><th>Tons per acre</th><th>Small squares (55 lb)</th><th>4x5 rounds (880 lb)</th><th>5x5 rounds (1,100 lb)</th><th>5x6 rounds (1,584 lb)</th></tr></thead><tbody><tr><td>1.5</td><td>55</td><td>3.4</td><td>2.7</td><td>1.9</td></tr><tr><td>2</td><td>73</td><td>4.5</td><td>3.6</td><td>2.5</td></tr><tr><td>2.5</td><td>91</td><td>5.7</td><td>4.5</td><td>3.2</td></tr><tr><td>3</td><td>109</td><td>6.8</td><td>5.5</td><td>3.8</td></tr><tr><td>4</td><td>145</td><td>9.1</td><td>7.3</td><td>5.1</td></tr><tr><td>5</td><td>182</td><td>11.4</td><td>9.1</td><td>6.3</td></tr><tr><td>6</td><td>218</td><td>13.6</td><td>10.9</td><td>7.6</td></tr><tr><td>8</td><td>291</td><td>18.2</td><td>14.5</td><td>10.1</td></tr></tbody></table></div><p class=\"note\">Small square column rounded to whole bales. Round bale weights are Texas A&amp;M estimates; small square weight is rounded from the 55.5 lb survey average.</p><p>Your own bales may weigh more or less than these. Texas A&amp;M's bale weight paper shows 5x5 bales ranging from about 935 to 1,210 lb depending on how tightly they were wrapped. If your 5x5s really weigh 950 lb, a 3-ton field makes about 6.3 of them, not 5.5. Weigh a trailer load once and use your real average.</p></div>"
+    },
+    {
+      "id": "by-state",
+      "title": "How many round bales of hay per acre by state",
+      "html": "<div class=\"prose\"><p>Yields swing a lot from state to state and from alfalfa to grass. These are 2024 figures from USDA NASS state crop summaries for Iowa, Nebraska and South Dakota, three Plains states with BarnTicker hay price pages,, converted to 5x5 round bales at 1,100 lb.</p><div class=\"tbl\"><table><thead><tr><th>State, hay type (2024)</th><th>Yield, tons/acre</th><th>5x5 round bales per acre</th><th>Small squares per acre</th></tr></thead><tbody><tr><td><a href=\"/hay-prices/iowa/\">Iowa</a>, alfalfa</td><td>3.80</td><td>6.9</td><td>138</td></tr><tr><td>Iowa, other hay</td><td>2.70</td><td>4.9</td><td>98</td></tr><tr><td><a href=\"/hay-prices/nebraska/\">Nebraska</a>, alfalfa</td><td>4.30</td><td>7.8</td><td>156</td></tr><tr><td>Nebraska, other hay</td><td>1.70</td><td>3.1</td><td>62</td></tr><tr><td><a href=\"/hay-prices/south-dakota/\">South Dakota</a>, alfalfa</td><td>2.40</td><td>4.4</td><td>87</td></tr><tr><td>South Dakota, other hay</td><td>1.65</td><td>3.0</td><td>60</td></tr></tbody></table></div><p>Iowa's all-hay yield was 3.49 tons per acre in 2024, up from 2.92 tons in 2023, according to the <a href=\"https://nass.usda.gov/Statistics_by_State/Iowa/Publications/Crop_Report/2025/IA-Crop-Production-Annual-01-25.pdf\" target=\"_blank\" rel=\"noopener\">NASS Iowa annual crop summary</a>. Nebraska alfalfa hay production was 3.48 million tons from 810,000 acres, per the <a href=\"https://nass.usda.gov/Statistics_by_State/Nebraska/Publications/Crop_Releases/Annual_Summary/2025/NE-cropsum2501.pdf\" target=\"_blank\" rel=\"noopener\">Nebraska crop summary</a>. In <a href=\"https://data.nass.usda.gov/Statistics_by_State/South_Dakota/Publications/Crop_Releases/Annual_Summary/2025/SD-cropsum2501.pdf\" target=\"_blank\" rel=\"noopener\">South Dakota</a>, alfalfa averaged 2.40 tons and other hay 1.65 tons per acre.</p><p>That spread is the real answer to how many round bales of hay per acre you will get. A Nebraska alfalfa field averaged close to 8 5x5 rounds an acre. A South Dakota grass meadow averaged about 3. One year to the next can move just as much: Iowa's all-hay yield rose about 20% from 2023 to 2024.</p></div>",
+      "src": "Source: USDA NASS state crop production summaries, 2025 releases"
+    },
+    {
+      "id": "by-crop",
+      "title": "How many hay bales per acre by crop and cutting",
+      "html": "<div class=\"prose\"><p>The crop sets the ceiling. Here is what extension services report for the two big hay crops in the South and North.</p><p><b>Bermudagrass.</b> Oklahoma State University's <a href=\"https://extension.okstate.edu/fact-sheets/fertilizing-bermudagrass-hay-and-pasture.html\" target=\"_blank\" rel=\"noopener\">bermudagrass fertility fact sheet</a> says older varieties with adequate fertilizer produce up to 3 to 4 tons per acre, and newer hybrids can reach about 6 to 9 tons with high management. Its regional expectations for nonirrigated hay in Oklahoma run 5 to 10 tons in the east, 4 to 8 in the center, 3 to 6 in the west and 2 to 4 in the Panhandle. Irrigated stands have made 10 to 15 tons.</p><p>The rule of thumb in that sheet is that each 50 lb of nitrogen makes about 1 ton of hay, up to 4 tons. UGA Extension's <a href=\"https://fieldreport.caes.uga.edu/publications/B911/bermudagrass-in-georgia/\" target=\"_blank\" rel=\"noopener\">Bermudagrass in Georgia</a> puts well-managed yields at 5 to 7 tons per acre with ample moisture, and says cutting every four to five weeks is the best balance of yield and quality. Common bermudagrass yields only 50 to 60% as much hay as Coastal.</p><p>At 6 tons, a bermudagrass field makes about 11 5x5 rounds or 218 small squares an acre over the season. At 3 tons it makes half that. Fertilizer and rain decide which end you land on.</p><p><b>Alfalfa.</b> Michigan State University Extension's <a href=\"https://www.canr.msu.edu/news/the_importance_of_first_cutting_alfalfa_quality_versus_yield\" target=\"_blank\" rel=\"noopener\">first cutting article</a> shows how the season splits. At East Lansing, with four cuttings a year, first cutting made 2.2 tons of dry matter per acre and 41% of the year's yield. At Lake City and Chatham, with three cuttings, first cutting was 49% and 59% of the year. First cutting is usually the biggest one, and the gap grows when you take fewer cuttings.</p><div class=\"tbl\"><table><thead><tr><th>Where (cuttings a year)</th><th>First cut share of season</th><th>Season total if first cut is 2 tons</th><th>5x5 rounds per acre, season</th></tr></thead><tbody><tr><td>East Lansing, MI (4)</td><td>41%</td><td>4.9 tons</td><td>8.9</td></tr><tr><td>Lake City, MI (3)</td><td>49%</td><td>4.1 tons</td><td>7.4</td></tr><tr><td>Chatham, MI (3)</td><td>59%</td><td>3.4 tons</td><td>6.2</td></tr></tbody></table></div><p class=\"note\">Shares from MSU variety trials; the 2-ton first cutting is an example, not a measured yield.</p><p>The table shows why a second or third cutting can look thin on the wagon. If first cutting gave you 3 to 4 rounds an acre, later cuttings may give 1.5 to 2.5 each. Count every cutting before you judge the field.</p><p>Other grass hay (brome, orchardgrass, timothy, fescue, prairie hay) lands closer to the US other-hay average of 2.09 tons, often with one or two cuttings. For how alfalfa and grass compare as feed and price, read <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p></div>"
+    },
+    {
+      "id": "square-bales",
+      "title": "How many square bales of hay per acre",
+      "html": "<div class=\"prose\"><p>At 36 small squares to the ton, a 2-ton field makes about 73 bales an acre, a 3-ton field about 109 and a 4-ton field about 145. Lighter bales raise the count fast. At 45 lb a bale, 3 tons is 133 bales, not 109.</p><p>That matters for labor. Every small square is handled at least twice: off the field and into the barn, then out to the animals. Plan stacking space at roughly 109 bales per acre for every 3 tons you expect, and plan crew time to match.</p><p>Per-bale pricing is the other trap. The same UGA survey found most small square growers sell by the bale, while growers west of Interstates 29 and 35 said they sell only by the ton. A per-bale price only tells you the cost per ton once you know the bale weight. A 45 lb bale at the same price as a 60 lb bale costs a third more per ton.</p></div>"
+    },
+    {
+      "id": "worth-per-acre",
+      "title": "What an acre of hay is worth at auction prices",
+      "sub": "Live USDA Market News averages, large round bales",
+      "html": "<div class=\"prose\"><p>Once you know bales per acre, value per acre is bales times price per bale, or simply tons per acre times price per ton. BarnTicker tracks three hay auctions that report large round bales by the ton.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Grass $/ton</th><th>Grass, 1,100 lb bale</th><th>Alfalfa $/ton</th><th>Alfalfa, 1,100 lb bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> ({{rvDate}})</td><td>{{rvGrassRound}}</td><td>{{rvGrassBale1100}}</td><td>{{rvAlfRound}}</td><td>{{rvAlfBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a> ({{dkDate}})</td><td>{{dkGrassRound}}</td><td>{{dkGrassBale1100}}</td><td>{{dkAlfRound}}</td><td>{{dkAlfBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> ({{psDate}})</td><td>{{psGrassRound}}</td><td>{{psGrassBale1100}}</td><td>{{psAlfRound}}</td><td>{{psAlfBale1100}}</td></tr></tbody></table></div><p>Worked example: an Iowa grass field at the state's 2024 other-hay yield of 2.70 tons makes about 4.9 5x5 bales an acre. At {{rvName}} on {{rvDate}}, grass rounds averaged {{rvGrassRound}} a ton, so each of those bales was worth about {{rvGrassBale1100}}. Multiply that by 4.9 for the gross value of an acre. An Iowa alfalfa acre at 3.80 tons makes about 6.9 bales, each worth about {{rvAlfBale1100}} at the same sale.</p><p>Keep two things in mind. These are sale-barn averages for one week, and single lots ranged from {{rvGrassRoundLo}} to {{rvGrassRoundHi}} a ton for grass at Rock Valley. And gross value is not profit. Fertilizer, fuel, twine or net wrap, labor and storage loss all come out of it. For the newest averages by state, check the <a href=\"/hay-prices/\">hay prices</a> page or the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page.</p></div>",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    },
+    {
+      "id": "how-to-bale-hay",
+      "title": "How to bale hay without losing bales per acre",
+      "html": "<div class=\"prose\"><p>Two fields with the same yield on paper can put a different number of bales in the barn. Most of the difference happens between the mower and the baler. University of Missouri Extension's <a href=\"https://extension.missouri.edu/publications/g4575\" target=\"_blank\" rel=\"noopener\">Making and Storing Quality Hay</a> lays out where the losses come from.</p><ol><li><b>Cut at the right stage.</b> Waiting too long raises tonnage but drops digestibility. Missouri says a 10-day delay past the best stage costs most forages about 20% of their TDN.</li><li><b>Condition the swath.</b> Crimpers and crushers shorten curing time, so the hay spends less time exposed to weather and loses fewer leaves.</li><li><b>Dry it down.</b> Plants keep respiring until moisture falls below 40%, which usually costs 5 to 6% of dry matter. After that, most loss comes from raking and baling.</li><li><b>Rake gently.</b> Raking and baling losses range from 10 to 25%, averaging about 15%, mostly leaves. Leaves are the best part of the feed.</li><li><b>Bale at the right moisture.</b> Missouri recommends less than 22% moisture for small rectangular bales and less than 18% for large round bales. UGA says bermudagrass in good drying weather can be low enough to bale, under 20%, in 24 to 36 hours. Missouri warns that heating and mold in hay baled at 28% moisture can cost as much as one-third of its feeding value.</li><li><b>Store it under cover.</b> Outside storage usually loses 6 to 15% of dry matter, and close to 25% of total feed value once lower digestibility is counted. Hay stored inside at 20 to 22% moisture should lose no more than 5% in the first year.</li></ol><p>Put those together and a field that grew 3 tons can easily put 15% less in the stack than the scale at the mower would suggest. If your bale count per acre is lower than the state average, look at raking and storage before you blame the stand.</p></div>"
+    },
+    {
+      "id": "estimate-yours",
+      "title": "Estimate your own bales per acre in four steps",
+      "html": "<div class=\"prose\"><ol><li><b>Count bales from a measured field.</b> Divide the total bales by the acres actually cut, not the deeded acres. Do it for every cutting.</li><li><b>Weigh a few bales.</b> Weigh a loaded trailer and the empty trailer at a grain elevator or co-op scale, subtract, and divide by the bale count. Texas A&amp;M notes this usually costs less than $10.</li><li><b>Convert to tons per acre.</b> Bales per acre x average bale weight ÷ 2,000. Twenty 5x5 bales at 1,050 lb from 4 acres is 5 bales an acre, or 2.6 tons.</li><li><b>Compare with your state.</b> Set your number next to the NASS yield for your state and hay type. If you are well below it, check fertility, cutting timing and the losses above.</li></ol><p>Keep the records by field and year. After two or three seasons you can predict how many round bales of hay per acre each field will make, and you can budget winter feed or price a standing crop without guessing.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many round bales per acre of hay is normal?",
+      "At the US 2024 average of 2.48 tons per acre, about 4.5 round bales of 5x5 size (1,100 lb) or 5.6 bales of 4x5 size (880 lb) for the whole season. Good alfalfa or fertilized bermudagrass can make two or three times that."
+    ],
+    [
+      "How many square bales of hay per acre can I expect?",
+      "About 36 small squares make a ton at 55 lb each. A 2-ton field makes roughly 73 bales an acre and a 3-ton field about 109. Lighter bales mean more of them."
+    ],
+    [
+      "How many round hay bales per acre come off one cutting?",
+      "It depends on the cutting. In Michigan State data, first cutting alfalfa gave 41 to 59% of the year's yield. A 2-ton first cutting makes about 3.6 5x5 rounds an acre, and later cuttings make fewer."
+    ],
+    [
+      "How many hay bales per acre does grass hay make compared with alfalfa?",
+      "In 2024 USDA reported 2.09 tons per acre for other hay, mostly grass, and 3.41 tons for alfalfa. That is about 3.8 versus 6.2 5x5 round bales an acre."
+    ],
+    [
+      "What moisture should hay be when you bale it?",
+      "University of Missouri Extension recommends under 22% moisture for small square bales and under 18% for large round bales. Wetter hay heats and loses feed value in storage."
+    ]
+  ],
+  "faqTitle": "Bales per acre questions",
+  "sources": [
+    {
+      "name": "USDA NASS, Crop Production 2024 Summary (Jan 2025): US hay, alfalfa and other hay yields 2023 and 2024",
+      "url": "https://nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf"
+    },
+    {
+      "name": "USDA NASS Iowa, Crop Production Annual (Jan 2025): Iowa hay yields",
+      "url": "https://nass.usda.gov/Statistics_by_State/Iowa/Publications/Crop_Report/2025/IA-Crop-Production-Annual-01-25.pdf"
+    },
+    {
+      "name": "USDA NASS Nebraska, Crop Production Annual Summary (Jan 2025): Nebraska hay yields",
+      "url": "https://nass.usda.gov/Statistics_by_State/Nebraska/Publications/Crop_Releases/Annual_Summary/2025/NE-cropsum2501.pdf"
+    },
+    {
+      "name": "USDA NASS South Dakota, Crop Production Annual Summary (Jan 2025): South Dakota hay yields",
+      "url": "https://data.nass.usda.gov/Statistics_by_State/South_Dakota/Publications/Crop_Releases/Annual_Summary/2025/SD-cropsum2501.pdf"
+    },
+    {
+      "name": "Oklahoma State University Extension, Fertilizing Bermudagrass Hay and Pasture, PSS-2263 (Oct 2016): bermudagrass yields and nitrogen",
+      "url": "https://extension.okstate.edu/fact-sheets/fertilizing-bermudagrass-hay-and-pasture.html"
+    },
+    {
+      "name": "UGA Cooperative Extension, Bermudagrass in Georgia, B911: yields, cutting interval, baling moisture",
+      "url": "https://fieldreport.caes.uga.edu/publications/B911/bermudagrass-in-georgia/"
+    },
+    {
+      "name": "Michigan State University Extension, The importance of first cutting alfalfa (May 8, 2018): cutting share of yield",
+      "url": "https://www.canr.msu.edu/news/the_importance_of_first_cutting_alfalfa_quality_versus_yield"
+    },
+    {
+      "name": "University of Missouri Extension, Making and Storing Quality Hay, G4575 (reviewed July 2026): baling moisture and hay losses",
+      "url": "https://extension.missouri.edu/publications/g4575"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife FORAGEFAX, Jason Banta, Bale weight: how important is it? (June 2022): round bale weights, weighing cost",
+      "url": "https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/"
+    },
+    {
+      "name": "UGA, Dennis Hancock, Progressive Forage (May 1, 2018): small square bale survey",
+      "url": "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "hay-field-round-bales",
+    "baling-round-hay-bales",
+    "small-square-hay-bales",
+    "round-bales-bermuda-hay"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

@@ -1,0 +1,161 @@
+{
+  "path": "/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/",
+  "kind": "article",
+  "kw": "how many flakes in a bale of hay",
+  "title": "How Many Flakes in a Bale of Hay? Easy 2-String Math",
+  "desc": "How many flakes in a bale of hay? About 10 to 12 in a 50 lb two-string bale. Flake weights, 3-string and large squares, flakes per day and cost per flake.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Flakes in a bale",
+      "/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How many flakes in a bale of hay?",
+  "h1plain": "How many flakes in a bale of hay?",
+  "lede": "How many flakes in a bale of hay? A typical 50 to 55 lb two-string small square breaks into about 10 to 12 flakes of 4.5 to 5 lb, but the count swings from 7 to nearly 20 with how the bale was packed. Below is the math for 2-string, 3-string and large square bales, what a flake weighs, how many flakes a horse or cow needs per day, and what each flake costs.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From extension sources and USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "what-is-a-flake",
+      "title": "What is a flake of hay?",
+      "html": "<div class=\"prose\"><p>Cut the twine on a small square bale and it falls apart into slabs. Those slabs are flakes. <a href=\"https://files.thehorseportal.ca/portal/uploads/2018/01/Weighing-Forage.pdf\" target=\"_blank\" rel=\"noopener\">Equine Guelph at the University of Guelph</a> defines them exactly that way: the sections a bale separates into once the string or wire is cut.</p><p>Flakes are the reason small squares are popular with horse owners. <a href=\"https://www.canr.msu.edu/resources/buying_horse_hay_e2804\" target=\"_blank\" rel=\"noopener\">Michigan State University Extension</a> lists \"easy to break off flakes\" as a main advantage of small square bales, and notes that large rectangular bales can be broken into small portions the same way. Round bales are the opposite. They are rolled, not packed in slabs, so there is no clean flake to pull off, and MSU says they are hard to unroll for a single horse.</p><p>A flake is a handy unit at the barn, but it is not a unit of weight. Two flakes that look the same can be a pound or more apart, and flakes from one batch of hay can run 40% heavier than flakes from another. The rest of this guide shows how much that matters and how to work around it.</p></div>"
+    },
+    {
+      "id": "flake-count",
+      "title": "How many flakes in a bale of hay: the math",
+      "html": "<div class=\"prose\"><p>There is no fixed count. MSU Extension says the number of flakes per bale depends on how the hay was baled: the baler setting, the hay and how tightly it was packed. The quickest way to an answer is to divide the bale weight by the flake weight.</p><p><b>Flakes per bale = bale weight (lb) ÷ average flake weight (lb)</b></p><p>The table runs that math with real numbers. The bale weights cover the 40 to 60 lb range that most growers reported in a <a href=\"https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf\" target=\"_blank\" rel=\"noopener\">University of Georgia small square bale survey</a>, plus its 55.5 lb average and an 80 lb bale. The flake weights come from <a href=\"https://extension.psu.edu/the-importance-of-weighing-horse-feed\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a>: 3.2 lb was the lightest flake it weighed from one bale, about 4.5 lb was typical of the other two, and 5 and 7 lb were the averages of two different batches of hay.</p><div class=\"tbl\"><table><thead><tr><th>Bale weight</th><th>3.2 lb flakes</th><th>4.5 lb flakes</th><th>5 lb flakes</th><th>7 lb flakes</th></tr></thead><tbody><tr><td>40 lb</td><td>12–13</td><td>9</td><td>8</td><td>6</td></tr><tr><td>50 lb</td><td>15–16</td><td>11</td><td>10</td><td>7</td></tr><tr><td>55.5 lb (survey average)</td><td>17</td><td>12</td><td>11</td><td>8</td></tr><tr><td>60 lb</td><td>19</td><td>13</td><td>12</td><td>8–9</td></tr><tr><td>80 lb</td><td>25</td><td>18</td><td>16</td><td>11</td></tr></tbody></table></div><p class=\"note\">Counts are bale weight divided by flake weight, rounded. They are worked examples, not a standard. Count and weigh your own bales for a real number.</p><p>So for a typical 50 to 55 lb two-string bale with 4.5 to 5 lb flakes, expect roughly 10 to 12 flakes. Thin, light flakes push the count into the high teens. Heavy, thick flakes from a dense bale can drop it to 7 or 8.</p><p>To find your own number, follow the Guelph worksheet. Cut open a few bales, count the flakes in each, weigh the flakes, and write down the average. Guelph suggests weighing 10 randomly chosen bales to see how much your hay varies.</p></div>"
+    },
+    {
+      "id": "square-bales",
+      "title": "How many flakes in a square bale: 2-string vs 3-string",
+      "html": "<div class=\"prose\"><p>The two-string small square is the standard bale in most of the country. In the UGA survey reported by forage specialist Dennis Hancock, nearly every grower made two-string bales 14 by 18 inches in cross section and 30 to 40 inches long. They averaged 55.5 lb at about 9.7 lb per cubic foot. Over 70% of growers said their bales weighed 40 to 60 lb, and about 5% reported bales of 80 lb or more. MSU lists a 14 x 18 x 38 inch bale at 35 to 80 lb.</p><p>That spread is why a flake count alone tells you little. MSU puts it plainly: with small square bales, some bales can hold up to twice as much hay as others. A 35 lb bale and a 70 lb bale can both break into a dozen flakes. The flakes from the heavy bale simply weigh twice as much.</p><p>Three-string bales are the larger, heavier small square. One of the UGA respondents making 80-lb-plus bales was baling three-string. A heavier bale usually means more flakes, heavier flakes, or both, so the bale-weight table above still works: weigh one, weigh a few of its flakes, and divide.</p><ul><li><b>Two-string, 40–60 lb:</b> most of the market by grower count, roughly 8 to 13 flakes at 4.5 to 5 lb each.</li><li><b>Heavier two-string or three-string, 80 lb and up:</b> about 16 flakes at 5 lb, or 11 at 7 lb.</li><li><b>Any bale:</b> count the flakes in three bales and average them. That is the only number worth feeding by.</li></ul><p>For full bale dimensions by type, see <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big is a bale of hay</a>.</p></div>"
+    },
+    {
+      "id": "flake-weight",
+      "title": "How much does a flake of hay weigh?",
+      "html": "<div class=\"prose\"><p>Most flakes weigh somewhere around 3 to 7 lb, and the only way to know yours is to weigh them. Penn State Extension weighed three flakes pulled from the same bale: 4.57 lb, 3.21 lb and 4.54 lb. That is a 1.4 lb gap inside a single bale. Between two batches of hay the gap was bigger, with flakes averaging about 5 lb in one and about 7 lb in the other.</p><p>Here is what that does to a horse fed 5 flakes a day, from the Penn State example:</p><div class=\"tbl\"><table><thead><tr><th>Hay batch</th><th>Flake weight</th><th>5 flakes a day</th><th>Over 30 days</th></tr></thead><tbody><tr><td>Batch A</td><td>about 5 lb</td><td>25 lb</td><td>750 lb</td></tr><tr><td>Batch B</td><td>about 7 lb</td><td>35 lb</td><td>1,050 lb</td></tr></tbody></table></div><p>Same count, 10 lb a day apart. Over a month that is 300 lb of hay, or about six 50 lb bales, from feeding \"5 flakes\" out of two different stacks.</p><p>Weighing flakes takes a few minutes and no special gear:</p><ol><li><b>Bathroom scale and a bin.</b> Penn State suggests setting a trash can on a bathroom scale, zeroing it or subtracting the can, then dropping flakes in.</li><li><b>Luggage or hanging scale.</b> Hang a filled hay net from a luggage scale. Guelph also suggests a hanging scale mounted on the barn wall.</li><li><b>Whole bale on a bathroom scale.</b> Stand on the scale holding a bale by the twine, then weigh yourself alone and subtract (Guelph). Divide by the flake count for an average flake weight.</li></ol><p>Repeat when you open hay from a new cutting, field or seller. A second cutting of the same field can bale into a different flake.</p></div>"
+    },
+    {
+      "id": "flakes-per-day-horse",
+      "title": "How many flakes of hay per day for a horse?",
+      "html": "<div class=\"prose\"><p>Work out pounds first, then turn pounds into flakes. <a href=\"https://extension.umn.edu/horse-nutrition/stretch-hay-supply\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> says most horses should eat 1.5 to 2.5% of body weight a day in total feed, forage plus grain, and that most owners should target 2%. Easy keepers and overweight horses go toward 1.5%, hard keepers toward 2.5%, and forage should make up at least 75% of the daily feed. Penn State gives 2 to 2.5% of body weight in hay as a full ration.</p><p><b>Flakes per day = horse weight x 0.02 ÷ your flake weight</b></p><div class=\"tbl\"><table><thead><tr><th>Horse weight</th><th>Hay at 2% (lb/day)</th><th>4 lb flakes</th><th>5 lb flakes</th></tr></thead><tbody><tr><td>800 lb</td><td>16</td><td>4</td><td>3–4</td></tr><tr><td>1,000 lb</td><td>20</td><td>5</td><td>4</td></tr><tr><td>1,100 lb</td><td>22</td><td>5–6</td><td>4–5</td></tr><tr><td>1,200 lb</td><td>24</td><td>6</td><td>5</td></tr></tbody></table></div><p class=\"note\">Assumes hay is the whole ration. Subtract the weight of any grain from the daily total, as Penn State advises. Split the flakes over at least two feedings.</p><p>A few limits from the extension sources:</p><ul><li><b>Do not drop too low.</b> Penn State recommends at least about 2% of body weight in forage for gut health. For horses that need to lose weight because of metabolic problems or obesity, it caps hay at no more than 1% of body weight, plus a ration balancer instead of grain.</li><li><b>Add hay in the cold.</b> <a href=\"https://www.extension.iastate.edu/equine/increase-hay-intake-winter\" target=\"_blank\" rel=\"noopener\">Iowa State University Extension</a> says winter weather can raise hay needs by 30 to 50%, and that a horse fed twice a day may need 1 to 3 extra flakes a day. Penn State says horses with heavy winter coats need extra forage below 18°F, and that one extra flake per horse should be plenty.</li><li><b>Check body condition.</b> NMSU tells owners to adjust amounts to keep the horse at a body condition score of 5 or higher.</li></ul><p>The count changes every time the flake weight does. If you switch from 4 lb flakes to 6 lb flakes and keep feeding 5 a day, a 1,000 lb horse goes from 20 lb to 30 lb of hay, which is 3% of body weight.</p></div>"
+    },
+    {
+      "id": "cattle",
+      "title": "Feeding cattle by the flake",
+      "html": "<div class=\"prose\"><p>Most cow herds eat round bales, but small herds, show calves and bottle calves often get small squares by the flake. The same rule applies: figure the pounds, then the flakes. <a href=\"https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> gives daily dry matter intake as a share of body weight:</p><div class=\"tbl\"><table><thead><tr><th>Hay quality</th><th>Dry cow</th><th>Lactating cow</th></tr></thead><tbody><tr><td>Low quality, 52% TDN or less</td><td>1.8%</td><td>about 2.0%</td></tr><tr><td>Average quality, 52–59% TDN</td><td>2.0–2.3%</td><td>2.3–2.5%</td></tr></tbody></table></div><p>Those are dry matter figures. Hay is not dry, so divide by its dry matter fraction to get pounds as fed. Nebraska's example: a 1,200 lb lactating cow on average hay eats 1,200 x 0.025 = 30 lb of dry matter. Hay at 88% dry matter means 30 ÷ 0.88, or about 34 lb as fed. Add roughly 10% for feeding waste and you are near 37 lb a day.</p><p>At 5 lb a flake, 34 lb is about 7 flakes a day per cow, before waste. A small square of 50 to 55 lb feeds that cow for about a day and a half. For more than a handful of cows, that is a lot of bales to carry, which is why most herds move to large rounds or large squares. The <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> covers bales per week for a cow herd.</p></div>"
+    },
+    {
+      "id": "large-bales",
+      "title": "Flakes in large square and round bales",
+      "html": "<div class=\"prose\"><p>Large square bales also come apart in flakes, just much bigger ones. MSU Extension says rectangular bales can be broken into small portions like a small square. What changes is the weight. MSU lists a medium rectangular bale (6 x 3 x 2 ft) at 800 to 1,200 lb, equal to 16 to 24 small squares, and a large rectangular bale at 1,500 to 2,500 lb, equal to 30 to 50 small squares.</p><p><a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">Texas A&amp;M AgriLife</a> estimates the three common large square sizes at the density of a 1,100 lb 5x5 round bale:</p><div class=\"tbl\"><table><thead><tr><th>Large square (H x W x L)</th><th>Est. weight</th><th>Small square equivalent at 50 lb</th></tr></thead><tbody><tr><td>3x3x8</td><td>807 lb</td><td>about 16</td></tr><tr><td>3x4x8</td><td>1,076 lb</td><td>about 22</td></tr><tr><td>4x4x8</td><td>1,435 lb</td><td>about 29</td></tr></tbody></table></div><p>Flake size depends on the baler, so count and weigh a few flakes off the first bale you open, then use the same formula as a small square.</p><p>Round bales do not flake. MSU lists them at 500 to 1,200 lb, equal to 10 to 24 small squares, and notes they are hard to portion out for one horse. If you feed rounds, you are feeding by the bale, so bale weight matters more than ever. See <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a> for a size chart.</p></div>"
+    },
+    {
+      "id": "cost-per-flake",
+      "title": "Cost per flake of hay",
+      "html": "<div class=\"prose\"><p>Once you know flake weight, you can price a flake from either a per-bale or a per-ton quote.</p><ul><li><b>Price per ton = price per bale x 2,000 ÷ bale weight (lb)</b></li><li><b>Cost per flake = price per ton x flake weight (lb) ÷ 2,000</b></li></ul><p>MSU's example: a $3.00 bale at 50 lb is $120 a ton. At 40 lb, the same $3.00 bale is $150 a ton. Split a 50 lb bale into 10 flakes of 5 lb and each flake costs 30 cents. Minnesota Extension shows how the sticker price misleads: a 35 lb bale at $5 works out to $286 a ton, while a 50 lb bale at $6 is $240 a ton. The cheaper bale is the more expensive hay.</p><div class=\"tbl\"><table><thead><tr><th>Example</th><th>$/ton</th><th>4.5 lb flake</th><th>22 lb a day</th></tr></thead><tbody><tr><td>MSU, $3.00 for 50 lb</td><td>$120</td><td>27¢</td><td>$1.32</td></tr><tr><td>UMN, $6 for 50 lb</td><td>$240</td><td>54¢</td><td>$2.64</td></tr><tr><td>UMN, $5 for 35 lb</td><td>$286</td><td>64¢</td><td>$3.15</td></tr></tbody></table></div><p>The 22 lb column is one 1,100 lb horse at 2% of body weight for a day. Multiply by 30 for a monthly budget.</p><p>You can run the same math on auction prices. At the <a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> on {{rvDate}}, large round grass hay averaged {{rvGrassRound}} a ton and alfalfa {{rvAlfRound}}. A 5 lb portion of hay is 1/400 of a ton, so multiply the per-ton price by 0.0025. Those are round bale prices; small squares are a separate market, so compare a per-ton price for small squares against them, not a per-bale price. Current averages for every auction we track are on the <a href=\"/hay-prices/\">hay prices</a> page.</p></div>",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    },
+    {
+      "id": "winter-bales",
+      "title": "How many small square bales a horse needs for winter",
+      "html": "<div class=\"prose\"><p>Flake counts are for the daily feed. For buying hay, work in pounds and bales. Penn State's example for one horse:</p><ol><li>A 1,100 lb horse at 2% of body weight eats 22 lb a day.</li><li>Over a 150-day winter (November to March) that is 3,300 lb.</li><li>Add 5% for storage loss indoors and 13% for small squares fed on the ground: 3,300 x 1.05 x 1.13 = 3,915 lb, almost 2 tons.</li><li>At 40 lb a bale, that is 3,915 ÷ 40 = 98 bales per horse.</li></ol><p>With 50 lb bales the same hay is about 79 bales. Cut the feeding loss and the number drops again. <a href=\"https://pubs.nmsu.edu/_b/B721/index.html\" target=\"_blank\" rel=\"noopener\">New Mexico State University</a> reports small square bale feeders wasted 1 to 5% of hay, against 13% fed off the ground. On 3,300 lb, the difference between 13% and 3% waste is about 330 lb, or eight 40 lb bales a winter.</p><p>Weigh a few bales before you buy. MSU, Minnesota and Guelph all point to a bathroom or luggage scale for small squares and a truck scale for big bales. Knowing bale weight lets you compare sellers by the ton, and knowing flake weight lets you feed the right amount every day.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many flakes are in a bale of hay?",
+      "It depends on the bale and how it was baled. A typical 50 to 55 lb two-string bale with 4.5 to 5 lb flakes breaks into about 10 to 12 flakes. Divide your bale weight by your average flake weight for your own number."
+    ],
+    [
+      "How many flakes in a hay bale with three strings?",
+      "Three-string bales are heavier than most two-string bales, so expect more or heavier flakes. An 80 lb bale gives about 16 flakes at 5 lb or 11 at 7 lb. Weigh one bale and a few flakes to be sure."
+    ],
+    [
+      "How much does a flake of hay weigh?",
+      "Usually about 3 to 7 lb. Penn State weighed flakes from one bale at 3.21 to 4.57 lb, and batch averages of about 5 lb and 7 lb. Weigh yours on a bathroom or luggage scale."
+    ],
+    [
+      "How many flakes of hay per day for a horse?",
+      "Feed by weight: about 2% of body weight in hay a day for most horses, per Minnesota and Penn State Extension. A 1,000 lb horse needs about 20 lb, which is 4 flakes at 5 lb or 5 flakes at 4 lb."
+    ],
+    [
+      "Is it better to feed hay by the flake or by weight?",
+      "By weight. Penn State found 5 flakes a day could mean 25 lb or 35 lb depending on the hay batch. Weigh flakes from each new load and adjust the count."
+    ]
+  ],
+  "faqTitle": "Hay flake questions",
+  "sources": [
+    {
+      "name": "Penn State Extension, Smarsh and Orr, The importance of weighing horse feed (updated Aug 14, 2026): flake weights within a bale and between batches, 2% and 1% forage rules, weighing methods",
+      "url": "https://extension.psu.edu/the-importance-of-weighing-horse-feed"
+    },
+    {
+      "name": "Penn State Extension, Kenny and Frankenfield, Buying winter hay for horses (updated Oct 27, 2025): 2–2.5% intake, extra flake below 18°F, 150-day winter example",
+      "url": "https://extension.psu.edu/buying-winter-hay-for-horses"
+    },
+    {
+      "name": "Michigan State University Extension, Undersander, Buying horse hay, E2804 (Oct 27, 2015): flakes per bale vary with baling, bale weights and sizes, price per ton math",
+      "url": "https://www.canr.msu.edu/resources/buying_horse_hay_e2804"
+    },
+    {
+      "name": "University of Minnesota Extension, Martinson et al., Ten ways to stretch your horse's hay supply (reviewed 2024): 1.5–2.5% intake, per-bale vs per-ton price example",
+      "url": "https://extension.umn.edu/horse-nutrition/stretch-hay-supply"
+    },
+    {
+      "name": "UGA, Dennis Hancock, Progressive Forage, Hay handling and hauling trends (May 1, 2018): small square bale survey",
+      "url": "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf"
+    },
+    {
+      "name": "Nebraska Extension, Rick Rasby, Determining how much forage a beef cow needs per day (Jan 31, 2024): cow dry matter intake and as-fed math",
+      "url": "https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day"
+    },
+    {
+      "name": "Iowa State University Extension, Increase hay intake for winter (archived): 30–50% more hay in winter, 1–3 extra flakes",
+      "url": "https://www.extension.iastate.edu/equine/increase-hay-intake-winter"
+    },
+    {
+      "name": "New Mexico State University, Turner, Martinez and Waggoner, Guide B-721 (rev. Jan 2023): hay waste with and without feeders",
+      "url": "https://pubs.nmsu.edu/_b/B721/index.html"
+    },
+    {
+      "name": "Equine Guelph, University of Guelph, Weighing forage: definition of a flake, weighing worksheet",
+      "url": "https://files.thehorseportal.ca/portal/uploads/2018/01/Weighing-Forage.pdf"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife FORAGEFAX, Jason Banta, Bale weight: how important is it? (June 2022): large square bale weights",
+      "url": "https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up, usually the same evening or the next morning. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "small-square-hay-bales",
+    "loading-small-square-bales",
+    "round-hay-bales-for-sale"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

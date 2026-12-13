@@ -53,7 +53,7 @@
     {
       "id": "guides",
       "title": "Hay price guides",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\"><p class=\"kick\">HAY PRICES</p><h3>How much does a round bale of hay weigh?</h3><p>Bale weights by size and density, and how to turn a $/ton price into a price per bale.</p><p class=\"meta\"><span>Bale weights</span><span>$/ton to $/bale</span></p></a></li></ul><div class=\"prose\"><p>More hay guides are being written: the difference between hay and straw, how many bales of hay per acre, alfalfa vs timothy hay, how many flakes in a bale, and how big a bale of hay is. Back to <a href=\"/learn/\">all guides</a>.</p></div>"
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\"><p class=\"kick\">HAY PRICES</p><h3>How much does a round bale of hay weigh?</h3><p>Bale weights by size and density, and how to turn a $/ton price into a price per bale.</p><p class=\"meta\"><span>Bale weights</span><span>$/ton to $/bale</span></p></a></li><li><a class=\"card\" href=\"/learn/hay-prices/difference-between-hay-and-straw/\"><p class=\"kick\">HAY PRICES</p><h3>What is the difference between hay and straw?</h3><p>What each is cut from, protein and energy side by side, and how much straw a cow ration can hold.</p><p class=\"meta\"><span>Feed vs bedding</span><span>Straw limits</span></p></a></li><li><a class=\"card\" href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\"><p class=\"kick\">HAY PRICES</p><h3>How many bales of hay per acre?</h3><p>Bales per acre for small squares and rounds at 1.5 to 8 tons an acre, with USDA state yields.</p><p class=\"meta\"><span>Yield chart</span><span>Value per acre</span></p></a></li><li><a class=\"card\" href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\"><p class=\"kick\">HAY PRICES</p><h3>Alfalfa vs timothy hay</h3><p>Protein, calcium and energy compared, which animals each suits, and the price gap at auction.</p><p class=\"meta\"><span>Legume vs grass</span><span>Cost per lb of protein</span></p></a></li><li><a class=\"card\" href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\"><p class=\"kick\">HAY PRICES</p><h3>How many flakes in a bale of hay?</h3><p>Flakes per small square, what a flake weighs, and how to feed horses and cattle by weight.</p><p class=\"meta\"><span>Flake weight</span><span>Feeding math</span></p></a></li><li><a class=\"card\" href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\"><p class=\"kick\">HAY PRICES</p><h3>How big is a bale of hay?</h3><p>Sizes of small squares, large squares and round bales, with volume, weight and load counts.</p><p class=\"meta\"><span>Size chart</span><span>Barn space</span></p></a></li></ul><div class=\"prose\"><p>Cattle questions are in the <a href=\"/learn/cattle-prices/\">cattle price guides</a>. Back to <a href=\"/learn/\">all guides</a>.</p></div>"
     },
     {
       "id": "data",
@@ -103,6 +103,11 @@
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "list": [
-    "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/"
+    "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/",
+    "/learn/hay-prices/difference-between-hay-and-straw/",
+    "/learn/hay-prices/how-many-bales-of-hay-per-acre/",
+    "/learn/hay-prices/alfalfa-vs-timothy-hay/",
+    "/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/",
+    "/learn/hay-prices/how-big-is-a-bale-of-hay/"
   ]
 }

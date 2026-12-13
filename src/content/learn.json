@@ -33,7 +33,7 @@
       "id": "topics",
       "title": "Guide topics",
       "sub": "Hay price guides are up now; cattle price guides come next.",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>1 guide</span><span>More on the way</span></p></a></li><li><div class=\"card\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>How feeder and slaughter cattle are priced at the sale barn, by weight class and grade. This section is being written now.</p><p class=\"meta\"><span><b>Coming soon</b></span></p></div></li></ul>"
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, how big it is, how many an acre makes, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>6 guides</span><span>Live auction numbers</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>What feeder cattle are, how they are graded and priced by the hundredweight, plus calving, weaning and cull cow guides.</p><p class=\"meta\"><span>4 guides</span><span>Sale barn math</span></p></a></li></ul>"
     },
     {
       "id": "three-numbers",
@@ -58,8 +58,8 @@
     },
     {
       "id": "next",
-      "title": "Guides we are writing next",
-      "html": "<div class=\"prose\"><p>These hay guides are next. Each will answer the question in the first two sentences and use live auction numbers where they help.</p></div><div class=\"prose\"><ul><li>The difference between hay and straw</li><li>How many bales of hay per acre</li><li>Alfalfa vs timothy hay</li><li>How many flakes in a bale</li><li>How big is a bale of hay</li></ul><p>Cattle guides follow, starting with how feeder cattle are priced by weight class.</p></div>"
+      "title": "All guides",
+      "html": "<ul class=\"rel\"><li><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?<small>Bale weights by size and density, and how to turn a $/ton price into a price per bale.</small></a></li><li><a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">What is the difference between hay and straw?<small>What each is cut from, protein and energy side by side, and how much straw a cow ration can hold.</small></a></li><li><a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">How many bales of hay per acre?<small>Bales per acre for small squares and rounds at 1.5 to 8 tons an acre, with USDA state yields.</small></a></li><li><a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">Alfalfa vs timothy hay<small>Protein, calcium and energy compared, which animals each suits, and the price gap at auction.</small></a></li><li><a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">How many flakes in a bale of hay?<small>Flakes per small square, what a flake weighs, and how to feed horses and cattle by weight.</small></a></li><li><a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">How big is a bale of hay?<small>Sizes of small squares, large squares and round bales, with volume, weight and load counts.</small></a></li><li><a href=\"/learn/cattle-prices/\">Cattle price guides: what are feeder cattle?<small>Feeder grades, weight classes and the $/cwt math behind every sale barn report.</small></a></li><li><a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">How many calves can a cow have?<small>One calf a year, gestation, twins and how many calves a cow raises in her life.</small></a></li><li><a href=\"/learn/cattle-prices/when-to-wean-calves/\">When to wean calves<small>Weaning age, three weaning methods, and how preconditioned calves sell.</small></a></li><li><a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">What is a cull cow?<small>Slaughter cow grades, how to read cull cow lines, and when to sell.</small></a></li></ul>"
     }
   ],
   "faq": [
@@ -96,6 +96,15 @@
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "list": [
-    "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/"
+    "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/",
+    "/learn/hay-prices/difference-between-hay-and-straw/",
+    "/learn/hay-prices/how-many-bales-of-hay-per-acre/",
+    "/learn/hay-prices/alfalfa-vs-timothy-hay/",
+    "/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/",
+    "/learn/hay-prices/how-big-is-a-bale-of-hay/",
+    "/learn/cattle-prices/",
+    "/learn/cattle-prices/how-many-calves-can-a-cow-have/",
+    "/learn/cattle-prices/when-to-wean-calves/",
+    "/learn/cattle-prices/what-is-a-cull-cow/"
   ]
 }

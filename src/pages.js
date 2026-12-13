@@ -418,6 +418,8 @@ const HAY_PER_BALE = `<div class="prose"><p>Most hay prices on this page are per
 
 const HOW_GOAT = `<div class="prose"><p>Sale barns sell goats in age and sex classes: <b>kids</b> under about 9 months, <b>yearlings</b>, <b>nannies</b> (does) and <b>billies</b> (bucks). USDA reporters add a muscling score, <b>Selection 1</b> for heavily muscled meat goats down to <b>Selection 3</b> for thin, angular ones. These are market news terms, not official USDA grades, as the <a href=\"https://www.vdacs.virginia.gov/pdf/slaughtergoatgrading.pdf\" target=\"_blank\" rel=\"noopener\">Market News goat grading manual</a> notes.</p>
 <p>Slaughter lambs are usually priced in dollars per hundredweight, like cattle. Goats are priced per cwt at some barns and per head at others, so check the unit in each report before you compare barns.</p>
+<p>To compare a per-head price with a per-cwt price, divide the per-head price by the animal's weight in hundredweight. A 60 lb kid sold at $180 a head is 0.6 cwt, so it brought $300 per cwt. Going the other way, a 110 lb lamb at $250 per cwt brings about $275 a head before commission. Do this math before you decide which barn paid more, since two reports can quote the same animals in different units.</p>
+<p>Weight matters as much as the unit. Prices change from one weight range to the next, so line up the same class and weight range in each report before you compare two barns. The barn pages list every class and weight range USDA reported for the latest sale.</p>
 <p>Sheep and goat runs are much smaller than cattle runs at most of these barns, so a single load of heavy or fancy kids can move a weekly average a long way. Read the head count next to every price.</p></div>`;
 
 // Grade × package matrix for a set of hay rows (per ton only).
@@ -643,7 +645,7 @@ async function renderStateCattle(env, path, src, strip) {
   ];
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
   const scImgs = imageSet("state_cattle", path, st, kmid(kw));
-  const html = page({ title: `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`.replace(" This Week: Steers & Heifers", kw.length > 24 ? "" : " This Week: Steers & Heifers"), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
+  const html = page({ title: (() => { const t = `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`; return t.length <= 60 ? t : `${kcap(kw)} This Week | BarnTicker`; })(), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
   return { html, meta: { imgs: scImgs.map((i) => i.slug), kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78,
     narr: String(latest.narrative || "").slice(0, 700), wk: latest.wk,
     series: ss.map((x) => ({ d: x.date, rc: x.receipts, s56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), s78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), h56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), h78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), cl: bq(x.rows, BOARD[4][1]), bu: bq(x.rows, BOARD[5][1]) })) } };
@@ -863,7 +865,7 @@ async function renderHub(env, path, kind) {
     ];
   } else {
     cr = [["Home", "/"], ["Sheep and goat prices", path]];
-    title = "Sheep & Goat Auction Prices This Week | BarnTicker";
+    title = "Sheep and Goat Prices at Auction This Week | BarnTicker";
     desc = "Sheep and goat prices from USDA-reported livestock auctions: the latest sale at each barn that sells lambs and goats, how they are graded and priced.";
     kick = "SHEEP & GOATS · USDA-REPORTED"; h1 = "Sheep and goat prices"; em = "this week";
     lede = "Sheep and goat prices from the sale barns we track that sell lambs and goats, with each barn's latest USDA-reported sale and how to read the report.";
@@ -877,7 +879,7 @@ async function renderHub(env, path, kind) {
   }
   const newest = latestOf(all) || new Date().toISOString().slice(0, 10);
   const heroHtml = hero({ cr, kick, h1, em, lede, upd: `<span>Updated <b>${fmtDY(newest)}</b></span><span>From USDA AMS</span>`, factsHtml });
-  const hubImgs = imageSet(kind, path, "", HUB_KW[kind]);
+  const hubImgs = imageSet(kind, path, "", kwFor(path, HUB_KW[kind]));
   const html = page({ title, desc, path, ld: [crumbsLd(cr)], body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
   return { html, meta: { kind, last: newest, imgs: hubImgs.map((i) => i.slug) } };
 }

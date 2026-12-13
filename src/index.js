@@ -16,6 +16,8 @@ const LOOKBACK_DAYS = 15;         // later fetches only need the last two weeks
 export default {
   // Only runs when no static file matches (data pages and 404s).
   async fetch(request, env) {
+    const u = new URL(request.url);
+    if (u.pathname === "/__imgup" && request.method === "POST") return imgUpload(request, env, u);
     return servePage(request, env);
   },
 
@@ -173,4 +175,18 @@ function compact(rows) {
 function toIso(d) {
   const m = /^(\d{2})\/(\d{2})\/(\d{4})/.exec(String(d));
   return m ? `${m[3]}-${m[1]}-${m[2]}` : String(d);
+}
+
+// TEMPORARY: receives WebP files prepared in the browser so they can be
+// committed to public/img/. Guarded by a one-time token kept only in D1.
+// Remove after the images are in the repo.
+async function imgUpload(request, env, u) {
+  const tok = await env.DB.prepare("SELECT v FROM tmp_kv WHERE k = 'imgup'").first().catch(() => null);
+  if (!tok || !tok.v || u.searchParams.get("t") !== tok.v) return new Response("no", { status: 403 });
+  const name = u.searchParams.get("n") || "";
+  if (!/^[a-z0-9-]+\.(webp|json)$/.test(name)) return new Response("bad name", { status: 400 });
+  const b64 = await request.text();
+  if (b64.length > 400000) return new Response("too big", { status: 413 });
+  await env.DB.prepare("INSERT OR REPLACE INTO tmp_img (name, b64) VALUES (?, ?)").bind(name, b64).run();
+  return new Response("ok " + b64.length);
 }

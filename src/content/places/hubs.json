@@ -25,6 +25,16 @@
     "id": "reporter",
     "h": "How USDA market reporters cover a livestock auction",
     "html": "<p>The prices on BarnTicker start with a USDA Market News reporter. According to the AMS reporter handbook, reporters collect sale type, class, quality, quantity, weight and price, by watching in person or by video, phone, email or secure electronic submissions. Grades follow USDA standards where they apply.</p><p>Odd sales get checked. A price that looks out of line is confirmed with both trade partners, and validated sales that still do not represent the market are dropped. Reporters also judge whether a class has enough head to report. Because an auction is a public venue, the confidentiality rules that cover private cattle trades do not apply, and the livestock auction report is due within 12 hours after the sale ends. See <a href=\"/about/data/\">how BarnTicker uses these reports</a>.</p>"
+   },
+   {
+    "id": "usa",
+    "h": "Cattle auctions across the USA by the numbers",
+    "html": "<p>Cattle auctions still move a big share of US cattle. There is no single USA livestock auction; there are more than a thousand registered markets selling livestock on commission. USDA's Packers and Stockyards Division counted 1,221 market agencies selling on commission in fiscal 2022, up slightly from 1,218 in 2021, in its 2021 to 2022 report to Congress.</p><p>The same report says about 33 million cattle sold through livestock auctions in 2021, down from about 35 million in 2017. Those agencies also sold about 7.3 million hogs and 3.5 million sheep and lambs, and livestock sold on commission was worth $30.8 billion in 2021.</p><p>That is a lot of local markets, and prices differ between them. Our <a href=\"/cattle-prices/\">cattle prices by state</a> and barn pages show the USDA-reported sales side by side, so you can compare cattle auctions near you before you pick one.</p>"
+   },
+   {
+    "id": "today",
+    "h": "Live cattle auctions today: when the results show up",
+    "html": "<p>If you are looking for live cattle auctions today, the fastest numbers come from USDA Market News. Under the AMS reporter handbook, a livestock auction report is due within 12 hours after the sale ends, so an evening sale usually shows up by the next morning.</p><p>BarnTicker shows the date of the latest USDA report for each barn on its page, so you can see at a glance which sales have posted. We do not list sale days or start times, because barns change them for holidays, special sales and the season. Call the barn or check its own site before you haul.</p><p>New to the ring? Read <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a>, then <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> so you can turn a $/cwt line into dollars per head.</p>"
    }
   ],
   "faq": [
@@ -47,6 +57,18 @@
    [
     "Where do livestock auction prices on BarnTicker come from?",
     "They come from USDA AMS Market News livestock auction reports, which are released within 12 hours of a sale and built from the class, grade, weight and price of each lot."
+   ],
+   [
+    "How many cattle auctions are there in the US?",
+    "USDA counted 1,221 market agencies selling on commission in fiscal 2022, the registration sale barns operate under. About 33 million cattle sold through livestock auctions in 2021."
+   ],
+   [
+    "How can I see live cattle auctions today?",
+    "Check the latest USDA Market News auction report for the barn. Reports are due within 12 hours after a sale ends, and BarnTicker shows each barn's latest report date."
+   ],
+   [
+    "Is there one national USA livestock auction?",
+    "No. Cattle sell through more than a thousand local markets plus video and internet auctions, each with its own buyers and prices."
    ]
   ],
   "sources": [
@@ -81,6 +103,10 @@
    [
     "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
     "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
+   ],
+   [
+    "Packers and Stockyards Division 2021-2022 Report to Congress, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf"
    ]
   ]
  },
@@ -105,6 +131,16 @@
     "id": "cycle",
     "h": "The 2026 cattle herd and the cattle cycle",
     "html": "<p>Feeder cattle prices follow the cattle cycle. When the cow herd shrinks, fewer calves are born and prices rise; high prices then pay ranchers to keep heifers and the herd rebuilds. USDA NASS put all US cattle and calves at 86.2 million head on January 1, 2026, down from 86.5 million a year earlier. Beef cows fell 1% to 27.6 million, and the 2025 calf crop was 32.9 million, down 2%.</p><p>Two numbers hint at what comes next. Beef replacement heifers were up 1% to 4.71 million, and the feeder supply outside feedlots was up 1% to 24.5 million. Heifers kept for breeding do not go to the sale barn, which can keep feeder supplies tight for a while even after rebuilding starts.</p><p>A small herd also raises the value of extra work on calves. Kansas State's 2016 summary of western video sales from 1997 to 2013 found value-added premiums fell $0.08 per cwt for each additional million head in the national herd, so preconditioning tends to pay best when cattle are scarce.</p>"
+   },
+   {
+    "id": "feed",
+    "h": "Cattle livestock feed: the biggest cost behind cattle prices",
+    "html": "<p>Feed is the largest bill at every stage of beef production, so the cost of cattle livestock feed ends up in every bid at the sale barn. Nebraska Extension (2025) says grazed and harvested feed make up 40% to 70% of annual cow costs. Its 2025 Nebraska cow-calf budget put feed at $785.89 per cow unit against a net cost of $1,474.10 per cow, so feed was a little over half the total.</p><p>Hay is a big piece of that. The same budget valued hay at $100 a ton and fed 1.2 tons to each mature cow and 1.7 tons to each 2-year-old heifer. When hay costs more, raising a calf costs more, and ranchers need a higher calf price to break even. Check current <a href=\"/hay-prices/\">hay prices</a> at the auctions we track to see where your winter feed bill is heading.</p>"
+   },
+   {
+    "id": "feedcorn",
+    "h": "How corn and hay prices move feeder cattle bids",
+    "html": "<p>A feedlot buys a feeder calf and then pays to put weight on it. The cheaper that gain, the more the lot can pay for the calf. Purdue economist Michael Langemeier (2022) studied ten years of Kansas feedlot data and found:</p><ul><li>Each $0.10 per bushel rise in corn added $0.86 per cwt to feeding cost of gain</li><li>The same $0.10 rise cut net returns about $2.70 per head</li><li>Each $5 per ton rise in alfalfa added $0.59 per cwt to cost of gain</li><li>Corn price explained about 71% of the change in cost of gain</li></ul><p>Scale that up. A $1 jump in corn is about $27 a head less profit for the feeder. Spread over a 750 lb steer, $27 is roughly $3.60 per cwt that a buyer has less room to bid. That is a rough guide, not a forecast, since fed cattle prices and other costs move too.</p><p>BarnTicker shows cash prices from USDA auction reports only, not futures prices, so compare feed costs with the local sale barn numbers on these pages.</p>"
    }
   ],
   "faq": [
@@ -127,6 +163,18 @@
    [
     "Which state has the most cattle?",
     "Texas, with 12.10 million head on January 1, 2026, according to USDA NASS. By our count of that report, Nebraska and Kansas come next."
+   ],
+   [
+    "How much of the cost of raising a cow is feed?",
+    "Nebraska Extension (2025) puts grazed and harvested feed at 40% to 70% of annual cow costs. Its 2025 budget showed $785.89 of feed per cow unit out of a $1,474.10 net cost per cow."
+   ],
+   [
+    "How do hay prices affect cattle prices?",
+    "Hay is the main winter feed for cow herds, so higher hay prices raise the cost of producing a calf. For feedlots, Purdue found each $5 per ton rise in alfalfa added $0.59 per cwt to feeding cost of gain, which leaves less room to bid on feeder cattle."
+   ],
+   [
+    "How much does corn affect what a feeder calf is worth?",
+    "A 2022 Purdue study of Kansas feedlots found each $0.10 per bushel rise in corn cut feedlot net returns by about $2.70 per head, so a $1 move is near $27 a head."
    ]
   ],
   "sources": [
@@ -153,6 +201,14 @@
    [
     "Cattle, January 1, 2026, USDA NASS",
     "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Higher Cow Prices and Input Expenses are Impacting Annual Cow Costs, Nebraska Extension (Aaron Berger), 2025",
+    "https://beef.unl.edu/higher-cow-prices-and-input-expenses-are-impacting-annual-cow-costs"
+   ],
+   [
+    "Impact of Higher Corn Prices on Feeding Cost of Gain and Net Returns for Cattle Finishing, Purdue University (Michael Langemeier), 2022",
+    "https://ag.purdue.edu/commercialag/home/resource/2022/04/impact-of-higher-corn-prices-on-feeding-cost-of-gain-and-net-returns-for-cattle-finishing/"
    ]
   ]
  },
@@ -182,6 +238,21 @@
     "id": "supply",
     "h": "Where US hay comes from",
     "html": "<p>A 2026 Progressive Forage review of the 2025 crop put US alfalfa and alfalfa-mix hay at about 50.2 million tons and other hay at just over 73 million tons, harvested from about 34.9 million acres. Compare <a href=\"/hay-prices/texas/\">Texas hay prices</a> with <a href=\"/hay-prices/south-dakota/\">South Dakota</a> or <a href=\"/hay-prices/nebraska/\">Nebraska</a> to see how region and hay type change the price.</p>"
+   },
+   {
+    "id": "balekind",
+    "h": "Price of hay bale by type: small squares, rounds and big squares",
+    "html": "<p>The price of hay bale lots depends first on which kind of bale it is, because each kind is sold a different way. In a 2018 survey of 125 hay growers by University of Georgia forage specialist Dennis Hancock, over 75% said they mostly sell by the bale and about 12% by the ton. West of Interstates 29 and 35, every grower in the survey sold only by the ton.</p><p>Small squares are the classic per-bale sale. Two-string bales in that survey averaged 55.5 lb, so a ton is about 36 bales. A $9 small square is about $324 a ton. Big rounds and big squares at the auctions we track are priced by the ton, and you convert to a hay bale price by weight: $/ton times bale weight in lb, divided by 2,000.</p>"
+   },
+   {
+    "id": "guess",
+    "h": "Why a hay bale price is only as good as the bale weight",
+    "html": "<p>Most people guess bale weight, and they guess wrong. University of Wisconsin Extension weighed bales in 80 trials on 27 northwest Wisconsin farms from 2012 to 2014. Farmers missed the true weight by an average of 130 lb and experts by 150 lb. Missouri Extension (2025) says estimates can be off by 15% to 20%.</p><p>Here is what that does to a deal. Say a 4x5 round is sold as a 1,000 lb bale for $60, which sounds like $120 a ton. Missouri's 2025 table puts a solid 4x5 bale near 860 lb of dry matter. Priced on 860 lb of dry matter, that same $60 hay bale price is about $140 a ton. Weigh a few bales, or price the load by the ton on a scale ticket.</p>"
+   },
+   {
+    "id": "rockvalley",
+    "h": "Rock Valley Hay Auction Co. and the other hay auctions we track",
+    "html": "<p>BarnTicker follows three hay auctions that USDA Market News reports: <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley Hay Auction</a> in Rock Valley, Iowa, <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota Hay Auction</a> in Corsica, South Dakota, and <a href=\"/hay-auctions/pipestone-mn/\">Pipestone Hay &amp; Straw Auction</a> in Minnesota. Many searchers know the Iowa sale as Rock Valley Hay Auction Co.; USDA titles its weekly report Rock Valley Hay Auction (Thur).</p><p>The December 3, 2026 Rock Valley report, issued with the Missouri Department of Agriculture as a cooperating agency, priced hay per ton, F.O.B. the sale. It listed alfalfa, alfalfa and grass mix, grass hay and CRP prairie or meadow hay by quality grade, in 3x4 large squares, 3x3 medium squares and round bales, plus wheat straw and corn stalks. Sale days can change, so confirm with the auction before you haul.</p>"
    }
   ],
   "faq": [
@@ -204,6 +275,14 @@
    [
     "How do I know if hay is worth the price?",
     "Get a forage test. It costs about $25 a sample and tells you protein, fiber and energy so you can compare loads by quality, not looks."
+   ],
+   [
+    "How do I compare the price of hay bale offers from different sellers?",
+    "Ask each seller for the bale weight, or better, a scale ticket and a forage test. Then compare price per ton at the same quality grade, not price per bale."
+   ],
+   [
+    "Where is Rock Valley Hay Auction Co.?",
+    "It is in Rock Valley, in Sioux County in northwest Iowa. USDA Market News publishes a weekly report on the sale, and BarnTicker shows the latest one on its Rock Valley page."
    ]
   ],
   "sources": [
@@ -238,6 +317,26 @@
    [
     "US forage statistics: How 2025 shaped US forage supplies, Progressive Forage, 2026",
     "https://www.agproud.com/articles/62889-us-forage-statistics-how-2025-shaped-us-forage-supplies"
+   ],
+   [
+    "Hay handling and hauling trends, Dennis Hancock, University of Georgia, Progressive Forage, 2018",
+    "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf"
+   ],
+   [
+    "Weigh Your Hay Now, Save Money Later, University of Wisconsin Extension, 2017",
+    "https://fyi.extension.wisc.edu/forage/files/2014/01/Weigh-Your-Hay-Now-Save-Money-Later_fact-sheet.pdf"
+   ],
+   [
+    "The skinny on what your hay bales really weigh, University of Missouri Extension, 2025",
+    "https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh"
+   ],
+   [
+    "Rock Valley Hay Auction (Thur), Rock Valley, IA, USDA AMS Market News report 2244, Dec 3, 2026 sale",
+    "https://www.ams.usda.gov/mnreports/AMS_2244.pdf"
+   ],
+   [
+    "Rock Valley Hay Auction (Thur) publication page, USDA ESMIS",
+    "https://esmis.nal.usda.gov/publication/rock-valley-hay-auction-thur-rock-valley-ia"
    ]
   ]
  },
@@ -267,6 +366,21 @@
     "id": "where",
     "h": "Where alfalfa is grown and how exports affect alfalfa hay prices",
     "html": "<p>A 2026 Progressive Forage review of the 2025 crop put US alfalfa and alfalfa-mix production at about 50.2 million tons, up just under 1%. South Dakota (3.58 million tons) and Idaho (3.57 million tons) led, followed by Nebraska, California and Montana. See <a href=\"/hay-prices/south-dakota/\">South Dakota</a>, <a href=\"/hay-prices/nebraska/\">Nebraska</a> and <a href=\"/hay-prices/montana/\">Montana hay prices</a> for those markets.</p><p>Western alfalfa also competes with overseas buyers. The same review put US alfalfa exports through November 2025 at just under 1.95 million metric tons, with China taking about 45%. Utah State found Utah exports have run 10% to 20% of production, and western state prices move together closely: Utah's correlation with Oregon was 0.94, so alfalfa hay prices in one western state are a good hint for its neighbors.</p>"
+   },
+   {
+    "id": "horses",
+    "h": "Alfalfa hay for horses: which horses it suits and which it doesn't",
+    "html": "<p>Alfalfa hay for horses works well for some horses and poorly for others. University of Kentucky equine programs list the horses that tend to do well on it: thin or underweight horses, lactating mares, growing and performance horses, and horses prone to ulcers, since alfalfa's calcium helps buffer stomach acid. Growing horses still need a careful ration.</p><p>Skip or limit it for easy keepers and overweight horses, horses with HYPP (it is high in potassium), and horses with kidney or liver trouble. The same article says the idea that alfalfa makes a horse \"hot\" has no scientific basis.</p><p>Blister beetles are the big safety issue with alfalfa hay and horses. They feed on alfalfa blooms from June on, are more common in late summer and after drought, and almost never show up in first cutting. Many owners feed several flakes of grass with one of alfalfa. See <a href=\"/learn/hay-prices/is-alfalfa-hay-good-for-horses/\">is alfalfa hay good for horses</a> and <a href=\"/learn/hay-prices/alfalfa-hay-vs-pellets/\">alfalfa hay vs pellets</a> for amounts and costs.</p>"
+   },
+   {
+    "id": "cattle",
+    "h": "Alfalfa hay cattle rations: what a ton of alfalfa supplies",
+    "html": "<p>For beef cattle, alfalfa is both a hay and a supplement. Oregon State Extension (2019, reviewed 2024) cites figures showing one ton of alfalfa hay supplies about as much protein as two-thirds of a ton of soybean meal, and about as much digestible energy as 25 bushels of corn.</p><p>Feeding 1 lb of alfalfa per 100 lb of body weight meets daily needs for calcium, magnesium, potassium and several trace minerals, and about two-thirds of the phosphorus. Lactating cows, young replacement heifers and bulls have the highest calcium needs. Alfalfa's higher magnesium also lowers grass tetany risk at spring turnout.</p><p>Worked example: a 1,300 lb cow fed alfalfa at 1% of body weight eats 13 lb a day, or 0.65 tons over a 100-day winter. Price that against the grass hay and protein tubs you would buy instead.</p>"
+   },
+   {
+    "id": "forsale",
+    "h": "Alfalfa hay for sale near me: where to look",
+    "html": "<p>BarnTicker does not sell hay or list sellers. To find alfalfa hay for sale, start with the three auctions on this page, where USDA reports what each grade actually brought. Then try the free listing services run by state agriculture departments and extension:</p><ul><li><b>Nebraska:</b> the Department of Agriculture's free <a href=\"https://nda.nebraska.gov/promotion/hay\">Hay and Forage Hotline</a>, a sellers list where listings drop off after a year</li><li><b>Missouri:</b> the Missouri Hay Directory and MU Extension's free Feedstuff Finder map, both listed on <a href=\"https://extension.missouri.edu/programs/forages/hay-market-listings\">MU's hay market page</a></li><li><b>Texas:</b> the Department of Agriculture HayHotline, searchable by county and variety</li><li><b>Colorado:</b> the Colorado Hay Directory, which also links hotlines in Montana, Nebraska and Texas</li></ul><p>These lists are not endorsements. Nebraska says plainly that a listing does not endorse the seller or the product. However you search for alfalfa hay for sale near me, ask each seller for a forage test, the cutting number and bale weights, and add trucking to the price per ton.</p>"
    }
   ],
   "faq": [
@@ -289,6 +403,14 @@
    [
     "Why does leafy alfalfa cost more?",
     "Leaves hold about 70% of alfalfa's nutritive value, per a 1993 Montana State guide, so hay that kept its leaves tests higher in protein and RFV."
+   ],
+   [
+    "How much alfalfa hay should cattle get?",
+    "Oregon State Extension says 1 lb per 100 lb of body weight meets daily needs for calcium, magnesium and several trace minerals. A 1,300 lb cow would eat about 13 lb a day at that rate."
+   ],
+   [
+    "How do I find alfalfa hay for sale near me?",
+    "Search your state department of agriculture or extension office for a hay directory or hotline, then filter by county. Ask sellers for a forage test and bale weights before you agree on price."
    ]
   ],
   "sources": [
@@ -323,6 +445,30 @@
    [
     "US forage statistics: How 2025 shaped US forage supplies, Progressive Forage, 2026",
     "https://www.agproud.com/articles/62889-us-forage-statistics-how-2025-shaped-us-forage-supplies"
+   ],
+   [
+    "All About Feeding Horses Alfalfa, University of Kentucky Martin-Gatton CAFE Equine Programs",
+    "https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa"
+   ],
+   [
+    "For beef cattle, alfalfa meets needs for protein and energy, Oregon State University Extension, 2019 (reviewed 2024)",
+    "https://extension.oregonstate.edu/animals-livestock/beef/beef-cattle-alfalfa-meets-needs-protein-energy"
+   ],
+   [
+    "Hay and Forage Hotline, Nebraska Department of Agriculture",
+    "https://nda.nebraska.gov/promotion/hay"
+   ],
+   [
+    "Hay market listings, University of Missouri Extension",
+    "https://extension.missouri.edu/programs/forages/hay-market-listings"
+   ],
+   [
+    "HayHotline: Search for Hay, Texas Department of Agriculture",
+    "https://texasagriculture.gov/Home/Production-Agriculture/Hay-Hotline/HayHotline-Search/Search-for-Hay"
+   ],
+   [
+    "Hay resources and Colorado Hay Directory, Colorado Department of Agriculture",
+    "https://ag.colorado.gov/hay-resources"
    ]
   ]
  },

@@ -1,147 +1,147 @@
 {
- "path": "/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/",
- "kind": "article",
- "kw": "how many bales of hay per cow for winter",
- "title": "How Many Bales of Hay Per Cow for Winter? Chart + Formula",
- "desc": "How many bales of hay per cow for winter? About 5 round bales of 1,000 lb for a 150-day winter, waste included. Chart, formula and a worked herd example.",
- "crumbs": [
-  [
-   "Home",
-   "/"
+  "path": "/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/",
+  "kind": "article",
+  "kw": "how many bales of hay per cow for winter",
+  "title": "How Many Bales of Hay Per Cow for Winter? Chart + Formula",
+  "desc": "How many bales of hay per cow for winter? About 5 round bales of 1,000 lb for a 150-day winter, waste included. Chart, formula and a worked herd example.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Bales per cow for winter",
+      "/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/"
+    ]
   ],
-  [
-   "Learn",
-   "/learn/"
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How many bales of hay per cow for winter?",
+  "h1plain": "How many bales of hay per cow for winter?",
+  "lede": "How many bales of hay per cow for winter? Plan on about 5 round bales of 1,000 lb per cow for a 150-day winter: a 1,250 lb cow eats roughly 30 lb of hay a day, which is 4,500 lb, and storage and feeding losses add another 15% or so. Northern herds feeding for 210 days need about 7. Below is a quick chart, the formula to run your own herd, a worked example and how feeders and storage change the count.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
-  [
-   "Hay prices",
-   "/learn/hay-prices/"
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "How many bales of hay per cow for winter: quick chart",
+      "sub": "Bales per cow at 30 lb of hay a day, before any waste",
+      "html": "<div class=\"prose\"><p>The chart below is the shortcut. Find your feeding days on the left and your real bale weight across the top. Each cell is the number of round bales one cow eats over that winter at 30 lb of hay a day as fed, which is the daily amount <a href=\"https://extension.wvu.edu/files/d/3d5812c7-7e2c-448d-905f-edf14479bb5a/calculating-your-winter-hay-needs.pdf\" target=\"_blank\" rel=\"noopener\">WVU Extension</a> works out for a 1,250 lb cow.</p><div class=\"tbl\"><table><thead><tr><th>Feeding days</th><th>Hay per cow</th><th>800 lb bales</th><th>1,000 lb bales</th><th>1,200 lb bales</th><th>1,400 lb bales</th></tr></thead><tbody><tr><td>90</td><td>2,700 lb</td><td>3.4</td><td>2.7</td><td>2.2</td><td>1.9</td></tr><tr><td>120</td><td>3,600 lb</td><td>4.5</td><td>3.6</td><td>3.0</td><td>2.6</td></tr><tr><td>150</td><td>4,500 lb</td><td>5.6</td><td>4.5</td><td>3.8</td><td>3.2</td></tr><tr><td>180</td><td>5,400 lb</td><td>6.8</td><td>5.4</td><td>4.5</td><td>3.9</td></tr><tr><td>210</td><td>6,300 lb</td><td>7.9</td><td>6.3</td><td>5.2</td><td>4.5</td></tr></tbody></table></div><p>Those numbers assume every pound of hay ends up in a cow. It never does. Bales lose dry matter sitting outside, and cows trample and bed down on part of what you feed. The next table adds a 15% allowance, the same overall loss NDSU Extension used in its own winter hay example.</p><div class=\"tbl\"><table><thead><tr><th>Feeding days</th><th>800 lb bales</th><th>1,000 lb bales</th><th>1,200 lb bales</th><th>1,400 lb bales</th></tr></thead><tbody><tr><td>90</td><td>3.9</td><td>3.1</td><td>2.6</td><td>2.2</td></tr><tr><td>120</td><td>5.2</td><td>4.1</td><td>3.5</td><td>3.0</td></tr><tr><td>150</td><td>6.5</td><td>5.2</td><td>4.3</td><td>3.7</td></tr><tr><td>180</td><td>7.8</td><td>6.2</td><td>5.2</td><td>4.4</td></tr><tr><td>210</td><td>9.1</td><td>7.2</td><td>6.0</td><td>5.2</td></tr></tbody></table></div><p>Multiply the cell by your cow count and round up. Twenty cows on a 150-day winter with 1,000 lb bales need about 20 x 5.2 = 104 bales. If your cows are bigger than 1,250 lb, your bales are lighter than you think, or you feed on the ground, use the formula in the next section instead of the chart.</p><p class=\"note\">Not sure what your bales weigh? Our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a> has a weight chart by size and density.</p></div>"
+    },
+    {
+      "id": "formula",
+      "title": "Winter hay formula: work out your own herd",
+      "html": "<div class=\"prose\"><p>The chart is built from five numbers. Swap in your own and you get an answer for your herd instead of an average cow. WVU Extension's worksheet uses the same steps.</p><ol><li><b>Dry matter a cow eats per day.</b> Cow weight x intake rate. WVU puts intake at 2 to 2.5% of body weight a day, rising to 2.6 to 2.8% after calving. NDSU uses 2.5% for planning.</li><li><b>Hay as fed per day.</b> Divide the dry matter by the hay's dry matter fraction. WVU gives 90 to 93% dry matter for grass hay; NDSU says to use 85 to 90% if you have no test.</li><li><b>Hay per cow for the winter.</b> Multiply by feeding days.</li><li><b>Add losses.</b> Multiply by 1 plus your loss rate (1.15 for 15%).</li><li><b>Bales per cow.</b> Divide by your average bale weight, then multiply by the number of cows.</li></ol><p>Written as one line:</p><p><b>Bales = cows x cow weight x intake % ÷ hay DM % x days x (1 + loss %) ÷ bale weight</b></p><p>The intake rate is the number people get wrong most often. At 2% a 1,200 lb cow eats 24 lb of dry matter, which is about 26 lb of hay at 92% dry matter, per WVU's own example. At 2.5% the same cow eats 30 lb of dry matter, or 33 lb of hay at 90%. Over 150 days that gap is about 1,000 lb of hay per cow, a full bale.</p><p>Plan on the high side if the cows calve during the hay season, if the hay is good enough that they eat more of it, or if you leave bales out free choice. NDSU notes that free-choice access can push intake 15 to 20% above what the cows actually need.</p></div>"
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: 30 cows on a 150-day winter",
+      "html": "<div class=\"prose\"><p>Say you run 30 cows that average 1,300 lb. You expect to feed hay from late November to late April, about 150 days. Your bales are 5x5 rounds and three of them on a truck scale averaged 1,000 lb each. You plan for 15% loss.</p><div class=\"tbl\"><table><thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead><tbody><tr><td>Dry matter per cow per day</td><td>1,300 x 0.025</td><td>32.5 lb</td></tr><tr><td>Hay as fed per cow per day (90% DM)</td><td>32.5 ÷ 0.90</td><td>36.1 lb</td></tr><tr><td>Hay per cow for the winter</td><td>36.1 x 150</td><td>5,417 lb</td></tr><tr><td>With 15% loss</td><td>5,417 x 1.15</td><td>6,229 lb</td></tr><tr><td>Bales per cow</td><td>6,229 ÷ 1,000</td><td>6.2 bales</td></tr><tr><td>Bales for the herd</td><td>6.23 x 30 = 186.9, rounded up</td><td>187 bales</td></tr></tbody></table></div><p>That is about 93 tons of hay as fed. Notice how far this lands from the chart's 5.2 bales per cow. The cows are 50 lb heavier and the 2.5% intake rate is the top of WVU's range, so each cow eats 6 lb a day more than the 30 lb shortcut. Over a winter that adds a full bale per cow.</p><p>NDSU's example shows the same math at ranch scale. Janna Block, NDSU Extension livestock systems specialist, ran 175 cows at 1,350 lb, 8 bulls and 26 yearling heifers for 210 days at 2.5% intake. Each 1,400 lb bale at 88% dry matter held 1,232 lb of dry matter. The herd needed about 6 bales a day and at least 1,260 bales, plus 189 more for 15% waste. Across 209 head, that is close to 7 big bales per animal.</p><p>Run the numbers backwards too. WVU's worksheet asks how many cows a hay pile can carry: total hay ÷ hay per cow for the winter. If you have 150 bales of 1,000 lb and each cow needs 6,229 lb, the hay covers about 24 cows, not 30. That gap is the moment to buy hay or decide which cows go. Our guide to <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> covers the selling side.</p></div>"
+    },
+    {
+      "id": "per-day",
+      "title": "How many bales of hay per cow per day?",
+      "html": "<div class=\"prose\"><p>A cow eats a small fraction of a round bale a day. At 30 lb a day, one 1,000 lb bale feeds about 33 cows for a day, or one cow for about 33 days. The table uses 2.5% of body weight as dry matter and hay at 90% dry matter, with no waste added.</p><div class=\"tbl\"><table><thead><tr><th>Cow weight</th><th>Hay as fed per day</th><th>Cow-days per 1,000 lb bale</th><th>50 lb small squares per day</th></tr></thead><tbody><tr><td>1,000 lb</td><td>27.8 lb</td><td>36</td><td>0.56</td></tr><tr><td>1,200 lb</td><td>33.3 lb</td><td>30</td><td>0.67</td></tr><tr><td>1,400 lb</td><td>38.9 lb</td><td>26</td><td>0.78</td></tr></tbody></table></div><p>Cornell Small Farms gives a rougher rule that already folds waste in: plan on 3 lb of forage dry matter for every 100 lb of cow. By that rule 18 cows of 1,200 lb need 648 lb of dry matter a day, about what one 4x4 round bale of roughly 670 lb holds, or about 16 small squares of 40 lb.</p><p>Daily math is also how you check whether your winter count is on track. Count the bales you fed in the first two weeks, divide by 14, and multiply by the days left until grass. If that number is bigger than what is in the yard, you know in December instead of March. For how long a bale holds up once it is opened in a feeder, see <a href=\"/learn/hay-prices/how-long-does-a-hay-bale-last/\">how long a hay bale lasts</a>.</p></div>"
+    },
+    {
+      "id": "by-region",
+      "title": "Typical winter feeding days and bales per cow by state",
+      "sub": "Bales per cow at 30 lb a day, 1,000 lb bales, plus 15% loss",
+      "html": "<div class=\"prose\"><p>Feeding days drive the answer more than anything else, and they depend on where you are and how much you graze. These are the feeding periods extension services report or use in their own examples. The last column runs each through the same 30 lb a day, 1,000 lb bale and 15% loss.</p><div class=\"tbl\"><table><thead><tr><th>State or region (source)</th><th>Hay feeding days</th><th>Bales per cow</th></tr></thead><tbody><tr><td>Tennessee, winter only, 2017 producer survey average (<a href=\"https://utbeef.tennessee.edu/wp-content/uploads/sites/127/2020/11/W839-Seasonal-Hay-Feeding.pdf\" target=\"_blank\" rel=\"noopener\">UT Extension</a>)</td><td>82</td><td>2.8</td></tr><tr><td>Tennessee, all hay feeding days in the year, same survey</td><td>143</td><td>4.9</td></tr><tr><td>West Virginia, WVU example, Nov 1 to Apr 16</td><td>167</td><td>5.8</td></tr><tr><td>Milder climates, 5 to 6 months (Cornell)</td><td>150 to 180</td><td>5.2 to 6.2</td></tr><tr><td>Northeast, about 7 months, November into May (Cornell)</td><td>about 210</td><td>7.2</td></tr><tr><td>North Dakota, NDSU example</td><td>210</td><td>7.2</td></tr></tbody></table></div><p>The Tennessee survey is a useful reminder that winter is not the only hay season. Producers there fed hay an average of 82 days in winter, but also 48 days in fall, 11 in spring and 2 in summer, for 143 days in all. If your fall pasture runs short, count those days too.</p><p>Treat the table as a starting range, not a rule for your farm. Grazing stockpiled pasture or crop residue cuts days off the front of the winter; a dry fall or a late spring adds them. Cornell advises keeping extra hay on hand for exactly those years. To match the hay bill to your area, the state pages for <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a>, <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> and <a href=\"/hay-prices/texas/\">Texas hay prices</a> show what round bales have been bringing.</p></div>"
+    },
+    {
+      "id": "waste",
+      "title": "How storage and feeders change your bale count",
+      "html": "<div class=\"prose\"><p>Loss is where most hay budgets go wrong, and it happens twice: once in storage and again at the feeder. The 15% used above is a middle number. Your real figure can be much lower or much higher.</p><p><b>Storage.</b> <a href=\"https://extension.okstate.edu/fact-sheets/round-bale-hay-storage\" target=\"_blank\" rel=\"noopener\">Oklahoma State fact sheet BAE-1716</a> lists dry matter loss for round bales stored up to nine months:</p><div class=\"tbl\"><table><thead><tr><th>Storage method</th><th>Dry matter loss, up to 9 months</th></tr></thead><tbody><tr><td>Exposed, on the ground</td><td>5 to 20%</td></tr><tr><td>Exposed, on pallets or racks</td><td>3 to 15%</td></tr><tr><td>Covered, on the ground</td><td>5 to 10%</td></tr><tr><td>Covered, on pallets or racks</td><td>2 to 4%</td></tr><tr><td>Under a roof</td><td>2 to 5%</td></tr><tr><td>Enclosed barn</td><td>less than 2%</td></tr></tbody></table></div><p>NDSU puts outside storage at 20% or more and inside storage at about 7%. Losses come off the outer layer first: UF/IFAS points out that the outer six inches of a five-foot bale is 34% of its mass.</p><p><b>Feeding.</b> Oklahoma State's <a href=\"https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste\" target=\"_blank\" rel=\"noopener\">hay feeder design fact sheet</a> summarizes trials on round bale feeders. In one 2021 trial by Sexten and colleagues with 56 cows, waste as a share of bale dry matter was 19.7% with an open steel ring, 21.1% with an open poly ring, 12.4% with a sheeted ring and 5.5% with a basket feeder with a sheeted bottom. NDSU reports 3 to 14% waste from bunk feeding and up to 45% when bales are rolled out on the ground.</p><p>Here is what that does to the 30-cow example. At 150 days and 36.1 lb a day, the cows eat 5,417 lb each. Add 5% total loss and you need 171 bales of 1,000 lb. Add 30% and you need 212. That is 41 bales, roughly 20 tons, decided by where the bales sit and what ring goes around them.</p></div>"
+    },
+    {
+      "id": "budget",
+      "title": "Turn bales per cow into a winter hay budget",
+      "sub": "Live USDA Market News averages for large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports",
+      "html": "<div class=\"prose\"><p>Once you know hay per cow in pounds, divide by 2,000 for tons and multiply by a price per ton. The hay auctions BarnTicker tracks report large rounds in dollars per ton, so this is the cleanest way to price a winter.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Grass hay rounds $/ton</th><th>Alfalfa rounds $/ton</th><th>1,100 lb grass bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> ({{rvDate}})</td><td>{{rvGrassRound}}</td><td>{{rvAlfRound}}</td><td>{{rvGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a> ({{dkDate}})</td><td>{{dkGrassRound}}</td><td>{{dkAlfRound}}</td><td>{{dkGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> ({{psDate}})</td><td>{{psGrassRound}}</td><td>{{psAlfRound}}</td><td>{{psGrassBale1100}}</td></tr></tbody></table></div><p>For the 30-cow example, 6,229 lb per cow is 3.1 tons. Multiply 3.1 by the grass price from your nearest sale, then by 30. At {{rvGrassRound}} a ton you are paying for about 93 tons, and every 10% of extra waste adds roughly 8 tons more to the bill.</p><p>Waste has a dollar value too. Oklahoma State worked it out for a 1,000 lb bale of native grass hay priced at $70: about $14 of each bale wasted in an open ring, $8.68 in a sheeted ring and $3.85 in a basket feeder with a sheeted bottom. Over 200 bales a winter that is roughly $2,800, $1,736 and $770. A better feeder can pay for itself in one season.</p><p class=\"note\">Auction prices are the simple average of large round bale lots in each auction's latest USDA AMS report. Your price depends on quality, test results and freight. Current state and auction averages are on the <a href=\"/hay-prices/\">hay prices</a> page; see <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay are in a ton</a> for the conversion the other way.</p></div>"
+    },
+    {
+      "id": "mistakes",
+      "title": "Three checks before you lock in your hay count",
+      "html": "<div class=\"prose\"><ul><li><b>Weigh a few bales.</b> UF/IFAS cites a storage study where bales of about 4x5 feet, expected to weigh 1,000 lb, averaged 785 lb. Plan on 1,000 lb and you run out about a fifth of the way early. WVU's advice is the same: weigh bales and test forage instead of guessing.</li><li><b>Question the two-bale rule.</b> UF/IFAS describes a common rule of thumb of two round rolls per cow for the winter. With 1,000 lb bales and 30 lb a day, two bales carry a cow only about 67 days before any waste. It only works for a short hay season.</li><li><b>Count every mouth.</b> Bulls, replacement heifers and the horse in the next pen all eat from the same pile. NDSU's example adds bulls and yearling heifers to the cow herd before dividing by bale weight.</li></ul><p>Hay quality changes how much a cow eats and how much supplement she needs. Our page on <a href=\"/learn/hay-prices/do-cows-eat-hay/\">whether cows eat hay</a> covers feed value, and <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big a bale of hay is</a> lists common sizes. For the markets that set what your cows are worth this winter, see the <a href=\"/learn/cattle-prices/\">cattle prices</a> guides and the live <a href=\"/cattle-prices/\">cattle prices</a> page.</p></div>"
+    }
   ],
-  [
-   "Bales per cow for winter",
-   "/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/"
-  ]
- ],
- "kick": "HAY PRICES GUIDE",
- "h1": "How many bales of hay per cow for winter?",
- "h1plain": "How many bales of hay per cow for winter?",
- "lede": "How many bales of hay per cow for winter? Plan on about 5 round bales of 1,000 lb per cow for a 150-day winter: a 1,250 lb cow eats roughly 30 lb of hay a day, which is 4,500 lb, and storage and feeding losses add another 15% or so. Northern herds feeding for 210 days need about 7. Below is a quick chart, the formula to run your own herd, a worked example and how feeders and storage change the count.",
- "upd": [
-  "Updated <b>Dec 14, 2026</b>",
-  "Prices from USDA AMS reports",
-  "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
- ],
- "layout": "doc",
- "sections": [
-  {
-   "id": "short-answer",
-   "title": "How many bales of hay per cow for winter: quick chart",
-   "sub": "Bales per cow at 30 lb of hay a day, before any waste",
-   "html": "<div class=\"prose\"><p>The chart below is the shortcut. Find your feeding days on the left and your real bale weight across the top. Each cell is the number of round bales one cow eats over that winter at 30 lb of hay a day as fed, which is the daily amount <a href=\"https://extension.wvu.edu/files/d/3d5812c7-7e2c-448d-905f-edf14479bb5a/calculating-your-winter-hay-needs.pdf\" target=\"_blank\" rel=\"noopener\">WVU Extension</a> works out for a 1,250 lb cow.</p><div class=\"tbl\"><table><thead><tr><th>Feeding days</th><th>Hay per cow</th><th>800 lb bales</th><th>1,000 lb bales</th><th>1,200 lb bales</th><th>1,400 lb bales</th></tr></thead><tbody><tr><td>90</td><td>2,700 lb</td><td>3.4</td><td>2.7</td><td>2.2</td><td>1.9</td></tr><tr><td>120</td><td>3,600 lb</td><td>4.5</td><td>3.6</td><td>3.0</td><td>2.6</td></tr><tr><td>150</td><td>4,500 lb</td><td>5.6</td><td>4.5</td><td>3.8</td><td>3.2</td></tr><tr><td>180</td><td>5,400 lb</td><td>6.8</td><td>5.4</td><td>4.5</td><td>3.9</td></tr><tr><td>210</td><td>6,300 lb</td><td>7.9</td><td>6.3</td><td>5.2</td><td>4.5</td></tr></tbody></table></div><p>Those numbers assume every pound of hay ends up in a cow. It never does. Bales lose dry matter sitting outside, and cows trample and bed down on part of what you feed. The next table adds a 15% allowance, the same overall loss NDSU Extension used in its own winter hay example.</p><div class=\"tbl\"><table><thead><tr><th>Feeding days</th><th>800 lb bales</th><th>1,000 lb bales</th><th>1,200 lb bales</th><th>1,400 lb bales</th></tr></thead><tbody><tr><td>90</td><td>3.9</td><td>3.1</td><td>2.6</td><td>2.2</td></tr><tr><td>120</td><td>5.2</td><td>4.1</td><td>3.5</td><td>3.0</td></tr><tr><td>150</td><td>6.5</td><td>5.2</td><td>4.3</td><td>3.7</td></tr><tr><td>180</td><td>7.8</td><td>6.2</td><td>5.2</td><td>4.4</td></tr><tr><td>210</td><td>9.1</td><td>7.2</td><td>6.0</td><td>5.2</td></tr></tbody></table></div><p>Multiply the cell by your cow count and round up. Twenty cows on a 150-day winter with 1,000 lb bales need about 20 x 5.2 = 104 bales. If your cows are bigger than 1,250 lb, your bales are lighter than you think, or you feed on the ground, use the formula in the next section instead of the chart.</p><p class=\"note\">Not sure what your bales weigh? Our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a> has a weight chart by size and density.</p></div>"
-  },
-  {
-   "id": "formula",
-   "title": "Winter hay formula: work out your own herd",
-   "html": "<div class=\"prose\"><p>The chart is built from five numbers. Swap in your own and you get an answer for your herd instead of an average cow. WVU Extension's worksheet uses the same steps.</p><ol><li><b>Dry matter a cow eats per day.</b> Cow weight x intake rate. WVU puts intake at 2 to 2.5% of body weight a day, rising to 2.6 to 2.8% after calving. NDSU uses 2.5% for planning.</li><li><b>Hay as fed per day.</b> Divide the dry matter by the hay's dry matter fraction. WVU gives 90 to 93% dry matter for grass hay; NDSU says to use 85 to 90% if you have no test.</li><li><b>Hay per cow for the winter.</b> Multiply by feeding days.</li><li><b>Add losses.</b> Multiply by 1 plus your loss rate (1.15 for 15%).</li><li><b>Bales per cow.</b> Divide by your average bale weight, then multiply by the number of cows.</li></ol><p>Written as one line:</p><p><b>Bales = cows x cow weight x intake % ÷ hay DM % x days x (1 + loss %) ÷ bale weight</b></p><p>The intake rate is the number people get wrong most often. At 2% a 1,200 lb cow eats 24 lb of dry matter, which is about 26 lb of hay at 92% dry matter, per WVU's own example. At 2.5% the same cow eats 30 lb of dry matter, or 33 lb of hay at 90%. Over 150 days that gap is about 1,000 lb of hay per cow, a full bale.</p><p>Plan on the high side if the cows calve during the hay season, if the hay is good enough that they eat more of it, or if you leave bales out free choice. NDSU notes that free-choice access can push intake 15 to 20% above what the cows actually need.</p></div>"
-  },
-  {
-   "id": "worked-example",
-   "title": "Worked example: 30 cows on a 150-day winter",
-   "html": "<div class=\"prose\"><p>Say you run 30 cows that average 1,300 lb. You expect to feed hay from late November to late April, about 150 days. Your bales are 5x5 rounds and three of them on a truck scale averaged 1,000 lb each. You plan for 15% loss.</p><div class=\"tbl\"><table><thead><tr><th>Step</th><th>Math</th><th>Result</th></tr></thead><tbody><tr><td>Dry matter per cow per day</td><td>1,300 x 0.025</td><td>32.5 lb</td></tr><tr><td>Hay as fed per cow per day (90% DM)</td><td>32.5 ÷ 0.90</td><td>36.1 lb</td></tr><tr><td>Hay per cow for the winter</td><td>36.1 x 150</td><td>5,417 lb</td></tr><tr><td>With 15% loss</td><td>5,417 x 1.15</td><td>6,229 lb</td></tr><tr><td>Bales per cow</td><td>6,229 ÷ 1,000</td><td>6.2 bales</td></tr><tr><td>Bales for the herd</td><td>6.2 x 30, rounded up</td><td>187 bales</td></tr></tbody></table></div><p>That is about 93 tons of hay as fed. Notice how far this lands from the chart's 5.2 bales per cow. The cows are 50 lb heavier and the 2.5% intake rate is the top of WVU's range, so each cow eats 6 lb a day more than the 30 lb shortcut. Over a winter that adds a full bale per cow.</p><p>NDSU's example shows the same math at ranch scale. Janna Block, NDSU Extension livestock systems specialist, ran 175 cows at 1,350 lb, 8 bulls and 26 yearling heifers for 210 days at 2.5% intake. Each 1,400 lb bale at 88% dry matter held 1,232 lb of dry matter. The herd needed about 6 bales a day and at least 1,260 bales, plus 189 more for 15% waste. Across 209 head, that is close to 7 big bales per animal.</p><p>Run the numbers backwards too. WVU's worksheet asks how many cows a hay pile can carry: total hay ÷ hay per cow for the winter. If you have 150 bales of 1,000 lb and each cow needs 6,229 lb, the hay covers about 24 cows, not 30. That gap is the moment to buy hay or decide which cows go. Our guide to <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> covers the selling side.</p></div>"
-  },
-  {
-   "id": "per-day",
-   "title": "How many bales of hay per cow per day?",
-   "html": "<div class=\"prose\"><p>A cow eats a small fraction of a round bale a day. At 30 lb a day, one 1,000 lb bale feeds about 33 cows for a day, or one cow for about 33 days. The table uses 2.5% of body weight as dry matter and hay at 90% dry matter, with no waste added.</p><div class=\"tbl\"><table><thead><tr><th>Cow weight</th><th>Hay as fed per day</th><th>Cow-days per 1,000 lb bale</th><th>50 lb small squares per day</th></tr></thead><tbody><tr><td>1,000 lb</td><td>27.8 lb</td><td>36</td><td>0.56</td></tr><tr><td>1,200 lb</td><td>33.3 lb</td><td>30</td><td>0.67</td></tr><tr><td>1,400 lb</td><td>38.9 lb</td><td>26</td><td>0.78</td></tr></tbody></table></div><p>Cornell Small Farms gives a rougher rule that already folds waste in: plan on 3 lb of forage dry matter for every 100 lb of cow. By that rule 18 cows of 1,200 lb need 648 lb of dry matter a day, about what one 4x4 round bale of roughly 670 lb holds, or about 16 small squares of 40 lb.</p><p>Daily math is also how you check whether your winter count is on track. Count the bales you fed in the first two weeks, divide by 14, and multiply by the days left until grass. If that number is bigger than what is in the yard, you know in December instead of March. For how long a bale holds up once it is opened in a feeder, see <a href=\"/learn/hay-prices/how-long-does-a-hay-bale-last/\">how long a hay bale lasts</a>.</p></div>"
-  },
-  {
-   "id": "by-region",
-   "title": "Typical winter feeding days and bales per cow by state",
-   "sub": "Bales per cow at 30 lb a day, 1,000 lb bales, plus 15% loss",
-   "html": "<div class=\"prose\"><p>Feeding days drive the answer more than anything else, and they depend on where you are and how much you graze. These are the feeding periods extension services report or use in their own examples. The last column runs each through the same 30 lb a day, 1,000 lb bale and 15% loss.</p><div class=\"tbl\"><table><thead><tr><th>State or region (source)</th><th>Hay feeding days</th><th>Bales per cow</th></tr></thead><tbody><tr><td>Tennessee, winter only, 2017 producer survey average (<a href=\"https://utbeef.tennessee.edu/wp-content/uploads/sites/127/2020/11/W839-Seasonal-Hay-Feeding.pdf\" target=\"_blank\" rel=\"noopener\">UT Extension</a>)</td><td>82</td><td>2.8</td></tr><tr><td>Tennessee, all hay feeding days in the year, same survey</td><td>143</td><td>4.9</td></tr><tr><td>West Virginia, WVU example, Nov 1 to Apr 16</td><td>167</td><td>5.8</td></tr><tr><td>Milder climates, 5 to 6 months (Cornell)</td><td>150 to 180</td><td>5.2 to 6.2</td></tr><tr><td>Northeast, about 7 months, November into May (Cornell)</td><td>about 210</td><td>7.2</td></tr><tr><td>North Dakota, NDSU example</td><td>210</td><td>7.2</td></tr></tbody></table></div><p>The Tennessee survey is a useful reminder that winter is not the only hay season. Producers there fed hay an average of 82 days in winter, but also 48 days in fall, 11 in spring and 2 in summer, for 143 days in all. If your fall pasture runs short, count those days too.</p><p>Treat the table as a starting range, not a rule for your farm. Grazing stockpiled pasture or crop residue cuts days off the front of the winter; a dry fall or a late spring adds them. Cornell advises keeping extra hay on hand for exactly those years. To match the hay bill to your area, the state pages for <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a>, <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> and <a href=\"/hay-prices/texas/\">Texas hay prices</a> show what round bales have been bringing.</p></div>"
-  },
-  {
-   "id": "waste",
-   "title": "How storage and feeders change your bale count",
-   "html": "<div class=\"prose\"><p>Loss is where most hay budgets go wrong, and it happens twice: once in storage and again at the feeder. The 15% used above is a middle number. Your real figure can be much lower or much higher.</p><p><b>Storage.</b> <a href=\"https://extension.okstate.edu/fact-sheets/round-bale-hay-storage\" target=\"_blank\" rel=\"noopener\">Oklahoma State fact sheet BAE-1716</a> lists dry matter loss for round bales stored up to nine months:</p><div class=\"tbl\"><table><thead><tr><th>Storage method</th><th>Dry matter loss, up to 9 months</th></tr></thead><tbody><tr><td>Exposed, on the ground</td><td>5 to 20%</td></tr><tr><td>Exposed, on pallets or racks</td><td>3 to 15%</td></tr><tr><td>Covered, on the ground</td><td>5 to 10%</td></tr><tr><td>Covered, on pallets or racks</td><td>2 to 4%</td></tr><tr><td>Under a roof</td><td>2 to 5%</td></tr><tr><td>Enclosed barn</td><td>less than 2%</td></tr></tbody></table></div><p>NDSU puts outside storage at 20% or more and inside storage at about 7%. Losses come off the outer layer first: UF/IFAS points out that the outer six inches of a five-foot bale is 34% of its mass.</p><p><b>Feeding.</b> Oklahoma State's <a href=\"https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste\" target=\"_blank\" rel=\"noopener\">hay feeder design fact sheet</a> summarizes trials on round bale feeders. In one 2021 trial by Sexten and colleagues with 56 cows, waste as a share of bale dry matter was 19.7% with an open steel ring, 21.1% with an open poly ring, 12.4% with a sheeted ring and 5.5% with a basket feeder with a sheeted bottom. NDSU reports 3 to 14% waste from bunk feeding and up to 45% when bales are rolled out on the ground.</p><p>Here is what that does to the 30-cow example. At 150 days and 36.1 lb a day, the cows eat 5,417 lb each. Add 5% total loss and you need 171 bales of 1,000 lb. Add 30% and you need 212. That is 41 bales, roughly 20 tons, decided by where the bales sit and what ring goes around them.</p></div>"
-  },
-  {
-   "id": "budget",
-   "title": "Turn bales per cow into a winter hay budget",
-   "sub": "Live USDA Market News averages for large round bales",
-   "src": "Source: USDA AMS Market News hay auction reports",
-   "html": "<div class=\"prose\"><p>Once you know hay per cow in pounds, divide by 2,000 for tons and multiply by a price per ton. The hay auctions BarnTicker tracks report large rounds in dollars per ton, so this is the cleanest way to price a winter.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Grass hay rounds $/ton</th><th>Alfalfa rounds $/ton</th><th>1,100 lb grass bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> ({{rvDate}})</td><td>{{rvGrassRound}}</td><td>{{rvAlfRound}}</td><td>{{rvGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a> ({{dkDate}})</td><td>{{dkGrassRound}}</td><td>{{dkAlfRound}}</td><td>{{dkGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> ({{psDate}})</td><td>{{psGrassRound}}</td><td>{{psAlfRound}}</td><td>{{psGrassBale1100}}</td></tr></tbody></table></div><p>For the 30-cow example, 6,229 lb per cow is 3.1 tons. Multiply 3.1 by the grass price from your nearest sale, then by 30. At {{rvGrassRound}} a ton you are paying for about 93 tons, and every 10% of extra waste adds roughly 8 tons more to the bill.</p><p>Waste has a dollar value too. Oklahoma State worked it out for a 1,000 lb bale of native grass hay priced at $70: about $14 of each bale wasted in an open ring, $8.68 in a sheeted ring and $3.85 in a basket feeder with a sheeted bottom. Over 200 bales a winter that is roughly $2,800, $1,736 and $770. A better feeder can pay for itself in one season.</p><p class=\"note\">Auction prices are the simple average of large round bale lots in each auction's latest USDA AMS report. Your price depends on quality, test results and freight. Current state and auction averages are on the <a href=\"/hay-prices/\">hay prices</a> page; see <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay are in a ton</a> for the conversion the other way.</p></div>"
-  },
-  {
-   "id": "mistakes",
-   "title": "Three checks before you lock in your hay count",
-   "html": "<div class=\"prose\"><ul><li><b>Weigh a few bales.</b> UF/IFAS cites a storage study where bales of about 4x5 feet, expected to weigh 1,000 lb, averaged 785 lb. Plan on 1,000 lb and you run out about a fifth of the way early. WVU's advice is the same: weigh bales and test forage instead of guessing.</li><li><b>Question the two-bale rule.</b> UF/IFAS describes a common rule of thumb of two round rolls per cow for the winter. With 1,000 lb bales and 30 lb a day, two bales carry a cow only about 67 days before any waste. It only works for a short hay season.</li><li><b>Count every mouth.</b> Bulls, replacement heifers and the horse in the next pen all eat from the same pile. NDSU's example adds bulls and yearling heifers to the cow herd before dividing by bale weight.</li></ul><p>Hay quality changes how much a cow eats and how much supplement she needs. Our page on <a href=\"/learn/hay-prices/do-cows-eat-hay/\">whether cows eat hay</a> covers feed value, and <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big a bale of hay is</a> lists common sizes. For the markets that set what your cows are worth this winter, see the <a href=\"/learn/cattle-prices/\">cattle prices</a> guides and the live <a href=\"/cattle-prices/\">cattle prices</a> page.</p></div>"
-  }
- ],
- "faq": [
-  [
-   "How many bales of hay per cow per day?",
-   "About 0.03 of a 1,000 lb round bale. A cow eating 30 lb of hay a day goes through one such bale in about 33 days, so one bale feeds roughly 33 cows for a day. In 50 lb small squares that is a little over half a bale per cow per day."
+  "faq": [
+    [
+      "How many bales of hay per cow per day?",
+      "About 0.03 of a 1,000 lb round bale. A cow eating 30 lb of hay a day goes through one such bale in about 33 days, so one bale feeds roughly 33 cows for a day. In 50 lb small squares that is a little over half a bale per cow per day."
+    ],
+    [
+      "How many round bales does a cow eat in a winter?",
+      "About 4.5 bales of 1,000 lb over a 150-day winter at 30 lb a day, or about 5.2 once you add 15% for storage and feeding loss. A 210-day northern winter needs about 7 bales of that size per cow."
+    ],
+    [
+      "How many bales of hay per cow for winter if my bales weigh 1,400 lb?",
+      "About 3.7 bales per cow for 150 days, or 5.2 for 210 days, at 30 lb a day with 15% loss. Weigh a few bales first: many bales weigh less than their owners expect."
+    ],
+    [
+      "Do cows eat more hay after calving?",
+      "Yes. WVU Extension puts intake at 2 to 2.5% of body weight before calving and up to 2.6 to 2.8% after. A 1,250 lb cow eating 2.7% takes in about 34 lb of dry matter a day."
+    ],
+    [
+      "Is two round bales per cow enough for winter?",
+      "Only for a short hay season. Two 1,000 lb bales hold 2,000 lb, which feeds a cow eating 30 lb a day for about 67 days before any waste. Most winters run 120 days or longer."
+    ]
   ],
-  [
-   "How many round bales does a cow eat in a winter?",
-   "About 4.5 bales of 1,000 lb over a 150-day winter at 30 lb a day, or about 5.2 once you add 15% for storage and feeding loss. A 210-day northern winter needs about 7 bales of that size per cow."
+  "faqTitle": "Winter hay per cow questions",
+  "sources": [
+    {
+      "name": "West Virginia University Extension, Calculating your winter hay needs: intake 2 to 2.5% of body weight, 2.6 to 2.8% after calving, hay dry matter, worksheet formulas, 10-cow example",
+      "url": "https://extension.wvu.edu/files/d/3d5812c7-7e2c-448d-905f-edf14479bb5a/calculating-your-winter-hay-needs.pdf"
+    },
+    {
+      "name": "NDSU Extension, Now is the time to estimate winter hay needs (Oct 18, 2022): 2.5% intake, 210-day herd example, storage and feeding losses, free-choice intake",
+      "url": "https://www.ag.ndsu.edu/news/newsreleases/2022/october/now-is-the-time-to-estimate-winter-hay-needs"
+    },
+    {
+      "name": "Oklahoma State University Extension, Lalman and Horton, Hay feeder design effect on hay waste, ANSI-9413 (Oct 2023): waste by feeder type, waste value per bale",
+      "url": "https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste"
+    },
+    {
+      "name": "Oklahoma State University Extension, Huhnke, Round bale hay storage, BAE-1716 (Feb 2017): dry matter loss by storage method",
+      "url": "https://extension.okstate.edu/fact-sheets/round-bale-hay-storage"
+    },
+    {
+      "name": "University of Tennessee Extension, Griffith et al., Seasonal hay feeding for cattle production in Tennessee, W 839 (Oct 2019): hay feeding days by season",
+      "url": "https://utbeef.tennessee.edu/wp-content/uploads/sites/127/2020/11/W839-Seasonal-Hay-Feeding.pdf"
+    },
+    {
+      "name": "Cornell Small Farms Program, Rich Taber, Do the math for winter feed preparation (July 5, 2021): 3 lb DM per 100 lb rule, feeding season length",
+      "url": "https://smallfarms.cornell.edu/2021/07/do-the-math-for-winter-feed-preparation"
+    },
+    {
+      "name": "UF/IFAS Extension, Warren, Jennings and Hersom, Winter feed estimator, AN244 (2019): two-rolls-per-cow rule, measured bale weights, outer-layer share of bale mass",
+      "url": "https://ask.ifas.ufl.edu/publication/AN244"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
   ],
-  [
-   "How many bales of hay per cow for winter if my bales weigh 1,400 lb?",
-   "About 3.7 bales per cow for 150 days, or 5.2 for 210 days, at 30 lb a day with 15% loss. Weigh a few bales first: many bales weigh less than their owners expect."
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-bales-bermuda-hay",
+    "hay-field-round-bales",
+    "baling-round-hay-bales"
   ],
-  [
-   "Do cows eat more hay after calving?",
-   "Yes. WVU Extension puts intake at 2 to 2.5% of body weight before calving and up to 2.6 to 2.8% after. A 1,250 lb cow eating 2.7% takes in about 34 lb of dry matter a day."
-  ],
-  [
-   "Is two round bales per cow enough for winter?",
-   "Only for a short hay season. Two 1,000 lb bales hold 2,000 lb, which feeds a cow eating 30 lb a day for about 67 days before any waste. Most winters run 120 days or longer."
-  ]
- ],
- "faqTitle": "Winter hay per cow questions",
- "sources": [
-  {
-   "name": "West Virginia University Extension, Calculating your winter hay needs: intake 2 to 2.5% of body weight, 2.6 to 2.8% after calving, hay dry matter, worksheet formulas, 10-cow example",
-   "url": "https://extension.wvu.edu/files/d/3d5812c7-7e2c-448d-905f-edf14479bb5a/calculating-your-winter-hay-needs.pdf"
-  },
-  {
-   "name": "NDSU Extension, Now is the time to estimate winter hay needs (Oct 18, 2022): 2.5% intake, 210-day herd example, storage and feeding losses, free-choice intake",
-   "url": "https://www.ag.ndsu.edu/news/newsreleases/2022/october/now-is-the-time-to-estimate-winter-hay-needs"
-  },
-  {
-   "name": "Oklahoma State University Extension, Lalman and Horton, Hay feeder design effect on hay waste, ANSI-9413 (Oct 2023): waste by feeder type, waste value per bale",
-   "url": "https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste"
-  },
-  {
-   "name": "Oklahoma State University Extension, Huhnke, Round bale hay storage, BAE-1716 (Feb 2017): dry matter loss by storage method",
-   "url": "https://extension.okstate.edu/fact-sheets/round-bale-hay-storage"
-  },
-  {
-   "name": "University of Tennessee Extension, Griffith et al., Seasonal hay feeding for cattle production in Tennessee, W 839 (Oct 2019): hay feeding days by season",
-   "url": "https://utbeef.tennessee.edu/wp-content/uploads/sites/127/2020/11/W839-Seasonal-Hay-Feeding.pdf"
-  },
-  {
-   "name": "Cornell Small Farms Program, Rich Taber, Do the math for winter feed preparation (July 5, 2021): 3 lb DM per 100 lb rule, feeding season length",
-   "url": "https://smallfarms.cornell.edu/2021/07/do-the-math-for-winter-feed-preparation"
-  },
-  {
-   "name": "UF/IFAS Extension, Warren, Jennings and Hersom, Winter feed estimator, AN244 (2019): two-rolls-per-cow rule, measured bale weights, outer-layer share of bale mass",
-   "url": "https://ask.ifas.ufl.edu/publication/AN244"
-  },
-  {
-   "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
-   "url": "https://mymarketnews.ams.usda.gov/"
-  }
- ],
- "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
- "images": [
-  "round-bales-bermuda-hay",
-  "hay-field-round-bales",
-  "baling-round-hay-bales"
- ],
- "schema": "Article",
- "published": "2026-12-14",
- "modified": "2026-12-14"
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
 }

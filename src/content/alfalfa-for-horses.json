@@ -1,181 +1,181 @@
 {
- "path": "/learn/hay-prices/is-alfalfa-hay-good-for-horses/",
- "kind": "article",
- "kw": "is alfalfa hay good for horses",
- "title": "Is Alfalfa Hay Good for Horses? How Much to Feed, by Weight",
- "desc": "Is alfalfa hay good for horses? For most, yes, at up to half the hay ration. How much to feed by weight, which horses to skip, plus cows, sheep and chickens.",
- "crumbs": [
-  [
-   "Home",
-   "/"
+  "path": "/learn/hay-prices/is-alfalfa-hay-good-for-horses/",
+  "kind": "article",
+  "kw": "is alfalfa hay good for horses",
+  "title": "Is Alfalfa Hay Good for Horses? How Much to Feed, by Weight",
+  "desc": "Is alfalfa hay good for horses? For most, yes, at up to half the hay ration. How much to feed by weight, which horses to skip, plus cows, sheep and chickens.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Is alfalfa hay good for horses",
+      "/learn/hay-prices/is-alfalfa-hay-good-for-horses/"
+    ]
   ],
-  [
-   "Learn",
-   "/learn/"
+  "kick": "HAY PRICES GUIDE",
+  "h1": "Is alfalfa hay good for horses?",
+  "h1plain": "Is alfalfa hay good for horses?",
+  "lede": "Is alfalfa hay good for horses? Yes for most horses, fed as up to half of the hay ration. It carries about 18 to 20% protein against 10 to 12% for good grass hay, so it suits hard keepers, broodmares and working horses, and it is too rich for easy keepers. Below: how much to feed by body weight, which horses should skip it, what it costs per ton at auction, and whether it suits cows, sheep and chickens.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
-  [
-   "Hay prices",
-   "/learn/hay-prices/"
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "Is alfalfa hay good for horses? The short answer",
+      "html": "<div class=\"prose\"><p>Yes, for most horses, as part of the ration. Alfalfa is a legume. Writing for <a href=\"https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa\" target=\"_blank\" rel=\"noopener\">University of Kentucky Equine Programs</a>, Heather Smith Thomas quotes equine specialists who sum it up this way: at the same maturity it has more digestible energy, more crude protein and more calcium than most grasses, and fewer sugars and starches. That makes it a strong feed for horses that need more, and too rich for horses that need less.</p><p>The numbers explain both sides. Good alfalfa runs about 18 to 20% protein and 55% TDN (total digestible nutrients), according to <a href=\"https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/\" target=\"_blank\" rel=\"noopener\">the Cooperative Extension horse network</a>. Good grass hay runs about 10 to 12% protein and 45% TDN. Alfalfa's calcium to phosphorus ratio is about 5:1 against roughly 2:1 for grass hay.</p><div class=\"tbl\"><table><thead><tr><th>Hay</th><th>Crude protein</th><th>TDN</th><th>Ca:P ratio</th></tr></thead><tbody><tr><td>Good alfalfa</td><td>18 to 20%</td><td>55%</td><td>About 5:1</td></tr><tr><td>Good grass hay</td><td>10 to 12%</td><td>45%</td><td>About 2:1</td></tr></tbody></table></div><p>A horse at maintenance does not need 18% protein. UC Davis's alfalfa feeding chapter notes that alfalfa often supplies more protein than horses need outside growth and lactation. The extra is passed as urea, which is why stalls on straight alfalfa smell more of ammonia. It is wasted protein you paid for, and in a poorly ventilated barn UC Davis says the ammonia can irritate a horse's lungs.</p><p>So the useful question is not whether alfalfa is good or bad. It is which horse, how much, and mixed with what. The rest of this guide answers those three, then covers cows, sheep and chickens.</p></div>",
+      "src": "Sources: University of Kentucky Equine Programs; Cooperative Extension horses (July 31, 2019)"
+    },
+    {
+      "id": "which-horses",
+      "title": "Which horses do best on alfalfa, and which should skip it",
+      "html": "<div class=\"prose\"><p>The University of Kentucky article lists the horses that tend to benefit and the ones that should get little or none. Use it as a sorting rule before you buy a load.</p><p><b>Horses that often do well on some alfalfa:</b></p><ul><li>Underweight horses, and horses being brought back from poor condition.</li><li>Lactating broodmares, growing horses, racehorses and other performance horses with high needs.</li><li>Foals not getting enough milk.</li><li>Horses prone to gastric ulcers. The calcium buffers stomach acid, and Kentucky notes that a little alfalfa an hour or two before work may help.</li><li>Horses with equine metabolic syndrome or sugar sensitivity, because alfalfa carries fewer nonstructural carbohydrates than many grass hays.</li><li>Horses prone to tying-up, which have higher protein needs.</li></ul><p><b>Horses that should get little or none:</b></p><ul><li>Overweight horses and easy keepers. A mature grass hay with fewer calories suits them better.</li><li>Endurance horses. Small amounts are fine, but straight alfalfa is not recommended as their only forage.</li><li>Horses working hard in hot weather, since breaking down extra protein makes extra heat and extra urine.</li><li>Horses with impaired kidneys or liver, which need a low protein diet.</li><li>Horses with HYPP (hyperkalemic periodic paralysis) or other potassium sensitivity. Have the hay tested, because potassium varies.</li></ul><p>Idle and light-work horses sit in the middle. <a href=\"https://extension.usu.edu/equine/research/equine-nutrition-forages.php\" target=\"_blank\" rel=\"noopener\">Utah State University Extension</a> prefers grass hay or a grass and alfalfa mix for them over straight alfalfa. As for the old claim that alfalfa makes horses hot, the Kentucky article says there is no scientific basis for it. The real risk for a horse that is not working is weight gain.</p></div>",
+      "src": "Sources: University of Kentucky Equine Programs; Utah State University Extension"
+    },
+    {
+      "id": "how-much",
+      "title": "How much alfalfa hay to feed a horse",
+      "html": "<div class=\"prose\"><p>Start with total hay, then decide what share is alfalfa. Adult horses eat about 1.5 to 2% of body weight in hay a day. <a href=\"https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/\" target=\"_blank\" rel=\"noopener\">Extension</a> puts a 1,200 lb horse at 18 to 24 lb a day, fed twice a day, with alfalfa limited to half of the roughage.</p><p><b>Daily hay (lb) = body weight x 0.015 to 0.02</b><br><b>Alfalfa (lb) = daily hay x 0.5 or less</b></p><div class=\"tbl\"><table><thead><tr><th>Horse weight</th><th>Total hay a day (1.5 to 2%)</th><th>Alfalfa at up to half</th></tr></thead><tbody><tr><td>900 lb</td><td>13.5 to 18 lb</td><td>Up to 6.75 to 9 lb</td></tr><tr><td>1,000 lb</td><td>15 to 20 lb</td><td>Up to 7.5 to 10 lb</td></tr><tr><td>1,100 lb</td><td>16.5 to 22 lb</td><td>Up to 8.25 to 11 lb</td></tr><tr><td>1,200 lb</td><td>18 to 24 lb</td><td>Up to 9 to 12 lb</td></tr></tbody></table></div><p>Here is a worked example. A 1,100 lb trail horse in light work, holding weight well, gets 2% of body weight: 1,100 x 0.02 = 22 lb of hay. Half of that is 11 lb, so the ceiling is 11 lb of alfalfa and 11 lb of grass. An easy keeper of the same size might get 16.5 lb total and only a flake or two of alfalfa, or none.</p><p>Weigh it. Flakes vary a lot by baler and by cutting, and Utah State tells owners to weigh a flake now and then to check what they are really feeding. Kentucky notes that many owners simply feed several flakes of grass hay with one flake of alfalfa. If you need to know what a flake weighs, see <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes are in a bale of hay</a>.</p><p>Keep forage at least half of the diet, per Utah State, and change hay slowly. Utah State advises mixing old and new hay over 7 to 10 days to cut the risk of colic, digestive upset or founder. Kentucky says the same about moving onto and off alfalfa.</p></div>",
+      "sub": "Body weight math for adult horses"
+    },
+    {
+      "id": "calcium-growing",
+      "title": "Calcium, growing horses and enteroliths",
+      "html": "<div class=\"prose\"><p>The calcium to phosphorus ratio is where straight alfalfa needs watching. <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf\" target=\"_blank\" rel=\"noopener\">UC Davis (UC ANR Publication 8303)</a> puts alfalfa's ratio always above 2:1 and sometimes at 6:1 or 8:1, against a general target of 1:1 to 2:1 for horses. Utah State says growing horses should not go over 3:1, and that older horses tolerate high calcium better. A salt and mineral mix can help balance the diet.</p><p>For growing horses, Kentucky warns that amounts need care to avoid fast growth and developmental orthopedic disease. UC Davis lists excess energy, protein or a high Ca:P ratio as possible contributors, and notes that alfalfa fed in abundance may play a part. Mixing alfalfa with grass hay is the simple fix: it brings the ratio down and the protein closer to need.</p><p>Enteroliths are intestinal stones. UC Davis diagnosed over 900 horses with them between 1973 and 1996, and most of the horses treated had been fed diets of at least 50% alfalfa. That is another reason the half-the-roughage limit above is a sensible ceiling for horses that live on hay.</p><p>Pregnant mares show how rich alfalfa is. In the last trimester, UC Davis found that alfalfa fed to meet 100% of energy needs supplies about 179% of protein needs, 290% of calcium needs and only 78% of phosphorus needs. Lactating mares are the other way around: even at 2.5% of body weight, alfalfa alone cannot meet their energy needs, so they need grain too.</p></div>",
+      "src": "Sources: UC Davis, Alfalfa Utilization for Livestock (2008); Utah State University Extension"
+    },
+    {
+      "id": "buying-safe-hay",
+      "title": "Buying safe alfalfa hay: blister beetles, mold and weeds",
+      "html": "<div class=\"prose\"><p>Blister beetles are the reason horse owners check alfalfa more closely than cattle buyers do. The beetles carry cantharidin, which can kill a horse. UC Davis estimates about 125 beetles is a lethal dose, and says cases usually come from alfalfa cut after midsummer, peaking from late summer into early fall.</p><p>Kentucky adds that the beetles feed on alfalfa blossoms, emerge around June, and are more common in drought years and in central states such as Kansas and Oklahoma. The first cutting, and sometimes the second, almost never carries them. They cluster, so if you find one or two in a bale there are probably more. Kentucky also notes that 99% of bloomed hay has no beetles, so bloom alone is not a reason to reject a load. It is a reason to look.</p><p>A buying checklist for horse hay:</p><ol><li>Ask which cutting it is and when it was cut. Early cuttings carry less beetle risk.</li><li>Open a few bales. Look for clean, green, leafy hay with no dust or mold.</li><li>Check for weeds Kentucky lists as poisonous in alfalfa fields, including ragwort, groundsels, Johnson grass, Sudangrass, water hemlock and hoary alyssum.</li><li>Check for dead animals. UC Davis notes botulism in horses usually comes from carcasses baled into hay.</li><li>Get a forage test, which both Utah State and Extension recommend, and ask for potassium if you have an HYPP horse.</li></ol><p>Horses are pickier than cattle about quality, so horse alfalfa usually comes in small squares from early cuttings. That is a different market from the large round bales BarnTicker tracks at auction. For the difference between alfalfa and the most common horse grass, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p></div>"
+    },
+    {
+      "id": "prices",
+      "title": "What alfalfa hay costs compared with grass hay",
+      "html": "<div class=\"prose\"><p>Alfalfa usually sells above grass hay by the ton. On the latest USDA Market News reports from the three hay auctions we track, large round bales averaged:</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Alfalfa $/ton</th><th>Grass $/ton</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>{{rvAlfRound}}</td><td>{{rvGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>{{dkAlfRound}}</td><td>{{dkGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>{{psAlfRound}}</td><td>{{psGrassRound}}</td></tr></tbody></table></div><p class=\"note\">Simple average of large round bale lots in each auction's latest USDA AMS report. Ranges are wide: at Rock Valley alfalfa lots ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton. Horse-quality small squares often sell well above these averages.</p><p>To budget a horse, think in tons. A horse eating 20 lb of hay a day eats one ton every 100 days (2,000 ÷ 20). If half of that is alfalfa, it eats a ton of alfalfa every 200 days, a little under two tons a year. Multiply by the per-ton price you are offered to get the yearly cost.</p><p>When a seller quotes by the bale, convert first. Price per ton = price per bale x 2,000 ÷ bale weight. A 60 lb small square at $12 is $400 a ton. Our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight</a> and the <a href=\"/learn/hay-prices/\">hay price guides</a> walk through the math. Current national numbers are on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page and the main <a href=\"/hay-prices/\">hay prices</a> page.</p></div>",
+      "sub": "Live USDA Market News averages for large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    },
+    {
+      "id": "cows",
+      "title": "Is alfalfa hay good for cows?",
+      "html": "<div class=\"prose\"><p>Yes. Alfalfa is one of the best hays for beef and dairy cattle, and most alfalfa grown in big dairy states goes to dairy cows. UC Davis puts dairy at 75 to 80% of alfalfa use in major dairy states. <a href=\"https://extension.oregonstate.edu/animals-livestock/beef/beef-cattle-alfalfa-meets-needs-protein-energy\" target=\"_blank\" rel=\"noopener\">Oregon State University Extension</a> says one ton of alfalfa hay holds as much protein as two-thirds of a ton of soybean meal, and about as much digestible energy as 25 bushels of corn.</p><p>Oregon State lists other reasons cattle people like it. Good alfalfa is high in carotene, the source of vitamin A. Winter-fed alfalfa lowers the risk of grass tetany at turnout compared with grass hay. Calcium matters most for lactating cows, growing replacement heifers and bulls.</p><p>Can you feed cows alfalfa hay? Yes, and the main worry people raise is bloat. Bloat is mostly a problem on lush, fresh alfalfa pasture. <a href=\"https://gov.mb.ca/agriculture/livestock/beef/prevention-of-pasture-bloat-in-cattle-grazing-alfalfa.html\" target=\"_blank\" rel=\"noopener\">Manitoba Agriculture</a> lists wilting or drying among the lower-risk conditions, because drying cuts the soluble proteins behind frothy bloat. If you are grazing alfalfa rather than feeding hay, that is a different set of rules.</p><p>One caution from UC Davis for dairy: very high-quality alfalfa fed near the end of gestation can contribute to milk fever because of its high potassium. Talk to your nutritionist about dry cow rations.</p></div>"
+    },
+    {
+      "id": "how-much-cow",
+      "title": "How much alfalfa hay to feed a cow",
+      "html": "<div class=\"prose\"><p>Most beef cows do not need a full alfalfa diet. Alfalfa works best as the high-protein part of a ration built on grass hay, stalks or other cheaper forage.</p><ul><li><b>Minerals:</b> Oregon State says 1 lb of alfalfa per 100 lb of body weight meets daily needs for calcium, magnesium, potassium, sulfur, iron, cobalt, manganese and zinc, and about two-thirds of the phosphorus. For a 1,300 lb cow that is 13 lb a day.</li><li><b>Supplement on poor forage:</b> NDSU beef specialist Kris Ringwall suggested 5 to 7 lb of alfalfa a day as a starting point for <a href=\"https://www.ag.ndsu.edu/dickinsonrec/archive/documents/grassland/beeftalk-articles/bt444.pdf\" target=\"_blank\" rel=\"noopener\">cows on low-quality winter forage</a>, balanced with a nutritionist's advice.</li></ul><p>Here is how that looks for 40 cows over a 150-day winter at 6 lb of alfalfa a day: 40 x 6 x 150 = 36,000 lb, or 18 tons of alfalfa. The rest of the ration comes from cheaper hay. Multiply the 18 tons by a local alfalfa price from the table above to see what the protein costs you.</p><p>For whole-herd hay planning, see <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">how many bales of hay per acre</a> and <a href=\"/learn/hay-prices/do-cows-eat-hay/\">do cows eat hay</a>. Feeder and cull cattle values are on the <a href=\"/cattle-prices/\">cattle prices</a> page.</p></div>"
+    },
+    {
+      "id": "sheep",
+      "title": "Can you feed sheep alfalfa hay?",
+      "html": "<div class=\"prose\"><p>Yes. Alfalfa is a good hay for sheep, especially ewes in late pregnancy and those nursing lambs. <a href=\"https://extension.psu.edu/feeding-the-flock\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> puts alfalfa at about 17% crude protein, against about 13% for a 50:50 mixed hay and about 10% for grass hay. Its ration tables show how much a ewe needs to eat each day:</p><div class=\"tbl\"><table><thead><tr><th>130 lb ewe, stage</th><th>Daily feed (Penn State)</th></tr></thead><tbody><tr><td>Not lactating, first 15 weeks of gestation</td><td>3 lb alfalfa or clover</td></tr><tr><td>Last 6 weeks of gestation</td><td>4.25 lb alfalfa, clover or mixed hay</td></tr><tr><td>First 8 weeks nursing a single</td><td>4 to 4.25 lb alfalfa or clover plus 1.5 to 1.75 lb corn</td></tr><tr><td>First 8 weeks nursing twins</td><td>4.5 lb alfalfa or clover plus 2 lb corn</td></tr></tbody></table></div><p>So is alfalfa hay good for sheep? For most of the flock, yes, but a dry ewe in early gestation only needs 3 lb a day, and straight alfalfa may give her more protein than she can use. Penn State's figures are what the ewe eats, not what goes in the feeder, so add for waste. Its lamb ration for a 90 lb lamb gaining 0.6 lb a day is 2 lb alfalfa plus 2 lb corn.</p><p>Goats are similar but not the same. See <a href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\">can goats eat alfalfa hay</a>, and check lamb and goat markets on the <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> page.</p></div>"
+    },
+    {
+      "id": "chickens",
+      "title": "Is alfalfa hay good for chickens?",
+      "html": "<div class=\"prose\"><p>Only as a small extra. Chickens are monogastric, with one stomach and no rumen, and <a href=\"https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/alfalfa-in-poultry-diets/\" target=\"_blank\" rel=\"noopener\">the Extension poultry network (University of Kentucky)</a> says alfalfa's high fiber limits its use in their diets. Long-stem hay is mostly fiber to a hen.</p><p>Alfalfa does bring two things poultry people value. It is a natural source of xanthophylls, the pigments that make egg yolks and chicken skin yellow. And research cited on the same page found high-alfalfa molting diets cut Salmonella shed in hen feces, and that feeding alfalfa worked as well as feed withdrawal to bring on a molt, with similar egg production afterward.</p><p>The practical rule: keep a complete layer feed as the diet and treat alfalfa leaves or a flake of leafy hay as something to scratch through. Do not buy alfalfa hay as the main feed for a flock.</p></div>"
+    },
+    {
+      "id": "what-is-it-good-for",
+      "title": "What is alfalfa hay good for? Matching hay to the animal",
+      "html": "<div class=\"prose\"><p>Pulling the sections together, here is a quick sorting table based on the sources above:</p><div class=\"tbl\"><table><thead><tr><th>Animal</th><th>Good fit?</th><th>Rule of thumb</th></tr></thead><tbody><tr><td>Horse, working or underweight</td><td>Yes</td><td>Up to half of 1.5 to 2% of body weight in hay</td></tr><tr><td>Horse, easy keeper</td><td>Little or none</td><td>Mature grass hay instead</td></tr><tr><td>Growing horse</td><td>With care</td><td>Keep Ca:P at 3:1 or under</td></tr><tr><td>Beef cow</td><td>Yes</td><td>About 5 to 7 lb a day on poor forage</td></tr><tr><td>Dairy cow</td><td>Yes</td><td>Main forage in many dairy rations</td></tr><tr><td>Ewe, late gestation or nursing</td><td>Yes</td><td>About 4 to 4.5 lb a day, plus 1.5 to 2 lb corn when nursing, per Penn State</td></tr><tr><td>Chicken</td><td>Small extra</td><td>Complete feed first</td></tr></tbody></table></div><p>Alfalfa is the hay you buy when the animal needs more protein, energy or calcium than grass hay can give. When it doesn't, you are paying alfalfa prices for nutrients that end up in the urine.</p></div>"
+    },
+    {
+      "id": "how-long",
+      "title": "How long is alfalfa hay good for?",
+      "html": "<div class=\"prose\"><p>As long as it stays dry. <a href=\"https://beef.unl.edu/why-storage-not-age-determines-hay-quality/\" target=\"_blank\" rel=\"noopener\">University of Nebraska–Lincoln beef specialists</a> put it plainly in March 2026: time alone does not drive hay quality down, storage does. Dry hay stored inside with stable moisture and temperature can hold its quality for long periods. Once a bale gets wet and warm, microbes start working and dry matter is lost.</p><p>Their alfalfa example, starting at 58% TDN, shows how much storage matters:</p><div class=\"tbl\"><table><thead><tr><th>Storage</th><th>Energy kept</th><th>TDN</th></tr></thead><tbody><tr><td>Inside</td><td>100%</td><td>58%</td></tr><tr><td>Covered outside, off the ground</td><td>97%</td><td>56%</td></tr><tr><td>Uncovered outside, on the ground</td><td>87%</td><td>50%</td></tr></tbody></table></div><p>Vitamins are the exception. Oregon State notes that recently harvested hay has more vitamin A than hay stored a long time. For horses, older hay also tends to get dustier, and dust and mold matter more to a horse than to a cow. Test hay that has been through a summer, and look at it before you feed it. For more on bale shelf life, see <a href=\"/learn/hay-prices/how-long-does-a-hay-bale-last/\">how long does a hay bale last</a>.</p></div>"
+    }
   ],
-  [
-   "Is alfalfa hay good for horses",
-   "/learn/hay-prices/is-alfalfa-hay-good-for-horses/"
-  ]
- ],
- "kick": "HAY PRICES GUIDE",
- "h1": "Is alfalfa hay good for horses?",
- "h1plain": "Is alfalfa hay good for horses?",
- "lede": "Is alfalfa hay good for horses? Yes for most horses, fed as up to half of the hay ration. It carries about 18 to 20% protein against 10 to 12% for good grass hay, so it suits hard keepers, broodmares and working horses, and it is too rich for easy keepers. Below: how much to feed by body weight, which horses should skip it, what it costs per ton at auction, and whether it suits cows, sheep and chickens.",
- "upd": [
-  "Updated <b>Dec 14, 2026</b>",
-  "Prices from USDA AMS reports",
-  "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
- ],
- "layout": "doc",
- "sections": [
-  {
-   "id": "short-answer",
-   "title": "Is alfalfa hay good for horses? The short answer",
-   "html": "<div class=\"prose\"><p>Yes, for most horses, as part of the ration. Alfalfa is a legume, and <a href=\"https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa\" target=\"_blank\" rel=\"noopener\">University of Kentucky equine writer Heather Smith Thomas</a> sums it up this way: at the same maturity it has more digestible energy, more crude protein and more calcium than most grasses, and fewer sugars and starches. That makes it a strong feed for horses that need more, and too rich for horses that need less.</p><p>The numbers explain both sides. Good alfalfa runs about 18 to 20% protein and 55% TDN (total digestible nutrients), according to <a href=\"https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/\" target=\"_blank\" rel=\"noopener\">the Cooperative Extension horse network</a>. Good grass hay runs about 10 to 12% protein and 45% TDN. Alfalfa's calcium to phosphorus ratio is about 5:1 against roughly 2:1 for grass hay.</p><div class=\"tbl\"><table><thead><tr><th>Hay</th><th>Crude protein</th><th>TDN</th><th>Ca:P ratio</th></tr></thead><tbody><tr><td>Good alfalfa</td><td>18 to 20%</td><td>55%</td><td>About 5:1</td></tr><tr><td>Good grass hay</td><td>10 to 12%</td><td>45%</td><td>About 2:1</td></tr></tbody></table></div><p>A horse at maintenance does not need 18% protein. UC Davis's alfalfa feeding chapter notes that alfalfa often supplies more protein than horses need outside growth and lactation. The extra is passed as urea, which is why stalls on straight alfalfa smell more of ammonia. That is not a disease. It is wasted protein you paid for.</p><p>So the useful question is not whether alfalfa is good or bad. It is which horse, how much, and mixed with what. The rest of this guide answers those three, then covers cows, sheep and chickens.</p></div>",
-   "src": "Sources: University of Kentucky Equine Programs; Cooperative Extension horses (July 31, 2019)"
-  },
-  {
-   "id": "which-horses",
-   "title": "Which horses do best on alfalfa, and which should skip it",
-   "html": "<div class=\"prose\"><p>The University of Kentucky article lists the horses that tend to benefit and the ones that should get little or none. Use it as a sorting rule before you buy a load.</p><p><b>Horses that often do well on some alfalfa:</b></p><ul><li>Underweight horses, and horses being brought back from poor condition.</li><li>Lactating broodmares, growing horses, racehorses and other performance horses with high needs.</li><li>Foals not getting enough milk.</li><li>Horses prone to gastric ulcers. The calcium buffers stomach acid, and Kentucky notes that a little alfalfa an hour or two before work may help.</li><li>Horses with equine metabolic syndrome or sugar sensitivity, because alfalfa carries fewer nonstructural carbohydrates than many grass hays.</li><li>Horses prone to tying-up, which have higher protein needs.</li></ul><p><b>Horses that should get little or none:</b></p><ul><li>Overweight horses and easy keepers. A mature grass hay with fewer calories suits them better.</li><li>Endurance horses. Small amounts are fine, but straight alfalfa is not recommended as their only forage.</li><li>Horses working hard in hot weather, since breaking down extra protein makes extra heat and extra urine.</li><li>Horses with impaired kidneys or liver, which need a low protein diet.</li><li>Horses with HYPP (hyperkalemic periodic paralysis) or other potassium sensitivity. Have the hay tested, because potassium varies.</li></ul><p>Idle and light-work horses sit in the middle. <a href=\"https://extension.usu.edu/equine/research/equine-nutrition-forages.php\" target=\"_blank\" rel=\"noopener\">Utah State University Extension</a> prefers grass hay or a grass and alfalfa mix for them over straight alfalfa. As for the old claim that alfalfa makes horses hot, the Kentucky article says there is no scientific basis for it. The real risk for a horse that is not working is weight gain.</p></div>",
-   "src": "Sources: University of Kentucky Equine Programs; Utah State University Extension"
-  },
-  {
-   "id": "how-much",
-   "title": "How much alfalfa hay to feed a horse",
-   "html": "<div class=\"prose\"><p>Start with total hay, then decide what share is alfalfa. Adult horses eat about 1.5 to 2% of body weight in hay a day. <a href=\"https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/\" target=\"_blank\" rel=\"noopener\">Extension</a> puts a 1,200 lb horse at 18 to 24 lb a day, fed twice a day, with alfalfa limited to half of the roughage.</p><p><b>Daily hay (lb) = body weight x 0.015 to 0.02</b><br><b>Alfalfa (lb) = daily hay x 0.5 or less</b></p><div class=\"tbl\"><table><thead><tr><th>Horse weight</th><th>Total hay a day (1.5 to 2%)</th><th>Alfalfa at up to half</th></tr></thead><tbody><tr><td>900 lb</td><td>13.5 to 18 lb</td><td>Up to 6.75 to 9 lb</td></tr><tr><td>1,000 lb</td><td>15 to 20 lb</td><td>Up to 7.5 to 10 lb</td></tr><tr><td>1,100 lb</td><td>16.5 to 22 lb</td><td>Up to 8.25 to 11 lb</td></tr><tr><td>1,200 lb</td><td>18 to 24 lb</td><td>Up to 9 to 12 lb</td></tr></tbody></table></div><p>Here is a worked example. A 1,100 lb trail horse in light work, holding weight well, gets 2% of body weight: 1,100 x 0.02 = 22 lb of hay. Half of that is 11 lb, so the ceiling is 11 lb of alfalfa and 11 lb of grass. An easy keeper of the same size might get 16.5 lb total and only a flake or two of alfalfa, or none.</p><p>Weigh it. Flakes vary a lot by baler and by cutting, and Utah State tells owners to weigh a flake now and then to check what they are really feeding. Kentucky notes that many owners simply feed several flakes of grass hay with one flake of alfalfa. If you need to know what a flake weighs, see <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes are in a bale of hay</a>.</p><p>Keep forage at least half of the diet, per Utah State, and change hay slowly. Utah State advises mixing old and new hay over 7 to 10 days to cut the risk of colic, digestive upset or founder. Kentucky says the same about moving onto and off alfalfa.</p></div>",
-   "sub": "Body weight math for adult horses"
-  },
-  {
-   "id": "calcium-growing",
-   "title": "Calcium, growing horses and enteroliths",
-   "html": "<div class=\"prose\"><p>The calcium to phosphorus ratio is where straight alfalfa needs watching. <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf\" target=\"_blank\" rel=\"noopener\">UC Davis (UC ANR Publication 8303)</a> puts alfalfa's ratio always above 2:1 and sometimes at 6:1 or 8:1, against a general target of 1:1 to 2:1 for horses. Utah State says growing horses should not go over 3:1, and that older horses tolerate high calcium better. A salt and mineral mix can help balance the diet.</p><p>For growing horses, Kentucky warns that amounts need care to avoid fast growth and developmental orthopedic disease. UC Davis lists excess energy, protein or a high Ca:P ratio as possible contributors, and notes that alfalfa fed in abundance may play a part. Mixing alfalfa with grass hay is the simple fix: it brings the ratio down and the protein closer to need.</p><p>Enteroliths are intestinal stones. UC Davis diagnosed over 900 horses with them between 1973 and 1996, and most of the horses treated had been fed diets of at least 50% alfalfa. That is another reason the half-the-roughage limit above is a sensible ceiling for horses that live on hay.</p><p>Pregnant mares show how rich alfalfa is. In the last trimester, UC Davis found that alfalfa fed to meet 100% of energy needs supplies about 179% of protein needs, 290% of calcium needs and only 78% of phosphorus needs. Lactating mares are the other way around: even at 2.5% of body weight, alfalfa alone cannot meet their energy needs, so they need grain too.</p></div>",
-   "src": "Sources: UC Davis, Alfalfa Utilization for Livestock (2008); Utah State University Extension"
-  },
-  {
-   "id": "buying-safe-hay",
-   "title": "Buying safe alfalfa hay: blister beetles, mold and weeds",
-   "html": "<div class=\"prose\"><p>Blister beetles are the reason horse owners check alfalfa more closely than cattle buyers do. The beetles carry cantharidin, which can kill a horse. UC Davis estimates about 125 beetles is a lethal dose, and says cases usually come from alfalfa cut after midsummer, peaking from late summer into early fall.</p><p>Kentucky adds that the beetles feed on alfalfa blossoms, emerge around June, and are more common in drought years and in central states such as Kansas and Oklahoma. The first cutting, and sometimes the second, almost never carries them. They cluster, so if you find one or two in a bale there are probably more. Kentucky also notes that 99% of bloomed hay has no beetles, so bloom alone is not a reason to reject a load. It is a reason to look.</p><p>A buying checklist for horse hay:</p><ol><li>Ask which cutting it is and when it was cut. Early cuttings carry less beetle risk.</li><li>Open a few bales. Look for clean, green, leafy hay with no dust or mold.</li><li>Check for weeds Kentucky lists as poisonous in alfalfa fields, including ragwort, groundsels, Johnson grass, Sudangrass, water hemlock and hoary alyssum.</li><li>Check for dead animals. UC Davis notes botulism in horses usually comes from carcasses baled into hay.</li><li>Get a forage test, which both Utah State and Extension recommend, and ask for potassium if you have an HYPP horse.</li></ol><p>Horses are pickier than cattle about quality, so horse alfalfa usually comes in small squares from early cuttings. That is a different market from the large round bales BarnTicker tracks at auction. For the difference between alfalfa and the most common horse grass, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p></div>"
-  },
-  {
-   "id": "prices",
-   "title": "What alfalfa hay costs compared with grass hay",
-   "html": "<div class=\"prose\"><p>Alfalfa usually sells above grass hay by the ton. On the latest USDA Market News reports from the three hay auctions we track, large round bales averaged:</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Alfalfa $/ton</th><th>Grass $/ton</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>{{rvAlfRound}}</td><td>{{rvGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>{{dkAlfRound}}</td><td>{{dkGrassRound}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>{{psAlfRound}}</td><td>{{psGrassRound}}</td></tr></tbody></table></div><p class=\"note\">Simple average of large round bale lots in each auction's latest USDA AMS report. Ranges are wide: at Rock Valley alfalfa lots ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton. Horse-quality small squares often sell well above these averages.</p><p>To budget a horse, think in tons. A horse eating 20 lb of hay a day eats one ton every 100 days (2,000 ÷ 20). If half of that is alfalfa, it eats a ton of alfalfa every 200 days, a little under two tons a year. Multiply by the per-ton price you are offered to get the yearly cost.</p><p>When a seller quotes by the bale, convert first. Price per ton = price per bale x 2,000 ÷ bale weight. A 60 lb small square at $12 is $400 a ton. Our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight</a> and the <a href=\"/learn/hay-prices/\">hay price guides</a> walk through the math. Current national numbers are on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page and the main <a href=\"/hay-prices/\">hay prices</a> page.</p></div>",
-   "sub": "Live USDA Market News averages for large round bales",
-   "src": "Source: USDA AMS Market News hay auction reports"
-  },
-  {
-   "id": "cows",
-   "title": "Is alfalfa hay good for cows?",
-   "html": "<div class=\"prose\"><p>Yes. Alfalfa is one of the best hays for beef and dairy cattle, and most alfalfa grown in big dairy states goes to dairy cows. UC Davis puts dairy at 75 to 80% of alfalfa use in major dairy states. <a href=\"https://extension.oregonstate.edu/animals-livestock/beef/beef-cattle-alfalfa-meets-needs-protein-energy\" target=\"_blank\" rel=\"noopener\">Oregon State University Extension</a> says one ton of alfalfa hay holds as much protein as two-thirds of a ton of soybean meal, and about as much digestible energy as 25 bushels of corn.</p><p>Oregon State lists other reasons cattle people like it. Good alfalfa is high in carotene, the source of vitamin A. Winter-fed alfalfa lowers the risk of grass tetany at turnout compared with grass hay. Calcium matters most for lactating cows, growing replacement heifers and bulls.</p><p>Can you feed cows alfalfa hay? Yes, and the main worry people raise is bloat. Bloat is mostly a problem on lush, fresh alfalfa pasture. <a href=\"https://gov.mb.ca/agriculture/livestock/beef/prevention-of-pasture-bloat-in-cattle-grazing-alfalfa.html\" target=\"_blank\" rel=\"noopener\">Manitoba Agriculture</a> lists wilting or drying among the lower-risk conditions, because drying cuts the soluble proteins behind frothy bloat. If you are grazing alfalfa rather than feeding hay, that is a different set of rules.</p><p>One caution from UC Davis for dairy: very high-quality alfalfa fed near the end of gestation can contribute to milk fever because of its high potassium. Talk to your nutritionist about dry cow rations.</p></div>"
-  },
-  {
-   "id": "how-much-cow",
-   "title": "How much alfalfa hay to feed a cow",
-   "html": "<div class=\"prose\"><p>Most beef cows do not need a full alfalfa diet. Alfalfa works best as the high-protein part of a ration built on grass hay, stalks or other cheaper forage.</p><ul><li><b>Minerals:</b> Oregon State says 1 lb of alfalfa per 100 lb of body weight meets daily needs for calcium, magnesium, potassium, sulfur, iron, cobalt, manganese and zinc, and about two-thirds of the phosphorus. For a 1,300 lb cow that is 13 lb a day.</li><li><b>Supplement on poor forage:</b> NDSU beef specialist Kris Ringwall suggested 5 to 7 lb of alfalfa a day as a starting point for <a href=\"https://www.ag.ndsu.edu/dickinsonrec/archive/documents/grassland/beeftalk-articles/bt444.pdf\" target=\"_blank\" rel=\"noopener\">cows on low-quality winter forage</a>, balanced with a nutritionist's advice.</li></ul><p>Here is how that looks for 40 cows over a 150-day winter at 6 lb of alfalfa a day: 40 x 6 x 150 = 36,000 lb, or 18 tons of alfalfa. The rest of the ration comes from cheaper hay. Multiply the 18 tons by a local alfalfa price from the table above to see what the protein costs you.</p><p>For whole-herd hay planning, see <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">how many bales of hay per acre</a> and <a href=\"/learn/hay-prices/do-cows-eat-hay/\">do cows eat hay</a>. Feeder and cull cattle values are on the <a href=\"/cattle-prices/\">cattle prices</a> page.</p></div>"
-  },
-  {
-   "id": "sheep",
-   "title": "Can you feed sheep alfalfa hay?",
-   "html": "<div class=\"prose\"><p>Yes. Alfalfa is a good hay for sheep, especially ewes in late pregnancy and those nursing lambs. <a href=\"https://extension.psu.edu/feeding-the-flock\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> puts alfalfa at about 17% crude protein, against about 13% for a 50:50 mixed hay and about 10% for grass hay. Its ration tables show how much a ewe needs to eat each day:</p><div class=\"tbl\"><table><thead><tr><th>130 lb ewe, stage</th><th>Daily feed (Penn State)</th></tr></thead><tbody><tr><td>Not lactating, first 15 weeks of gestation</td><td>3 lb alfalfa or clover</td></tr><tr><td>Last 6 weeks of gestation</td><td>4.25 lb alfalfa, clover or mixed hay</td></tr><tr><td>First 8 weeks nursing a single</td><td>4 to 4.25 lb alfalfa or clover plus 1.5 to 1.75 lb corn</td></tr><tr><td>First 8 weeks nursing twins</td><td>4.5 lb alfalfa or clover plus 2 lb corn</td></tr></tbody></table></div><p>So is alfalfa hay good for sheep? For most of the flock, yes, but a dry ewe in early gestation only needs 3 lb a day, and straight alfalfa may give her more protein than she can use. Penn State's figures are what the ewe eats, not what goes in the feeder, so add for waste. Its lamb ration for a 90 lb lamb gaining 0.6 lb a day is 2 lb alfalfa plus 2 lb corn.</p><p>Goats are similar but not the same. See <a href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\">can goats eat alfalfa hay</a>, and check lamb and goat markets on the <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> page.</p></div>"
-  },
-  {
-   "id": "chickens",
-   "title": "Is alfalfa hay good for chickens?",
-   "html": "<div class=\"prose\"><p>Only as a small extra. Chickens are monogastric, with one stomach and no rumen, and <a href=\"https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/alfalfa-in-poultry-diets/\" target=\"_blank\" rel=\"noopener\">the Extension poultry network (University of Kentucky)</a> says alfalfa's high fiber limits its use in their diets. Long-stem hay is mostly fiber to a hen.</p><p>Alfalfa does bring two things poultry people value. It is a natural source of xanthophylls, the pigments that make egg yolks and chicken skin yellow. And research cited on the same page found high-alfalfa molting diets cut Salmonella shed in hen feces, and that feeding alfalfa worked as well as feed withdrawal to bring on a molt, with similar egg production afterward.</p><p>The practical rule: keep a complete layer feed as the diet and treat alfalfa leaves or a flake of leafy hay as something to scratch through. Do not buy alfalfa hay as the main feed for a flock.</p></div>"
-  },
-  {
-   "id": "what-is-it-good-for",
-   "title": "What is alfalfa hay good for? Matching hay to the animal",
-   "html": "<div class=\"prose\"><p>Pulling the sections together, here is a quick sorting table based on the sources above:</p><div class=\"tbl\"><table><thead><tr><th>Animal</th><th>Good fit?</th><th>Rule of thumb</th></tr></thead><tbody><tr><td>Horse, working or underweight</td><td>Yes</td><td>Up to half of 1.5 to 2% of body weight in hay</td></tr><tr><td>Horse, easy keeper</td><td>Little or none</td><td>Mature grass hay instead</td></tr><tr><td>Growing horse</td><td>With care</td><td>Keep Ca:P at 3:1 or under</td></tr><tr><td>Beef cow</td><td>Yes</td><td>About 5 to 7 lb a day on poor forage</td></tr><tr><td>Dairy cow</td><td>Yes</td><td>Main forage in many dairy rations</td></tr><tr><td>Ewe, late gestation or nursing</td><td>Yes</td><td>4 to 6 lb a day with grain, per Penn State</td></tr><tr><td>Chicken</td><td>Small extra</td><td>Complete feed first</td></tr></tbody></table></div><p>Alfalfa is the hay you buy when the animal needs more protein, energy or calcium than grass hay can give. When it doesn't, you are paying alfalfa prices for nutrients that end up in the urine.</p></div>"
-  },
-  {
-   "id": "how-long",
-   "title": "How long is alfalfa hay good for?",
-   "html": "<div class=\"prose\"><p>As long as it stays dry. <a href=\"https://beef.unl.edu/why-storage-not-age-determines-hay-quality/\" target=\"_blank\" rel=\"noopener\">University of Nebraska–Lincoln beef specialists</a> put it plainly in March 2026: time alone does not drive hay quality down, storage does. Dry hay stored inside with stable moisture and temperature can hold its quality for long periods. Once a bale gets wet and warm, microbes start working and dry matter is lost.</p><p>Their alfalfa example, starting at 58% TDN, shows how much storage matters:</p><div class=\"tbl\"><table><thead><tr><th>Storage</th><th>Energy kept</th><th>TDN</th></tr></thead><tbody><tr><td>Inside</td><td>100%</td><td>58%</td></tr><tr><td>Covered outside, off the ground</td><td>97%</td><td>56%</td></tr><tr><td>Uncovered outside, on the ground</td><td>87%</td><td>50%</td></tr></tbody></table></div><p>Vitamins are the exception. Oregon State notes that recently harvested hay has more vitamin A than hay stored a long time. For horses, older hay also tends to get dustier, and dust and mold matter more to a horse than to a cow. Test hay that has been through a summer, and look at it before you feed it. For more on bale shelf life, see <a href=\"/learn/hay-prices/how-long-does-a-hay-bale-last/\">how long does a hay bale last</a>.</p></div>"
-  }
- ],
- "faq": [
-  [
-   "How much alfalfa hay should I feed my horse a day?",
-   "Feed 1.5 to 2% of body weight in total hay, then keep alfalfa to half of that or less. For a 1,000 lb horse that is 15 to 20 lb of hay, with up to 7.5 to 10 lb of alfalfa. Easy keepers need less or none."
+  "faq": [
+    [
+      "How much alfalfa hay should I feed my horse a day?",
+      "Feed 1.5 to 2% of body weight in total hay, then keep alfalfa to half of that or less. For a 1,000 lb horse that is 15 to 20 lb of hay, with up to 7.5 to 10 lb of alfalfa. Easy keepers need less or none."
+    ],
+    [
+      "Can a horse live on alfalfa hay only?",
+      "Some do, but it is not the usual advice. Extension limits alfalfa to half of the roughage, Utah State prefers grass or a mix for idle horses, and UC Davis found most horses treated for enteroliths ate diets of at least 50% alfalfa."
+    ],
+    [
+      "Does alfalfa make horses hot?",
+      "The University of Kentucky article says there is no scientific basis for that. The real concern is extra calories leading to weight gain in horses that are not working."
+    ],
+    [
+      "Is alfalfa hay good for cows in winter?",
+      "Yes. Oregon State says winter-fed alfalfa lowers grass tetany risk at turnout, and NDSU suggested 5 to 7 lb a day for cows on low-quality winter forage."
+    ],
+    [
+      "Can you feed sheep alfalfa hay?",
+      "Yes. Penn State rations give a 130 lb ewe 3 lb of alfalfa a day in early gestation and 4.25 lb in late gestation, adding corn once she is nursing."
+    ]
   ],
-  [
-   "Can a horse live on alfalfa hay only?",
-   "Some do, but it is not the usual advice. Extension limits alfalfa to half of the roughage, Utah State prefers grass or a mix for idle horses, and UC Davis found most horses treated for enteroliths ate diets of at least 50% alfalfa."
+  "faqTitle": "Alfalfa hay feeding questions",
+  "sources": [
+    {
+      "name": "University of Kentucky Martin-Gatton CAFE Equine Programs, Heather Smith Thomas, All about feeding horses alfalfa: which horses benefit or should limit it, blister beetles, weeds, the 'hot' myth",
+      "url": "https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa"
+    },
+    {
+      "name": "Cooperative Extension (horses.extension.org), How much alfalfa hay do you feed a 1,200 pound horse (July 31, 2019): 1.5 to 2% of body weight, half of roughage, alfalfa vs grass protein, TDN and Ca:P",
+      "url": "https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/"
+    },
+    {
+      "name": "Utah State University Extension, Evans and McKendrick, Equine nutrition: forages (reviewed March 2010): Ca:P limits for growing horses, forage share, changing hay over 7 to 10 days",
+      "url": "https://extension.usu.edu/equine/research/equine-nutrition-forages.php"
+    },
+    {
+      "name": "UC Davis / UC ANR Publication 8303, Higginbotham et al., Alfalfa utilization for livestock (2008): horse protein and Ca:P, enteroliths, blister beetles, pregnant and lactating mares, dairy use",
+      "url": "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf"
+    },
+    {
+      "name": "Oregon State University Extension, Bohle and Hannaway, For beef cattle, alfalfa meets needs for protein and energy (2019, reviewed 2024): protein and energy equivalents, 1 lb per 100 lb mineral rule, vitamin A",
+      "url": "https://extension.oregonstate.edu/animals-livestock/beef/beef-cattle-alfalfa-meets-needs-protein-energy"
+    },
+    {
+      "name": "NDSU Dickinson Research Extension Center, Kris Ringwall, BeefTalk (Feb 26, 2009): 5 to 7 lb alfalfa a day for cows on poor winter forage",
+      "url": "https://www.ag.ndsu.edu/dickinsonrec/archive/documents/grassland/beeftalk-articles/bt444.pdf"
+    },
+    {
+      "name": "Manitoba Agriculture, Prevention of pasture bloat in cattle grazing alfalfa: wilting or drying lowers bloat risk",
+      "url": "https://gov.mb.ca/agriculture/livestock/beef/prevention-of-pasture-bloat-in-cattle-grazing-alfalfa.html"
+    },
+    {
+      "name": "Penn State Extension, Michael Fournier, Feeding the flock (updated Dec 2, 2025): sheep hay protein and ewe rations",
+      "url": "https://extension.psu.edu/feeding-the-flock"
+    },
+    {
+      "name": "Extension poultry (poultry.extension.org), Jacquie Jacob, University of Kentucky, Alfalfa in poultry diets: fiber limits, yolk pigments, molting research",
+      "url": "https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/alfalfa-in-poultry-diets/"
+    },
+    {
+      "name": "University of Nebraska–Lincoln Beef, Beckman, Volesky and Redfearn, Why storage, not age, determines hay quality (Mar 1, 2026): alfalfa energy retained by storage method",
+      "url": "https://beef.unl.edu/why-storage-not-age-determines-hay-quality/"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
   ],
-  [
-   "Does alfalfa make horses hot?",
-   "The University of Kentucky article says there is no scientific basis for that. The real concern is extra calories leading to weight gain in horses that are not working."
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. This guide is general feeding information, not veterinary advice; ask your vet or nutritionist about a specific animal. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "alfalfa-hay-windrows",
+    "small-square-hay-bales",
+    "loading-small-square-bales"
   ],
-  [
-   "Is alfalfa hay good for cows in winter?",
-   "Yes. Oregon State says winter-fed alfalfa lowers grass tetany risk at turnout, and NDSU suggested 5 to 7 lb a day for cows on low-quality winter forage."
-  ],
-  [
-   "Can you feed sheep alfalfa hay?",
-   "Yes. Penn State rations give a 130 lb ewe 3 lb of alfalfa a day in early gestation and 4.25 lb in late gestation, adding corn once she is nursing."
-  ]
- ],
- "faqTitle": "Alfalfa hay feeding questions",
- "sources": [
-  {
-   "name": "University of Kentucky Martin-Gatton CAFE Equine Programs, Heather Smith Thomas, All about feeding horses alfalfa: which horses benefit or should limit it, blister beetles, weeds, the 'hot' myth",
-   "url": "https://equine.mgcafe.uky.edu/news-story/all-about-feeding-horses-alfalfa"
-  },
-  {
-   "name": "Cooperative Extension (horses.extension.org), How much alfalfa hay do you feed a 1,200 pound horse (July 31, 2019): 1.5 to 2% of body weight, half of roughage, alfalfa vs grass protein, TDN and Ca:P",
-   "url": "https://horses.extension.org/how-much-alfalfa-hay-do-you-feed-a-1200-pound-horse-and-how-often/"
-  },
-  {
-   "name": "Utah State University Extension, Evans and McKendrick, Equine nutrition: forages (reviewed March 2010): Ca:P limits for growing horses, forage share, changing hay over 7 to 10 days",
-   "url": "https://extension.usu.edu/equine/research/equine-nutrition-forages.php"
-  },
-  {
-   "name": "UC Davis / UC ANR Publication 8303, Higginbotham et al., Alfalfa utilization for livestock (2008): horse protein and Ca:P, enteroliths, blister beetles, pregnant and lactating mares, dairy use",
-   "url": "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8303Livestock-reg.pdf"
-  },
-  {
-   "name": "Oregon State University Extension, Bohle and Hannaway, For beef cattle, alfalfa meets needs for protein and energy (2019, reviewed 2024): protein and energy equivalents, 1 lb per 100 lb mineral rule, vitamin A",
-   "url": "https://extension.oregonstate.edu/animals-livestock/beef/beef-cattle-alfalfa-meets-needs-protein-energy"
-  },
-  {
-   "name": "NDSU Dickinson Research Extension Center, Kris Ringwall, BeefTalk (Feb 26, 2009): 5 to 7 lb alfalfa a day for cows on poor winter forage",
-   "url": "https://www.ag.ndsu.edu/dickinsonrec/archive/documents/grassland/beeftalk-articles/bt444.pdf"
-  },
-  {
-   "name": "Manitoba Agriculture, Prevention of pasture bloat in cattle grazing alfalfa: wilting or drying lowers bloat risk",
-   "url": "https://gov.mb.ca/agriculture/livestock/beef/prevention-of-pasture-bloat-in-cattle-grazing-alfalfa.html"
-  },
-  {
-   "name": "Penn State Extension, Michael Fournier, Feeding the flock (updated Dec 2, 2025): sheep hay protein and ewe rations",
-   "url": "https://extension.psu.edu/feeding-the-flock"
-  },
-  {
-   "name": "Extension poultry (poultry.extension.org), Jacquie Jacob, University of Kentucky, Alfalfa in poultry diets: fiber limits, yolk pigments, molting research",
-   "url": "https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/alfalfa-in-poultry-diets/"
-  },
-  {
-   "name": "University of Nebraska–Lincoln Beef, Beckman, Volesky and Redfearn, Why storage, not age, determines hay quality (Mar 1, 2026): alfalfa energy retained by storage method",
-   "url": "https://beef.unl.edu/why-storage-not-age-determines-hay-quality/"
-  },
-  {
-   "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
-   "url": "https://mymarketnews.ams.usda.gov/"
-  }
- ],
- "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. This guide is general feeding information, not veterinary advice; ask your vet or nutritionist about a specific animal. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
- "images": [
-  "alfalfa-hay-windrows",
-  "small-square-hay-bales",
-  "loading-small-square-bales"
- ],
- "schema": "Article",
- "published": "2026-12-14",
- "modified": "2026-12-14"
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
 }

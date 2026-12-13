@@ -1,0 +1,114 @@
+{
+  "path": "/learn/livestock-auctions/",
+  "kind": "blog_category",
+  "kw": "livestock auction guide",
+  "title": "Livestock Auction Guide: How Sale Barns Work | BarnTicker",
+  "desc": "Livestock auction guide: what a sale barn owes sellers, auction vs video and private treaty sales, how USDA reports a sale, and how to read our barn pages.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Livestock auctions",
+      "/learn/livestock-auctions/"
+    ]
+  ],
+  "kick": "LIVESTOCK AUCTION GUIDES",
+  "h1": "Livestock auction guide",
+  "em": "Sale barns, sale types and USDA reports",
+  "h1plain": "Livestock auction guide: sale barns, sale types and USDA reports",
+  "lede": "This livestock auction guide explains what a sale barn is, what it must do for you under federal rules, and how ring, video, graded and private treaty sales differ. It also shows how USDA reports each sale and how to read the {{barns}} barn pages on BarnTicker, then links our auction and cattle price guides.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From USDA and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "what-is",
+      "title": "Livestock auction guide: what a sale barn is",
+      "html": "<div class=\"prose\"><p>A sale barn is a market that sells your animals for you and charges a commission. Federal rules call it a market agency selling on commission, and the <a href=\"https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency\" target=\"_blank\" rel=\"noopener\">USDA AMS Packers and Stockyards Division</a> sets what it owes the people who consign livestock there.</p><p>Those rules are worth knowing before you haul in. The barn must carry a bond, or a bond equivalent such as a trust fund or letter of credit, that protects sellers if it fails to pay. The minimum bond is $10,000, and the amount rises with the barn's average volume per sale. Sale money goes into a separate custodial account for shippers' proceeds. That account may pay only consignors, lawful charges against the consignment, and the barn's own commission and yardage.</p><p>After the sale, the barn must send you your money and a detailed sales report by the next business day. The report shows the number, weight and price of the animals sold, the sale date, and charges such as commission or yardage. Read it line by line. If a charge is on the check, it should be on the report.</p><p>Weight is where most of the money sits, so the scale rules matter too. Scales must be tested twice a year, at least 120 days apart. Every draft gets a printed or digital weight ticket. Only a trained weighmaster may weigh livestock, and they must check that the scale reads zero every 15 minutes or 15 drafts. You have the right to watch your cattle weighed and to ask for a reweigh.</p></div>"
+    },
+    {
+      "id": "types",
+      "title": "Types of livestock sales",
+      "html": "<div class=\"prose\"><p>The weekly ring sale is only one way to sell. <a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> compares the main methods in its feeder calf marketing guide.</p></div><div class=\"tbl\"><table><thead><tr><th>Sale type</th><th>How it works</th><th>Watch for</th></tr></thead><tbody><tr><td>Local auction</td><td>Cattle sell through the ring to the highest bidder, with prompt payment</td><td>You do not know the price until the animals sell</td></tr><tr><td>Tele-auction (board sale)</td><td>Cattle are listed on a board; buyers bid by phone or at the sale site, often without seeing them</td><td>A pencil shrink is agreed for each sale</td></tr><tr><td>Video auction</td><td>Cattle are shown by satellite or internet video to buyers in many places</td><td>Costs more than a tele-auction</td></tr><tr><td>Graded or pooled sale</td><td>Producers combine animals into large, even lots</td><td>Needs enough cattle to draw buyers, plus time to sort, grade and pen</td></tr><tr><td>Private treaty</td><td>You sell straight from the farm or ranch to a buyer</td><td>Generally unregulated, so you carry the risk of collecting payment</td></tr></tbody></table></div><div class=\"prose\"><p>In the 1999 Mississippi survey the guide cites, 56.3 percent of large beef operations and 74.0 percent of small ones sold through auctions. Only 7.2 percent of large and 0.5 percent of small operations regularly used video auctions. The guide also warns that calves can shrink up to 10 percent of their weight overnight, which is why shipping straight from the farm after a board or video sale can help.</p><p>Private treaty usually costs the least because you skip commission, hauling to the barn and some shrink. You still owe the $1 per head beef checkoff on every bovine you sell, and you have to collect it and send it in yourself.</p></div>"
+    },
+    {
+      "id": "usda-reports",
+      "title": "How USDA reports an auction",
+      "html": "<div class=\"prose\"><p>The prices you see for a sale barn come from USDA AMS Market News. Auction reporting is voluntary, according to the <a href=\"https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf\" target=\"_blank\" rel=\"noopener\">Market News reporter handbook</a>. Reporters gather the trade by watching it in person or on video, and by phone, email and website reviews. For each sale they record the location, date, sale type, class, quality, quantity, weight and price.</p><p>The handbook sets a deadline: livestock auction and video auction reports go out within 12 hours after the sale ends. A sale that runs over several days gets a preliminary report first, then a final one. Reporters also look at lot volume to judge how much weight a price deserves, so a line built on a few head tells you less than one built on a full pen.</p><p>Those reports are public on My Market News. BarnTicker reads them and puts each barn's latest sale on its own page, with the report date next to the numbers.</p></div>"
+    },
+    {
+      "id": "barn-pages",
+      "title": "How to use BarnTicker's barn pages",
+      "html": "<div class=\"prose\"><p>Start at <a href=\"/livestock-auctions/\">livestock auctions</a>, which lists all {{barns}} sale barns we track. Each barn page shows its newest USDA report, the head count, and prices by class and weight. A few to try:</p><ul><li><a href=\"/livestock-auctions/missouri/springfield/\">Springfield Livestock Marketing Center</a>, Missouri</li><li><a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo livestock auction</a>, Texas</li><li><a href=\"/livestock-auctions/iowa/kalona/\">Kalona sale barn</a>, Iowa</li><li><a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre livestock auction</a>, South Dakota</li><li><a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland Sale Stables</a>, Pennsylvania</li><li><a href=\"/livestock-auctions/arkansas/searcy/\">Searcy cattle auction</a>, Arkansas</li></ul><p>Then work through it in this order:</p><ol><li><b>Check the date.</b> A report from last week tells you more than one from last month. Our newest report is from {{lastReport}}.</li><li><b>Check the head count.</b> A big run gives a firmer average than a light one.</li><li><b>Match class and weight.</b> Compare your 550 lb steers with the 500 to 600 lb steer line, not with heifers or heavier cattle.</li><li><b>Do the math.</b> Price per head is weight in lb divided by 100, times the $/cwt price. Then take off commission, yardage and other charges from the sales report.</li></ol><p>For a whole state at once, use <a href=\"/cattle-prices/\">cattle prices by state</a>. Treat this livestock auction guide as the map and the barn pages as the numbers.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Livestock auction guides",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>How do cattle auctions work?</h3><p>Step by step from haul-in to payment, how $/cwt prices turn into a check, fees, shrink and the best months to sell calves.</p><p class=\"meta\"><span>Sale day</span><span>Fees and shrink</span></p></a></li></ul>"
+    },
+    {
+      "id": "related",
+      "title": "Related cattle price guides",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\"><p class=\"kick\">CATTLE PRICES</p><h3>How to read a cattle market report</h3><p>Receipts, trend words, M&amp;L grades and the $/cwt to $/head math on a USDA auction report.</p><p class=\"meta\"><span>Reports</span><span>Grades</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/what-is-a-cull-cow/\"><p class=\"kick\">CATTLE PRICES</p><h3>What is a cull cow?</h3><p>Why cows leave the herd, how slaughter cows are graded, and how they are priced at auction.</p><p class=\"meta\"><span>Slaughter cows</span><span>Grades</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/when-to-wean-calves/\"><p class=\"kick\">CATTLE PRICES</p><h3>When to wean calves</h3><p>Weaning age, three weaning methods, and how weaned and preconditioned calves sell at the sale barn.</p><p class=\"meta\"><span>Weaning</span><span>Calf weights</span></p></a></li></ul><div class=\"prose\"><p>More in <a href=\"/learn/cattle-prices/\">cattle price guides</a>, <a href=\"/learn/sheep-goat-prices/\">sheep and goat price guides</a>, or back to <a href=\"/learn/\">all guides</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Do I get paid the day of the sale?",
+      "Not always the same day. USDA rules require the barn to send your money and a detailed sales report by the next business day."
+    ],
+    [
+      "Can I watch my cattle being weighed?",
+      "Yes. Interested parties may witness the weighing at a regulated market, and you can ask for a reweigh."
+    ],
+    [
+      "What is the difference between a video auction and a sale barn auction?",
+      "At a sale barn the cattle go through the ring in person. In a video auction buyers bid on cattle shown by video, and the cattle usually ship from the farm after the sale."
+    ],
+    [
+      "How fast does USDA post an auction report?",
+      "The Market News handbook says livestock auction reports are released within 12 hours after the sale ends."
+    ]
+  ],
+  "faqTitle": "Livestock auction questions",
+  "sources": [
+    {
+      "name": "USDA AMS Packers and Stockyards Division, Market Agency Selling on Commission",
+      "url": "https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency",
+      "note": "bond, custodial account, next-business-day payment, sales report, scales and weighing"
+    },
+    {
+      "name": "Mississippi State University Extension, Marketing Feeder Calves (P2552)",
+      "url": "https://extension.msstate.edu/publications/marketing-feeder-calves",
+      "note": "sale types, 1999 survey shares, shrink, private treaty and checkoff"
+    },
+    {
+      "name": "USDA AMS Livestock, Poultry and Grain Market News, Reporter Handbook",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf",
+      "note": "voluntary auction reporting, data collected, 12-hour release"
+    }
+  ],
+  "images": [
+    "cattle-auction-sale-ring",
+    "livestock-auction-buyers",
+    "sale-barn-cattle-pens"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-14",
+  "modified": "2026-12-14",
+  "list": [
+    "/learn/livestock-auctions/how-do-cattle-auctions-work/",
+    "/learn/cattle-prices/how-to-read-cattle-market-report/",
+    "/learn/cattle-prices/what-is-a-cull-cow/",
+    "/learn/cattle-prices/when-to-wean-calves/"
+  ]
+}

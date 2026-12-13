@@ -1,0 +1,122 @@
+{
+  "path": "/learn/sheep-goat-prices/",
+  "kind": "blog_category",
+  "kw": "sheep and goat prices guide",
+  "title": "Sheep and Goat Prices Guide: Per Cwt, Classes | BarnTicker",
+  "desc": "Sheep and goat prices guide: per cwt vs per head math, kid, lamb and ewe classes, spring and holiday demand, and where the USDA auction reports come from.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Sheep and goat prices",
+      "/learn/sheep-goat-prices/"
+    ]
+  ],
+  "kick": "SHEEP AND GOAT PRICE GUIDES",
+  "h1": "Sheep and goat prices guide",
+  "em": "Units, classes and seasons",
+  "h1plain": "Sheep and goat prices guide: units, classes and seasons",
+  "lede": "This sheep and goat prices guide shows how lambs and goats are sold and priced at the sale barn, per cwt or per head, and which classes a USDA report lists. It covers the spring and holiday swings in goat prices and where the reports come from, then links our live sheep and goat prices.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From USDA and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "how-sold",
+      "title": "Sheep and goat prices guide: how they are sold",
+      "html": "<div class=\"prose\"><p>Most meat goats and lambs move through local sale barns. Oklahoma State's <a href=\"https://extension.okstate.edu/programs/meat-goat-production/site-files/docs/chapter-9-goat-marketing.pdf\" target=\"_blank\" rel=\"noopener\">goat marketing chapter</a> by JJ Jones notes that some barns hold a goat sale every week, while others run a special goat auction weekly or every other week, so you may have to haul farther to find one.</p><p>There are two other outlets. Production sales, run by a breed group, county association or a single breeder, mostly sell registered or commercial breeding stock and cost more to sell through than a regular auction. Direct sales off the farm skip the hauling and the commission, which is why the chapter calls them typically the best place to sell goats. The catch is that you have to find the buyers yourself and watch out for bad checks.</p></div>"
+    },
+    {
+      "id": "units",
+      "title": "Per cwt or per head: read the unit first",
+      "html": "<div class=\"prose\"><p>Lambs are mostly priced like cattle, in dollars per hundredweight (cwt), or 100 lb of live weight. The weekly USDA <a href=\"https://ams.prod.usda.gov/mnreports/SA_LS855.txt\" target=\"_blank\" rel=\"noopener\">National Sheep Summary</a> from the San Angelo, Texas, Market News office states that all sheep are sold per cwt unless the line says otherwise. Some replacement ewe lines in that report are quoted per head, and ewes with lambs at side can be quoted per family.</p><p>So check the unit on every line before you compare two prices. To move between the two:</p><ul><li><b>Per head = weight in lb ÷ 100 × $/cwt.</b></li><li><b>$/cwt = price per head ÷ (weight in lb ÷ 100).</b></li></ul><p>A worked example with round numbers, not market quotes: a 60 lb kid that brings $180 a head works out to $180 ÷ 0.6 = $300 per cwt. A 110 lb lamb at $250 per cwt brings 1.1 × $250 = $275 a head before commission. Light animals often look cheap per head and dear per cwt, so convert before you decide which barn paid more.</p></div>"
+    },
+    {
+      "id": "classes",
+      "title": "Classes on a sheep and goat report",
+      "html": "<div class=\"prose\"><p>Prices only compare within the same class and weight range. These are the classes you will see.</p></div><div class=\"tbl\"><table><thead><tr><th>Class</th><th>What it means</th></tr></thead><tbody><tr><td>Slaughter lambs</td><td>Lambs sold for meat, graded Choice and Prime 1-2 or 2-3</td></tr><tr><td>Feeder lambs</td><td>Lambs sold to be fed out, Medium and Large 1-2</td></tr><tr><td>Slaughter ewes</td><td>Older ewes sold for meat</td></tr><tr><td>Replacement ewes</td><td>Ewes sold for breeding, sometimes per head or per family</td></tr><tr><td>Kids</td><td>Goats under 9 months old, male or female</td></tr><tr><td>Yearlings</td><td>Goats 9 to 16 months old</td></tr><tr><td>Nannies</td><td>Mature females over 16 months, or bred earlier</td></tr><tr><td>Billies</td><td>Uncastrated males over 12 months</td></tr></tbody></table></div><div class=\"prose\"><p>Goats also carry a muscling score. The Market News <a href=\"https://www.vdacs.virginia.gov/pdf/slaughtergoatgrading.pdf\" target=\"_blank\" rel=\"noopener\">training manual for grading slaughter animals</a> (July 2002) describes Selection 1 as superior meat type conformation, Selection 2 as average and Selection 3 as inferior, narrow and angular. The same manual says there are no official goat grade standards; the Selections were written by Market News for reporting.</p></div>"
+    },
+    {
+      "id": "seasonal",
+      "title": "Seasonal and holiday demand",
+      "html": "<div class=\"prose\"><p>Goat prices follow the kid crop. In the Oklahoma State fact sheet <a href=\"https://extension.okstate.edu/fact-sheets/meat-goat-marketing-and-price-seasonality\" target=\"_blank\" rel=\"noopener\">Meat Goat Marketing and Price Seasonality</a> (AGEC-622, February 2017), JJ Jones and Kellie Curry Raper used USDA-reported goat auctions at San Angelo, Texas, and New Holland, Pennsylvania. Prices ran higher in spring, before most kids are born, then fell after kidding and hit bottom around August at both markets. San Angelo's spring highs were typically more than 10 percent above the annual average; New Holland's barely topped 5 percent but the pattern was steadier.</p><p>Holidays move prices too. The same fact sheet found that prices tend to rise two to three weeks before a holiday, even in a seasonally low month, and that many holiday dates shift by up to three weeks from year to year. Buyers want different weights for each one. Melanie Barkley of <a href=\"https://extension.psu.edu/marketing-lamb-and-goat-for-holidays\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> (updated April 25, 2024) lists these targets:</p></div><div class=\"tbl\"><table><thead><tr><th>Holiday</th><th>Lambs</th><th>Goat kids</th></tr></thead><tbody><tr><td>Western Easter</td><td>Milk-fed, 30 to 45 lb</td><td>20 to 40 lb, 30 lb best</td></tr><tr><td>Eastern (Orthodox) Easter</td><td>Milk-fed, 40 to 55 lb</td><td>25 to 50 lb</td></tr><tr><td>Ramadan and Eid al Fitr</td><td>60 to 80 lb</td><td>About 60 lb</td></tr><tr><td>Eid al Adha</td><td>Over 60 lb, yearlings preferred</td><td>Over 60 lb, yearlings preferred</td></tr><tr><td>Passover</td><td>Milk-fed, 30 to 55 lb</td><td>Not listed</td></tr><tr><td>Christmas</td><td>Milk-fed, 40 to 60 lb</td><td>Under 50 lb</td></tr><tr><td>Thanksgiving</td><td>Finished, 110 lb and heavier</td><td>Not listed</td></tr></tbody></table></div><div class=\"prose\"><p>Barkley notes that Christmas milk-fed animals bring a premium because ewes and does have to be bred outside their usual season, and that Ramadan is a good time to sell unblemished older animals. For ethnic markets she recommends selling lambs intact, with tails on and males not castrated. Plan breeding back from the holiday you are aiming at.</p></div>"
+    },
+    {
+      "id": "usda-reports",
+      "title": "Where the USDA sheep and goat reports come from",
+      "html": "<div class=\"prose\"><p>USDA AMS Market News reports sheep and goat sales at auction barns. At the barns we track, the sheep and goat lines come in the same USDA report as the cattle. The National Sheep Summary pulls lamb and ewe prices from several states into one weekly report. Goat reporting is newer: the Oklahoma State chapter says goat price data only goes back to around 2004, so long price histories are thin.</p><p>Our <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> page reads the sheep and goat sections of each barn report we track and lists the newest per-cwt price for goat kids, or slaughter lambs where kids are not quoted, barn by barn. Open a barn from there, or browse all {{barns}} <a href=\"/livestock-auctions/\">livestock auctions</a>, such as <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo</a> and <a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland</a>, to see every class and weight range USDA reported. Use this sheep and goat prices guide for the reasoning and the data page for this week's numbers.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Sheep and goat guides and prices",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\"><p class=\"kick\">HAY PRICES</p><h3>Can goats eat alfalfa hay?</h3><p>Yes, and milking does and kids do well on it. Protein and calcium, urinary stone risk and how much to feed.</p><p class=\"meta\"><span>Goats</span><span>Feeding</span></p></a></li><li><a class=\"card\" href=\"/sheep-goat-prices/\"><p class=\"kick\">LIVE PRICES</p><h3>Sheep and goat prices</h3><p>Goat kid and slaughter lamb prices by sale barn, from the newest USDA auction reports.</p><p class=\"meta\"><span>Weekly</span><span>$/cwt</span></p></a></li></ul><div class=\"prose\"><p>See also the <a href=\"/learn/livestock-auctions/\">livestock auction guides</a>, or go back to <a href=\"/learn/\">all guides</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Are goats sold by the pound or by the head?",
+      "It depends on the barn and the class. Check the unit on each report line, then convert: $/cwt equals the price per head divided by the weight in hundredweight."
+    ],
+    [
+      "When are goat prices highest?",
+      "In the Oklahoma State study of San Angelo and New Holland, spring was high and the low came around August. Prices also tend to rise two to three weeks before holidays."
+    ],
+    [
+      "What is a Selection 1 goat?",
+      "A heavily muscled goat with superior meat type conformation. Selection 1 to 3 are Market News reporting terms, not official USDA grades."
+    ],
+    [
+      "What weight kid do Easter buyers want?",
+      "Penn State lists 20 to 40 lb kids, 30 lb being best, for Western Easter, and 25 to 50 lb for Orthodox Easter."
+    ]
+  ],
+  "faqTitle": "Sheep and goat price questions",
+  "sources": [
+    {
+      "name": "Oklahoma State University Extension, JJ Jones and Kellie Curry Raper, Meat Goat Marketing and Price Seasonality (AGEC-622, Feb 2017)",
+      "url": "https://extension.okstate.edu/fact-sheets/meat-goat-marketing-and-price-seasonality",
+      "note": "spring and August price pattern, San Angelo and New Holland, pre-holiday rise"
+    },
+    {
+      "name": "Penn State Extension, Melanie Barkley, Marketing Lamb and Goat for Holidays (updated Apr 25, 2024)",
+      "url": "https://extension.psu.edu/marketing-lamb-and-goat-for-holidays",
+      "note": "holiday weights, Christmas premium, intact lambs"
+    },
+    {
+      "name": "USDA AMS Market News, National Sheep Summary (San Angelo, TX)",
+      "url": "https://ams.prod.usda.gov/mnreports/SA_LS855.txt",
+      "note": "sheep sold per cwt unless specified, report classes"
+    },
+    {
+      "name": "Federal-State Livestock Market News, Training Manual for USDA Standards for Grading Slaughter Animals (July 2002)",
+      "url": "https://www.vdacs.virginia.gov/pdf/slaughtergoatgrading.pdf",
+      "note": "goat classes by age, Selection 1 to 3, no official goat grades"
+    },
+    {
+      "name": "Oklahoma State University Extension, JJ Jones, Meat Goat Production Handbook, Chapter 9: Goat Marketing",
+      "url": "https://extension.okstate.edu/programs/meat-goat-production/site-files/docs/chapter-9-goat-marketing.pdf",
+      "note": "auction, production and direct sales; goat price data since about 2004"
+    }
+  ],
+  "images": [
+    "boer-goats-pasture",
+    "meat-goats-grazing",
+    "sheep-grazing-montana"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-14",
+  "modified": "2026-12-14",
+  "list": [
+    "/learn/hay-prices/can-goats-eat-alfalfa-hay/",
+    "/sheep-goat-prices/"
+  ]
+}

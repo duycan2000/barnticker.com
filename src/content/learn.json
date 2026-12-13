@@ -32,8 +32,8 @@
     {
       "id": "topics",
       "title": "Guide topics",
-      "sub": "Hay price guides are up now; cattle price guides come next.",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, how big it is, how many an acre makes, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>6 guides</span><span>Live auction numbers</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>What feeder cattle are, how they are graded and priced by the hundredweight, plus calving, weaning and cull cow guides.</p><p class=\"meta\"><span>4 guides</span><span>Sale barn math</span></p></a></li></ul>"
+      "sub": "Hay, cattle, livestock auction, and sheep and goat guides, each built on USDA reports.",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, how big it is, how many an acre makes, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>19 guides</span><span>Live auction numbers</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>What feeder cattle are, how they are graded and priced by the hundredweight, plus calving, weaning and cull cow guides.</p><p class=\"meta\"><span>18 guides</span><span>Sale barn math</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>Livestock auction guides</h3><p>What a sale barn owes sellers, ring, video and private treaty sales, how USDA reports a sale, and how to read our {{barns}} barn pages.</p><p class=\"meta\"><span>1 guide</span><span>Sale barns</span></p></a></li><li><a class=\"card\" href=\"/learn/sheep-goat-prices/\"><p class=\"kick\">SHEEP AND GOAT PRICES</p><h3>Sheep and goat price guides</h3><p>Per cwt or per head, kid and lamb classes, spring and holiday demand, and where the USDA sheep and goat reports come from.</p><p class=\"meta\"><span>1 guide</span><span>Live goat and lamb prices</span></p></a></li></ul>"
     },
     {
       "id": "three-numbers",
@@ -105,6 +105,8 @@
     "/learn/cattle-prices/",
     "/learn/cattle-prices/how-many-calves-can-a-cow-have/",
     "/learn/cattle-prices/when-to-wean-calves/",
-    "/learn/cattle-prices/what-is-a-cull-cow/"
+    "/learn/cattle-prices/what-is-a-cull-cow/",
+    "/learn/livestock-auctions/",
+    "/learn/sheep-goat-prices/"
   ]
 }

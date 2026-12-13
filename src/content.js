@@ -113,11 +113,11 @@ export function renderContent(spec0, D) {
   const imgs = imagesFor(s.images, s.kw);
   const ld = [crumbsLd(cr)];
   const pub = { "@type": "Organization", name: SITE.name, url: DOM + "/", logo: DOM + "/logo/favicon-final.svg" };
-  const author = SITE.author ? { "@type": "Person", name: SITE.author.name, url: DOM + SITE.author.path } : pub;
+  const author = SITE.author ? { "@type": SITE.author.type || "Person", name: SITE.author.name, url: DOM + SITE.author.path } : pub;
   if (s.schema === "Article") ld.push({ "@type": "Article", headline: s.h1plain || s.title, description: s.desc, datePublished: s.published, dateModified: s.modified, author, publisher: pub, mainEntityOfPage: DOM + s.path, image: imgs[0] ? DOM + "/img/" + imgs[0].lg[0] : undefined, keywords: s.kw });
   if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });
   if (s.schema === "AboutPage" || s.schema === "ContactPage" || s.schema === "WebPage") ld.push({ "@type": s.schema, name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, publisher: pub });
-  if (s.schema === "ProfilePage" && SITE.author) ld.push({ "@type": "ProfilePage", url: DOM + s.path, mainEntity: { "@type": "Person", name: SITE.author.name, jobTitle: SITE.author.role, worksFor: pub, sameAs: SITE.author.sameAs || [] } });
+  if (s.schema === "ProfilePage" && SITE.author) ld.push({ "@type": "ProfilePage", url: DOM + s.path, mainEntity: SITE.author.type === "Organization" ? { "@type": "Organization", name: SITE.author.name, url: DOM + SITE.author.path, parentOrganization: pub } : { "@type": "Person", name: SITE.author.name, jobTitle: SITE.author.role, worksFor: pub, sameAs: SITE.author.sameAs || [] } });
   if (s.faq && s.faq.length) ld.push(faqLd(s.faq));
   const html = page({ title: s.title, desc: s.desc, path: s.path, ld, body, imgs, strip: D.__strip });
   return { html, meta: { kind: s.kind, kw: s.kw, imgs: s.images, content: true } };

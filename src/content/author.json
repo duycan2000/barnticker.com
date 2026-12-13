@@ -1,1 +1,71 @@
-{"draft": true}
+{
+  "path": "/authors/barnticker-editorial-team/",
+  "kind": "trust",
+  "kw": "barnticker editorial team",
+  "title": "BarnTicker Editorial Team: How Our Guides Are Made",
+  "desc": "The BarnTicker editorial team writes plain hay and cattle price guides from USDA reports and extension research. How guides are drafted, checked and fixed.",
+  "crumbs": [["Home", "/"], ["About", "/about/"], ["BarnTicker editorial team", "/authors/barnticker-editorial-team/"]],
+  "kick": "AUTHOR · GUIDES AND METHODS · BUILT ON PUBLIC SOURCES",
+  "h1": "BarnTicker editorial team,",
+  "em": "and how our guides are made",
+  "h1plain": "BarnTicker editorial team, and how our guides are made",
+  "lede": "The BarnTicker editorial team writes the guides on this site: what a bale weighs, what hay costs per ton, and how to read a USDA market report. Guides are drafted with AI writing tools, every figure is checked against the source we cite or comes live from a USDA report, and each guide gets a separate review before it goes up.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "<a href=\"/about/\">About BarnTicker</a>",
+    "<a href=\"/about/data/\">How we report</a>"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "writes",
+      "title": "What the BarnTicker editorial team writes",
+      "html": "<div class=\"prose\"><p>We write two kinds of pages. The first is price guides built on USDA AMS Market News data: what hay is bringing per ton at the auctions we follow, what that works out to per bale, and how those numbers move from sale to sale. The second is how-to guides for people who buy and sell hay and cattle: how to estimate bale weight, how to compare a price per bale with a price per ton, and how to read the class, weight and grade rows on a sale barn report.</p><p>The price tables on barn, state and hay auction pages are not written by hand. They are built straight from USDA reports by the site itself, as our <a href=\"/about/data/\">data and methods page</a> explains. Our job is the words around those numbers, and the guides that help you use them.</p></div>"
+    },
+    {
+      "id": "process",
+      "title": "How a guide is made",
+      "html": "<div class=\"prose\"><p>Every guide goes through the same steps before it is published:</p><ol><li><b>Sources first.</b> We collect the USDA reports and extension publications the guide will rest on, and open each one.</li><li><b>Draft.</b> The text is drafted with AI writing tools, working only from those sources. A draft may not add a number, person or claim that is not in a cited source.</li><li><b>Live numbers.</b> Auction prices in a guide are not typed in. They are filled from the newest stored USDA report each time the page is built, with the report and its date named next to them.</li><li><b>Separate review.</b> A review step that did not write the draft reads the page for accuracy and plain writing, opens the cited sources and checks the figures against them. The review also uses AI tools and works from a written checklist. If it finds a problem, the draft goes back for fixes.</li><li><b>Final check.</b> A last check runs on the finished page before it is published. Only a page that passes it goes up.</li></ol><p>We tell you this because you should know how a page was made before you act on it. A guide is a starting point. For a sale, the USDA report and your own scale have the final word.</p></div>"
+    },
+    {
+      "id": "sources",
+      "title": "Where our facts come from",
+      "html": "<div class=\"prose\"><p>We use two kinds of sources. Prices come from <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA AMS MyMarketNews</a>, the free public home of the Market News reports. Farm practice, such as bale density, hay moisture and feeding math, comes from land-grant university extension services, such as <a href=\"https://extension.missouri.edu/\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension</a>, Penn State Extension and Texas A&amp;M AgriLife.</p><p>Each guide lists its sources at the bottom with the publisher, title and date, and says what we took from each one. If a fact is not in one of those sources, it does not go in the guide.</p></div>"
+    },
+    {
+      "id": "rules",
+      "title": "Editorial rules",
+      "html": "<div class=\"prose\"><ul><li><b>No paid placements.</b> No barn, hay dealer or seller pays to be mentioned or ranked in a guide.</li><li><b>Nothing copied from barn sites.</b> We do not take prices, sale schedules or photos from a sale barn's own website.</li><li><b>Numbers as reported.</b> USDA prices are shown as USDA reported them. Where a guide does math on top, such as turning a price per ton into a price per bale, it shows the formula so you can redo it with your own numbers.</li><li><b>Dates on every page.</b> Each guide shows the date it was last updated, and each live price shows the date of the USDA report it came from.</li><li><b>No personal bylines we cannot back up.</b> We credit our work to the BarnTicker editorial team rather than to a named expert, because we do not claim expert or veterinary review.</li></ul></div>"
+    },
+    {
+      "id": "corrections",
+      "title": "Corrections and revisions",
+      "html": "<div class=\"prose\"><p>If a figure on our site ever differs from the USDA report, the USDA report is the correct one. USDA sometimes revises a report after it is first posted. Each time we fetch a market we pull its last two weeks of reports again, so a revision to a recent report shows within about a week, and live prices in the guides follow it. Revisions to older reports are not picked up.</p><p>When a guide itself is wrong, such as a misread table from an extension source, we fix the text and change the page's updated date. The <a href=\"/about/\">about page</a> has the full picture of what the site covers and how often it updates.</p></div>"
+    },
+    {
+      "id": "work",
+      "title": "Our published work",
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGE</th><th>WHAT IT COVERS</th></tr></thead><tbody><tr><td><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?</a></td><td>Bale weights by size, a density test, and price per bale at three USDA-reported hay auctions</td></tr><tr><td><a href=\"/learn/\">Cattle and hay price guides</a></td><td>All our guides in one list</td></tr><tr><td><a href=\"/learn/hay-prices/\">Hay price guides</a></td><td>Guides on hay cost, bale weight and the per-ton math</td></tr><tr><td><a href=\"/about/data/\">Data and methods</a></td><td>Which USDA reports we use, every formula, and what we leave out</td></tr></tbody></table></div><p>More guides will be added to this list as they pass review.</p></div>"
+    },
+    {
+      "id": "contact",
+      "title": "Reaching us",
+      "html": "<div class=\"prose\"><p>There is no contact email yet. One will be added before the site goes public. Until then, our <a href=\"/contact/\">contact page</a> shows who can answer each kind of question: the USDA report for a price, the barn for a sale day, and USDA Market News for how a sale was graded.</p></div>"
+    }
+  ],
+  "faq": [
+    ["Who writes BarnTicker guides?", "Guides are credited to the BarnTicker editorial team. They are drafted with AI writing tools from cited USDA reports and university extension publications, then checked in a separate review step before they are published."],
+    ["Are BarnTicker guides reviewed by a vet or an extension specialist?", "No. We do not claim expert or veterinary review. Facts come from extension publications and USDA reports, which each guide names and links, so you can read the original yourself."],
+    ["Are the prices in the guides typed in by hand?", "No. Auction prices in a guide are filled from the newest stored USDA report each time the page is built, and the report and its date are shown next to them."],
+    ["How do I report a mistake?", "A contact email will be added before the site goes public. Until then, check the figure against the USDA report or extension source linked on the page. If they differ, the source is the correct one."]
+  ],
+  "sources": [
+    {"name": "USDA AMS, MyMarketNews: market reports and API", "url": "https://mymarketnews.ams.usda.gov/", "note": "source of every auction price in our guides"},
+    {"name": "University of Missouri Extension", "url": "https://extension.missouri.edu/", "note": "an example of the land-grant extension sources our how-to guides use"}
+  ],
+  "sourcesNote": "Each guide lists its own sources. How prices are turned into pages is set out on <a href=\"/about/data/\">our data page</a>.",
+  "images": ["usda-market-news-reporter", "hay-field-round-bales", "cattle-auction-sale-ring"],
+  "schema": "ProfilePage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

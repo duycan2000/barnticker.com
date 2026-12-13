@@ -4,7 +4,20 @@
   "kw": "barnticker editorial team",
   "title": "BarnTicker Editorial Team: How Our Guides Are Made",
   "desc": "The BarnTicker editorial team writes plain hay and cattle price guides from USDA reports and extension research. How guides are drafted, checked and fixed.",
-  "crumbs": [["Home", "/"], ["About", "/about/"], ["BarnTicker editorial team", "/authors/barnticker-editorial-team/"]],
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "BarnTicker editorial team",
+      "/authors/barnticker-editorial-team/"
+    ]
+  ],
   "kick": "AUTHOR · GUIDES AND METHODS · BUILT ON PUBLIC SOURCES",
   "h1": "BarnTicker editorial team,",
   "em": "and how our guides are made",
@@ -45,26 +58,50 @@
     {
       "id": "work",
       "title": "Our published work",
-      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGE</th><th>WHAT IT COVERS</th></tr></thead><tbody><tr><td><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?</a></td><td>Bale weights by size, a density test, and price per bale at three USDA-reported hay auctions</td></tr><tr><td><a href=\"/learn/\">Cattle and hay price guides</a></td><td>All our guides in one list</td></tr><tr><td><a href=\"/learn/hay-prices/\">Hay price guides</a></td><td>Guides on hay cost, bale weight and the per-ton math</td></tr><tr><td><a href=\"/about/data/\">Data and methods</a></td><td>Which USDA reports we use, every formula, and what we leave out</td></tr></tbody></table></div><p>More guides will be added to this list as they pass review.</p></div>"
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGE</th><th>WHAT IT COVERS</th></tr></thead><tbody><tr><td><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?</a></td><td>Bale weights by size, a density test, and price per bale at three USDA-reported hay auctions</td></tr><tr><td><a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">Hay vs straw</a></td><td>What each is, feed value, and when straw works as feed or bedding</td></tr><tr><td><a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">How many bales of hay per acre</a></td><td>Bales per acre by yield, crop and bale size</td></tr><tr><td><a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">Alfalfa vs timothy hay</a></td><td>Protein, energy and which animals each suits</td></tr><tr><td><a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">How many flakes in a bale of hay</a></td><td>Flakes per bale and weight per flake</td></tr><tr><td><a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">How big is a bale of hay</a></td><td>Bale dimensions and weights by type</td></tr><tr><td><a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">How many calves can a cow have</a></td><td>Calves per year and over a cow's working life</td></tr><tr><td><a href=\"/learn/cattle-prices/when-to-wean-calves/\">When to wean calves</a></td><td>Weaning age, methods and how weaned calves sell</td></tr><tr><td><a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">What is a cull cow</a></td><td>Why cows are culled and how cull cows are priced</td></tr><tr><td><a href=\"/learn/\">Cattle and hay price guides</a></td><td>All our guides in one list</td></tr><tr><td><a href=\"/learn/hay-prices/\">Hay price guides</a></td><td>Guides on hay cost, bale weight and the per-ton math</td></tr><tr><td><a href=\"/learn/cattle-prices/\">Cattle price guides</a></td><td>Guides on calves, weaning and cull cows</td></tr><tr><td><a href=\"/about/data/\">Data and methods</a></td><td>Which USDA reports we use, every formula, and what we leave out</td></tr></tbody></table></div><p>More guides will be added to this list as they pass review.</p></div>"
     },
     {
       "id": "contact",
       "title": "Reaching us",
-      "html": "<div class=\"prose\"><p>There is no contact email yet. One will be added before the site goes public. Until then, our <a href=\"/contact/\">contact page</a> shows who can answer each kind of question: the USDA report for a price, the barn for a sale day, and USDA Market News for how a sale was graded.</p></div>"
+      "html": "<div class=\"prose\"><p>Email the editorial team at <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>, for example to report a figure that does not match its source. Our <a href=\"/contact/\">contact page</a> also shows who can answer other kinds of question: the USDA report for a price, the barn for a sale day, and USDA Market News for how a sale was graded.</p></div>"
     }
   ],
   "faq": [
-    ["Who writes BarnTicker guides?", "Guides are credited to the BarnTicker editorial team. They are drafted with AI writing tools from cited USDA reports and university extension publications, then checked in a separate review step before they are published."],
-    ["Are BarnTicker guides reviewed by a vet or an extension specialist?", "No. We do not claim expert or veterinary review. Facts come from extension publications and USDA reports, which each guide names and links, so you can read the original yourself."],
-    ["Are the prices in the guides typed in by hand?", "No. Auction prices in a guide are filled from the newest stored USDA report each time the page is built, and the report and its date are shown next to them."],
-    ["How do I report a mistake?", "A contact email will be added before the site goes public. Until then, check the figure against the USDA report or extension source linked on the page. If they differ, the source is the correct one."]
+    [
+      "Who writes BarnTicker guides?",
+      "Guides are credited to the BarnTicker editorial team. They are drafted with AI writing tools from cited USDA reports and university extension publications, then checked in a separate review step before they are published."
+    ],
+    [
+      "Are BarnTicker guides reviewed by a vet or an extension specialist?",
+      "No. We do not claim expert or veterinary review. Facts come from extension publications and USDA reports, which each guide names and links, so you can read the original yourself."
+    ],
+    [
+      "Are the prices in the guides typed in by hand?",
+      "No. Auction prices in a guide are filled from the newest stored USDA report each time the page is built, and the report and its date are shown next to them."
+    ],
+    [
+      "How do I report a mistake?",
+      "Email contact@barnticker.com with the page address and the figure. You can also check it against the USDA report or extension source linked on the page. If they differ, the source is the correct one."
+    ]
   ],
   "sources": [
-    {"name": "USDA AMS, MyMarketNews: market reports and API", "url": "https://mymarketnews.ams.usda.gov/", "note": "source of every auction price in our guides"},
-    {"name": "University of Missouri Extension", "url": "https://extension.missouri.edu/", "note": "an example of the land-grant extension sources our how-to guides use"}
+    {
+      "name": "USDA AMS, MyMarketNews: market reports and API",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "source of every auction price in our guides"
+    },
+    {
+      "name": "University of Missouri Extension",
+      "url": "https://extension.missouri.edu/",
+      "note": "an example of the land-grant extension sources our how-to guides use"
+    }
   ],
   "sourcesNote": "Each guide lists its own sources. How prices are turned into pages is set out on <a href=\"/about/data/\">our data page</a>.",
-  "images": ["usda-market-news-reporter", "hay-field-round-bales", "cattle-auction-sale-ring"],
+  "images": [
+    "usda-market-news-reporter",
+    "hay-field-round-bales",
+    "cattle-auction-sale-ring"
+  ],
   "schema": "ProfilePage",
   "published": "2026-12-13",
   "modified": "2026-12-13"

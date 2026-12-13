@@ -121,7 +121,7 @@ export function renderContent(spec0, D) {
     : sectLayout(secs));
   const imgs = imagesFor(s.images, s.kw);
   const ld = [crumbsLd(cr)];
-  const pub = { "@type": "Organization", name: SITE.name, url: DOM + "/", logo: DOM + "/logo/favicon-final.svg" };
+  const pub = { "@type": "Organization", name: SITE.name, url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com" };
   const author = SITE.author ? { "@type": SITE.author.type || "Person", name: SITE.author.name, url: DOM + SITE.author.path } : pub;
   if (s.schema === "Article") ld.push({ "@type": "Article", headline: s.h1plain || s.title, description: s.desc, datePublished: s.published, dateModified: s.modified, author, publisher: pub, mainEntityOfPage: DOM + s.path, image: imgs[0] ? DOM + "/img/" + imgs[0].lg[0] : undefined, keywords: s.kw });
   if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });

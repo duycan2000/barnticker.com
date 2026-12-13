@@ -2,8 +2,8 @@
   "path": "/contact/",
   "kind": "trust",
   "kw": "contact barnticker",
-  "title": "Contact BarnTicker: Where to Get 4 Answers Fast | BarnTicker",
-  "desc": "Contact BarnTicker: what to check first when a price looks wrong, a barn is missing or a sale day is unclear, and when to ask USDA or the barn instead.",
+  "title": "Contact BarnTicker: Email and Where to Get Answers | BarnTicker",
+  "desc": "Contact BarnTicker at contact@barnticker.com, and what to check first when a price looks wrong, a barn is missing or a sale day is unclear.",
   "crumbs": [
     [
       "Home",
@@ -18,7 +18,7 @@
   "h1": "Contact",
   "em": "BarnTicker",
   "h1plain": "Contact BarnTicker",
-  "lede": "There is no way to contact BarnTicker directly yet: no email, phone or form. A contact email will be added here before the site goes public. Most questions people bring to a price site can be answered faster by the USDA report or the barn itself, and this page shows where to go for each one.",
+  "lede": "You can email BarnTicker at <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>. Many questions people bring to a price site are answered faster by the USDA report or the barn itself, so this page also shows where to go for each one.",
   "upd": [
     "Updated <b>Dec 13, 2026</b>",
     "Preview page"
@@ -28,7 +28,7 @@
     {
       "id": "before",
       "title": "Before you contact BarnTicker",
-      "html": "<div class=\"prose\"><p>BarnTicker is a reader of public USDA AMS Market News reports. We do not run a sale barn, buy or sell cattle or hay, or employ the market reporters. That means three groups can answer three kinds of questions:</p><div class=\"tbl\"><table><thead><tr><th>Your question</th><th>Who can answer it</th></tr></thead><tbody><tr><td>A price on our page does not match what you expected</td><td>The USDA report linked on that page</td></tr><tr><td>Sale time, consigning, hauling, special sales</td><td>The sale barn or hay auction</td></tr><tr><td>How USDA graded or reported a sale</td><td>USDA AMS Market News</td></tr><tr><td>How BarnTicker builds a number or page</td><td>Our <a href=\"/about/data/\">data and methods page</a></td></tr></tbody></table></div><p>Until a BarnTicker email is live, the steps below are the quickest way to an answer. Our current coverage is {{barns}} sale barns, {{cattleStates}} state cattle summaries and hay prices for {{hayStates}} states, built from {{reports}} USDA reports so far.</p></div>"
+      "html": "<div class=\"prose\"><p>BarnTicker is a reader of public USDA AMS Market News reports. We do not run a sale barn, buy or sell cattle or hay, or employ the market reporters. That means three groups can answer three kinds of questions:</p><div class=\"tbl\"><table><thead><tr><th>Your question</th><th>Who can answer it</th></tr></thead><tbody><tr><td>A price on our page does not match what you expected</td><td>The USDA report linked on that page</td></tr><tr><td>Sale time, consigning, hauling, special sales</td><td>The sale barn or hay auction</td></tr><tr><td>How USDA graded or reported a sale</td><td>USDA AMS Market News</td></tr><tr><td>How BarnTicker builds a number or page</td><td>Our <a href=\"/about/data/\">data and methods page</a></td></tr></tbody></table></div><p>For anything about BarnTicker itself, email <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>. For the rest, the steps below are the quickest way to an answer. Our current coverage is {{barns}} sale barns, {{cattleStates}} state cattle summaries and hay prices for {{hayStates}} states, built from {{reports}} USDA reports so far.</p></div>"
     },
     {
       "id": "price",
@@ -52,14 +52,14 @@
     },
     {
       "id": "later",
-      "title": "When a BarnTicker email arrives",
-      "html": "<div class=\"prose\"><p>BarnTicker is in preview, and its pages are kept out of search results until launch. A contact email will be added to this page before the site goes public. It will be the place to report a wrong number with the page and report date, or ask us to add a USDA-reported barn.</p><p>We do not collect anything from you here today. Our <a href=\"/privacy/\">privacy page</a> says what does happen when you load a page, and the <a href=\"/about/\">about page</a> explains what the site is and what it covers.</p></div>"
+      "title": "Email BarnTicker",
+      "html": "<div class=\"prose\"><p>Our email is <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>. Use it to report a wrong number, and include the page address and the report date you were looking at, or to ask us to add a sale barn or hay auction that has its own USDA report. We cannot help with consigning, hauling or selling cattle or hay: call the barn or auction for that.</p><p>When you email us, we use your address and message only to reply. Our <a href=\"/privacy/\">privacy page</a> says what happens when you load a page, and the <a href=\"/about/\">about page</a> explains what the site is and what it covers.</p></div>"
     }
   ],
   "faq": [
     [
       "Can I email or call BarnTicker?",
-      "Not yet. There is no BarnTicker email, phone number or contact form during the preview. An email will be added to this page before the site goes public."
+      "Yes, by email at contact@barnticker.com. There is no phone line or contact form. For sale times or consigning, call the sale barn directly."
     ],
     [
       "Can BarnTicker sell my cattle or hay?",

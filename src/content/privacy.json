@@ -28,12 +28,12 @@
     {
       "id": "summary",
       "title": "The BarnTicker privacy policy in plain words",
-      "html": "<div class=\"prose\"><ul><li>You do not sign up or log in. The calculators on barn and state price pages run in your browser: the numbers you type are not sent to us or stored.</li><li>We do not add analytics scripts, ad networks, tracking pixels or a newsletter. Cloudflare's dashboard shows us traffic totals, such as request and error counts, not who you are.</li><li>The site sets no cookies of its own. It saves one setting in your browser: whether you picked the light or dark background.</li><li>Cloudflare and Google receive the normal data any web request carries, such as your IP address and browser type.</li><li>We will update this page before we add analytics, ads or a contact form.</li></ul><p>The prices you see come from public USDA AMS Market News reports. Those reports are about markets, not about you.</p></div>"
+      "html": "<div class=\"prose\"><ul><li>You do not sign up or log in. The calculators on barn and state price pages run in your browser: the numbers you type are not sent to us or stored.</li><li>We do not add analytics scripts, ad networks, tracking pixels or a newsletter. Cloudflare's dashboard shows us traffic totals, such as request and error counts, not who you are.</li><li>The site sets no cookies of its own. It saves one setting in your browser: whether you picked the light or dark background.</li><li>Cloudflare and Google receive the normal data any web request carries, such as your IP address and browser type.</li><li>If you email us at <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>, we use your address and message only to reply to you. We do not add it to a mailing list or share it.</li><li>We will update this page before we add analytics, ads or a contact form.</li></ul><p>The prices you see come from public USDA AMS Market News reports. Those reports are about markets, not about you.</p></div>"
     },
     {
       "id": "collect",
       "title": "What we collect",
-      "html": "<div class=\"prose\"><p>Nothing directly. BarnTicker has no account system, no contact form, no comment box and no email signup, so there is no place where you hand us a name, email or phone number.</p><p>The \"What your cattle would bring\" calculator on barn and state price pages works out its sums in your browser. The head count, weight, price, shrink and commission you type are not sent to us or stored.</p><p>The site runs on a Cloudflare Worker. When you request a page, the Worker looks up the finished page in its database and sends it back. It does not write anything about your visit to that database. The database holds USDA report data and the pages built from it.</p><p>We also keep Cloudflare's logging feature for the Worker switched off, so we do not keep our own copy of visitor request logs.</p></div>"
+      "html": "<div class=\"prose\"><p>Nothing directly. BarnTicker has no account system, no contact form, no comment box and no email signup, so the only way you hand us a name or email address is by writing to <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a> yourself. We use that only to reply.</p><p>The \"What your cattle would bring\" calculator on barn and state price pages works out its sums in your browser. The head count, weight, price, shrink and commission you type are not sent to us or stored.</p><p>The site runs on a Cloudflare Worker. When you request a page, the Worker looks up the finished page in its database and sends it back. It does not write anything about your visit to that database. The database holds USDA report data and the pages built from it.</p><p>We also keep Cloudflare's logging feature for the Worker switched off, so we do not keep our own copy of visitor request logs.</p></div>"
     },
     {
       "id": "third",
@@ -63,7 +63,7 @@
     {
       "id": "contact",
       "title": "Contact",
-      "html": "<div class=\"prose\"><p>There is no BarnTicker email address yet. One will be added here and on the <a href=\"/contact/\">contact page</a> before the site goes public. Until then, see <a href=\"/about/\">about BarnTicker</a> for what the site is and the <a href=\"/about/data/\">data page</a> for where the numbers come from.</p></div>"
+      "html": "<div class=\"prose\"><p>Questions about this policy or about BarnTicker can go to <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>, which is also on the <a href=\"/contact/\">contact page</a>. See also <a href=\"/about/\">about BarnTicker</a> for what the site is and the <a href=\"/about/data/\">data page</a> for where the numbers come from.</p></div>"
     }
   ],
   "faq": [

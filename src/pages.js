@@ -19,9 +19,10 @@ const HUBS = {
   "/hay-prices/": "hub_hay",
   "/hay-prices/alfalfa/": "hub_alfalfa",
   "/sheep-goat-prices/": "hub_goat",
+  "/states/": "hub_states",
 };
 const SITEMAP = "/image-sitemap.xml";
-const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices" };
+const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices", hub_states: "cattle and hay prices by state" };
 const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -97,13 +98,33 @@ function lsRow(r) {
 }
 // Normalised hay row (auction "Price" section or direct "Report Details").
 function hayRow(r) {
-  return {
+  const o = {
     cls: r.class || r.commodity || "", q: r.quality || "", pkg: r.pkg || r.package || "",
     crop: r.crop || r.crop_Age || "", desc: r.desc && r.desc !== "None" ? r.desc : "",
     pu: r.price_Unit || r.price_unit || "", pmin: num(r.min_Price ?? r.price_Min), pmax: num(r.max_Price ?? r.price_Max),
     p: num(r.average_Price ?? r.wtd_Avg_Price), qty: num(r.current_Quantity ?? r.quantity) || 0,
     use: r.use || "", sale: r.sale_Type || "",
   };
+  // Some reports (e.g. Texas asking prices) give a range and a 0 average: use the middle of the range.
+  if (!o.p && o.pmin != null && o.pmax != null && o.pmax > 0) { o.p = (o.pmin + o.pmax) / 2; o.mid = true; }
+  return o;
+}
+
+// Per-bale summary for a hay class when a report has no per-ton prices.
+function baleSum(rows, re) {
+  const xs = rows.filter((r) => re.test(r.cls) && /bale/i.test(r.pu) && r.p);
+  if (!xs.length) return null;
+  const by = new Map(); for (const r of xs) { const k = r.pkg || ""; if (!by.has(k)) by.set(k, []); by.get(k).push(r); }
+  const [pkg, ys] = [...by.entries()].sort((a, b) => b[1].length - a[1].length)[0];
+  return { pkg, lo: Math.min(...ys.map((r) => r.pmin ?? r.p)), hi: Math.max(...ys.map((r) => r.pmax ?? r.p)), ask: ys.some((r) => /ask/i.test(r.sale)) };
+}
+
+// Hub/sibling table cell: per-ton average, or a per-bale range when that is all the report has.
+function hayCell(m, which) {
+  const v = m[which], b = m[which === "alfalfa" ? "alfBale" : "grassBale"];
+  if (v != null) return which === "alfalfa" ? [n2(v), "avg"] : n2(v);
+  if (b) return `${b.lo === b.hi ? n2(b.lo) : n2(b.lo) + "–" + n2(b.hi)}<span>per bale${b.pkg ? ", " + esc(b.pkg.toLowerCase()) : ""}</span>`;
+  return "–";
 }
 
 function weightLabel(r) {
@@ -709,15 +730,15 @@ async function renderHay(env, path, src, kind, strip) {
   for (const r of rowsSorted) { const k = hayKey(r); if (!agg.has(k)) agg.set(k, { r, rows: [] }); agg.get(k).rows.push(r); }
   const unitLbl = (pu) => (/bale/i.test(pu) ? "/bale" : /ton/i.test(pu) ? "/ton" : "");
   const body = [...agg.values()].map(({ r, rows }) => {
-    const p = wavg(rows, "p", "qty") ?? rows[0].p;
+    const p = wavg(rows, "p", "qty") ?? rows.reduce((t, x) => t + x.p, 0) / rows.length;
     const pmin = Math.min(...rows.map((x) => x.pmin ?? x.p)), pmax = Math.max(...rows.map((x) => x.pmax ?? x.p));
-    const pp = prevMap.has(hayKey(r)) ? wavg(prevMap.get(hayKey(r)), "p", "qty") ?? prevMap.get(hayKey(r))[0].p : null;
+    const pr = prevMap.get(hayKey(r)); const pp = pr ? wavg(pr, "p", "qty") ?? pr.reduce((t, x) => t + x.p, 0) / pr.length : null;
     const qty = rows.reduce((s, x) => s + x.qty, 0);
     const extra = [r.q, r.crop, r.desc, r.use].filter(Boolean).join(" · ");
     return [`${esc(hayLabel(r))}${extra ? `<span>${esc(extra)}</span>` : ""}`, qty ? n0(qty) : "–", pmin === pmax ? n2(pmin) : `${n2(pmin)}–${n2(pmax)}`, [`${n2(p)}${unitLbl(r.pu) === "/bale" ? "<span>per bale</span>" : ""}`, "avg"], chg(pp != null ? p - pp : null)];
   });
   const qtyHead = isAuction ? "TONS" : "QTY";
-  const resultsHtml = tbl(["DESCRIPTION", qtyHead, "PRICE RANGE", "AVG $/TON", "LAST REPORT"], body, { foot: `${isAuction ? "Sale of" : "Week of"} ${fmtDY(latest.date)} · prices per ton unless marked per bale · F.O.B.` });
+  const resultsHtml = tbl(["DESCRIPTION", qtyHead, "PRICE RANGE", "AVG $/TON", "LAST REPORT"], body, { foot: `${isAuction ? "Sale of" : "Week of"} ${fmtDY(latest.date)} · prices per ton unless marked per bale · F.O.B.${latest.rows.some((r) => r.mid) ? " · USDA gave asking-price ranges with no average, so AVG is the middle of each range" : ""}` });
 
   // Trend: the hay type with the most reports, per ton.
   const counts = new Map();
@@ -746,21 +767,25 @@ async function renderHay(env, path, src, kind, strip) {
   const grass = latest.rows.filter((r) => /grass/i.test(r.cls) && /ton/i.test(r.pu));
   const aAvg = alfalfa.length ? wavg(alfalfa, "p", "qty") ?? alfalfa[0].p : null;
   const gAvg = grass.length ? wavg(grass, "p", "qty") ?? grass[0].p : null;
+  const aBale = aAvg == null ? baleSum(latest.rows, /alfalfa/i) : null;
+  const gBale = gAvg == null ? baleSum(latest.rows, /grass/i) : null;
+  const baleFact = (lbl, b, hot) => b ? [`${lbl}, ${(b.pkg || "per bale").toUpperCase()}`.slice(0, 28), b.lo === b.hi ? "$" + n2(b.lo) : `$${n0(b.lo)}–${n0(b.hi)}`, `per bale${b.ask ? ", asking price" : ""}`, hot] : null;
   const lv = latest.vol;
   const factsHtml = facts([
     [isAuction ? "LAST SALE" : "LAST REPORT", fmtD(latest.date), lv && lv.tons ? `${n0(lv.tons)} tons` : dow(latest.date), false],
-    aAvg != null ? ["ALFALFA, ALL GRADES", "$" + n2(aAvg), "per ton, weighted", true] : null,
-    gAvg != null ? ["GRASS, ALL GRADES", "$" + n2(gAvg), "per ton, weighted", aAvg == null] : null,
+    aAvg != null ? ["ALFALFA, ALL GRADES", "$" + n2(aAvg), "per ton, weighted", true] : baleFact("ALFALFA", aBale, true),
+    gAvg != null ? ["GRASS, ALL GRADES", "$" + n2(gAvg), "per ton, weighted", aAvg == null && !aBale] : baleFact("GRASS", gBale, false),
     bNow && bPrev ? [cap(bLabel).toUpperCase().slice(0, 28), "$" + n2(bNow.v), `${chg(bNow.v - bPrev.v)[0]} on the last report`, false] : sd && sd.next && isAuction ? ["NEXT SALE", fmtD(sd.next), "expected", false] : null,
   ]);
 
   const { results: sib } = await env.DB.prepare("SELECT path, meta FROM pages WHERE kind IN ('state_hay','hay_auction') AND path != ? AND meta IS NOT NULL").bind(path).all();
   const sibs = sib.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).filter((o) => o.m.kind === kind);
-  const nearHtml = sibs.length ? tbl([isAuction ? "HAY AUCTION" : "STATE", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], sibs.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), o.m.alfalfa != null ? [n2(o.m.alfalfa), "avg"] : "–", o.m.grass != null ? n2(o.m.grass) : "–"])) : "";
+  const nearHtml = sibs.length ? tbl([isAuction ? "HAY AUCTION" : "STATE", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], sibs.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), hayCell(o.m, "alfalfa"), hayCell(o.m, "grass")])) : "";
 
   const qs = [];
   if (isAuction && sd) qs.push([`When is the ${esc(name)}?`, `USDA reports for this auction have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports. Check the auction's own website before you haul.`]);
   if (aAvg != null || gAvg != null) qs.push([isAuction ? `What did hay bring at the last sale in ${esc(town || name)}?` : `What is hay selling for in ${esc(stName)}?`, `In the USDA report for ${fmtDY(latest.date)}${aAvg != null ? `, alfalfa averaged $${n2(aAvg)} a ton across all grades` : ""}${gAvg != null ? `${aAvg != null ? " and" : ","} grass hay averaged $${n2(gAvg)} a ton` : ""}. Prices vary a lot with quality and bale type, so check the table for your hay.`]);
+  if (aAvg == null && gAvg == null && (aBale || gBale)) qs.push([`What is hay selling for in ${esc(stName)}?`, `The USDA report for ${fmtDY(latest.date)} lists prices per bale${(aBale || gBale).ask ? ", as asking prices," : ""} with no per-ton average${aBale ? `. Alfalfa in ${esc(lc(aBale.pkg) || "small")} bales ran $${n2(aBale.lo)} to $${n2(aBale.hi)} a bale` : ""}${gBale ? `${aBale ? ", and grass" : ". Grass"} hay in ${esc(lc(gBale.pkg) || "small")} bales ran $${n2(gBale.lo)} to $${n2(gBale.hi)} a bale` : ""}. Check the table for each quality and bale type.`]);
   qs.push(["What do the quality grades mean?", "USDA grades hay from Supreme to Utility mainly by its forage test (relative feed value and crude protein). Better tests bring more per ton."]);
 
   const kw = kwFor(path, isAuction ? name.toLowerCase() : `${stName} hay prices`.toLowerCase());
@@ -796,12 +821,12 @@ async function renderHay(env, path, src, kind, strip) {
     desc: isAuction ? `${ksent(kw)} results from USDA: alfalfa and grass hay prices per ton by bale type and quality, tons sold, sale days and the price trend.` : `${ksent(kw)} this week from the USDA direct hay report: alfalfa, grass and mixed hay per ton by quality and bale type, with the price trend.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: hayImgs,
   });
-  return { html, meta: { imgs: hayImgs.map((i) => i.slug), kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]), grassRows: grass.slice(0, 30).map((r) => [r.q, r.pkg, r.p, r.pu]), narr: String(narr || "").slice(0, 500), prevAlf: prev ? (() => { const a = prev.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu)); return a.length ? wavg(a, "p", "qty") ?? a[0].p : null; })() : null } };
+  return { html, meta: { imgs: hayImgs.map((i) => i.slug), kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, alfBale: aBale, grassBale: gBale, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]), grassRows: grass.slice(0, 30).map((r) => [r.q, r.pkg, r.p, r.pu]), narr: String(narr || "").slice(0, 500), prevAlf: prev ? (() => { const a = prev.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu)); return a.length ? wavg(a, "p", "qty") ?? a[0].p : null; })() : null } };
 }
 
 // ---------- hubs ----------
 
-async function renderHub(env, path, kind) {
+export async function renderHub(env, path, kind) {
   const strip = await stripInfo(env);
   const { results } = await env.DB.prepare("SELECT path, meta FROM pages WHERE meta IS NOT NULL AND kind IS NOT NULL").all();
   const all = results.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).filter((o) => o.m.kind);
@@ -811,7 +836,7 @@ async function renderHub(env, path, kind) {
   const hayA = all.filter((o) => o.m.kind === "hay_auction");
   let cr, title, desc, kick, h1, em, lede, blocks, factsHtml = "";
   const barnRow = (o) => [`<a href="${o.path}">${esc(o.m.name)}</a><span>${esc(o.m.town)}, ${esc(o.m.state)}</span>`, `${fmtD(o.m.last)}<span>${dow(o.m.last).slice(0, 3)}</span>`, o.m.head ? n0(o.m.head) : "–", o.m.bench ? [`${n2(o.m.bench.v)}<span>${esc(o.m.bench.label)}</span>`, "avg"] : "–", chg(o.m.bench?.chg)];
-  const hayRowH = (o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), o.m.alfalfa != null ? [n2(o.m.alfalfa), "avg"] : "–", o.m.grass != null ? n2(o.m.grass) : "–"];
+  const hayRowH = (o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), hayCell(o.m, "alfalfa"), hayCell(o.m, "grass")];
   const sgRow = (o) => [barnRow(o)[0], barnRow(o)[1], barnRow(o)[2], o.m.sg ? [`${n2(o.m.sg.v)}<span>${esc(o.m.sg.label)} · ${n0(o.m.sg.hc)} hd</span>`, "avg"] : "–", chg(o.m.sg?.chg)];
   const latestOf = (xs) => xs.map((o) => o.m.last).sort().at(-1);
 
@@ -877,6 +902,41 @@ async function renderHub(env, path, kind) {
       ["perbale", "Hay prices per bale", HAY_PER_BALE, "USDA mostly reports hay per ton. Here is how to turn that into a price per bale."],
       ["more", "Alfalfa prices", '<ul class="rel"><li><a href="/hay-prices/alfalfa/">Alfalfa hay prices by market and grade</a></li><li><a href="/learn/hay-prices/">Hay price guides</a></li></ul>'],
       ["sources", "Sources and method", '<div class="prose"><p>From <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> direct hay reports (by state) and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
+    ];
+  } else if (kind === "hub_states") {
+    const STATE_N = new Set([...states, ...hayS, ...barns, ...hayA].map((o) => o.m.state).filter(Boolean)).size;
+    cr = [["Home", "/"], ["States", path]];
+    title = `Cattle and Hay Prices by State (${STATE_N} States) | BarnTicker`;
+    desc = "Cattle and hay prices by state: each state we track with its USDA weekly cattle summary, hay report, sale barns and hay auctions on one list.";
+    kick = "STATES · CATTLE · HAY · USDA"; h1 = "Cattle and hay prices"; em = "by state";
+    lede = "Every state BarnTicker tracks, with its weekly feeder cattle price, its hay price and the sale barns and hay auctions we report on. Select a state page for the full report.";
+    const by = new Map();
+    const slot = (code) => { if (!by.has(code)) by.set(code, { cattle: null, hay: null, barns: [], hayA: [] }); return by.get(code); };
+    for (const o of states) slot(o.m.state).cattle = o;
+    for (const o of hayS) slot(o.m.state).hay = o;
+    for (const o of barns) slot(o.m.state).barns.push(o);
+    for (const o of hayA) slot(o.m.state).hayA.push(o);
+    const codes = [...by.keys()].filter((c) => c).sort((a, b) => (STATES[a] || a).localeCompare(STATES[b] || b));
+    const nm = (c) => esc(STATES[c] || c);
+    factsHtml = facts([["STATES", String(codes.length), "with at least one page", true], ["CATTLE STATES", String(states.length), "USDA weekly summaries", false], ["HAY STATES", String(hayS.length), "USDA direct hay reports", false], ["SALE BARNS", String(barns.length), "USDA-reported", false]]);
+    const rows = codes.map((c) => { const e = by.get(c); return [
+      `<b>${nm(c)}</b><span>${esc(c)}</span>`,
+      e.cattle ? (e.cattle.m.bench ? [`<a href="${e.cattle.path}">${n2(e.cattle.m.bench.v)}</a><span>steers 5–6, $/cwt</span>`, "avg"] : `<a href="${e.cattle.path}">Cattle prices</a>`) : "–",
+      e.hay ? (e.hay.m.alfalfa != null || e.hay.m.grass != null ? [`<a href="${e.hay.path}">${e.hay.m.alfalfa != null ? n2(e.hay.m.alfalfa) : n2(e.hay.m.grass)}</a><span>${e.hay.m.alfalfa != null ? "alfalfa" : "grass"}, $/ton</span>`, "avg"] : e.hay.m.alfBale || e.hay.m.grassBale ? (() => { const b = e.hay.m.alfBale || e.hay.m.grassBale; return `<a href="${e.hay.path}">${n2(b.lo)}–${n2(b.hi)}</a><span>${e.hay.m.alfBale ? "alfalfa" : "grass"}, per bale</span>`; })() : `<a href="${e.hay.path}">Hay prices</a>`) : "–",
+      e.barns.length ? String(e.barns.length) : "–",
+      e.hayA.length ? String(e.hayA.length) : "–",
+    ]; });
+    const list = codes.map((c) => { const e = by.get(c); const links = [
+      e.cattle ? `<a href="${e.cattle.path}">${nm(c)} cattle prices</a>` : "",
+      e.hay ? `<a href="${e.hay.path}">${nm(c)} hay prices</a>` : "",
+      ...e.barns.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
+      ...e.hayA.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
+    ].filter(Boolean); return `<li>${nm(c)}<small>${links.join(" · ")}</small></li>`; }).join("");
+    blocks = [
+      ["bystate", "Latest prices in each state", tbl(["STATE", "FEEDER STEERS", "HAY", "SALE BARNS", "HAY AUCTIONS"], rows, { foot: "Feeder steers: medium and large 1, 500–600 lb, head-weighted weekly state average. Hay: all grades, weighted by quantity, from the latest USDA report. A dash means we have no page of that kind for the state yet." }), "States in alphabetical order. Select a price for the state's full page."],
+      ["pages", "Every page by state", `<ul class="rel">${list}</ul>`, "Cattle, hay, sale barn and hay auction pages for each state."],
+      ["what", "How cattle and hay prices by state are reported", `<div class="prose"><p><b>Cattle prices by state</b> come from the USDA weekly cattle auction summary for that state: feeder steers and heifers by weight, slaughter cows and bulls, and the week's head count. <b>Hay prices by state</b> come from the USDA direct hay report: alfalfa and grass hay by quality grade and bale type, per ton. <b>Sale barn pages</b> show one barn's latest USDA-reported sale, and <b>hay auction pages</b> show one hay auction's latest sale.</p><p>Not every state has every kind of report. USDA publishes weekly cattle summaries and hay reports for some states and not others, so a state can have a hay page and no cattle page, or the other way round.</p></div>`],
+      ["sources", "Sources and method", '<div class="prose"><p>All figures come from <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> reports. We refresh each page when USDA publishes a new report. See <a href="/about/data/">our data</a> for how we calculate averages.</p></div>'],
     ];
   } else {
     cr = [["Home", "/"], ["Sheep and goat prices", path]];

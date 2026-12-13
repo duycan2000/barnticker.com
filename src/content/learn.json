@@ -1,0 +1,101 @@
+{
+  "path": "/learn/",
+  "kind": "blog_home",
+  "kw": "cattle and hay price guides",
+  "title": "Cattle and Hay Price Guides in Plain English | BarnTicker",
+  "desc": "Cattle and hay price guides built on USDA auction reports: read $/cwt and $/ton prices, turn tons into a price per bale, and check this week's numbers.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ]
+  ],
+  "kick": "GUIDES · CATTLE, HAY, SALE BARNS",
+  "h1": "Cattle and hay price guides",
+  "h1plain": "Cattle and hay price guides",
+  "lede": "Our cattle and hay price guides answer the questions buyers and sellers ask at the sale barn: what a bale weighs, what it costs, and how to read a USDA market report. Every auction price in them comes from a USDA report and updates when a new one comes in.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "<b>{{reports}}</b> USDA reports since {{firstReport}}"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "featured",
+      "title": "Start here: what a round bale weighs",
+      "html": "<div class=\"feat\"><div><p class=\"kick\">NEWEST GUIDE · HAY PRICES</p><h3><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?</a></h3><p>Bale weights by size and density, and the one line of math that turns a $/ton auction price into a price per bale. Read it before you pay by the bale or sell by the ton.</p><p><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">Read the bale weight guide</a></p></div><p class=\"num\">{{rvAlfBale1100}}<small>ONE 1,100 LB ALFALFA ROUND BALE AT {{rvAlfRound}}/TON, {{rvName}}, {{rvDate}}</small></p></div><div class=\"prose\"><p>That figure is not typed in. It is the {{rvName}} large round alfalfa average from the USDA report of {{rvDate}}, multiplied out for one 1,100 lb bale, and it changes when the next report comes in. Every auction price on our guides works the same way.</p></div>"
+    },
+    {
+      "id": "topics",
+      "title": "Guide topics",
+      "sub": "Hay price guides are up now; cattle price guides come next.",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>1 guide</span><span>More on the way</span></p></a></li><li><div class=\"card\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>How feeder and slaughter cattle are priced at the sale barn, by weight class and grade. This section is being written now.</p><p class=\"meta\"><span><b>Coming soon</b></span></p></div></li></ul>"
+    },
+    {
+      "id": "three-numbers",
+      "title": "The three numbers behind our cattle and hay price guides",
+      "html": "<div class=\"prose\"><p>Almost every USDA market report you will read on BarnTicker comes down to three numbers. Learn these and you can read any sale barn or hay auction page in a minute.</p><p><b>1. Dollars per hundredweight ($/cwt).</b> Cattle sell by the hundredweight, which is 100 lb. To get the price of one animal, divide its weight by 100 and multiply by the $/cwt price. A 550 lb steer is 5.5 hundredweight, so it brings 5.5 times the quoted price. A 750 lb steer brings 7.5 times the price, but its $/cwt is usually lower than the lighter calf's, so check the weight class before you compare two numbers.</p><p><b>2. Dollars per ton, F.O.B.</b> Hay sells by the ton (2,000 lb) at the auctions USDA reports on. F.O.B. means the price at the sale or the farm, with no freight added. To turn it into a price per bale, multiply the $/ton price by the bale weight and divide by 2,000. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton. For a 1,100 lb bale: {{rvAlfRound}} × 1,100 ÷ 2,000 = {{rvAlfBale1100}}. A lighter 880 lb bale at the same price per ton is worth {{rvAlfBale880}}.</p><p><b>3. Receipts: head or tons.</b> Each report says how much sold: head of cattle at a barn, tons of hay at an auction. {{rvName}} moved {{rvTons}} tons on its last report. Receipts tell you how much weight to put on a price. An average built on a big run of cattle or a full day of hay says more about the market than one built on a few lots.</p><p>Put the three together and you can check any price someone quotes you. If a neighbor offers round bales at a flat price each, weigh a couple, do the math, and compare it with the latest auction average per ton.</p></div>"
+    },
+    {
+      "id": "use-the-data",
+      "title": "How to use the price pages",
+      "sub": "Live pages, filled from USDA reports.",
+      "html": "<ul class=\"rel\"><li><a href=\"/cattle-prices/\">Feeder cattle prices by state<small>{{cattleStates}} states</small></a></li><li><a href=\"/livestock-auctions/\">Sale barn reports<small>{{barns}} barns</small></a></li><li><a href=\"/hay-prices/\">Hay prices by state<small>{{hayStates}} states</small></a></li><li><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley Hay Auction<small>{{rvDate}}</small></a></li><li><a href=\"/sheep-goat-prices/\">Sheep and goat prices<small>weekly</small></a></li></ul><div class=\"prose\"><p>Use the data pages for the numbers and the guides for the reasoning behind them. A good routine: check <a href=\"/cattle-prices/\">cattle prices</a> for the weight class you sell, then open the nearest barn under <a href=\"/livestock-auctions/\">livestock auctions</a> to see how its last sale compares. For hay, start with <a href=\"/hay-prices/\">hay prices by state</a>, then look at an auction such as <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a> where you can see each lot by grade and bale type.</p></div>"
+    },
+    {
+      "id": "jobs",
+      "title": "Pick the job in front of you",
+      "html": "<ol class=\"steps\"><li><b>Selling calves</b><span>Find your weight class on <a href=\"/cattle-prices/\">cattle prices</a>, then multiply $/cwt by weight ÷ 100.</span></li><li><b>Buying hay for winter</b><span>Read <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">what a bale weighs</a>, then compare <a href=\"/hay-prices/\">prices per ton</a>.</span></li><li><b>Selling hay</b><span>Check the grade and bale type at <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a>, <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota</a> or <a href=\"/hay-auctions/pipestone-mn/\">Pipestone</a> before you set a price.</span></li><li><b>Sheep and goats</b><span>See <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> from the USDA reports we track.</span></li></ol>"
+    },
+    {
+      "id": "coverage",
+      "title": "What we cover",
+      "html": "<div class=\"prose\"><p>BarnTicker reads USDA AMS Market News reports and turns them into one page per market. Right now that is:</p></div><div class=\"prose\"><ul><li><b>{{barns}}</b> sale barns, each with its latest cattle sale</li><li><b>{{cattleStates}}</b> state cattle summaries</li><li><b>{{hayStates}}</b> state hay reports</li><li><b>{{hayAuctions}}</b> hay auctions: Rock Valley (Iowa), Dakota (Corsica, South Dakota) and Pipestone (Minnesota)</li><li><b>{{reports}}</b> USDA reports stored since {{firstReport}}, the newest from {{lastReport}}</li></ul><p>We do not survey buyers or set prices. If a number is on the site, it came from a USDA report, and the page says which one and what date.</p></div>"
+    },
+    {
+      "id": "next",
+      "title": "Guides we are writing next",
+      "html": "<div class=\"prose\"><p>These hay guides are next. Each will answer the question in the first two sentences and use live auction numbers where they help.</p></div><div class=\"prose\"><ul><li>The difference between hay and straw</li><li>How many bales of hay per acre</li><li>Alfalfa vs timothy hay</li><li>How many flakes in a bale</li><li>How big is a bale of hay</li></ul><p>Cattle guides follow, starting with how feeder cattle are priced by weight class.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Where do BarnTicker prices come from?",
+      "From USDA AMS Market News reports for each sale barn, state and hay auction we track. We store each report and fill the numbers on the page from it, with the report date shown next to the price."
+    ],
+    [
+      "How often do the numbers change?",
+      "We check for new USDA reports several times a day. A barn or hay auction page changes after that market holds a sale and USDA posts the report, usually by our next evening or morning check."
+    ],
+    [
+      "Why is hay priced by the ton when I buy it by the bale?",
+      "The auctions USDA reports on sell large bales by weight, so the report gives $/ton. Multiply the $/ton price by your bale weight and divide by 2,000 to get a price per bale."
+    ],
+    [
+      "Is the auction price what I will pay delivered?",
+      "No. Hay prices in the reports are F.O.B., the price at the sale with no freight. Add trucking from the auction or farm to your place before you compare it with a delivered offer."
+    ]
+  ],
+  "faqTitle": "Questions about our guides",
+  "sources": [
+    {
+      "name": "USDA AMS, MyMarketNews: free market reports on hundreds of farm commodities, where the sale barn and hay auction reports we use are published",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "images": [
+    "cattle-auction-sale-ring",
+    "hay-field-round-bales",
+    "usda-market-news-reporter"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "list": [
+    "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/"
+  ]
+}

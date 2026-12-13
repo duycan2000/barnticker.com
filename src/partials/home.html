@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cattle Auction &amp; Hay Prices by State | BarnTicker</title>
+<title>Cattle Auction and Hay Prices by State | BarnTicker</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Weekly cattle auction results, sale barn reports and hay prices for every U.S. state, built from USDA AMS Market News. Compare $/cwt and $/ton before you sell or buy.">
+<meta name="description" content="Cattle auction and hay prices from USDA Market News: weekly sale barn results by state, steer and heifer prices by weight, and hay per ton by grade.">
 <link rel="canonical" href="https://barnticker.com/">
 <meta name="theme-color" content="#F2EDE0" id="tc">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BarnTicker">
-<meta property="og:title" content="Cattle Auction &amp; Hay Prices by State">
+<meta property="og:title" content="Cattle Auction and Hay Prices by State">
 <meta property="og:description" content="Sale barn results and hay prices for every U.S. state, from USDA AMS Market News.">
 <meta property="og:url" content="https://barnticker.com/">
 {{OGIMG}}
@@ -475,7 +475,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
    <a href="/cattle-prices/">Cattle prices</a>
    <a href="/livestock-auctions/">Sale barns</a>
    <a href="/hay-prices/">Hay prices</a>
-   <a href="/states/">States</a>
+   <a href="/cattle-prices/">States</a>
    <a href="/learn/">Guides</a>
   </nav>
   <div class="seg" role="group" aria-label="Background"><button type="button" class="d" data-s="dark" aria-pressed="false" aria-label="Dark background"><i aria-hidden="true"></i><b>Dark</b></button><button type="button" class="l" data-s="light" aria-pressed="true" aria-label="Light background"><i aria-hidden="true"></i><b>Light</b></button></div>
@@ -492,12 +492,12 @@ html.menu-open,html.menu-open body{overflow:hidden}
     <div>
      <p class="mlab">POPULAR STATES</p>
      <div class="mstates">
-      <a href="/states/texas/">Texas <small>TX</small></a>
-      <a href="/states/nebraska/">Nebraska <small>NE</small></a>
-      <a href="/states/kansas/">Kansas <small>KS</small></a>
-      <a href="/states/oklahoma/">Oklahoma <small>OK</small></a>
-      <a href="/states/missouri/">Missouri <small>MO</small></a>
-      <a href="/states/">All 50 states <small>→</small></a>
+      <a href="/cattle-prices/texas/">Texas <small>TX</small></a>
+      <a href="/cattle-prices/iowa/">Iowa <small>IA</small></a>
+      <a href="/cattle-prices/kentucky/">Kentucky <small>KY</small></a>
+      <a href="/cattle-prices/oklahoma/">Oklahoma <small>OK</small></a>
+      <a href="/cattle-prices/missouri/">Missouri <small>MO</small></a>
+      <a href="/cattle-prices/">All tracked states <small>→</small></a>
      </div>
     </div>
     <div class="mfoot">
@@ -515,7 +515,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
   <div>
    <p class="kick">{{KICK}}</p>
    <h1 id="h1">Cattle auction and hay prices, <em>before you load the trailer.</em></h1>
-   <p class="lede">What feeder steers, heifers and cull cows brought at the sale barns near you this week, and what hay is going for by the ton. Every number shows the report it came from.</p>
+   <p class="lede">Cattle auction and hay prices from USDA reports: what feeder steers, heifers and cull cows brought at the sale barns near you this week, and what hay is going for by the ton. Every number shows the report it came from.</p>
    <form class="search" role="search" action="/search/" id="find">
     <label for="q">ZIP CODE, TOWN OR SALE BARN</label>
     <div class="field">
@@ -549,7 +549,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 
 <section class="sec" aria-labelledby="week-h">
  <div class="wrap">
-  <div class="rule"><h2 id="week-h">The week in three lines</h2><a href="/cattle-prices/">National prices →</a></div>
+  <div class="rule"><h2 id="week-h">Cattle auction and hay prices: the week in three lines</h2><a href="/cattle-prices/">National prices →</a></div>
   <div class="week">
    <ol class="lines">{{LINES}}</ol>
    <figure class="panel days" style="margin:0">
@@ -573,7 +573,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 
 <section class="sec" aria-labelledby="notes-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="notes-h">Why prices moved this week</h2><a href="/market-notes/">Past notes →</a></div>
+  <div class="rule"><h2 id="notes-h">Why prices moved this week</h2><a href="/cattle-prices/">Past notes →</a></div>
   <div class="notes">
    <div>{{NOTES}}
    </div>
@@ -598,14 +598,14 @@ html.menu-open,html.menu-open body{overflow:hidden}
 
 <section class="sec" aria-labelledby="cal-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="cal-h">Coming up at the barns</h2><a href="/livestock-auctions/calendar/">Full calendar →</a></div>
+  <div class="rule"><h2 id="cal-h">Coming up at the barns</h2><a href="/livestock-auctions/">Full calendar →</a></div>
   {{CAL}}
  </div>
 </section>
 
 <section class="sec" aria-labelledby="calc-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="calc-h">What will they bring?</h2><a href="/learn/cattle-prices/what-does-cwt-mean/">How $/cwt works →</a></div>
+  <div class="rule"><h2 id="calc-h">What will they bring?</h2><a href="/about/data/">How $/cwt works →</a></div>
   <p class="sub">Turn a $/cwt price into dollars per head and a check for the whole lot. Pick a class to start from this week's average across the states we track.</p>
   <div class="calc">
    <form class="cform" id="calc" action="/tools/cattle-value/">
@@ -639,7 +639,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
   <div class="haygrid">
    <div class="panel scroll">
     <table class="tbl grades">
-     <caption>Alfalfa, $/ton by grade and bale</caption>{{GRADES}}<div class="board-foot"><p class="note">{{GRADESNOTE}}</p><a href="/learn/hay-prices/hay-quality-grades/">What RFV means →</a></div>
+     <caption>Alfalfa, $/ton by grade and bale</caption>{{GRADES}}<div class="board-foot"><p class="note">{{GRADESNOTE}}</p><a href="/hay-prices/alfalfa/">What RFV means →</a></div>
    </div>
    <div>
     <div class="panel conv">
@@ -672,7 +672,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 <section class="sec" aria-labelledby="photos-h" style="padding-top:20px">
  <div class="wrap">
   <div class="rule"><h2 id="photos-h">Where the numbers come from</h2></div>
-  <p class="note" style="max-width:46em">USDA Market News reporters sit at the sale ring and in the hay trade every week. We take their reports, not the barns' own price sheets.</p>
+  <p class="note" style="max-width:46em"><a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA Market News</a> reporters sit at the sale ring and in the hay trade every week. We take their reports, not the barns' own price sheets.</p>
   <div class="photos">{{PHOTOS}}</div>
  </div>
 </section>
@@ -684,7 +684,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
    <li><a href="/cattle-prices/"><span class="n">01</span><h3>Cattle prices by state, class and weight</h3><p>Feeder, stocker and slaughter cattle, every weight break from 300 to 1,000 lb, week over week and against the 5-year average.<br><span class="cta">Open cattle prices →</span></p></a></li>
    <li><a href="/livestock-auctions/"><span class="n">02</span><h3>Sale barns</h3><p>Every barn that reports to USDA, with its sale day and head count.</p></a></li>
    <li><a href="/hay-prices/"><span class="n">03</span><h3>Hay prices</h3><p>Alfalfa, grass and mixed hay by bale type and quality grade.</p></a></li>
-   <li><a href="/cattle-prices/slaughter-cows/"><span class="n">04</span><h3>Cull cows &amp; bulls</h3><p>What culls bring at auction, by dressing percent.</p></a></li>
+   <li><a href="/cattle-prices/"><span class="n">04</span><h3>Cull cows &amp; bulls</h3><p>What culls bring at auction, by dressing percent.</p></a></li>
    <li class="later"><a href="/about/data/"><span class="n">05</span><h3>Crops, land &amp; soil</h3><p>Planting progress, farmland values and soil data come later.</p></a></li>
   </ul>
  </div>
@@ -704,21 +704,21 @@ html.menu-open,html.menu-open body{overflow:hidden}
    <div>
     <h3>Cattle</h3>
     <ul>
-     <li><a href="/learn/cattle-prices/what-is-a-cull-cow/">What is a cull cow?</a></li>
-     <li><a href="/learn/cattle-prices/when-to-wean-calves/">When to wean calves</a></li>
-     <li><a href="/learn/cattle-prices/how-many-calves-can-a-cow-have/">How many calves can a cow have?</a></li>
-     <li><a href="/learn/cattle-prices/what-is-cattle-feeding/">What is cattle feeding?</a></li>
-     <li><a href="/learn/cattle-prices/what-does-cwt-mean/">What does $/cwt mean?</a></li>
+     <li>What is a cull cow? <small>(guide coming)</small></li>
+     <li>When to wean calves <small>(guide coming)</small></li>
+     <li>How many calves can a cow have? <small>(guide coming)</small></li>
+     <li>What is cattle feeding? <small>(guide coming)</small></li>
+     <li>What does $/cwt mean? <small>(guide coming)</small></li>
     </ul>
    </div>
    <div>
     <h3>Hay</h3>
     <ul>
      <li><a href="/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/">How much does a round bale weigh?</a></li>
-     <li><a href="/learn/hay-prices/difference-between-hay-and-straw/">Hay vs straw: what's the difference?</a></li>
-     <li><a href="/learn/hay-prices/alfalfa-vs-timothy-hay/">Alfalfa vs timothy hay</a></li>
-     <li><a href="/learn/hay-prices/how-many-bales-of-hay-per-acre/">How many bales of hay per acre?</a></li>
-     <li><a href="/learn/hay-prices/do-cows-eat-hay/">How much hay does a cow eat?</a></li>
+     <li>Hay vs straw: what's the difference? <small>(guide coming)</small></li>
+     <li>Alfalfa vs timothy hay <small>(guide coming)</small></li>
+     <li>How many bales of hay per acre? <small>(guide coming)</small></li>
+     <li>How much hay does a cow eat? <small>(guide coming)</small></li>
     </ul>
    </div>
   </div>
@@ -727,7 +727,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 
 <section class="sec" aria-labelledby="gloss-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="gloss-h">Words you hear at the sale</h2><a href="/learn/glossary/">Full glossary →</a></div>
+  <div class="rule"><h2 id="gloss-h">Words you hear at the sale</h2><a href="/about/data/">Full glossary →</a></div>
   <dl class="gloss">
    <div><dt>$/cwt</dt><dd>Price per hundredweight, or per 100 lb of live weight. A 550 lb calf at $390/cwt brings $2,145.</dd></div>
    <div><dt>Price slide</dt><dd>How much the price per cwt drops for each 100 lb over an agreed weight. Common on contracted and video sales.</dd></div>
@@ -813,7 +813,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
    <p>Weekly U.S. livestock and hay market data from public USDA reports. Not financial advice.</p>
   </div>
   <div><h2>Markets</h2><ul><li><a href="/cattle-prices/">Cattle prices</a></li><li><a href="/livestock-auctions/">Sale barns</a></li><li><a href="/hay-prices/">Hay prices</a></li></ul></div>
-  <div><h2>Learn</h2><ul><li><a href="/learn/">All guides</a></li><li><a href="/learn/cattle-prices/">Cattle guides</a></li><li><a href="/learn/hay-prices/">Hay guides</a></li></ul></div>
+  <div><h2>Learn</h2><ul><li><a href="/learn/">All guides</a></li><li><a href="/learn/hay-prices/">Hay guides</a></li></ul></div>
   <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/about/data/">Data &amp; methods</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
  </div>
 </footer>

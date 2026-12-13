@@ -134,3 +134,13 @@ export function imageSitemap(entries) {
   const urls = entries.map(({ path, imgs }) => ` <url><loc>${DOM}${path}</loc>${imgs.map((s) => `<image:image><image:loc>${DOM}/img/${IMG[s] ? IMG[s].lg[0] : s}</image:loc></image:image>`).join("")}</url>`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join("\n")}\n</urlset>\n`;
 }
+
+// Fixed photos chosen by the writer for a content page (slugs from images-data.js).
+export function imagesFor(slugs, kw) {
+  return (slugs || []).filter((s) => IMG[s]).map((slug, i) => {
+    const v = IMG[slug];
+    const k = kw ? (kw[0].toUpperCase() + kw.slice(1)).replace(/barnticker/gi, "BarnTicker").replace(/\busda\b/gi, "USDA") : "";
+    const alt = i === 0 && k ? `${k}: ${v.alt[0].toLowerCase() + v.alt.slice(1)}` : v.alt;
+    return { ...v, slug, alt };
+  });
+}

@@ -1,0 +1,136 @@
+{
+  "path": "/about/data/",
+  "kind": "trust",
+  "kw": "usda market news reports",
+  "title": "USDA Market News Reports: Our Exact Methods | BarnTicker",
+  "desc": "Which USDA Market News reports BarnTicker uses, how often we check them, how cattle and hay averages are worked out, what we leave out and how to cite a page.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Our data",
+      "/about/data/"
+    ]
+  ],
+  "kick": "ABOUT · OUR DATA · METHODS",
+  "h1": "Where our numbers",
+  "em": "come from",
+  "h1plain": "Where our numbers come from",
+  "lede": "Every price on BarnTicker comes from USDA Market News reports published by the Agricultural Marketing Service. This page lists the four report types we use, when we check for them, how we average them, and what we leave out.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "USDA reports through <b>{{lastReport}}</b>",
+    "{{reports}} reports stored"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "reports",
+      "title": "The USDA Market News reports we use",
+      "sub": "Four report types, all public, all from USDA AMS Market News.",
+      "html": "<div class=\"prose\"><p>USDA Market News reporters cover livestock and hay markets across the country and publish what sold, in what quantity and at what price. BarnTicker uses four kinds of these USDA market news reports. Each page on the site is built from one of them, and its Sources and method section names and links the exact report.</p><div class=\"tbl\"><table><thead><tr><th>REPORT TYPE</th><th>WHAT IT HOLDS</th><th>HOW OFTEN</th><th>OUR PAGES</th></tr></thead><tbody><tr><td><b>Livestock auction report</b>, one per barn</td><td>Head sold by class, frame, muscle grade and weight break, with weight and price ranges, averages, receipts and the reporter's comments</td><td>Each sale, usually weekly</td><td>{{barns}} barn pages, such as <a href=\"/livestock-auctions/iowa/kalona/\">Kalona, Iowa</a></td></tr><tr><td><b>Weekly state cattle auction summary</b></td><td>All reported auctions in a state for the week, combined by class and weight</td><td>Weekly</td><td>{{cattleStates}} state pages, such as <a href=\"/cattle-prices/texas/\">Texas cattle prices</a></td></tr><tr><td><b>Direct hay report</b>, one per state</td><td>Hay sold off the farm, by type, quality grade, bale type and unit, with tons and prices</td><td>Weekly or every two weeks, by state</td><td>{{hayStates}} state pages, such as <a href=\"/hay-prices/iowa/\">Iowa hay prices</a></td></tr><tr><td><b>Hay auction report</b>, one per auction</td><td>Lots sold at a hay auction by type, grade and bale, with tons and prices</td><td>Each sale</td><td>{{hayAuctions}} auction pages, such as <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, Iowa</a></td></tr></tbody></table></div><p>An example of a state summary on USDA's own site is the <a href=\"https://mymarketnews.ams.usda.gov/viewReport/2193\" target=\"_blank\" rel=\"noopener\">Kentucky Weekly Livestock Auction Summary</a>. Our matching page is <a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices</a>.</p></div>"
+    },
+    {
+      "id": "api",
+      "title": "How we get the data",
+      "html": "<div class=\"prose\"><p>USDA publishes its reports on <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">MyMarketNews</a>, which also offers an API for pulling report data in bulk. We read the reports through that API with our own key. We do not scrape PDFs or copy numbers by hand.</p><p>Right now we follow {{sources}} USDA report series and hold {{reports}} reports, from {{firstReport}} to {{lastReport}}. When we add a market, the first pull goes back about 14 weeks so the trend chart has history from day one. Later pulls ask for the last two weeks only.</p><p>Each report is stored by its report date and section, as USDA sent it, minus a few fields such as office codes that no page needs. Pages are then built from those stored reports. A visit to a page never calls USDA.</p></div>"
+    },
+    {
+      "id": "schedule",
+      "title": "When we check for new reports",
+      "html": "<div class=\"prose\"><p>A scheduled job runs five times a day. In US Central Standard Time that is 8:20 AM, which picks up reports posted overnight or that morning, and 4:20, 6:20, 8:20 and 10:20 PM, when most sale reports come out. The job runs on UTC, so from March to November, during daylight saving time, each run comes one hour later on the clock: 9:20 AM and 5:20, 7:20, 9:20 and 11:20 PM Central.</p><p>Each run asks USDA only about markets whose next report could be out. A market becomes due again a set number of days after its last report date, and that wait is shorter for a barn that sells every week than for a hay report that comes every two weeks. A barn that sold on Tuesday is not asked about again on Wednesday. Once a market is due, it is asked about at most once every 4 hours. With evening runs two hours apart, a report posted just after one check can wait one or two runs, or until the next morning.</p><p>A market not checked for 7 days is checked anyway, whatever its schedule. That catches a sale moved to another day and reports USDA revised after posting. Most runs make only a handful of requests, and no run handles more than 12 markets, so a busy evening can spill into the next run.</p></div>"
+    },
+    {
+      "id": "averages",
+      "title": "How averages are worked out",
+      "html": "<div class=\"prose\"><p><b>Cattle averages are weighted by head.</b> If one row of a report has 40 steers at $300/cwt and another has 10 steers at $280, the average is (40 × 300 + 10 × 280) ÷ 50 = <b>$296</b>, not the $290 a plain average of the two rows would give. A big lot counts more than a small one, as it does at the sale.</p><p><b>Hay averages are weighted by quantity.</b> Each row counts by the tons or bales USDA reports for it. When USDA gives no quantity, the reported price is used as is. Prices per ton and per bale are kept apart and never mixed in one average.</p><p><b>Price per head</b> = average weight × average $/cwt ÷ 100. A 550 lb steer at $300/cwt works out to 550 × 300 ÷ 100 = $1,650. That is before commission, shrink and trucking, so the check you take home is smaller.</p><p><b>Price per bale</b>, used in our hay guides, = price per ton × bale weight in pounds ÷ 2,000. A 1,100 lb round bale at $150 a ton is worth about $82.50.</p><p>State weight tables leave out weight breaks with fewer than 5 head that week, because one or two animals can swing a price a long way. The head count sits next to every price so you can judge for yourself.</p></div>"
+    },
+    {
+      "id": "units",
+      "title": "Units: $/cwt and $/ton F.O.B.",
+      "html": "<div class=\"prose\"><p><b>$/cwt</b> means dollars per hundredweight, or per 100 lb of live weight. Almost all feeder and slaughter cattle prices in USDA auction reports use it. Some rows are priced per head instead, and our tables label those.</p><p><b>$/ton F.O.B.</b> is the hay price at the stack or the auction, before freight. Freight to your place is extra. Hay is priced per ton unless the report marks it per bale.</p><p>All prices are in US dollars, as USDA reports them, with no adjustment for inflation.</p></div>"
+    },
+    {
+      "id": "headline",
+      "title": "The headline price on each page",
+      "html": "<div class=\"prose\"><p>A barn report can have 40 rows, so each page leads with one number you can follow week to week. For cattle it is <b>feeder steers, 500 to 600 lb, medium and large frame, muscle grade 1</b> (including 1-2 rows), a class USDA auction reports commonly quote, weighted by head.</p><p>When a barn's latest report has no such steers, the page falls back down a fixed list: steers of about that weight in any grade, then any feeder steers, then boner cows, slaughter cows, goat kids, slaughter lambs, feeder heifers and slaughter bulls. The label beside the number always says which class it is, so you never compare a steer price with a cow price by mistake.</p><p>State pages also show 700 to 800 lb steers. Hay pages lead with alfalfa and grass averages across all grades, per ton.</p></div>"
+    },
+    {
+      "id": "saledays",
+      "title": "Sale days",
+      "html": "<div class=\"prose\"><p>We do not copy sale schedules from barn websites. A barn's sale day is the weekday that shows up most often in its USDA report dates. If we hold at least three reports for the barn and every gap between them is one or two weeks, the page also shows the next expected sale, labeled as expected.</p><p>Holidays, weather and special sales break that pattern, so always check the barn's own site before you haul.</p></div>"
+    },
+    {
+      "id": "excluded",
+      "title": "What we leave out",
+      "html": "<div class=\"prose\"><ul><li><b>Futures.</b> No feeder or live cattle futures prices.</li><li><b>Private bids.</b> No cash bids from feedlots, order buyers or hay dealers.</li><li><b>Barn website data.</b> No prices, schedules or photos taken from a sale barn's or hay auction's own site.</li><li><b>Estimates.</b> No guessed or filled-in numbers for a sale USDA did not report.</li></ul></div>"
+    },
+    {
+      "id": "missing",
+      "title": "When data is missing",
+      "html": "<div class=\"prose\"><p>If a barn skips a sale or USDA does not publish a report, nothing new is added. The page keeps showing the last real report and its date, and the date tells you how old the number is. A table or chart with too little data to mean anything, such as a trend with fewer than three points, is left off the page instead of drawn thin.</p><p>Our guides quote a few live numbers from these reports. If one of those numbers is missing in the latest report, the guide keeps its last good version instead of showing a blank.</p></div>"
+    },
+    {
+      "id": "revisions",
+      "title": "Revisions",
+      "html": "<div class=\"prose\"><p>USDA sometimes corrects a report after it first goes up. A report with the same date and section replaces the stored copy, and the pages built from it are rebuilt. Each time we fetch a market we pull its last two weeks of reports again, and every market is fetched at least once a week, so a revision to a recent report shows within about a week. Revisions to older reports are not picked up.</p><p>If a figure on our site ever differs from the USDA report, the USDA report is correct.</p></div>"
+    },
+    {
+      "id": "glossary",
+      "title": "Glossary",
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>TERM</th><th>MEANING</th></tr></thead><tbody><tr><td><b>Receipts</b></td><td>Total head sold at a sale or in a week, as USDA counts them</td></tr><tr><td><b>Feeder cattle</b></td><td>Calves and yearlings sold to be grown or fed, not for slaughter</td></tr><tr><td><b>Frame</b></td><td>Body size: small, medium or large</td></tr><tr><td><b>Muscle grade</b></td><td>Thickness, 1 (heaviest muscled) to 4</td></tr><tr><td><b>Weight break</b></td><td>The weight band a row covers, such as 500 to 600 lb</td></tr><tr><td><b>Boner, lean, breaker</b></td><td>Slaughter cow classes by body condition and expected carcass</td></tr><tr><td><b>Dressing</b></td><td>Expected carcass share of live weight: high, average or low</td></tr><tr><td><b>Supreme to Utility</b></td><td>USDA hay quality grades, mainly by forage test</td></tr><tr><td><b>Direct hay</b></td><td>Hay sold farm to buyer, outside an auction</td></tr><tr><td><b>F.O.B.</b></td><td>Price at the stack or sale, before freight</td></tr><tr><td><b>Value of gain</b></td><td>Extra dollars per head ÷ extra pounds between two weights</td></tr></tbody></table></div></div>"
+    },
+    {
+      "id": "cite",
+      "title": "How to cite a page",
+      "html": "<div class=\"prose\"><p>Cite the USDA report first, since it is the original source, and our page second if you used our averages or tables. Each page's Sources and method section gives the report title with a link to it on MyMarketNews. Add the report date shown at the top of our page.</p><p>For example: USDA AMS Market News, Kentucky Weekly Livestock Auction Summary, week of the date shown; via BarnTicker, Kentucky cattle prices page, accessed Dec 13, 2026. If you quote one of our weighted averages, say it is a head-weighted (or quantity-weighted) average worked out from the USDA report rows.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Which USDA Market News reports does BarnTicker use?",
+      "Livestock auction reports for each sale barn, weekly state cattle auction summaries, direct hay reports by state, and hay auction reports. All come from USDA AMS Market News through the MyMarketNews API."
+    ],
+    [
+      "Are your prices the same as the USDA report?",
+      "The rows are the same. Where we add things up, such as a head-weighted average or a price per head, the page says how. If a figure ever differs, the USDA report is correct."
+    ],
+    [
+      "How soon after a sale do prices show?",
+      "We check five times a day, mostly in the evening US Central time. A sale usually shows the same evening USDA posts its report, or at the next morning's check, because each market is checked at most once every 4 hours."
+    ],
+    [
+      "Why does a page show an old date?",
+      "The barn or state has no newer USDA report. We do not fill in a skipped sale, so the page keeps the last real report and its date."
+    ]
+  ],
+  "sources": [
+    {
+      "name": "USDA AMS, MyMarketNews: reports and the MyMarketNews API",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    },
+    {
+      "name": "USDA AMS, Market News program",
+      "url": "https://www.ams.usda.gov/market-news"
+    },
+    {
+      "name": "USDA AMS Market News, Kentucky Weekly Livestock Auction Summary",
+      "url": "https://mymarketnews.ams.usda.gov/viewReport/2193"
+    }
+  ],
+  "sourcesNote": "Who we are and what the site covers is on the <a href=\"/about/\">about page</a>.",
+  "images": [
+    "usda-market-news-reporter",
+    "feeder-calves-at-auction",
+    "alfalfa-hay-windrows"
+  ],
+  "schema": "WebPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

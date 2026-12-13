@@ -7,6 +7,8 @@ import {
 } from "./html.js";
 import { renderHome } from "./home.js";
 import { imageSet, imageSitemap } from "./images.js";
+import { CONTENT, contentData, renderContentPath } from "./content.js";
+import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 
 const MAX_PAGES_PER_RUN = 60;
 const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
@@ -31,7 +33,14 @@ export async function servePage(request, env) {
     if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) {
       return Response.redirect(url.origin + path + "/" + url.search, 301);
     }
-    const row = await env.DB.prepare("SELECT html, updated_at FROM pages WHERE path = ? AND html IS NOT NULL").bind(path).first();
+    let row = await env.DB.prepare("SELECT html, updated_at FROM pages WHERE path = ? AND html IS NOT NULL").bind(path).first();
+    if (!row && CONTENT[path]) {
+      // First request for a guide or trust page: render it once and store it.
+      const D = await contentData(env);
+      D.__strip = await stripInfo(env);
+      const out = await renderContentPath(env, path, D);
+      if (out) row = { html: out.html, updated_at: new Date().toISOString() };
+    }
     if (row) {
       return new Response(request.method === "HEAD" ? null : row.html, {
         headers: {
@@ -220,6 +229,14 @@ export async function renderPages(env, changed) {
     }
   }
   if (done.length) {
+    // Guides and trust pages quote hub numbers, so refresh them too.
+    try {
+      const D = await contentData(env);
+      D.__strip = await stripInfo(env);
+      for (const p of Object.keys(CONTENT)) { await renderContentPath(env, p, D); done.push(p); }
+    } catch (e) {
+      done.push("content error " + (e && e.message));
+    }
     // Image sitemap from each page's stored photo list (no meta, so hubs skip it).
     const { results: rows } = await env.DB.prepare("SELECT path, meta FROM pages WHERE html IS NOT NULL AND meta IS NOT NULL").all();
     const entries = rows.map((r) => ({ path: r.path, imgs: (JSON.parse(r.meta).imgs || []) })).filter((e) => e.imgs.length);
@@ -235,7 +252,7 @@ export async function stripInfo(env) {
   const r = await env.DB.prepare("SELECT MAX(last_report_date) d, COUNT(DISTINCT page) n FROM sources WHERE active = 1 AND last_report_date IS NOT NULL").first();
   if (!r || !r.d) return {};
   return {
-    html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${fmtD(r.d)}</b></span><span><b>${r.n}</b> markets tracked</span><span>noindex preview</span><a href="/templates/about-data.html">How we report</a></div></div>`,
+    html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${fmtD(r.d)}</b></span><span><b>${r.n}</b> markets tracked</span><span>noindex preview</span><a href="/about/data/">How we report</a></div></div>`,
     note: `USDA reports through ${fmtD(r.d)} · ${r.n} markets tracked`,
   };
 }
@@ -396,6 +413,13 @@ const HOW_HAY = `<div class="prose"><p>USDA hay prices are <b>F.O.B.</b>: the pr
 <p>Prices are <b>per ton unless marked per bale</b>. To compare a bale price with a ton price, divide the bale price by the bale weight in pounds and multiply by 2,000. A 4×5 round bale often weighs 800–1,000 lb; small squares 45–70 lb.</p>
 <p>These are reported sales, not asking prices. Ads and listings usually ask more than hay actually brings, and a forage test changes what a load is worth.</p></div>`;
 
+const HAY_PER_BALE = `<div class="prose"><p>Most hay prices on this page are per ton. To get a price per bale, multiply the price per ton by the bale's weight in pounds and divide by 2,000. A 1,100 lb round bale of hay that sells for $150 a ton is worth about $82.50.</p>
+<p>The weight is the hard part. Texas A&amp;M AgriLife's <a href="https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/" target="_blank" rel="noopener">FORAGEFAX bale weight guide</a> works out a 4x5 round bale at about 880 lb and a 5x6 at about 1,584 lb at the same density, so the same $50 bale can cost $114 or $63 a ton. Weigh a few bales, or read our guide to <a href="/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/">how much a round bale of hay weighs</a>.</p></div>`;
+
+const HOW_GOAT = `<div class="prose"><p>Sale barns sell goats in age and sex classes: <b>kids</b> under about 9 months, <b>yearlings</b>, <b>nannies</b> (does) and <b>billies</b> (bucks). USDA reporters add a muscling score, <b>Selection 1</b> for heavily muscled meat goats down to <b>Selection 3</b> for thin, angular ones. These are market news terms, not official USDA grades, as the <a href=\"https://www.vdacs.virginia.gov/pdf/slaughtergoatgrading.pdf\" target=\"_blank\" rel=\"noopener\">Market News goat grading manual</a> notes.</p>
+<p>Slaughter lambs are usually priced in dollars per hundredweight, like cattle. Goats are priced per cwt at some barns and per head at others, so check the unit in each report before you compare barns.</p>
+<p>Sheep and goat runs are much smaller than cattle runs at most of these barns, so a single load of heavy or fancy kids can move a weekly average a long way. Read the head count next to every price.</p></div>`;
+
 // Grade × package matrix for a set of hay rows (per ton only).
 const QORDER = ["Supreme", "Premium", "Good", "Fair", "Utility"];
 const PKGS = [["SMALL SQ", (p) => /small/i.test(p)], ["LARGE SQ", (p) => /large\s*square|3x|4x4|mid/i.test(p) && !/round/i.test(p)], ["LARGE RND", (p) => /round/i.test(p)]];
@@ -426,6 +450,7 @@ async function renderBarn(env, path, sources, strip) {
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;
   const lastDate = series.map((s) => s.ss.at(-1).date).sort().at(-1);
+  const kw = kwFor(path, `${town} livestock auction`.toLowerCase());
 
   // Latest report panels: every class from each source's latest report.
   const panels = [];
@@ -479,19 +504,19 @@ async function renderBarn(env, path, sources, strip) {
   if (sd) qs.push([`When is the ${esc(name)} sale?`, `USDA reports for this barn have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports${sd.next ? `, so the next sale is likely ${dow(sd.next)}, ${fmtD(sd.next)}` : ""}. Start times, special sales and holiday breaks are set by the barn, so check its own website before you haul.`]);
   if (latest.receipts) qs.push([`How many cattle sold at the last ${esc(name)} sale?`, `The ${fmtDY(latest.date)} report counted ${n0(latest.receipts)} head${latest.wk ? `, against ${n0(latest.wk)} at the sale before` : ""}${latest.yr ? ` and ${n0(latest.yr)} a year ago` : ""}.`]);
   if (bench && bNow) qs.push([`What did ${lc(bench.label)} bring at the last sale?`, `At the ${fmtD(bNow.d)} sale, ${lc(bench.label)} averaged $${n2(bNow.v)} per hundredweight${bPrev ? `, ${chg(bNow.v - bPrev.v)[0].replace("▲", "up").replace("▼", "down")} from the sale before` : ""}. This is a head-weighted average of the USDA report rows.`]);
-  qs.push(["Where do these numbers come from?", "From the USDA AMS Market News report for this barn. We publish each report after USDA releases it and never fill in a missing sale."]);
+  qs.push([`Where do the ${esc(kmid(kw))} prices come from?`, "From the USDA AMS Market News report for this barn. We publish each report after USDA releases it and never fill in a missing sale."]);
 
   const crumbsArr = [["Home", "/"], ["Livestock auctions", "/livestock-auctions/"], [esc(name), path]];
   const heroHtml = hero({
     cr: crumbsArr, kick: `SALE BARN · ${esc(town.toUpperCase())}, ${esc(stateName.toUpperCase())} · USDA-REPORTED`,
     h1: esc(name), em: "market report",
-    lede: `Prices from every USDA-reported sale at ${esc(name)} in ${esc(town)}, ${esc(stateName)}, by class and weight, plus head counts and sale days.`,
+    lede: `${esc(ksent(kw))} results from every USDA-reported sale at ${esc(name)} in ${esc(town)}, ${esc(stateName)}: prices by class and weight, head counts and sale days.`,
     upd: `<span>Updated <b>${fmtDY(lastDate)}</b></span><span>From the USDA AMS sale report</span>`,
     factsHtml,
   });
   const srcList = series.map((s) => esc(s.title)).join("; ");
   const blocks = [
-    ["report", "Latest market report", tabs("Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
+    ["report", `Latest ${esc(kmid(kw))} report`, tabs("Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
     ["says", "What the report says", (narrBlock(latest.narrative, `USDA AMS reporter's comments, ${fmtD(latest.date)} sale`) + mixBar(groupClasses(latest.rows))), null, "The reporter's comments are copied from the USDA report. Head counts by class are added up from the report rows."],
     ["trend", "Price trend", trend, "Head-weighted average for the headline class, sale by sale."],
     ["receipts", "Head count by sale", receiptsHtml],
@@ -502,13 +527,13 @@ async function renderBarn(env, path, sources, strip) {
     ["value", "What your cattle would bring", calcBlock(calcOpts), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your cattle.`],
     ["read", "How to read this report", HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
-    ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${srcList}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
+    ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${reportLinks(series.map((s) => [s.src.slug_id, s.title]))}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
   ];
   const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, url: DOM + path }, faqLd(qs)];
-  const barnImgs = imageSet("barn", path, st, `${name} market reports`);
+  const barnImgs = imageSet("barn", path, st, kmid(kw));
   const html = page({
-    title: `${name} Market Report & Cattle Prices | BarnTicker`,
-    desc: `Latest ${name} (${town}, ${st}) market report from USDA: prices by class and weight, head counts and sale days.`,
+    title: `${kcap(kw)} Report & Cattle Prices | BarnTicker`,
+    desc: `${ksent(kw)} report from USDA: latest cattle prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
   });
   return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };
@@ -540,6 +565,7 @@ async function renderStateCattle(env, path, src, strip) {
   const stName = Object.values(STATES).find((n) => title.startsWith(n)) || title.split(" ")[0];
   const st = Object.keys(STATES).find((k) => STATES[k] === stName) || "";
   const wkEnd = latest.raw0.report_end_date || "";
+  const kw = kwFor(path, `${stName} cattle prices`.toLowerCase());
   const steers = weightTable(latest.rows, prev?.rows, "Steers");
   const heif = weightTable(latest.rows, prev?.rows, "Heifers");
   const back4 = ss.length >= 5 ? ss.at(-5) : null;
@@ -590,18 +616,18 @@ async function renderStateCattle(env, path, src, strip) {
     yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", "head sold", false] : null,
   ]);
   const qs = [];
-  if (now56 != null) qs.push([`What are cattle prices in ${esc(stName)} this week?`, `In the USDA weekly summary for the week of ${fmtDY(latest.date)}, medium and large 1 steers weighing 500–600 lb averaged $${n2(now56)} per cwt across ${esc(stName)} auctions${now78 != null ? `, and 700–800 lb steers averaged $${n2(now78)}` : ""}.`]);
+  if (now56 != null) qs.push([`What are ${esc(kmid(kw))} this week?`.replace("are oklahoma cattle market report", "does the Oklahoma cattle market report say"), `In the USDA weekly summary for the week of ${fmtDY(latest.date)}, medium and large 1 steers weighing 500–600 lb averaged $${n2(now56)} per cwt across ${esc(stName)} auctions${now78 != null ? `, and 700–800 lb steers averaged $${n2(now78)}` : ""}.`]);
   if (latest.receipts) qs.push([`How many cattle sold at ${esc(stName)} auctions this week?`, `USDA counted ${n0(latest.receipts)} head${latest.wk ? `, against ${n0(latest.wk)} the week before` : ""}${latest.yr ? ` and ${n0(latest.yr)} a year ago` : ""}.`]);
   qs.push(["How often is this page updated?", `When USDA releases the ${esc(title)}, usually once a week. We check for it several times a day.`]);
 
   const crumbsArr = [["Home", "/"], ["Cattle prices", "/cattle-prices/"], [esc(stName), path]];
   const heroHtml = hero({
     cr: crumbsArr, kick: `CATTLE PRICES · ${esc(stName.toUpperCase())} · WEEKLY`, h1: `${esc(stName)} cattle prices`, em: "this week",
-    lede: `Feeder steer, heifer and cull cow prices from USDA-reported auctions in ${esc(stName)}, by weight, with the trend and the barns we track.`,
+    lede: `${esc(ksent(kw))} this week: feeder steer, heifer and cull cow prices from USDA-reported auctions in ${esc(stName)}, by weight, with the trend and the barns we track.`,
     upd: `<span>Updated <b>${fmtDY(latest.date)}</b></span><span>From the USDA AMS weekly summary</span>`, factsHtml,
   });
   const blocks = [
-    ["prices", "Prices by weight", tabs("Cattle class", panels), `Week of ${fmtDY(latest.date)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. $/cwt = dollars per 100 lb live weight.`, `Source: USDA AMS ${esc(title)}.`],
+    ["prices", `${esc(ksent(kw))} by weight`, tabs("Cattle class", panels), `Week of ${fmtDY(latest.date)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. $/cwt = dollars per 100 lb live weight.`, `Source: USDA AMS ${esc(title)}.`],
     ["weight", "Price by weight and per head", slide],
     ["slide", "Price slide and value of gain", slideTable(steers), "What each extra 100 lb did to the steer price this week, and what the added pounds were worth.", "Worked out from this week's USDA weight-break averages; the idea follows university extension price-slide guides."],
     ["supply", "What came to town", supplyMix(latest.rows), `Share of this week's ${esc(stName)} auction offering by class.`],
@@ -613,11 +639,11 @@ async function renderStateCattle(env, path, src, strip) {
     ["slides", "How price slides work", HOW_SLIDE],
     ["read", "How to read this report", HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
-    ["sources", "Sources and method", `<div class="prose"><p>Weekly prices are head-weighted averages of the rows in the USDA AMS ${esc(title)}. Per-head values are average weight times average price.</p><p>We do not show futures or private cash bids.</p></div>`],
+    ["sources", "Sources and method", `<div class="prose"><p>Weekly prices are head-weighted averages of the rows in the USDA AMS ${reportLinks([[src.slug_id, title]])}. Per-head values are average weight times average price.</p><p>We do not show futures or private cash bids.</p></div>`],
   ];
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
-  const scImgs = imageSet("state_cattle", path, st, `${stName} cattle prices`);
-  const html = page({ title: `${stName} Cattle Prices This Week: Steers, Heifers & Cows | BarnTicker`, desc: `${stName} cattle market report from USDA: feeder steer and heifer prices by weight, cull cows, head counts and trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
+  const scImgs = imageSet("state_cattle", path, st, kmid(kw));
+  const html = page({ title: `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`.replace(" This Week: Steers & Heifers", kw.length > 24 ? "" : " This Week: Steers & Heifers"), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
   return { html, meta: { imgs: scImgs.map((i) => i.slug), kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78,
     narr: String(latest.narrative || "").slice(0, 700), wk: latest.wk,
     series: ss.map((x) => ({ d: x.date, rc: x.receipts, s56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), s78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), h56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), h78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), cl: bq(x.rows, BOARD[4][1]), bu: bq(x.rows, BOARD[5][1]) })) } };
@@ -722,16 +748,18 @@ async function renderHay(env, path, src, kind, strip) {
   if (aAvg != null || gAvg != null) qs.push([isAuction ? `What did hay bring at the last ${esc(name)}?` : `What is hay selling for in ${esc(stName)}?`, `In the USDA report for ${fmtDY(latest.date)}${aAvg != null ? `, alfalfa averaged $${n2(aAvg)} a ton across all grades` : ""}${gAvg != null ? `${aAvg != null ? " and" : ","} grass hay averaged $${n2(gAvg)} a ton` : ""}. Prices vary a lot with quality and bale type, so check the table for your hay.`]);
   qs.push(["What do the quality grades mean?", "USDA grades hay from Supreme to Utility mainly by its forage test (relative feed value and crude protein). Better tests bring more per ton."]);
 
+  const kw = kwFor(path, isAuction ? name.toLowerCase() : `${stName} hay prices`.toLowerCase());
+  qs.unshift([isAuction ? `What is the ${esc(kmid(kw))}?` : `Where do the ${esc(kmid(kw))} come from?`, isAuction ? `A hay auction in ${esc(town)}, ${esc(stName)} that USDA AMS Market News reports on. This page shows its prices by hay type, quality and bale from each USDA report.` : `From the USDA AMS ${esc(title)}, which lists sales of alfalfa, grass and mixed hay by quality and bale type. We add each report after USDA releases it.`]);
   const crumbsArr = isAuction ? [["Home", "/"], ["Hay prices", "/hay-prices/"], [esc(name), path]] : [["Home", "/"], ["Hay prices", "/hay-prices/"], [esc(stName), path]];
   const heroHtml = hero({
     cr: crumbsArr,
     kick: isAuction ? `HAY AUCTION · ${esc(stName.toUpperCase())} · USDA-REPORTED` : `HAY PRICES · ${esc(stName.toUpperCase())} · USDA DIRECT HAY REPORT`,
     h1: isAuction ? esc(name) : `${esc(stName)} hay prices`, em: isAuction ? "results" : "this week",
-    lede: isAuction ? `Hay prices from every USDA-reported sale at ${esc(name)}, by hay type, bale and quality, with the price trend.` : `What alfalfa, grass and mixed hay sold for in ${esc(stName)}, by quality and bale type, from the USDA direct hay report.`,
+    lede: isAuction ? `${esc(ksent(kw))} results from every USDA-reported sale in ${esc(town)}, ${esc(stName)}: hay prices by type, bale and quality, with the price trend.` : `${esc(ksent(kw))} this week: what alfalfa, grass and mixed hay sold for, by quality and bale type, from the USDA direct hay report.`,
     upd: `<span>Updated <b>${fmtDY(latest.date)}</b></span><span>From USDA AMS</span>`, factsHtml,
   });
   const blocks = [
-    ["results", isAuction ? "Latest hay auction results" : "Hay prices by type and quality", resultsHtml, `${dow(latest.date)}, ${fmtDY(latest.date)}.`, `Source: USDA AMS ${esc(title)}.`],
+    ["results", isAuction ? `Latest ${esc(kmid(kw))} results` : `${esc(ksent(kw))} by type and quality`, resultsHtml, `${dow(latest.date)}, ${fmtDY(latest.date)}.`, `Source: USDA AMS ${esc(title)}.`],
     ["grades", "Prices by grade and bale", (matrix || gmatrix) ? `${matrix}${gmatrix ? (matrix ? '<div style="height:14px"></div>' : "") + gmatrix : ""}` : "", "Same report, laid out by USDA quality grade and bale type so you can find your hay fast."],
     ["volume", "Tons this sale vs last sale and a year ago", loadsHtml, "From the volume section of the USDA auction report."],
     ["straw", "Straw and stalks", straw.length ? tbl(["TYPE", "PRICE RANGE", "AVG"], straw.map((r) => [`${esc(hayLabel(r))}${r.desc ? `<span>${esc(r.desc)}</span>` : ""}`, r.pmin != null ? `${n2(r.pmin)}–${n2(r.pmax)}` : "–", [`${n2(r.p)}${/bale/i.test(r.pu) ? "<span>per bale</span>" : ""}`, "avg"]])) : "", "Bedding and roughage reported in the same report."],
@@ -743,13 +771,13 @@ async function renderHay(env, path, src, kind, strip) {
     ["qual", "USDA hay quality grades", HAY_GRADES, "What Supreme, Premium, Good, Fair and Utility mean in a forage test."],
     ["read", "How to read hay prices", HOW_HAY],
     ["faq", "Questions", faq(qs)],
-    ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${esc(title)}. Averages are weighted by the quantity USDA reports for each row. We link to the market's own website and do not copy its schedule or photos.</p></div>`],
+    ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. Averages are weighted by the quantity USDA reports for each row. We do not copy schedules, prices or photos from the market's own website.</p></div>`],
   ];
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: isAuction ? `${name} results` : `${stName} hay prices`, url: DOM + path, description: "Hay prices from USDA AMS reports.", isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
-  const hayImgs = imageSet(kind, path, st, isAuction ? `${name} hay prices` : `${stName} hay prices`);
+  const hayImgs = imageSet(kind, path, st, kmid(kw));
   const html = page({
-    title: isAuction ? `${name} Results & Hay Prices | BarnTicker` : `${stName} Hay Prices This Week: Alfalfa & Grass per Ton | BarnTicker`,
-    desc: isAuction ? `Latest ${name} results from USDA: alfalfa and grass hay prices per ton by bale and quality, with the price trend.` : `${stName} hay prices from the USDA direct hay report: alfalfa, grass and mixed hay per ton by quality and bale type.`,
+    title: isAuction ? `${kcap(kw)} Results & Hay Prices | BarnTicker` : `${kcap(kw)} This Week: Alfalfa & Grass | BarnTicker`,
+    desc: isAuction ? `${ksent(kw)} results from USDA: alfalfa and grass hay prices per ton by bale type and quality, tons sold, sale days and the price trend.` : `${ksent(kw)} this week from the USDA direct hay report: alfalfa, grass and mixed hay per ton by quality and bale type, with the price trend.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: hayImgs,
   });
   return { html, meta: { imgs: hayImgs.map((i) => i.slug), kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]), grassRows: grass.slice(0, 30).map((r) => [r.q, r.pkg, r.p, r.pu]), narr: String(narr || "").slice(0, 500), prevAlf: prev ? (() => { const a = prev.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu)); return a.length ? wavg(a, "p", "qty") ?? a[0].p : null; })() : null } };
@@ -772,43 +800,43 @@ async function renderHub(env, path, kind) {
 
   if (kind === "hub_auctions") {
     cr = [["Home", "/"], ["Livestock auctions", path]];
-    title = "Livestock Auction Market Reports by Sale Barn | BarnTicker";
-    desc = "Latest USDA market reports from US livestock auctions: last sale, head count and headline prices for each sale barn.";
+    title = "Livestock Auctions: Sale Barn Market Reports | BarnTicker";
+    desc = "Livestock auctions with USDA market reports: the last sale, head count, sale day and headline cattle price at each sale barn we track, newest first.";
     kick = "SALE BARNS · UNITED STATES · USDA-REPORTED"; h1 = "Livestock auction"; em = "market reports";
-    lede = "Every sale barn we track, with its last USDA-reported sale, head count and headline price. Select a barn for its full report.";
+    lede = "Livestock auctions we track, each with its last USDA-reported sale, head count and headline price. Select a sale barn for its full market report.";
     const head = barns.reduce((s, o) => s + (o.m.head || 0), 0);
     factsHtml = facts([["BARNS TRACKED", String(barns.length), "with a USDA reporter", true], ["NEWEST REPORT", barns[0] ? fmtD(barns[0].m.last) : "–", barns[0] ? esc(barns[0].m.name) : "", false], ["HEAD, LAST SALES", n0(head), "latest sale at each barn", false]]);
     const byState = new Map(); for (const o of barns) { const s = STATES[o.m.state] || o.m.state; if (!byState.has(s)) byState.set(s, []); byState.get(s).push(o); }
     blocks = [
-      ["latest", "Latest sales", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], barns.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." }), "Newest report first."],
+      ["latest", "Latest sales at livestock auctions", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], barns.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." }), "Newest report first."],
       ["days", "Sale barns by sale day", (() => { const by = new Map(); for (const o of barns) { const d = o.m.sday || dow(o.m.last); if (!by.has(d)) by.set(d, []); by.get(d).push(o); } const order = DAY.filter((d) => by.has(d)); return order.length ? tbl(["DAY", "SALE BARNS", "NEXT EXPECTED"], order.map((d) => [`<b>${d}</b>`, by.get(d).map((o) => `<a href="${o.path}">${esc(o.m.name)}</a> <span style="display:inline">${esc(o.m.state)}</span>`).join("<br>"), by.get(d).map((o) => (o.m.next ? fmtD(o.m.next) : "–")).join("<br>")]), { foot: "Sale day worked out from each barn's USDA report dates. Holiday weeks often skip a sale." }) : ""; })(), "Find a sale on the day you can haul."],
       ["states", "Sale barns by state", `<ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ")}</small></li>`).join("")}</ul>`],
-      ["sources", "Sources and method", '<div class="prose"><p>Each barn page is built from the USDA AMS Market News report for that barn. Averages are weighted by head count.</p></div>'],
+      ["sources", "Sources and method", '<div class="prose"><p>Each barn page is built from the <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> report for that barn. Averages are weighted by head count.</p></div>'],
     ];
   } else if (kind === "hub_cattle") {
     cr = [["Home", "/"], ["Cattle prices", path]];
     title = "Feeder Cattle Prices This Week by State | BarnTicker";
-    desc = "Feeder steer prices this week by state from USDA weekly auction summaries, with links to every state and sale barn we track.";
+    desc = "Feeder cattle prices this week by state from USDA weekly auction summaries: steers 500–600 and 700–800 lb, head counts and the trend across states.";
     kick = "CATTLE PRICES · UNITED STATES · WEEKLY"; h1 = "Feeder cattle prices"; em = "this week";
-    lede = "Steer prices by state from the USDA weekly auction summaries. Select a state for prices by weight, cull cows and its sale barns.";
+    lede = "Feeder cattle prices by state from the USDA weekly auction summaries. Select a state for prices by weight, cull cows and its sale barns.";
     const vs = states.filter((o) => o.m.bench);
     const hi = vs[0], lo = vs.at(-1);
     factsHtml = facts([hi ? ["HIGHEST, STEERS 5–6", "$" + n2(hi.m.bench.v), esc(hi.m.name), true] : null, lo ? ["LOWEST, STEERS 5–6", "$" + n2(lo.m.bench.v), esc(lo.m.name), false] : null, ["STATES TRACKED", String(states.length), "USDA weekly summaries", false]]);
     blocks = [
-      ["bystate", "Prices by state", tbl(["STATE", "STEERS 5–6", "STEERS 7–8", "HEAD THIS WEEK", "WEEK"], states.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a><span>week of ${fmtD(o.m.last)}</span>`, o.m.bench ? [n2(o.m.bench.v), "avg"] : "–", o.m.st78 != null ? n2(o.m.st78) : "–", o.m.head ? n0(o.m.head) : "–", chg(o.m.bench?.chg)]), { foot: "$/cwt, medium and large 1, head-weighted state averages from USDA AMS weekly summaries." }), "Highest steer price first."],
+      ["bystate", "Feeder cattle prices by state", tbl(["STATE", "STEERS 5–6", "STEERS 7–8", "HEAD THIS WEEK", "WEEK"], states.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a><span>week of ${fmtD(o.m.last)}</span>`, o.m.bench ? [n2(o.m.bench.v), "avg"] : "–", o.m.st78 != null ? n2(o.m.st78) : "–", o.m.head ? n0(o.m.head) : "–", chg(o.m.bench?.chg)]), { foot: "$/cwt, medium and large 1, head-weighted state averages from USDA AMS weekly summaries." }), "Highest steer price first."],
       ["receipts", "Head sold this week by state", tbl(["STATE", "THIS WEEK", "WEEK AGO", "CHANGE"], states.filter((o) => o.m.head).sort((a, b) => b.m.head - a.m.head).map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a>`, n0(o.m.head), o.m.wk ? n0(o.m.wk) : "–", o.m.wk ? [sgn(Math.round(((o.m.head - o.m.wk) / o.m.wk) * 100)) + "%", "chg"] : "–"]), { foot: "Receipts from each state's USDA weekly auction summary." }), "Big runs often mean softer prices."],
       ["trend", "All-state steer average, week by week", (() => { const wk = new Map(); for (const o of states) for (const x of o.m.series || []) { if (!x.s56) continue; const k = weekKey(x.d); const e = wk.get(k) || { s: 0, n: 0 }; e.s += x.s56[0] * x.s56[1]; e.n += x.s56[1]; wk.set(k, e); } const ks = [...wk.keys()].sort().slice(-12).filter((k) => wk.get(k).n); return ks.length >= 3 ? lineChart("ch1", "Steers 500–600 lb, all tracked states", ks.map(fmtD), [["Steers 500–600 lb", ks.map((k) => +(wk.get(k).s / wk.get(k).n).toFixed(2))]], { note: "Head-weighted across the state summaries we track." }) : ""; })(), "Medium and large 1 steers, head-weighted across states."],
       ["barns", "Latest sale barn reports", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], barns.slice(0, 12).map(barnRow), { foot: `<a href="/livestock-auctions/">All ${barns.length} sale barns →</a>` })],
       ["slides", "How price slides work", HOW_SLIDE],
-      ["sources", "Sources and method", '<div class="prose"><p>State prices are head-weighted averages from the USDA AMS weekly cattle auction summary for each state. We do not show futures or private cash bids.</p></div>'],
+      ["sources", "Sources and method", '<div class="prose"><p>State prices are head-weighted averages from the weekly cattle auction summary for each state in <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>. We do not show futures or private cash bids.</p></div>'],
     ];
   } else if (kind === "hub_hay" || kind === "hub_alfalfa") {
     const alf = kind === "hub_alfalfa";
     cr = alf ? [["Home", "/"], ["Hay prices", "/hay-prices/"], ["Alfalfa", path]] : [["Home", "/"], ["Hay prices", path]];
-    title = alf ? "Alfalfa Hay Prices per Ton This Week | BarnTicker" : "Hay Prices This Week: Alfalfa & Grass per Ton by State | BarnTicker";
-    desc = alf ? "Alfalfa hay prices per ton by quality and bale type from USDA direct hay reports and hay auctions." : "Hay prices this week from USDA direct hay reports and hay auctions: alfalfa and grass per ton by state and auction.";
+    title = alf ? "Alfalfa Hay Prices per Ton This Week | BarnTicker" : "Hay Prices This Week: Alfalfa & Grass by State | BarnTicker";
+    desc = alf ? "Alfalfa hay prices per ton this week by quality grade and bale type, from USDA direct hay reports and the hay auctions we track, with each market's average." : "Hay prices this week from USDA direct hay reports and hay auctions: alfalfa and grass per ton by state and auction, by grade and bale type.";
     kick = alf ? "HAY PRICES · ALFALFA · USDA" : "HAY PRICES · UNITED STATES · USDA"; h1 = alf ? "Alfalfa hay prices" : "Hay prices"; em = "this week";
-    lede = alf ? "What alfalfa sold for per ton in the states and hay auctions we track, by quality and bale type." : "Alfalfa and grass hay prices per ton from USDA state reports and hay auctions. Select a state or auction for prices by quality and bale.";
+    lede = alf ? "Alfalfa hay prices: what alfalfa sold for per ton in the states and hay auctions we track, by quality and bale type." : "Alfalfa and grass hay prices per ton from USDA state reports and hay auctions. Select a state or auction for prices by quality and bale.";
     const src = [...hayS, ...hayA];
     const alfAll = src.filter((o) => o.m.alfalfa != null);
     factsHtml = facts([["NEWEST REPORT", latestOf(src) ? fmtD(latestOf(src)) : "–", "", true], ["STATE REPORTS", String(hayS.length), "USDA direct hay", false], ["HAY AUCTIONS", String(hayA.length), "USDA-reported", false]]);
@@ -822,27 +850,29 @@ async function renderHub(env, path, kind) {
       ["markets", "Average across all grades", tbl(["MARKET", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], alfAll.map(hayRowH))],
       ["qual", "USDA hay quality grades", HAY_GRADES],
       ["read", "How to read hay prices", HOW_HAY],
-      ["sources", "Sources and method", '<div class="prose"><p>From USDA AMS direct hay reports and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
+      ["sources", "Sources and method", '<div class="prose"><p>From <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> direct hay reports and hay auction reports. Averages are weighted by the quantity reported. To turn a per-ton price into a per-bale price, see <a href="/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/">how much a round bale of hay weighs</a>.</p></div>'],
     ] : [
       ["states", "Hay prices by state", tbl(["STATE", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], hayS.map(hayRowH), { foot: "All grades, weighted by quantity · per ton" })],
       ["auctions", "Hay auctions", tbl(["HAY AUCTION", "LAST SALE", "ALFALFA $/TON", "GRASS $/TON"], hayA.map(hayRowH))],
       ["grades", "Alfalfa by grade and bale", natMatrix, "Across all states and auctions we track."],
       ["qual", "USDA hay quality grades", HAY_GRADES],
       ["read", "How to read hay prices", HOW_HAY],
-      ["more", "Alfalfa prices", '<ul class="rel"><li><a href="/hay-prices/alfalfa/">Alfalfa hay prices by market and grade</a></li></ul>'],
-      ["sources", "Sources and method", '<div class="prose"><p>From USDA AMS direct hay reports (by state) and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
+      ["perbale", "Hay prices per bale", HAY_PER_BALE, "USDA mostly reports hay per ton. Here is how to turn that into a price per bale."],
+      ["more", "Alfalfa prices", '<ul class="rel"><li><a href="/hay-prices/alfalfa/">Alfalfa hay prices by market and grade</a></li><li><a href="/learn/hay-prices/">Hay price guides</a></li></ul>'],
+      ["sources", "Sources and method", '<div class="prose"><p>From <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> direct hay reports (by state) and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
     ];
   } else {
     cr = [["Home", "/"], ["Sheep and goat prices", path]];
     title = "Sheep & Goat Auction Prices This Week | BarnTicker";
-    desc = "Goat and sheep prices from USDA-reported livestock auctions: latest sale at each barn that sells small ruminants.";
+    desc = "Sheep and goat prices from USDA-reported livestock auctions: the latest sale at each barn that sells lambs and goats, how they are graded and priced.";
     kick = "SHEEP & GOATS · USDA-REPORTED"; h1 = "Sheep and goat prices"; em = "this week";
-    lede = "The barns we track that sell sheep and goats, with their latest USDA-reported sale.";
+    lede = "Sheep and goat prices from the sale barns we track that sell lambs and goats, with each barn's latest USDA-reported sale and how to read the report.";
     const g = barns.filter((o) => o.m.goat);
     factsHtml = facts([["BARNS", String(g.length), "selling sheep or goats", true], ["NEWEST REPORT", g[0] ? fmtD(g[0].m.last) : "–", g[0] ? esc(g[0].m.name) : "", false]]);
     blocks = [
-      ["barns", "Barns that sell sheep and goats", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], g.map(barnRow)), "Each barn page has the full sheep and goat report."],
-      ["sources", "Sources and method", '<div class="prose"><p>From USDA AMS sheep and goat auction reports for each barn.</p></div>'],
+      ["barns", "Sheep and goat prices by sale barn", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "LAST SALE"], g.map(barnRow)), "Each barn page has the full sheep and goat report."],
+      ["read", "How sheep and goats are priced", HOW_GOAT],
+      ["sources", "Sources and method", `<div class="prose"><p>From the sheep and goat sections of each barn's report in <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>.</p></div>`],
     ];
   }
   const newest = latestOf(all) || new Date().toISOString().slice(0, 10);

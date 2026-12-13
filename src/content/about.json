@@ -1,0 +1,102 @@
+{
+  "path": "/about/",
+  "kind": "trust",
+  "kw": "about barnticker",
+  "title": "About BarnTicker: USDA Cattle and Hay Auction Prices",
+  "desc": "About BarnTicker: an independent site that turns public USDA AMS Market News reports into cattle auction and hay prices by sale barn, state and hay auction.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ],
+  "kick": "ABOUT · INDEPENDENT · BUILT ON PUBLIC USDA REPORTS",
+  "h1": "Cattle and hay prices,",
+  "em": "straight from USDA reports",
+  "h1plain": "Cattle and hay prices, straight from USDA reports",
+  "lede": "About BarnTicker: we read the public USDA AMS Market News reports for sale barns, state cattle auctions and hay markets, and turn them into plain price tables. Every number on a price page comes from a USDA report, with the report named and dated.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "USDA reports through <b>{{lastReport}}</b>",
+    "<a href=\"/about/data/\">How we report</a>"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "what",
+      "title": "About BarnTicker in short",
+      "html": "<div class=\"prose\"><p>BarnTicker shows what cattle and hay actually sold for at US auctions. The prices come from USDA Agricultural Marketing Service (AMS) Market News, the federal program that has reported farm prices for about a century. Its reporters cover sale barns and hay auctions and publish what sold, how many head or tons, and at what price.</p><p>Those reports are free, but they are long and hard to compare. One barn's report can run to dozens of rows split by class, frame, muscle grade and weight. We take each report, keep every row, and add the parts a seller asks about first: a headline price, the change from the last sale, a price trend, the dollars per head, and the day the barn usually sells.</p><p>We do not set prices, take bids or run sales. We report what USDA reported.</p></div>"
+    },
+    {
+      "id": "who",
+      "title": "Who the site is for",
+      "html": "<div class=\"prose\"><ul><li><b>Cattle sellers</b> deciding where and when to haul calves, and whether to sell now or add weight first. The price slide and value-of-gain tables on each <a href=\"/cattle-prices/\">state cattle price page</a> are built for that question.</li><li><b>Cattle buyers</b> checking what feeders, cull cows and bulls brought at barns near them.</li><li><b>Hay buyers and sellers</b> who want a real sale price per ton by quality grade and bale type, not an asking price from a classified ad.</li><li>Anyone who already reads the USDA reports and wants them on one screen with the history kept.</li></ul></div>"
+    },
+    {
+      "id": "cover",
+      "title": "What we cover today",
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGES</th><th>COUNT</th><th>BUILT FROM</th></tr></thead><tbody><tr><td><a href=\"/livestock-auctions/\">Sale barn reports</a></td><td>{{barns}}</td><td>USDA livestock auction report for each barn, sale by sale</td></tr><tr><td><a href=\"/cattle-prices/\">State cattle prices</a></td><td>{{cattleStates}}</td><td>USDA weekly cattle auction summary for each state</td></tr><tr><td><a href=\"/hay-prices/\">State hay prices</a></td><td>{{hayStates}}</td><td>USDA direct hay report for each state</td></tr><tr><td>Hay auctions</td><td>{{hayAuctions}}</td><td>USDA hay auction report for each sale</td></tr></tbody></table></div><p>Behind those pages sit {{sources}} USDA report series and {{reports}} stored reports, the oldest dated {{firstReport}} and the newest {{lastReport}}. Some of the barns also sell sheep and goats, and those rows show on the barn pages too.</p><p>The list is short on purpose while we check each page against its USDA report. The site is in preview and is not yet open to search engines, so coverage will grow before launch.</p></div>"
+    },
+    {
+      "id": "not",
+      "title": "What we do not do",
+      "html": "<div class=\"prose\"><ul><li><b>No futures prices.</b> Feeder and live cattle futures are a different market. We show only cash auction sales reported by USDA.</li><li><b>No private cash bids.</b> We do not collect bids from order buyers, feedlots or hay dealers.</li><li><b>Nothing copied from barn websites.</b> We do not take prices, sale schedules or photos from a sale barn's own site. Sale days on our pages are worked out from the dates of USDA reports, and we tell you to check the barn's own site before you haul.</li><li><b>No filled-in sales.</b> If a barn skips a week or USDA does not report a sale, the page keeps showing the last real report with its date. We never estimate a missing sale or smooth over a gap.</li></ul></div>"
+    },
+    {
+      "id": "updates",
+      "title": "How pages are updated",
+      "html": "<div class=\"prose\"><p>A scheduled job checks USDA five times a day: four times between late afternoon and late evening, US Central time, when most sale reports come out, and once in the morning, which picks up reports posted late at night or early in the day. It only asks USDA about a market when that market's next report could be out, so a barn that sold on Tuesday is not asked about again on Wednesday.</p><p>When a new report arrives, the pages built from it are rebuilt, along with the hub pages and the counts on this page. Each market is checked at most once every 4 hours and no run handles more than 12 markets, so a sale usually shows on its barn page the same evening USDA posts the report, or at the next morning's check. Each page shows the date of the report it uses, so you always know how old the number is.</p></div>"
+    },
+    {
+      "id": "corrections",
+      "title": "Corrections and revisions",
+      "html": "<div class=\"prose\"><p>Prices are shown as USDA reported them. Where we do math on top, such as a weighted average or a price per head, the page says how it was worked out, and our <a href=\"/about/data/\">data and methods page</a> explains every formula.</p><p>USDA sometimes revises a report after it is first posted. Each time we fetch a market we pull its last two weeks of reports again, and every market is fetched at least once a week, so a revision to a recent report shows within about a week. Revisions to older reports are not picked up. If a figure on our site ever differs from the USDA report, the USDA report is the correct one.</p></div>"
+    },
+    {
+      "id": "independent",
+      "title": "Independence",
+      "html": "<div class=\"prose\"><p>BarnTicker is an independent site. It is not run by, connected with or endorsed by USDA or by any sale barn, and it does not use USDA logos. We republish public data from <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA AMS MyMarketNews</a>, which anyone can read for free, and every barn, state and hay auction page links the exact USDA report it was built from, so you can check our numbers against it.</p><p>A barn or hay auction is on the site because USDA reports its sales, and for no other reason. To learn how bale weights and price units work before you buy or sell, start with our <a href=\"/learn/\">guides</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Is BarnTicker part of USDA?",
+      "No. BarnTicker is an independent site. It republishes public USDA AMS Market News reports and links each one, but USDA does not run, fund or endorse it."
+    ],
+    [
+      "Where do the cattle and hay prices come from?",
+      "Every price comes from a USDA AMS Market News report: the auction report for each sale barn, the weekly state cattle auction summaries, the direct hay reports by state and the hay auction reports. Each page names the report and its date."
+    ],
+    [
+      "How often are prices updated?",
+      "We check USDA five times a day and fetch a market's report once its next sale or summary could be out. A barn page usually changes the same evening USDA posts the report for its sale, or at the next morning's check."
+    ],
+    [
+      "Why is a barn I use not listed?",
+      "The list is still short while the site is in preview, and more barns and states will be added before launch. A barn can only be listed if USDA reports its sales."
+    ]
+  ],
+  "sources": [
+    {
+      "name": "USDA AMS, MyMarketNews: market reports and API",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    },
+    {
+      "name": "USDA AMS, Market News program",
+      "url": "https://www.ams.usda.gov/market-news"
+    }
+  ],
+  "sourcesNote": "How we turn these reports into pages is set out on <a href=\"/about/data/\">our data page</a>.",
+  "images": [
+    "usda-market-news-reporter",
+    "cattle-auction-sale-ring",
+    "hay-field-round-bales"
+  ],
+  "schema": "AboutPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

@@ -1,0 +1,110 @@
+{
+  "path": "/privacy/",
+  "kind": "trust",
+  "kw": "barnticker privacy policy",
+  "title": "BarnTicker Privacy Policy: No Ads, No Tracking | BarnTicker",
+  "desc": "BarnTicker privacy policy in plain words: no accounts, sign-ups, analytics scripts or ads. What Cloudflare and Google Fonts get, and the one setting we store.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Privacy",
+      "/privacy/"
+    ]
+  ],
+  "kick": "PRIVACY",
+  "h1": "Privacy",
+  "em": "policy",
+  "h1plain": "BarnTicker privacy policy",
+  "lede": "The BarnTicker privacy policy is short because the site collects very little. We have no accounts, no sign-up or contact forms, no analytics scripts and no ads, and we set no cookies. Two outside services see your request when a page loads: Cloudflare, which hosts the site, and Google Fonts, which serves the typefaces.",
+  "upd": [
+    "Effective <b>Dec 13, 2026</b>",
+    "Plain-language summary, not legal advice"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "summary",
+      "title": "The BarnTicker privacy policy in plain words",
+      "html": "<div class=\"prose\"><ul><li>You do not sign up or log in. The calculators on barn and state price pages run in your browser: the numbers you type are not sent to us or stored.</li><li>We do not add analytics scripts, ad networks, tracking pixels or a newsletter. Cloudflare's dashboard shows us traffic totals, such as request and error counts, not who you are.</li><li>The site sets no cookies of its own. It saves one setting in your browser: whether you picked the light or dark background.</li><li>Cloudflare and Google receive the normal data any web request carries, such as your IP address and browser type.</li><li>We will update this page before we add analytics, ads or a contact form.</li></ul><p>The prices you see come from public USDA AMS Market News reports. Those reports are about markets, not about you.</p></div>"
+    },
+    {
+      "id": "collect",
+      "title": "What we collect",
+      "html": "<div class=\"prose\"><p>Nothing directly. BarnTicker has no account system, no contact form, no comment box and no email signup, so there is no place where you hand us a name, email or phone number.</p><p>The \"What your cattle would bring\" calculator on barn and state price pages works out its sums in your browser. The head count, weight, price, shrink and commission you type are not sent to us or stored.</p><p>The site runs on a Cloudflare Worker. When you request a page, the Worker looks up the finished page in its database and sends it back. It does not write anything about your visit to that database. The database holds USDA report data and the pages built from it.</p><p>We also keep Cloudflare's logging feature for the Worker switched off, so we do not keep our own copy of visitor request logs.</p></div>"
+    },
+    {
+      "id": "third",
+      "title": "What Cloudflare and Google Fonts receive",
+      "html": "<div class=\"prose\"><p><b>Cloudflare</b> hosts BarnTicker and delivers its pages and images. Every request to the site carries your IP address, the page you asked for, your browser's user agent and, usually, the page you came from, and Cloudflare's network handles that request. Cloudflare uses request data to deliver the page and protect sites from attacks and abuse. Read <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener\">Cloudflare's privacy policy</a> for how Cloudflare handles that data.</p><p><b>Google Fonts</b> supplies the three typefaces the site uses. Your browser downloads them from fonts.googleapis.com and fonts.gstatic.com, so Google receives that request, including your IP address and user agent, like any other web server would. Google explains its handling in the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google privacy policy</a>.</p><p>All photos on BarnTicker are stored and served from our own site, so loading an image does not contact any other company.</p></div>"
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies and local storage",
+      "html": "<div class=\"prose\"><p>BarnTicker's own code sets no cookies.</p><p>When you press the Dark or Light button in the header, your browser saves that choice in its local storage under the name <b>adh-theme</b>, with a value of <b>dark</b> or <b>light</b>. It stays on your device and is never sent to us. Clear your browser's site data to remove it.</p><p>Cloudflare sets <b>__cf_bm</b> only when bot protection is on, and <b>cf_clearance</b> only after a security check. Cloudflare lists both as strictly necessary on its <a href=\"https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/\" target=\"_blank\" rel=\"noopener\">Cloudflare cookies page</a>.</p></div>"
+    },
+    {
+      "id": "links",
+      "title": "Links to other sites",
+      "html": "<div class=\"prose\"><p>Many pages link out to the USDA report they were built from, usually on <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">MyMarketNews</a>, and some guides link to university extension services. Once you follow a link, that site's own privacy policy applies, not this one.</p><p>Back on BarnTicker, you can browse <a href=\"/livestock-auctions/\">sale barn results</a>, <a href=\"/cattle-prices/\">cattle prices by state</a> and <a href=\"/hay-prices/\">hay prices</a> without being tracked by us.</p></div>"
+    },
+    {
+      "id": "children",
+      "title": "Children",
+      "html": "<div class=\"prose\"><p>BarnTicker is written for cattle producers and hay buyers and sellers. It is not aimed at children, and since we collect no personal information from anyone, we collect none from children either.</p></div>"
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "html": "<div class=\"prose\"><p>BarnTicker is in preview and is kept out of search results until launch. Before we add analytics, advertising, a contact form or anything else that collects information, we will update this page first and change the effective date at the top.</p><p>If we ever change which outside services load on a page, such as switching font providers or hosts, this page will name them.</p></div>"
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "html": "<div class=\"prose\"><p>There is no BarnTicker email address yet. One will be added here and on the <a href=\"/contact/\">contact page</a> before the site goes public. Until then, see <a href=\"/about/\">about BarnTicker</a> for what the site is and the <a href=\"/about/data/\">data page</a> for where the numbers come from.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Does BarnTicker use cookies?",
+      "BarnTicker's own code sets none. Cloudflare, which hosts the site, may set strictly necessary security cookies."
+    ],
+    [
+      "Does BarnTicker track me with analytics or ads?",
+      "No. We do not add analytics scripts, ad networks or tracking pixels. Cloudflare's dashboard shows us traffic totals, not who you are. This page will be updated before anything like that is added."
+    ],
+    [
+      "What is stored in my browser?",
+      "Only your light or dark background choice, saved in local storage as adh-theme. It never leaves your device."
+    ],
+    [
+      "Who can see my IP address when I visit?",
+      "Cloudflare, which delivers the pages, and Google, which serves the fonts. Both receive it as part of the normal web request."
+    ]
+  ],
+  "faqTitle": "Privacy questions",
+  "sources": [
+    {
+      "name": "Cloudflare, Privacy Policy",
+      "url": "https://www.cloudflare.com/privacypolicy/"
+    },
+    {
+      "name": "Cloudflare, Cloudflare Cookies",
+      "url": "https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/"
+    },
+    {
+      "name": "Google, Privacy Policy",
+      "url": "https://policies.google.com/privacy"
+    }
+  ],
+  "images": [
+    "cattle-auction-bidding",
+    "round-bales-bermuda-hay",
+    "beef-cows-grazing"
+  ],
+  "schema": "WebPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

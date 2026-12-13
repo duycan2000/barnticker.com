@@ -1,0 +1,100 @@
+{
+  "path": "/contact/",
+  "kind": "trust",
+  "kw": "contact barnticker",
+  "title": "Contact BarnTicker: Where to Get 4 Answers Fast | BarnTicker",
+  "desc": "Contact BarnTicker: what to check first when a price looks wrong, a barn is missing or a sale day is unclear, and when to ask USDA or the barn instead.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Contact",
+      "/contact/"
+    ]
+  ],
+  "kick": "CONTACT",
+  "h1": "Contact",
+  "em": "BarnTicker",
+  "h1plain": "Contact BarnTicker",
+  "lede": "There is no way to contact BarnTicker directly yet: no email, phone or form. A contact email will be added here before the site goes public. Most questions people bring to a price site can be answered faster by the USDA report or the barn itself, and this page shows where to go for each one.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "Preview page"
+  ],
+  "layout": "sect",
+  "sections": [
+    {
+      "id": "before",
+      "title": "Before you contact BarnTicker",
+      "html": "<div class=\"prose\"><p>BarnTicker is a reader of public USDA AMS Market News reports. We do not run a sale barn, buy or sell cattle or hay, or employ the market reporters. That means three groups can answer three kinds of questions:</p><div class=\"tbl\"><table><thead><tr><th>Your question</th><th>Who can answer it</th></tr></thead><tbody><tr><td>A price on our page does not match what you expected</td><td>The USDA report linked on that page</td></tr><tr><td>Sale time, consigning, hauling, special sales</td><td>The sale barn or hay auction</td></tr><tr><td>How USDA graded or reported a sale</td><td>USDA AMS Market News</td></tr><tr><td>How BarnTicker builds a number or page</td><td>Our <a href=\"/about/data/\">data and methods page</a></td></tr></tbody></table></div><p>Until a BarnTicker email is live, the steps below are the quickest way to an answer. Our current coverage is {{barns}} sale barns, {{cattleStates}} state cattle summaries and hay prices for {{hayStates}} states, built from {{reports}} USDA reports so far.</p></div>"
+    },
+    {
+      "id": "price",
+      "title": "A price looks wrong",
+      "html": "<div class=\"prose\"><p>Start with the report. Every barn and hay page has a <b>Sources and method</b> section near the bottom with a link to the USDA AMS report it was built from. Open it and match three things:</p><ol><li><b>The report date.</b> Our page header says <b>Updated</b> with a date. That is the date of the newest USDA report we hold, which is the sale date for most barn reports. If the barn sold again yesterday and USDA has not posted it, our page still shows the sale before.</li><li><b>The class and weight.</b> Steers 500 to 600 lb and steers 600 to 700 lb are separate rows. So are medium and large 1 and medium and large 2.</li><li><b>Weighted average or single lot.</b> USDA lists lots or weight ranges. We combine rows into a head-weighted average, so one high lot does not set the price.</li></ol><p>Here is how the weighting works, with made-up round numbers. Say 10 head sold at $300 per cwt and 40 head at $280. A plain average of the two prices is $290. The weighted average is (10 × 300 + 40 × 280) ÷ 50 = $284. If you sold the 10-head lot, your check is right and our average is still right. They answer different questions.</p><p>Hay works the same way, weighted by the quantity USDA reports for each row, in dollars per ton. To compare a per-ton price with what one bale brought, multiply by bale weight and divide by 2,000.</p></div>"
+    },
+    {
+      "id": "missing",
+      "title": "A sale barn or hay auction is missing",
+      "html": "<div class=\"prose\"><p>We can only list a market that has its own USDA Market News report. Many local barns sell every week without a USDA reporter in the ring, and those sales never reach the public data we use.</p><p>To check a barn yourself:</p><ol><li>Open <a href=\"https://mymarketnews.ams.usda.gov/public_data\" target=\"_blank\" rel=\"noopener\">the MyMarketNews report search</a>.</li><li>Filter by Livestock or Hay and your state, then look through the report list for the barn or town name.</li><li>If a report for that barn shows up with recent dates, it may be one we have not added yet. If nothing shows up, the barn is not USDA-reported and we have no data to show.</li></ol><p>See every barn we cover on the <a href=\"/livestock-auctions/\">sale barn list</a>, and every hay market on the <a href=\"/hay-prices/\">hay prices page</a>.</p></div>"
+    },
+    {
+      "id": "saleday",
+      "title": "Sale days, start times and hauling",
+      "html": "<div class=\"prose\"><p>Call the barn. We do not get sale schedules from barns. We work out a likely sale day from the dates on past USDA reports, so a barn whose reports nearly all fall on a Tuesday shows as a Tuesday sale.</p><p>That guess can be wrong around holidays, weather closures, special feeder or bred cow sales, and weeks when the barn moves its sale. Start times, consignment cutoffs, health papers and yardage fees are set by the barn. Confirm them with the barn before you load a trailer.</p></div>"
+    },
+    {
+      "id": "usda",
+      "title": "Questions about a USDA report",
+      "html": "<div class=\"prose\"><p>Questions about how a sale was graded, why a report was late, or what a reporter's comment means belong with USDA. The <a href=\"https://www.ams.usda.gov/market-news/contacts\" target=\"_blank\" rel=\"noopener\">USDA AMS Market News contacts page</a> lists its Livestock, Poultry and Grain division, which publishes the auction and hay reports we use, and the <a href=\"https://www.ams.usda.gov/market-news\" target=\"_blank\" rel=\"noopener\">Market News home page</a> explains the program.</p><p>Older reports for any market are searchable on <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">MyMarketNews</a>. Include the report title and date when you ask USDA about one.</p></div>"
+    },
+    {
+      "id": "later",
+      "title": "When a BarnTicker email arrives",
+      "html": "<div class=\"prose\"><p>BarnTicker is in preview, and its pages are kept out of search results until launch. A contact email will be added to this page before the site goes public. It will be the place to report a wrong number with the page and report date, or ask us to add a USDA-reported barn.</p><p>We do not collect anything from you here today. Our <a href=\"/privacy/\">privacy page</a> says what does happen when you load a page, and the <a href=\"/about/\">about page</a> explains what the site is and what it covers.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Can I email or call BarnTicker?",
+      "Not yet. There is no BarnTicker email, phone number or contact form during the preview. An email will be added to this page before the site goes public."
+    ],
+    [
+      "Can BarnTicker sell my cattle or hay?",
+      "No. We only report prices from public USDA reports. To consign cattle or hay, call the sale barn or hay auction directly."
+    ],
+    [
+      "Why does a barn page show last week's sale?",
+      "Either USDA has not posted the newer report yet, or it went up after our last check of that market. We check each market at most once every 4 hours, so it usually shows the same evening or the next morning. We check for new reports several times a day, and the page updates once the report is out."
+    ],
+    [
+      "Who do I ask about a mistake in a USDA report?",
+      "USDA AMS Market News. Its contacts page lists the Livestock, Poultry and Grain division, which publishes the auction and hay reports BarnTicker uses."
+    ]
+  ],
+  "faqTitle": "Contact questions",
+  "sources": [
+    {
+      "name": "USDA AMS, Market News Contacts",
+      "url": "https://www.ams.usda.gov/market-news/contacts"
+    },
+    {
+      "name": "USDA AMS, Market News",
+      "url": "https://www.ams.usda.gov/market-news"
+    },
+    {
+      "name": "USDA AMS, MyMarketNews report search",
+      "url": "https://mymarketnews.ams.usda.gov/public_data"
+    }
+  ],
+  "images": [
+    "livestock-auction-buyers",
+    "sale-barn-cattle-pens",
+    "loading-small-square-bales"
+  ],
+  "schema": "ContactPage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

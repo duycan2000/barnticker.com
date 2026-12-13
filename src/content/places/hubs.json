@@ -88,7 +88,7 @@
   "sections": [
    {
     "id": "season",
-    "h": "When feeder cattle prices peak and dip during the year",
+    "h": "When calf prices peak and dip during the year",
     "html": "<p>Feeder cattle prices usually run highest in spring and lowest in fall. Most beef calves are born in spring and weaned in fall, so the biggest supply hits sale barns at the same time. University of Arkansas Extension (FSA3159) built a seasonal index from 2011 to 2020 Arkansas sales:</p><ul><li>500 to 600 lb steers: high in March at 6.0% over the yearly average, low in September at 5.4% under</li><li>400 to 500 lb steers: March high of 6.0%, September low of 4.8%</li><li>700 to 800 lb steers: March only 1.6% over, December 1.4% under</li></ul><p>Try it on a calf. If 500 to 600 lb steers average $300 per cwt over a year, the index puts March near $318 and September near $284. On a 550 lb calf that gap is about $188 a head. Heavy feeders barely move, so the seasonal swing is mostly a lightweight calf story.</p><p>Seasonality is a tendency, not a rule. University of Florida figures show October prices in the Southern Plains averaged 96% of the yearly average from 2014 to 2023, but ranged from 86% to 108%.</p>"
    },
    {
@@ -98,7 +98,7 @@
    },
    {
     "id": "regions",
-    "h": "Why feeder cattle prices differ from state to state",
+    "h": "Why the same calf brings different money in different states",
     "html": "<p>Most cattle are finished in the Plains, so calves raised far from feedlots carry a freight bill in their price. Research on western video sales from 1997 to 2013 found ranchers took a discount close to the cost of shipping calves to feedlot and packing country.</p><p>Basis is the gap between a local cash price and the feeder futures price. Clemson Extension (2025) explains that South Carolina basis often strengthens early in the year and weakens through summer and fall, and that quality and local supply move it as well as distance. Sickness costs also rise with distance to the buyer, so a feedlot sourcing close to home has reason to pay nearby sellers more.</p><p>Herd size shapes how many buyers show up. On January 1, 2026, by our count of the USDA NASS state table, the most cattle were in Texas (12.10 million head), then Nebraska (6.15 million), Kansas (5.85 million), California (5.05 million) and Oklahoma (4.65 million). Compare <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> with <a href=\"/cattle-prices/missouri/\">Missouri</a> or <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> to see how far apart feeder cattle prices for the same weight can be.</p>"
    },
    {
@@ -175,7 +175,7 @@
    },
    {
     "id": "season",
-    "h": "When hay prices are usually lowest",
+    "h": "The cheapest time of year to buy hay",
     "html": "<p>Hay is often cheapest near harvest, when supply is high, and firmer in late winter as stored hay runs short. Penn State Extension (2026) tracked good grass hay at the Leola, Pennsylvania auction at $210 a ton in late August 2025, $225.64 in late November and $255.23 by late February 2026. It also saw early 2026 hay auction volume run 50% to 65% below early 2025, and was not sure whether that meant less hay or less use of auctions.</p><p>The pattern does not always hold. In the same report, premium alfalfa at New Holland fell from $385 in early December to $329.75 by early March. Utah State notes western hay prices may not change for two, three or even four months at a time. Montana State adds that weather can cause a shortage in one area while a nearby region has a big crop.</p>"
    },
    {

@@ -760,7 +760,7 @@ async function renderHay(env, path, src, kind, strip) {
 
   const qs = [];
   if (isAuction && sd) qs.push([`When is the ${esc(name)}?`, `USDA reports for this auction have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports. Check the auction's own website before you haul.`]);
-  if (aAvg != null || gAvg != null) qs.push([isAuction ? `What did hay bring at the last ${esc(name)}?` : `What is hay selling for in ${esc(stName)}?`, `In the USDA report for ${fmtDY(latest.date)}${aAvg != null ? `, alfalfa averaged $${n2(aAvg)} a ton across all grades` : ""}${gAvg != null ? `${aAvg != null ? " and" : ","} grass hay averaged $${n2(gAvg)} a ton` : ""}. Prices vary a lot with quality and bale type, so check the table for your hay.`]);
+  if (aAvg != null || gAvg != null) qs.push([isAuction ? `What did hay bring at the last sale in ${esc(town || name)}?` : `What is hay selling for in ${esc(stName)}?`, `In the USDA report for ${fmtDY(latest.date)}${aAvg != null ? `, alfalfa averaged $${n2(aAvg)} a ton across all grades` : ""}${gAvg != null ? `${aAvg != null ? " and" : ","} grass hay averaged $${n2(gAvg)} a ton` : ""}. Prices vary a lot with quality and bale type, so check the table for your hay.`]);
   qs.push(["What do the quality grades mean?", "USDA grades hay from Supreme to Utility mainly by its forage test (relative feed value and crude protein). Better tests bring more per ton."]);
 
   const kw = kwFor(path, isAuction ? name.toLowerCase() : `${stName} hay prices`.toLowerCase());

@@ -1,0 +1,675 @@
+// Generated from docs/IMAGE-CREDITS.md sources. Licenses checked on each Commons page.
+export const IMG = {
+"cattle-auction-sale-ring": {
+"alt": "Cattle in the sale ring as buyers watch from the stands at a livestock auction",
+"cap": "A sale in progress at a Pennsylvania livestock auction",
+"topic": "auction",
+"lg": [
+"cattle-auction-sale-ring-1600.webp",
+1600,
+1067
+],
+"sm": [
+"cattle-auction-sale-ring-800.webp",
+800,
+533
+],
+"og": [
+"cattle-auction-sale-ring-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0035_TONED.jpg"
+},
+"livestock-auction-buyers": {
+"alt": "Buyers in the stands around the sale ring at a cattle auction",
+"cap": "Buyers around the ring at a livestock sale",
+"topic": "auction",
+"lg": [
+"livestock-auction-buyers-1600.webp",
+1600,
+1067
+],
+"sm": [
+"livestock-auction-buyers-800.webp",
+800,
+533
+],
+"og": [
+"livestock-auction-buyers-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0299_TONED.jpg"
+},
+"cattle-in-auction-ring": {
+"alt": "A cow and calf walk the sale ring at a livestock auction",
+"cap": "A cow-calf pair in the sale ring",
+"topic": "auction",
+"lg": [
+"cattle-in-auction-ring-1200.webp",
+1200,
+800
+],
+"sm": [
+"cattle-in-auction-ring-800.webp",
+800,
+533
+],
+"og": [
+"cattle-in-auction-ring-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0277_TONED.jpg"
+},
+"sale-barn-cattle-pens": {
+"alt": "Cattle in the sale ring with buyers along the rail at a sale barn",
+"cap": "Cattle sold through the ring at a sale barn",
+"topic": "auction",
+"lg": [
+"sale-barn-cattle-pens-1600.webp",
+1600,
+1067
+],
+"sm": [
+"sale-barn-cattle-pens-800.webp",
+800,
+533
+],
+"og": [
+"sale-barn-cattle-pens-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0203_TONED.jpg"
+},
+"feeder-calves-at-auction": {
+"alt": "Young feeder calves in a pen at a livestock auction",
+"cap": "Calves waiting to sell at a livestock auction",
+"topic": "auction",
+"lg": [
+"feeder-calves-at-auction-1600.webp",
+1600,
+1067
+],
+"sm": [
+"feeder-calves-at-auction-800.webp",
+800,
+533
+],
+"og": [
+"feeder-calves-at-auction-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0851_TONED.jpg"
+},
+"cattle-auction-bidding": {
+"alt": "Buyers bidding on cattle in the ring at an Alabama livestock auction",
+"cap": "Bidding at an Alabama cattle auction",
+"topic": "auction",
+"lg": [
+"cattle-auction-bidding-1600.webp",
+1600,
+1067
+],
+"sm": [
+"cattle-auction-bidding-800.webp",
+800,
+533
+],
+"og": [
+"cattle-auction-bidding-og.webp",
+1200,
+630
+],
+"by": "Bruce Dupree, Alabama Cooperative Extension",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cattle_Auction.jpg"
+},
+"cows-sold-at-livestock-auction": {
+"alt": "A black and white cow in the ring as buyers look on at a livestock auction",
+"cap": "A cow selling at a livestock auction",
+"topic": "auction",
+"lg": [
+"cows-sold-at-livestock-auction-1600.webp",
+1600,
+1067
+],
+"sm": [
+"cows-sold-at-livestock-auction-800.webp",
+800,
+533
+],
+"og": [
+"cows-sold-at-livestock-auction-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0268_TONED.jpg"
+},
+"cow-in-sale-barn-pen": {
+"alt": "A white-faced cow in a holding pen at a sale barn",
+"cap": "A cow in the pens before the sale",
+"topic": "auction",
+"lg": [
+"cow-in-sale-barn-pen-1600.webp",
+1600,
+1067
+],
+"sm": [
+"cow-in-sale-barn-pen-800.webp",
+800,
+533
+],
+"og": [
+"cow-in-sale-barn-pen-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0316_TONED.jpg"
+},
+"usda-market-news-reporter": {
+"alt": "A USDA Market News reporter records prices at a livestock auction",
+"cap": "A USDA AMS Market News reporter at work at a livestock auction",
+"topic": "data",
+"lg": [
+"usda-market-news-reporter-1600.webp",
+1600,
+1067
+],
+"sm": [
+"usda-market-news-reporter-800.webp",
+800,
+533
+],
+"og": [
+"usda-market-news-reporter-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0861_TONED.jpg"
+},
+"hereford-heifers-pasture": {
+"alt": "Hereford heifers grazing rangeland in North Texas",
+"cap": "Hereford heifers on North Texas rangeland",
+"topic": "cattle",
+"lg": [
+"hereford-heifers-pasture-1600.webp",
+1600,
+1067
+],
+"sm": [
+"hereford-heifers-pasture-800.webp",
+800,
+533
+],
+"og": [
+"hereford-heifers-pasture-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Hereford_heifers_in_well_managed_rangeland_in_North_Texas._(24816246710).jpg"
+},
+"beef-heifers-rangeland": {
+"alt": "A small herd of beef heifers on open rangeland",
+"cap": "Beef heifers on open range",
+"topic": "cattle",
+"lg": [
+"beef-heifers-rangeland-1600.webp",
+1600,
+1067
+],
+"sm": [
+"beef-heifers-rangeland-800.webp",
+800,
+533
+],
+"og": [
+"beef-heifers-rangeland-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Hereford_heifers_in_well_managed_rangeland_in_North_Texas._(24816248590).jpg"
+},
+"longhorn-cattle-texas": {
+"alt": "Texas Longhorn cattle grazing a green pasture",
+"cap": "Texas Longhorns on pasture",
+"topic": "cattle",
+"lg": [
+"longhorn-cattle-texas-1200.webp",
+1200,
+800
+],
+"sm": [
+"longhorn-cattle-texas-800.webp",
+800,
+533
+],
+"og": [
+"longhorn-cattle-texas-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Longhorn_cattle_grazing._(24480655034).jpg"
+},
+"beef-cows-grazing": {
+"alt": "Beef cows grazing under trees in a silvopasture",
+"cap": "Beef cows grazing in a silvopasture",
+"topic": "cattle",
+"lg": [
+"beef-cows-grazing-1600.webp",
+1600,
+1067
+],
+"sm": [
+"beef-cows-grazing-800.webp",
+800,
+533
+],
+"og": [
+"beef-cows-grazing-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cattle_grazing_in_a_silvopasture._(25086463696).jpg"
+},
+"feeder-cattle-in-pen": {
+"alt": "Beef calves held in a pen on a Texas farm",
+"cap": "Calves penned for working on a Texas farm",
+"topic": "cattle",
+"lg": [
+"feeder-cattle-in-pen-1400.webp",
+1400,
+934
+],
+"sm": [
+"feeder-cattle-in-pen-800.webp",
+800,
+533
+],
+"og": [
+"feeder-cattle-in-pen-og.webp",
+1200,
+630
+],
+"by": "USDA / Bob Nichols",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20130821-OC-RBN-2745_(9679055249).jpg"
+},
+"feeder-cattle-feedlot-texas": {
+"alt": "Cattle in feedlot pens at a feedyard in Canyon, Texas",
+"cap": "Cattle on feed in the Texas Panhandle",
+"topic": "cattle",
+"lg": [
+"feeder-cattle-feedlot-texas-1600.webp",
+1600,
+1067
+],
+"sm": [
+"feeder-cattle-feedlot-texas-800.webp",
+800,
+533
+],
+"og": [
+"feeder-cattle-feedlot-texas-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cattle_in_Canyon,_Texas_(9382).jpg"
+},
+"beef-cattle-feedlot": {
+"alt": "Beef cattle in a feedlot pen in New Mexico",
+"cap": "Beef cattle in a New Mexico feedlot",
+"topic": "cattle",
+"lg": [
+"beef-cattle-feedlot-1400.webp",
+1400,
+934
+],
+"sm": [
+"beef-cattle-feedlot-800.webp",
+800,
+533
+],
+"og": [
+"beef-cattle-feedlot-og.webp",
+1200,
+630
+],
+"by": "Quintin Soloviev",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Beef_cattle_in_a_feedlot_in_New_Mexico.jpg"
+},
+"round-bales-bermuda-hay": {
+"alt": "Round bales of Coastal Bermuda hay in a Texas field",
+"cap": "Coastal Bermuda hay baled in Baylor County, Texas",
+"topic": "hay",
+"lg": [
+"round-bales-bermuda-hay-1200.webp",
+1200,
+800
+],
+"sm": [
+"round-bales-bermuda-hay-800.webp",
+800,
+533
+],
+"og": [
+"round-bales-bermuda-hay-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Baled_Coastal_Bermuda_hay_in_Baylor_County_near_Seymour,_Texas._(24999140052).jpg"
+},
+"round-hay-bales-for-sale": {
+"alt": "Round hay bales lined up for sale in a Texas field",
+"cap": "Round bales ready for sale near Anson, Texas",
+"topic": "hay",
+"lg": [
+"round-hay-bales-for-sale-1600.webp",
+1600,
+1067
+],
+"sm": [
+"round-hay-bales-for-sale-800.webp",
+800,
+533
+],
+"og": [
+"round-hay-bales-for-sale-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Rolled_hay_bales_ready_for_sale_in_Anson,_Texas._(24742857619).jpg"
+},
+"baling-round-hay-bales": {
+"alt": "A tractor and round baler making large round hay bales in Iowa",
+"cap": "Baling large round bales in Iowa",
+"topic": "hay",
+"lg": [
+"baling-round-hay-bales-1200.webp",
+1200,
+800
+],
+"sm": [
+"baling-round-hay-bales-800.webp",
+800,
+533
+],
+"og": [
+"baling-round-hay-bales-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Keith McCall",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:NRCSIA99200_-_Iowa_(3095)(NRCS_Photo_Gallery).jpg"
+},
+"hay-field-round-bales": {
+"alt": "Round hay bales scattered across a field after the spring cutting",
+"cap": "Round bales after the spring hay harvest",
+"topic": "hay",
+"lg": [
+"hay-field-round-bales-1600.webp",
+1600,
+1067
+],
+"sm": [
+"hay-field-round-bales-800.webp",
+800,
+533
+],
+"og": [
+"hay-field-round-bales-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Spring_hay_harvest._NRCS_photo_by_Beverly_Moseley_(24818035030).jpg"
+},
+"small-square-hay-bales": {
+"alt": "Small square hay bales grouped by bale accumulators in a field",
+"cap": "Small square bales gathered by accumulators",
+"topic": "hay",
+"lg": [
+"small-square-hay-bales-1200.webp",
+1200,
+800
+],
+"sm": [
+"small-square-hay-bales-800.webp",
+800,
+533
+],
+"og": [
+"small-square-hay-bales-og.webp",
+1200,
+630
+],
+"by": "Glendon Kuhns",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Three_15_Bale_Accumulators_with_small_square_bales.jpg"
+},
+"loading-small-square-bales": {
+"alt": "A tractor loading small square hay bales onto a wagon",
+"cap": "Loading small square bales onto a wagon",
+"topic": "hay",
+"lg": [
+"loading-small-square-bales-1400.webp",
+1400,
+934
+],
+"sm": [
+"loading-small-square-bales-800.webp",
+800,
+533
+],
+"og": [
+"loading-small-square-bales-og.webp",
+1200,
+630
+],
+"by": "Glendon Kuhns",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Tractor_Loading_Small_Square_Bales_Onto_Wagon.jpg"
+},
+"alfalfa-hay-windrows": {
+"alt": "Freshly cut alfalfa lying in windrows in a Colorado field",
+"cap": "Alfalfa windrows near Eaton, Colorado",
+"topic": "alfalfa",
+"lg": [
+"alfalfa-hay-windrows-1200.webp",
+1200,
+800
+],
+"sm": [
+"alfalfa-hay-windrows-800.webp",
+800,
+533
+],
+"og": [
+"alfalfa-hay-windrows-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20190812-AMS-PJK-3240_TONED.jpg"
+},
+"alfalfa-field-cutting": {
+"alt": "Curved windrows of cut alfalfa across a Colorado hay field",
+"cap": "Cut alfalfa curing in windrows in Colorado",
+"topic": "alfalfa",
+"lg": [
+"alfalfa-field-cutting-1200.webp",
+1200,
+800
+],
+"sm": [
+"alfalfa-field-cutting-800.webp",
+800,
+533
+],
+"og": [
+"alfalfa-field-cutting-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20190812-USDA-OC-PSD-0136_Agriculture_in_the_United_States.jpg"
+},
+"swathing-alfalfa-hay": {
+"alt": "A swather cutting alfalfa hay in Colorado",
+"cap": "Swathing alfalfa near Eaton, Colorado",
+"topic": "alfalfa",
+"lg": [
+"swathing-alfalfa-hay-1600.webp",
+1600,
+1067
+],
+"sm": [
+"swathing-alfalfa-hay-800.webp",
+800,
+533
+],
+"og": [
+"swathing-alfalfa-hay-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20190812-AMS-PJK-3312_TONED.jpg"
+},
+"boer-goats-pasture": {
+"alt": "Boer meat goats grazing a pasture in Nevada",
+"cap": "Meat goats on pasture in Lovelock, Nevada",
+"topic": "goat",
+"lg": [
+"boer-goats-pasture-1600.webp",
+1600,
+1067
+],
+"sm": [
+"boer-goats-pasture-800.webp",
+800,
+533
+],
+"og": [
+"boer-goats-pasture-og.webp",
+1200,
+630
+],
+"by": "USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0053_EDIT.jpg"
+},
+"meat-goats-grazing": {
+"alt": "A herd of meat goats grazing below the mountains in Nevada",
+"cap": "Goats grazing near Lovelock, Nevada",
+"topic": "goat",
+"lg": [
+"meat-goats-grazing-1600.webp",
+1600,
+1067
+],
+"sm": [
+"meat-goats-grazing-800.webp",
+800,
+533
+],
+"og": [
+"meat-goats-grazing-og.webp",
+1200,
+630
+],
+"by": "USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0043_EDIT.jpg"
+},
+"sheep-grazing-montana": {
+"alt": "Corriedale sheep on a ranch in western Montana",
+"cap": "Corriedale sheep on a Montana ranch",
+"topic": "goat",
+"lg": [
+"sheep-grazing-montana-1400.webp",
+1400,
+934
+],
+"sm": [
+"sheep-grazing-montana-800.webp",
+800,
+533
+],
+"og": [
+"sheep-grazing-montana-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Bob Nichols",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Corriedale_sheep_MT.JPG"
+}
+};

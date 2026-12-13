@@ -1,0 +1,34 @@
+# Image credits
+
+All images are self-hosted WebP copies. Public domain = US government work (USDA). CC0 = no rights reserved.
+
+| File | Source | Author | License |
+|---|---|---|---|
+| cattle-auction-sale-ring-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0035_TONED.jpg | USDA / Preston Keres | Public domain |
+| livestock-auction-buyers-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0299_TONED.jpg | USDA / Preston Keres | Public domain |
+| cattle-in-auction-ring-1200.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0277_TONED.jpg | USDA / Preston Keres | Public domain |
+| sale-barn-cattle-pens-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0203_TONED.jpg | USDA / Preston Keres | Public domain |
+| feeder-calves-at-auction-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0851_TONED.jpg | USDA / Preston Keres | Public domain |
+| cattle-auction-bidding-1600.webp | https://commons.wikimedia.org/wiki/File:Cattle_Auction.jpg | Bruce Dupree, Alabama Cooperative Extension | CC0 |
+| cows-sold-at-livestock-auction-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0268_TONED.jpg | USDA / Preston Keres | Public domain |
+| cow-in-sale-barn-pen-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0316_TONED.jpg | USDA / Preston Keres | Public domain |
+| usda-market-news-reporter-1600.webp | https://commons.wikimedia.org/wiki/File:20181127-AMS-PJK-0861_TONED.jpg | USDA / Preston Keres | Public domain |
+| hereford-heifers-pasture-1600.webp | https://commons.wikimedia.org/wiki/File:Hereford_heifers_in_well_managed_rangeland_in_North_Texas._(24816246710).jpg | USDA NRCS Texas | Public domain |
+| beef-heifers-rangeland-1600.webp | https://commons.wikimedia.org/wiki/File:Hereford_heifers_in_well_managed_rangeland_in_North_Texas._(24816248590).jpg | USDA NRCS Texas | Public domain |
+| longhorn-cattle-texas-1200.webp | https://commons.wikimedia.org/wiki/File:Longhorn_cattle_grazing._(24480655034).jpg | USDA NRCS Texas | Public domain |
+| beef-cows-grazing-1600.webp | https://commons.wikimedia.org/wiki/File:Cattle_grazing_in_a_silvopasture._(25086463696).jpg | USDA NRCS Texas | Public domain |
+| feeder-cattle-in-pen-1400.webp | https://commons.wikimedia.org/wiki/File:20130821-OC-RBN-2745_(9679055249).jpg | USDA / Bob Nichols | Public domain |
+| feeder-cattle-feedlot-texas-1600.webp | https://commons.wikimedia.org/wiki/File:Cattle_in_Canyon,_Texas_(9382).jpg | USDA / Preston Keres | Public domain |
+| beef-cattle-feedlot-1400.webp | https://commons.wikimedia.org/wiki/File:Beef_cattle_in_a_feedlot_in_New_Mexico.jpg | Quintin Soloviev | CC0 |
+| round-bales-bermuda-hay-1200.webp | https://commons.wikimedia.org/wiki/File:Baled_Coastal_Bermuda_hay_in_Baylor_County_near_Seymour,_Texas._(24999140052).jpg | USDA NRCS Texas | Public domain |
+| round-hay-bales-for-sale-1600.webp | https://commons.wikimedia.org/wiki/File:Rolled_hay_bales_ready_for_sale_in_Anson,_Texas._(24742857619).jpg | USDA NRCS Texas | Public domain |
+| baling-round-hay-bales-1200.webp | https://commons.wikimedia.org/wiki/File:NRCSIA99200_-_Iowa_(3095)(NRCS_Photo_Gallery).jpg | USDA NRCS / Keith McCall | Public domain |
+| hay-field-round-bales-1600.webp | https://commons.wikimedia.org/wiki/File:Spring_hay_harvest._NRCS_photo_by_Beverly_Moseley_(24818035030).jpg | USDA NRCS Texas | Public domain |
+| small-square-hay-bales-1200.webp | https://commons.wikimedia.org/wiki/File:Three_15_Bale_Accumulators_with_small_square_bales.jpg | Glendon Kuhns | CC0 |
+| loading-small-square-bales-1400.webp | https://commons.wikimedia.org/wiki/File:Tractor_Loading_Small_Square_Bales_Onto_Wagon.jpg | Glendon Kuhns | CC0 |
+| alfalfa-hay-windrows-1200.webp | https://commons.wikimedia.org/wiki/File:20190812-AMS-PJK-3240_TONED.jpg | USDA / Preston Keres | Public domain |
+| alfalfa-field-cutting-1200.webp | https://commons.wikimedia.org/wiki/File:20190812-USDA-OC-PSD-0136_Agriculture_in_the_United_States.jpg | USDA / Preston Keres | Public domain |
+| swathing-alfalfa-hay-1600.webp | https://commons.wikimedia.org/wiki/File:20190812-AMS-PJK-3312_TONED.jpg | USDA / Preston Keres | Public domain |
+| boer-goats-pasture-1600.webp | https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0053_EDIT.jpg | USDA | Public domain |
+| meat-goats-grazing-1600.webp | https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0043_EDIT.jpg | USDA | Public domain |
+| sheep-grazing-montana-1400.webp | https://commons.wikimedia.org/wiki/File:Corriedale_sheep_MT.JPG | USDA NRCS / Bob Nichols | Public domain |

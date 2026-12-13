@@ -2,6 +2,7 @@
 // look exactly like the approved templates.
 import HEADER from "./partials/header.html";
 import FOOTER from "./partials/footer.html";
+import { placeImages, imagesLd, ogTags } from "./images.js";
 
 export const DOM = "https://barnticker.com";
 const ICON = "/logo/favicon-final.svg";
@@ -15,8 +16,10 @@ const strip = (s) => unesc(String(s).replace(/<[^>]+>/g, ""));
 export const n0 = (v) => Math.round(v).toLocaleString("en-US");
 export const n2 = (v) => Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-export function page({ title, desc, path, ld, body, strip: stripInfo }) {
-  const g = { "@context": "https://schema.org", "@graph": ld };
+export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
+  const im = imgs || [];
+  const g = { "@context": "https://schema.org", "@graph": [...ld, ...imagesLd(path, im)] };
+  body = placeImages(body, im);
   const s = stripInfo || {};
   const stripHtml = s.html || "";
   const header = HEADER.replace("{{STRIP}}", stripHtml).replace("{{STRIPNOTE}}", esc(s.note || "Prices from USDA AMS market reports"));
@@ -36,6 +39,7 @@ export function page({ title, desc, path, ld, body, strip: stripInfo }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${DOM}${path}">
+${ogTags(im[0])}
 <link rel="icon" type="image/svg+xml" href="${ICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

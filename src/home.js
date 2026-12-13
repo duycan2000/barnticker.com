@@ -3,6 +3,7 @@
 // approved homepage design in partials/home.html.
 import HOME from "./partials/home.html";
 import { esc, n0, n2 } from "./html.js";
+import { imageSet, figure, imagesLd, ogTags } from "./images.js";
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -210,6 +211,10 @@ export async function renderHome(env, strip) {
 
   out.UPDATED = new Date().toLocaleString("en-US", { timeZone: "America/Chicago", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) + " CT";
 
+  const imgs = imageSet("home", "/", "", "cattle auction and hay prices");
+  out.OGIMG = ogTags(imgs[0]);
+  out.PHOTOS = imgs.map((im) => figure(im, { cls: "pfig pfig-sm" })).join("");
+  out.IMGLD = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": imagesLd("/", imgs) }).replace(/</g, "\\u003c")}</script>`;
   const html = HOME.replace(/\{\{([A-Z_]+)\}\}/g, (m, key) => (key in out ? out[key] : m));
-  return { html, meta: { kind: "home", last: newestState } };
+  return { html, meta: { kind: "home", last: newestState, imgs: imgs.map((i) => i.slug) } };
 }

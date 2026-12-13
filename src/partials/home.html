@@ -14,7 +14,7 @@
 <meta property="og:title" content="Cattle Auction &amp; Hay Prices by State">
 <meta property="og:description" content="Sale barn results and hay prices for every U.S. state, from USDA AMS Market News.">
 <meta property="og:url" content="https://barnticker.com/">
-<meta name="twitter:card" content="summary_large_image">
+{{OGIMG}}
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='translate(5.6 0) scale(.72) rotate(-7 17 22)'%3E%3Cpath fill-rule='evenodd' fill='%23FFB020' d='M13 0H21Q24 0 24 3V9L32 14Q34 15.2 34 17.5V39Q34 44 29 44H5Q0 44 0 39V17.5Q0 15.2 2 14L10 9V3Q10 0 13 0ZM19.6 5.2A2.6 2.6 0 1 0 14.4 5.2A2.6 2.6 0 1 0 19.6 5.2Z'/%3E%3C/g%3E%3Cpath transform='translate(10.60 27.6) rotate(-7)' fill='%231B1C18' d='M1.03 0.0V-13.03H7.12Q8.19 -13.03 8.95 -12.63Q9.71 -12.24 10.13 -11.52Q10.54 -10.81 10.54 -9.88Q10.54 -8.91 10.21 -8.29Q9.88 -7.68 9.36 -7.33Q8.83 -6.99 8.25 -6.82V-6.73Q8.7 -6.63 9.16 -6.42Q9.61 -6.21 10 -5.84Q10.39 -5.47 10.62 -4.89Q10.85 -4.31 10.85 -3.48Q10.85 -2.47 10.39 -1.68Q9.94 -0.89 9.13 -0.45Q8.32 0.0 7.24 0.0ZM3.91 -2.43H6.35Q6.82 -2.43 7.14 -2.65Q7.47 -2.87 7.63 -3.23Q7.79 -3.59 7.79 -3.99Q7.79 -4.5 7.6 -4.85Q7.41 -5.19 7.08 -5.36Q6.75 -5.53 6.35 -5.53H3.91ZM3.91 -7.79H6.14Q6.55 -7.79 6.87 -7.97Q7.18 -8.15 7.35 -8.5Q7.52 -8.85 7.52 -9.31Q7.52 -10.07 7.17 -10.42Q6.82 -10.77 6.21 -10.77H3.91Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,7 @@
 ]}
 </script>
 <style>
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}.pfig{margin:0}.pfig img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:var(--panel)}.pfig figcaption{margin-top:8px;font-size:13px;line-height:1.45;color:var(--soft)}.pfig figcaption span{font-family:var(--mono);font-size:11.5px}.pfig figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}@media (max-width:760px){.photos{grid-template-columns:1fr}}
 :root{--mono:'Chivo Mono',ui-monospace,Menlo,monospace;--sans:'Chivo',system-ui,-apple-system,'Segoe UI',sans-serif;--disp:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;--tag:#FFB020;--tagink:#1B1C18}
 [data-scheme=dark]{--bg:#121310;--panel:#1B1D19;--sunk:#292B25;--line:#31332C;--line2:#484A41;--ink:#ECE8DC;--soft:#C6C1B2;--mute:#9D998B;--hot:#FFB020;--straw:#CDB774;--up:#82CBA9;--down:#F2907C;--hdr:rgba(18,19,16,.95);--ph:#6E6B61;--strip:#0C0D0B}
 [data-scheme=light]{--bg:#F2EDE0;--panel:#FFFDF6;--sunk:#E4DDCB;--line:#DAD2BE;--line2:#BDB49D;--ink:#1A1B17;--soft:#45433A;--mute:#686457;--hot:#8A4F00;--straw:#8E7B30;--up:#2B7553;--down:#AE3F29;--hdr:rgba(242,237,224,.95);--ph:#8C887B;--strip:#1A1B17}
@@ -668,6 +669,14 @@ html.menu-open,html.menu-open body{overflow:hidden}
 
 
 
+<section class="sec" aria-labelledby="photos-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="rule"><h2 id="photos-h">Where the numbers come from</h2></div>
+  <p class="note" style="max-width:46em">USDA Market News reporters sit at the sale ring and in the hay trade every week. We take their reports, not the barns' own price sheets.</p>
+  <div class="photos">{{PHOTOS}}</div>
+ </div>
+</section>
+{{IMGLD}}
 <section class="sec" aria-labelledby="hubs-h" style="padding-top:20px">
  <div class="wrap">
   <div class="rule"><h2 id="hubs-h">Start with what you sell or buy</h2></div>

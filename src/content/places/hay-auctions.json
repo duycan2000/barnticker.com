@@ -1,0 +1,183 @@
+{
+ "/hay-auctions/rock-valley-ia/": {
+  "sections": [
+   {
+    "id": "rv-area",
+    "h": "Rock Valley hay auction and the dairy country around it",
+    "html": "<p>Rock Valley sits on the Rock River in Sioux County, in the northwest corner of Iowa. Sioux County is cattle and dairy country. In the 2022 Census of Agriculture it ranked first in Iowa for cattle sales, first for milk sales and first for total livestock sales, with about 382,000 cattle and calves on hand.</p><p>Yet the county grew only 9,200 acres of hay and haylage that year, against 221,900 acres of corn for grain. That gap between cows to feed and hay grown nearby helps explain why the Rock Valley hay auction draws buyers. Iowa State University's Northwest Iowa Dairy Outlook blog has posted Rock Valley results for local dairy farmers, including in 2018.</p>"
+   },
+   {
+    "id": "rv-lots",
+    "h": "What sells at Rock Valley and how USDA reports it",
+    "html": "<p>USDA Market News reports Rock Valley sale by sale, in tons, with a weighted average price for each line. Unlike many hay reports, it lists the cutting, from first through fourth, next to the quality grade. You will see alfalfa, alfalfa/grass mix and grass hay in 3x4 and 3x3 large squares and big rounds, plus prairie and meadow hay off CRP ground. Wheat straw, including bottom bales, and corn stalks show up as bedding.</p><p>Prices are F.O.B. the sale, and USDA leaves out sales that don't fit its reporting rules. USDA has published separate Rock Valley reports for a Monday and a Thursday sale over the years, so check the auction's current schedule before you haul; it can change with the season and holidays.</p>"
+   },
+   {
+    "id": "rv-tests",
+    "h": "Reading hay tests when you buy at Rock Valley",
+    "html": "<p>Match the test to the animal. <a href=\"https://crops.extension.iastate.edu/cropnews/2025/05/estimating-first-crop-alfalfa-harvest-using-peaq\">Iowa State University</a> says lactating dairy cows need hay with an RFV of 140 or more, while beef cows do fine near 125. Paying dairy prices for hay your cows don't need is the easiest way to overspend at a dairy-area sale.</p><p>Watch the cutting number too. ISU notes alfalfa RFV can drop 3 to 5 points a day as it matures, so a late first cutting may test below a timely second cutting. If a load has no test, ask whether one exists, or take your own core samples and price the load at the grade you can prove. Compare with <a href=\"/hay-prices/iowa/\">Iowa hay prices</a> from the state direct report.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Rock Valley hay auction?",
+    "In Rock Valley, a Sioux County town on the Rock River in the northwest corner of Iowa."
+   ],
+   [
+    "What hay sells at Rock Valley?",
+    "Mostly alfalfa, alfalfa/grass mix and grass hay in large squares and big rounds, plus CRP prairie hay, wheat straw and corn stalks, according to USDA reports."
+   ],
+   [
+    "What RFV do dairy buyers look for?",
+    "Iowa State University says lactating dairy cows need RFV of 140 or higher. Beef cows need about 125."
+   ]
+  ],
+  "sources": [
+   [
+    "Rock Valley Hay Auction (Thur), Rock Valley, IA, USDA AMS Market News report 2244, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_2244.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Sioux County, Iowa, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19167.pdf"
+   ],
+   [
+    "Estimating First-Crop Alfalfa Harvest using PEAQ, Iowa State University Extension, 2025",
+    "https://crops.extension.iastate.edu/cropnews/2025/05/estimating-first-crop-alfalfa-harvest-using-peaq"
+   ],
+   [
+    "Weekly Hay Auction Report, Northwest Iowa Dairy Outlook, Iowa State University Extension, 2018",
+    "https://blogs.extension.iastate.edu/nwiadairyoutlook/2018/07/20/weekly-hay-auction-report-43"
+   ],
+   [
+    "Rock Valley, Iowa, Wikipedia",
+    "https://en.wikipedia.org/wiki/Rock_Valley,_Iowa"
+   ]
+  ]
+ },
+ "/hay-auctions/dakota-corsica-sd/": {
+  "sections": [
+   {
+    "id": "cor-area",
+    "h": "Dakota hay auction at Corsica and the hay around it",
+    "html": "<p>The Dakota hay auction is held in Corsica, a town of 561 (2020 census) in Douglas County, South Dakota. Douglas County is mixed crop and cattle ground. The 2022 Census of Agriculture counted 357 farms, about 33,100 cattle and calves, and 14,257 acres of hay and haylage, the county's third-largest crop after soybeans and corn.</p><p>The state around it is hay country. By our count of NASS figures, South Dakota grew more alfalfa than any other state in 2025, 3.58 million tons, but USDA's August 2026 forecast cut that to about 2.66 million tons as yields fell to 1.9 tons an acre. In a short year like that, expect fewer loads and more competition for them at a sale like Corsica (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p>"
+   },
+   {
+    "id": "cor-sold",
+    "h": "What the Corsica hay auction sells, per USDA",
+    "html": "<p>USDA Market News and the South Dakota Department of Agriculture report the Corsica sale as a weighted average report. Recent reports list alfalfa, alfalfa/grass mix and grass hay in large 3x4 squares and big rounds, sorghum hay, and round bales of corn stalks. Grades on these reports run mostly Good and Fair, so expect beef cow hay more than dairy hay.</p><p>Prices are F.O.B. the sale. The report covers most classes offered but drops sales outside USDA's guidelines, and some weeks carry no market comment. The report title names a Monday sale, but holiday weeks and slow seasons can shift things, so confirm the date with the auction before you haul.</p>"
+   },
+   {
+    "id": "cor-test",
+    "h": "Reading the test on Corsica hay, and hauling it home",
+    "html": "<p>For grass and sorghum hay, ask for RFQ or TDN, not just RFV. University of Minnesota Extension says RFV is a weaker predictor for grass hay, and RFQ, which adds digestibility, fits grass better. In a dry year, add a nitrate test. SDSU Extension handed out nitrate quick tests during the 2021 drought, and drought-stressed sorghum and grass are the usual suspects.</p><p>On the road home, South Dakota's 2026 drought emergency order let farmers and commercial haulers keep moving oversize loads of baled feed under emergency permits. SDSU Extension notes that the order does not cover roads or bridges with posted weight limits. Check <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a> to see how Corsica compares with direct sales.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Dakota hay auction?",
+    "In Corsica, Douglas County, South Dakota. USDA reports it as the Dakota Hay Auction, Corsica, SD."
+   ],
+   [
+    "What hay sells at Corsica?",
+    "USDA reports list alfalfa, alfalfa/grass mix, grass and sorghum hay in large squares and big rounds, plus corn stalk bales."
+   ],
+   [
+    "Should I test sorghum hay for nitrates?",
+    "Yes, especially in a dry year. Drought-stressed sorghum and grass can carry high nitrate, and SDSU Extension pushed nitrate testing in the 2021 drought."
+   ]
+  ],
+  "sources": [
+   [
+    "Dakota Hay Auction, Corsica, SD, USDA AMS Market News report 2245, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_2245.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Douglas County, South Dakota, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/South_Dakota/cp46043.pdf"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Measuring forage quality, University of Minnesota Extension, reviewed 2023",
+    "https://extension.umn.edu/forage-harvest-and-storage/measuring-forage-quality"
+   ],
+   [
+    "SDSU Extension provides resources during severe South Dakota drought, South Dakota State University, 2021",
+    "https://www.sdstate.edu/news/2021/11/sdsu-extension-provides-resources-during-severe-south-dakota-drought"
+   ],
+   [
+    "Drought emergency order provides flexibility for forage transportation, SDSU Extension, 2026",
+    "https://extension.sdstate.edu/drought-emergency-order-provides-flexibility-forage-transportation"
+   ],
+   [
+    "Corsica, South Dakota, Wikipedia",
+    "https://en.wikipedia.org/wiki/Corsica,_South_Dakota"
+   ]
+  ]
+ },
+ "/hay-auctions/pipestone-mn/": {
+  "sections": [
+   {
+    "id": "pip-area",
+    "h": "Pipestone hay auction and southwest Minnesota hay",
+    "html": "<p>Pipestone is the county seat of Pipestone County in southwestern Minnesota. It is livestock country: the 2022 Census of Agriculture put Pipestone County seventh in Minnesota for cattle sales, with about 62,700 cattle and 303,800 hogs. Hay and haylage covered 11,017 acres, behind corn and soybeans.</p><p>Minnesota made 2.85 million tons of alfalfa and 1.43 million tons of other hay in 2025. USDA's August 2026 forecast cut other hay to about 950,000 tons, with yields down from 2.75 to 1.9 tons an acre, so grass hay was the tighter crop going into winter 2026 (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p>"
+   },
+   {
+    "id": "pip-bales",
+    "h": "How hay is sold at the Pipestone auction: by the ton and by the bale",
+    "html": "<p>The USDA report for the Pipestone Hay and Straw Auction shows two ways of selling. Big round bales of alfalfa, alfalfa/grass mix and grass are priced by the ton. Small squares are priced by the bale, and corn stalk straw comes in rounds. Volume is reported in both tons and bales.</p><p>That makes small squares easy to misjudge. A per-bale price tells you nothing until you know what the bales weigh. Missouri Extension advises weighing a few bales and, if you can't, assuming they weigh 10% less than claimed. K-State adds that buying by total tonnage beats buying by the bale, because bale density varies.</p>"
+   },
+   {
+    "id": "pip-test",
+    "h": "Testing and hauling hay you buy at Pipestone",
+    "html": "<p>A lab test runs about $25, says Missouri Extension, and it should come from cores of 10 to 15 bales. University of Minnesota Extension defines a lot as hay of the same type from the same field and cutting day; one test does not cover a mixed load.</p><p>Before loading, ask whether the hay was stored covered and off the ground. K-State notes that hay picking up moisture after sampling will not match its test. Pipestone reports usually carry no market comment, so for a sense of direction, line Pipestone prices up against <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a> and <a href=\"/hay-auctions/dakota-corsica-sd/\">Corsica</a> from the same week.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Pipestone hay auction?",
+    "In Pipestone, the county seat of Pipestone County in southwestern Minnesota. Confirm sale days with the auction, since schedules change."
+   ],
+   [
+    "Is hay at Pipestone sold by the bale or by the ton?",
+    "Both. USDA reports large rounds per ton and small squares per bale, so weigh small squares before you compare prices."
+   ],
+   [
+    "How many bales should I sample for a hay test?",
+    "Missouri Extension says to core 10 to 15 bales from the lot. A test costs about $25."
+   ]
+  ],
+  "sources": [
+   [
+    "Pipestone Hay and Straw Auction, Pipestone, MN, USDA AMS Market News report 2246, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_2246.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Pipestone County, Minnesota, USDA NASS",
+    "https://data-origin.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Minnesota/cp27117.pdf"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Hay: Weigh, test and sample before you buy, University of Missouri Extension, 2020",
+    "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy"
+   ],
+   [
+    "Purchasing forages, K-State Research and Extension, 2024",
+    "https://extension.k-state.edu/news-and-publications/news/stories/2024/08/agriculture-purchasing-forages.html"
+   ],
+   [
+    "Measuring forage quality, University of Minnesota Extension, reviewed 2023",
+    "https://extension.umn.edu/forage-harvest-and-storage/measuring-forage-quality"
+   ],
+   [
+    "Pipestone, Minnesota, Wikipedia",
+    "https://en.wikipedia.org/wiki/Pipestone,_Minnesota"
+   ]
+  ]
+ }
+}

@@ -9,6 +9,7 @@ import { renderHome } from "./home.js";
 import { imageSet, imageSitemap } from "./images.js";
 import { CONTENT, contentData, renderContentPath } from "./content.js";
 import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
+import { applyPlace } from "./place.js";
 
 const MAX_PAGES_PER_RUN = 60;
 const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
@@ -541,6 +542,7 @@ async function renderBarn(env, path, sources, strip) {
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${reportLinks(series.map((s) => [s.src.slug_id, s.title]))}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
   ];
+  applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, url: DOM + path }, faqLd(qs)];
   const barnImgs = imageSet("barn", path, st, kmid(kw));
   const html = page({
@@ -653,6 +655,7 @@ async function renderStateCattle(env, path, src, strip) {
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Weekly prices are head-weighted averages of the rows in the USDA AMS ${reportLinks([[src.slug_id, title]])}. Per-head values are average weight times average price.</p><p>We do not show futures or private cash bids.</p></div>`],
   ];
+  applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
   const scImgs = imageSet("state_cattle", path, st, kmid(kw));
   const html = page({ title: (() => { const t = `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`; return t.length <= 60 ? t : `${kcap(kw)} This Week | BarnTicker`; })(), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
@@ -785,6 +788,7 @@ async function renderHay(env, path, src, kind, strip) {
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. Averages are weighted by the quantity USDA reports for each row. We do not copy schedules, prices or photos from the market's own website.</p></div>`],
   ];
+  applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: isAuction ? `${name} results` : `${stName} hay prices`, url: DOM + path, description: "Hay prices from USDA AMS reports.", isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
   const hayImgs = imageSet(kind, path, st, kmid(kw));
   const html = page({
@@ -891,6 +895,7 @@ async function renderHub(env, path, kind) {
   const newest = latestOf(all) || new Date().toISOString().slice(0, 10);
   const heroHtml = hero({ cr, kick, h1, em, lede, upd: `<span>Updated <b>${fmtDY(newest)}</b></span><span>From USDA AMS</span>`, factsHtml });
   const hubImgs = imageSet(kind, path, "", kwFor(path, HUB_KW[kind]));
-  const html = page({ title, desc, path, ld: [crumbsLd(cr)], body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
+  const placeLd = applyPlace(path, blocks, null);
+  const html = page({ title, desc, path, ld: [crumbsLd(cr), placeLd].filter(Boolean), body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
   return { html, meta: { kind, last: newest, imgs: hubImgs.map((i) => i.slug) } };
 }

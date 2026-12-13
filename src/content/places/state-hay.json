@@ -1,0 +1,340 @@
+{
+ "/hay-prices/iowa/": {
+  "sections": [
+   {
+    "id": "ia-acres",
+    "h": "How much hay Iowa grows, and what kind",
+    "html": "<p>Iowa is alfalfa country more than grass hay country. USDA NASS puts the 2025 alfalfa and alfalfa-mix harvest at 720,000 acres and 3.02 million tons. By our count of the NASS state table, that was sixth in the nation. Other hay added only 290,000 acres and 667,000 tons. So when you shop Iowa hay prices, most of the tonnage you see is alfalfa or alfalfa/grass mix.</p><p>Iowa alfalfa also yields well. The 2025 average was 4.2 tons an acre, almost double Montana's 2.2 tons. USDA's August 2026 forecast had Iowa alfalfa up to about 3.12 million tons on more acres. Of the six hay states on this site, Iowa was the only one with an alfalfa crop forecast above 2025 (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p>"
+   },
+   {
+    "id": "ia-cuttings",
+    "h": "When Iowa hay gets cut and why the cutting matters to the price",
+    "html": "<p>The first cut is the big one. Iowa State University forage specialist Shelby Gruss notes that first crop can be about 40% of the year's alfalfa yield, and that the old Memorial Day rule is getting less reliable as springs warm. Relative feed value can drop 3 to 5 points a day once alfalfa matures, so a few days of rain at first cutting can move a field from dairy hay to beef cow hay.</p><p>In recent seasons the trouble has been too much rain. In July 2024 the Iowa Department of Agriculture said spring rain had boosted hay production but made it hard to get hay baled and stored. In 2025, ISU reported many growers took their second or third cutting in mid to late August. ISU advises leaving 5 to 6 weeks before a killing frost after the last cut so stands survive winter.</p>"
+   },
+   {
+    "id": "ia-buyers",
+    "h": "Who buys Iowa hay and where to find it for sale",
+    "html": "<p>Dairies set the top of the Iowa hay market. ISU says lactating dairy cows need hay with an RFV of 140 or more, while a cow-calf herd gets by on about 125. Northwest Iowa is where the cows are: in the 2022 Census of Agriculture, Sioux County ranked first in Iowa for both milk sales and cattle sales. All those cows help explain why a sale like the <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley hay auction</a> sits in Sioux County.</p><p>To buy direct, start with the free Iowa Hay and Straw Directory from the Iowa Department of Agriculture and Land Stewardship. Buyers can search by product and county; only Iowa sellers are listed. Hold a seller's asking price up against the Iowa sales USDA reported on this page, and see <a href=\"/learn/hay-prices/\">our hay price guides</a> before you make an offer. Feeding cattle too? Check <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many cuttings of alfalfa does Iowa get?",
+    "Three or four, depending on the season. USDA's Rock Valley auction reports list Iowa hay from first through fourth cutting, and Iowa State University says the first cutting carries about 40% of the year's yield."
+   ],
+   [
+    "Where can I find hay for sale in Iowa?",
+    "The Iowa Department of Agriculture keeps a free Hay and Straw Directory you can search by product and county. Weekly auctions such as Rock Valley in Sioux County also sell large volumes."
+   ],
+   [
+    "What RFV do Iowa dairies want?",
+    "Iowa State University says lactating dairy cows need an RFV of 140 or higher. Beef cows do fine on about 125, so lower-testing hay usually goes to cow-calf buyers at a lower price."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Estimating First-Crop Alfalfa Harvest using PEAQ, Iowa State University Extension, 2025",
+    "https://crops.extension.iastate.edu/cropnews/2025/05/estimating-first-crop-alfalfa-harvest-using-peaq"
+   ],
+   [
+    "When Should I Take My Final Alfalfa Cutting?, Iowa State University Extension, 2025",
+    "https://crops.extension.iastate.edu/post/when-should-i-take-my-final-alfalfa-cutting"
+   ],
+   [
+    "Secretary Naig Encourages Farmers to Utilize, Update the State's Free Hay and Straw Directory, Iowa Department of Agriculture and Land Stewardship, 2024",
+    "https://iowaagriculture.gov/news/free-hay-and-straw-directory"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Sioux County, Iowa, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19167.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/texas/": {
+  "sections": [
+   {
+    "id": "tx-acres",
+    "h": "Texas hay is mostly grass, and there is a lot of it",
+    "html": "<p>Texas grows more hay than any other state by our count of NASS figures, and very little of it is alfalfa. USDA NASS counted 5.0 million acres of other hay in 2025, producing 9.25 million tons. Oklahoma was a distant second at about 6 million. Texas alfalfa was just 100,000 acres and 340,000 tons. On December 1, 2025, Texas also held 7.8 million tons of hay in stock, the most of any state.</p><p>Bermudagrass is the workhorse. Texas A&M AgriLife district reports in 2023 described Bermuda and bahia stands in southeast Texas and grazer and Bermuda fields being baled in south Texas. Expect most Texas hay ads and sales to be grass hay, much of it in round bales.</p>"
+   },
+   {
+    "id": "tx-bermuda",
+    "h": "Why Bermudagrass hay prices in Texas follow fertilizer and rain",
+    "html": "<p>Bermudagrass hay runs on fertilizer. Texas A&M's Larry Redmon put fertilizer at 50% to 60% of the cost of making one bale in 2023. So when fertilizer gets expensive, growers may put on less, which can mean fewer bales and firmer prices. Bermuda also does little until nights stay above 60 degrees, so a cool spring delays the first cutting. In a good wet year near Beaumont, growers talked about four cuttings.</p><p>Drought is the other driver. In 2011 Texas made only 4.44 million tons of hay. In 2022 it made 6.5 million, with yields of 1.56 tons an acre against a ten-year average near 1.95, and stocks fell 37% below the year before. Oklahoma, Kansas and Nebraska were short too, so there was little hay to haul in (<a href=\"https://agrilifetoday.tamu.edu/?p=313476\">Texas A&M AgriLife</a>). USDA's August 2026 forecast had Texas other hay down again, to 7.84 million tons.</p>"
+   },
+   {
+    "id": "tx-hotline",
+    "h": "How to buy hay in Texas with the TDA Hay Hotline",
+    "html": "<p>The Texas Department of Agriculture runs the HayHotline, with separate searches for hay, for pasture to graze and for truckers who haul hay. Hay ads can list variety, crude protein, relative feed value, year cut and whether the seller loads or delivers. TDA does not check the prices in ads and warns of a scam where a buyer overpays by check and asks for the difference to be wired. Bales from fire ant quarantine counties have movement rules.</p><p>Before you call on an ad, look at what Texas hay actually sold for in the USDA reports here, and see <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a> to turn bale prices into tons. Cow buyers can follow <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> on the same site.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What kind of hay is grown most in Texas?",
+    "Grass hay, mostly Bermudagrass. In 2025 Texas harvested 5.0 million acres of other hay and only 100,000 acres of alfalfa, per USDA NASS."
+   ],
+   [
+    "Why do Texas hay prices jump in drought years?",
+    "Texas hay is mostly grass, so yields fall fast without rain. In 2022 yields dropped to 1.56 tons an acre and neighboring states were short too, and Texas A&M AgriLife reported prices near record highs in 2023."
+   ],
+   [
+    "Where can I find hay for sale in Texas?",
+    "The Texas Department of Agriculture HayHotline lists hay, grazing and haulers. TDA does not verify the listed prices, so compare them with USDA reported sales."
+   ],
+   [
+    "How many cuttings does Bermudagrass hay get in Texas?",
+    "It depends on rain and fertilizer. Bermuda starts growing once nights stay above 60 degrees, and in a wet year in southeast Texas growers can get four cuttings."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Executive Briefing, Crop Production Annual Summary and Grain Stocks, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Hay supply near 50-year low, prices near record highs, Texas A&M AgriLife Today, 2023",
+    "https://agrilifetoday.tamu.edu/?p=313476"
+   ],
+   [
+    "Texas forage producers bouncing back after drought, Texas A&M AgriLife Today, 2023",
+    "https://agrilifetoday.tamu.edu/2023/06/21/texas-forage-producers/"
+   ],
+   [
+    "HayHotline, Texas Department of Agriculture",
+    "https://www.texasagriculture.gov/Home/ProductionAgriculture/HayHotline"
+   ]
+  ]
+ },
+ "/hay-prices/south-dakota/": {
+  "sections": [
+   {
+    "id": "sd-acres",
+    "h": "South Dakota hay production: first in alfalfa",
+    "html": "<p>By our count of NASS figures, South Dakota grew more alfalfa hay than any other state in 2025. USDA NASS put the crop at 3.58 million tons from 1.49 million acres, just ahead of Idaho. Other hay added 2.13 million tons from 1.15 million acres. On December 1, 2025, South Dakota farms held 5.4 million tons of hay, third behind Texas and Oklahoma.</p><p>Yields are the catch. Alfalfa averaged 2.4 tons an acre in 2025, a little over half of Iowa's 4.2. In a dry year that number drops further, as the 2026 forecast below shows, and South Dakota hay prices tend to move with the supply.</p>"
+   },
+   {
+    "id": "sd-dry",
+    "h": "How dry years change South Dakota hay supply",
+    "html": "<p>In August 2021, more than 90% of South Dakota was in some level of drought on the U.S. Drought Monitor, and more than 80% still was in September. SDSU Extension handed out nitrate quick tests for drought-stressed forage that year.</p><p>2026 looks like another short year. USDA's August 2026 forecast cut alfalfa yield to 1.9 tons an acre and production to about 2.66 million tons. Other hay was forecast at 1.43 million tons, a third less than 2025. The state's drought emergency order let farmers and haulers keep moving oversize loads of baled feed, but posted road and bridge weight limits still apply (<a href=\"https://extension.sdstate.edu/drought-emergency-order-provides-flexibility-forage-transportation\">SDSU Extension</a>).</p>"
+   },
+   {
+    "id": "sd-cuts",
+    "h": "Cuttings, buyers and where to buy hay in South Dakota",
+    "html": "<p>SDSU Extension describes two alfalfa schedules: cut every 32 to 35 days for quality, or every 40 to 45 days for tonnage, through late August or early September. A three-cut tonnage system may add a fourth cut in mid to late October. A fifth cut is not common on dryland hay.</p><p>Buyers range from ranchers wintering cows to dairies looking for high-testing alfalfa. You can watch the <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota hay auction at Corsica</a> or shop across the line with <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> and the free Nebraska Hay and Forage Hotline. Ask for a forage test, and a nitrate test on drought hay.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Does South Dakota grow the most alfalfa?",
+    "By our count of NASS figures it did in 2025. USDA NASS put South Dakota alfalfa at 3.58 million tons, slightly more than Idaho's 3.57 million."
+   ],
+   [
+    "How do South Dakota hay yields compare with Iowa's?",
+    "South Dakota alfalfa averaged 2.4 tons an acre in 2025, against 4.2 tons in Iowa, and USDA's August 2026 forecast cut it to 1.9 tons in a dry year. Rain makes the biggest difference in South Dakota tonnage."
+   ],
+   [
+    "How many times is alfalfa cut in South Dakota?",
+    "Usually three times, on a 32 to 45 day schedule, with a fourth cut in some years. SDSU Extension says a fifth cut is rare on dryland."
+   ],
+   [
+    "Should I test drought hay for nitrates?",
+    "Yes. SDSU Extension offered nitrate quick tests during the 2021 drought, and drought-stressed forage is the hay most likely to carry high nitrate."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Executive Briefing, Crop Production Annual Summary and Grain Stocks, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Alfalfa Harvest Timing and Objectives, SDSU Extension, 2022",
+    "https://extension.sdstate.edu/alfalfa-harvest-timing-and-objectives"
+   ],
+   [
+    "SDSU Extension provides resources during severe South Dakota drought, South Dakota State University, 2021",
+    "https://www.sdstate.edu/news/2021/11/sdsu-extension-provides-resources-during-severe-south-dakota-drought"
+   ],
+   [
+    "Drought emergency order provides flexibility for forage transportation, SDSU Extension, 2026",
+    "https://extension.sdstate.edu/drought-emergency-order-provides-flexibility-forage-transportation"
+   ]
+  ]
+ },
+ "/hay-prices/nebraska/": {
+  "sections": [
+   {
+    "id": "ne-acres",
+    "h": "Nebraska hay: irrigated alfalfa and Sandhills meadow hay",
+    "html": "<p>Nebraska grows two very different hay crops. Alfalfa covered 865,000 acres in 2025 and made 3.2 million tons, third among states by our count of NASS figures and down 8% from 2024 on a lower yield of 3.7 tons an acre. Other hay, a group that includes Sandhills meadow hay, covered 1.44 million acres but made only 2.37 million tons at 1.65 tons an acre. Total hay came to about 5.57 million tons.</p><p>USDA's August 2026 forecast had alfalfa down again, to about 2.85 million tons, with other hay near 2.24 million (<a href=\"https://cropwatch.unl.edu/news/nebraska-2025-annual-crop-production-summary\">Nebraska Extension CropWatch</a>).</p>"
+   },
+   {
+    "id": "ne-meadow",
+    "h": "How Sandhills meadow hay is made, and what that means for quality",
+    "html": "<p>Sub-irrigated Sandhills meadows sit on a high water table. Haying traditionally starts in July, says Nebraska Extension range specialist Jerry Volesky, but wet ground often holds equipment out and the hay gets cut late. Late hay is stemmier, with less protein and energy, and the sedges and rushes in the lowest spots test lower than the grasses.</p><p>That is one reason Nebraska hay prices can run far apart for two loads of grass hay. Ask the seller when the meadow was cut and whether it got rained on before baling. Volesky adds that an early cut leaves a longer regrowth period and extra grass for fall grazing.</p>"
+   },
+   {
+    "id": "ne-buyers",
+    "h": "Who buys Nebraska hay and how to find it",
+    "html": "<p>Cattle drive demand. Nebraska had 2.8 million head on feed and 1.56 million beef cows on January 1, 2026, per the Nebraska Department of Agriculture. Feedyards and cow-calf ranchers both need roughage, which keeps a floor under demand. Supply is the part that swings. After the 2022 drought, Texas A&M AgriLife reported Nebraska hay stocks at least 30% below the year before.</p><p>The Nebraska Hay and Forage Hotline is free for buyers and sellers. The department posts a Sellers List; you call sellers and make your own deal, and listings older than a year drop off. Price a seller's offer against the Nebraska trades USDA reported on this page and against <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> in other states.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What hay is grown in Nebraska?",
+    "Mostly alfalfa and other hay, which includes native grass and Sandhills meadow hay. In 2025 Nebraska cut 865,000 acres of alfalfa and 1.44 million acres of other hay."
+   ],
+   [
+    "When is Sandhills meadow hay cut?",
+    "Haying on sub-irrigated meadows traditionally starts in July. Wet ground can delay it, and later-cut hay is lower in protein."
+   ],
+   [
+    "Is there a hay directory in Nebraska?",
+    "Yes. The Nebraska Department of Agriculture runs a free Hay and Forage Hotline with a Sellers List. Buyers contact sellers directly."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Nebraska 2025 Annual Crop Production Summary, Nebraska Extension CropWatch, 2026",
+    "https://cropwatch.unl.edu/news/nebraska-2025-annual-crop-production-summary"
+   ],
+   [
+    "Pasture and Forage Minute: Grasshopper Control, Sub-irrigated Meadow Hay Harvest, Nebraska Extension, 2023",
+    "https://cropwatch.unl.edu/2023/pasture-and-forage-minute-grasshopper-control-sub-irrigated-meadow-hay-harvest"
+   ],
+   [
+    "Nebraska Agriculture Fact Card 2026, Nebraska Department of Agriculture",
+    "https://nda.nebraska.gov/sites/default/files/ag_week/2026%20facts%20for%20website.pdf"
+   ],
+   [
+    "Hay and Forage Hotline, Nebraska Department of Agriculture",
+    "https://nda.nebraska.gov/promotion/hay"
+   ],
+   [
+    "Hay supply near 50-year low, prices near record highs, Texas A&M AgriLife Today, 2023",
+    "https://agrilifetoday.tamu.edu/?p=313476"
+   ]
+  ]
+ },
+ "/hay-prices/montana/": {
+  "sections": [
+   {
+    "id": "mt-acres",
+    "h": "Montana hay production and why yields run low",
+    "html": "<p>Montana cut 1.4 million acres of alfalfa in 2025 for 3.08 million tons, fifth among states by our count of NASS figures. Other hay, mostly grass, added 760,000 acres and 1.22 million tons. The alfalfa yield was 2.2 tons an acre, about half of Iowa's.</p><p>Irrigated alfalfa is where the tonnage comes from. Montana Outdoors reports alfalfa uses about 40% of the state's irrigation water, and center pivots now grow it in places once too dry for it. Most alfalfa is cut once or twice a summer, with a third cut in a warm, dry year.</p>"
+   },
+   {
+    "id": "mt-2021",
+    "h": "What the 2021 drought did to Montana hay prices",
+    "html": "<p>2021 is the year Montana hay buyers remember. By August 8, 87% of pasture and range was rated poor or very poor, and hay production was forecast down 38% from 2020. MSU Extension economists George Haynes and Joel Schumacher found all-hay prices at $200 a ton or more, against a 1995 to 2020 average of about $130 to $140 adjusted for inflation. Premium alfalfa in small squares went from $225 to $400 a ton in a few months (<a href=\"https://www.montana.edu/extension/lila_extn/lila_fall_21/DroughtDilemmaFindingHayandPayingaFairPrice.html\">MSU Extension</a>).</p><p>Their advice still holds: test for TDN, protein and nitrates, count loading and trucking in the price, and put the deal in writing. USDA's August 2026 forecast had alfalfa down again, to 2.7 million tons.</p>"
+   },
+   {
+    "id": "mt-buy",
+    "h": "Who buys Montana hay and how to find it",
+    "html": "<p>Winter cow feed is a big use. Montana Outdoors describes round bales hauled onto rangeland and unrolled in a long strip for cattle. In good years Montana ranchers sell surplus hay to neighbors and to ranchers in other states hit by drought or flooding.</p><p>The Montana Department of Agriculture runs a free Hay Hotline where you can list or search hay and pasture for sale or donation. The department does not broker sales or vouch for quality, and it suggests bonds, insurance or bank services on big deals. Look at recent Montana sales in the USDA data here and <a href=\"/hay-prices/alfalfa/\">alfalfa prices elsewhere</a> before you sign.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many cuttings does Montana alfalfa get?",
+    "Usually one or two, and a third in a warm, dry summer, according to Montana Outdoors. Yields averaged 2.2 tons an acre in 2025."
+   ],
+   [
+    "How high did Montana hay prices go in 2021?",
+    "MSU Extension found all-hay prices of $200 a ton or more in 2021, and premium alfalfa small squares near $400 a ton."
+   ],
+   [
+    "Where can I list or find hay in Montana?",
+    "The Montana Department of Agriculture Hay Hotline is a free online listing for hay and pasture. Buyers deal directly with sellers."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Drought Dilemma: Finding Hay and Paying a Fair Price, MSU Extension, 2021",
+    "https://www.montana.edu/extension/lila_extn/lila_fall_21/DroughtDilemmaFindingHayandPayingaFairPrice.html"
+   ],
+   [
+    "Hay (Working Lands), Montana Outdoors, Montana Fish, Wildlife & Parks, 2024",
+    "https://Fwp.mt.gov/binaries/content/assets/fwp/montana-outdoors/2024/working-lands-mj24/hay.pdf"
+   ],
+   [
+    "Hay Hotline helps producers list and find available forage or pasture, KTVH Montana Ag Network, 2022",
+    "https://www.ktvh.com/news/montana-ag-network/hay-hotline-helps-producers-list-and-find-available-forage-or-pasture"
+   ]
+  ]
+ },
+ "/hay-prices/colorado/": {
+  "sections": [
+   {
+    "id": "co-acres",
+    "h": "Colorado hay production by type",
+    "html": "<p>Colorado harvested 620,000 acres of alfalfa in 2025 for 2.36 million tons, tenth among states by our count of NASS figures, at a strong 3.8 tons an acre. Other hay, mostly grass, came to 530,000 acres and 848,000 tons. USDA's August 2026 forecast had alfalfa yield down to 3.4 tons and production near 2.24 million tons (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p><p>Valley alfalfa runs on irrigation water. A 2022 CSU budget for pivot alfalfa in the San Luis Valley assumes 4.5 tons an acre, with irrigation at about $271 an acre. So the water bill is a big line in the cost of valley alfalfa, and a short water year can cut into tonnage.</p>"
+   },
+   {
+    "id": "co-meadow",
+    "h": "Mountain meadow hay versus valley alfalfa in Colorado",
+    "html": "<p>High mountain meadows are the other half of Colorado hay. CSU Extension puts mountain meadow yields at about 1.3 tons an acre, often from grasses like meadow foxtail and smooth brome. CSU says these meadows supply the forage base for year-round livestock production in the Rocky Mountain region.</p><p>So Colorado hay prices usually need to be read by type. A tested load of valley alfalfa and a load of mountain grass hay are different products, even when they sell the same week. Colorado prices also react to drought in other states: back in 2011, CSU economist Stephen Koontz said drought elsewhere and high corn prices were keeping Weld County hay prices up.</p>"
+   },
+   {
+    "id": "co-directory",
+    "h": "Using the Colorado Hay Directory to buy hay",
+    "html": "<p>The Colorado Department of Agriculture publishes a yearly Colorado Hay Directory with CSU Extension. Listings are grouped by region and show hay type, amount, bale size, whether a lab analysis is available, certified weed-free status and organic hay. You can read it online or ask CDA for a printed copy.</p><p>Ask for the lab test before you load, then check the seller's price against the USDA sales above and our <a href=\"/learn/hay-prices/\">hay price guides</a>. Weed-free certification only matters if you need it, so don't pay extra for it when you don't.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How much alfalfa does an acre yield in Colorado?",
+    "Colorado averaged 3.8 tons an acre in 2025, per USDA NASS. A 2022 CSU budget for San Luis Valley pivot alfalfa assumes 4.5 tons."
+   ],
+   [
+    "What is mountain meadow hay?",
+    "Grass hay from high-elevation meadows, often meadow foxtail and brome. CSU Extension puts yields near 1.3 tons an acre."
+   ],
+   [
+    "Where can I find hay for sale in Colorado?",
+    "The Colorado Department of Agriculture's Colorado Hay Directory lists producers by region, with lab analysis and certified weed-free status noted."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "2022 Enterprise Budget: Alfalfa, San Luis Valley, Irrigated Pivot, CSU Extension, 2022",
+    "https://abm.extension.colostate.edu/wp-content/uploads/sites/61/2023/03/2022_EnterpriseBudget_ALFALFA_SLV.pdf"
+   ],
+   [
+    "Fertilizing Mountain Meadows, CSU Extension, reviewed 2023",
+    "https://extension.colostate.edu/resource/fertilizing-mountain-meadows"
+   ],
+   [
+    "Find Hay-piness with the 2025 Colorado Hay Directory, Colorado Department of Agriculture, 2025",
+    "https://ag.colorado.gov/press-release/find-hay-piness-with-the-2025-colorado-hay-directory"
+   ],
+   [
+    "Drought elsewhere upping prices for Weld hay growers, buyers, Colorado State University, 2011",
+    "https://newsmediarelations.colostate.edu/inthenews/drought-elsewhere-upping-prices-for-weld-hay-growers-buyers/"
+   ]
+  ]
+ }
+}

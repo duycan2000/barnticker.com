@@ -1,0 +1,583 @@
+{
+ "/cattle-prices/texas/": {
+  "sections": [
+   {
+    "id": "tx-herd",
+    "h": "How big the Texas cattle herd is in 2026",
+    "html": "<p>The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> put Texas at 12.1 million head of cattle and calves on January 1, 2026. By our count of the state table in that report, that is the most of any state and nearly double Nebraska, the next largest. Texas also had 4.045 million beef cows that have calved, about 15% of the 27.6 million in the whole country, and its 2025 calf crop was 4.25 million head.</p><p>Feedyards are the other half of the picture. Texas feedlots held 2.54 million head on January 1, 2026, a little under Nebraska's 2.8 million. The Texas Cattle Feeders Association says its members in Texas, Oklahoma and New Mexico market about 25% of the fed cattle produced in the United States. A huge cow herd with big yards close by is a large part of why cattle prices in Texas carry weight across the Southern Plains.</p><p>TCFA puts its members' marketings at more than 6 million fed cattle a year. Texas calved 4.25 million head in 2025, and not all of those stay in the region. So a good share of the cattle fed in those yards has to come in as calves and yearlings from other states, which keeps feeder buyers active at Texas barns.</p>"
+   },
+   {
+    "id": "tx-grass",
+    "h": "Why cattle prices in Texas change from East Texas to the Panhandle",
+    "html": "<p>Texas is several cattle countries in one. Texas A&amp;M AgriLife's forage guide recommends bahiagrass only in higher-rainfall country, such as east of IH-35, and calls Coastal the most widely planted bermudagrass in the state. Annual ryegrass handles wet soils better than other cool-season annual grasses, and East Texas growers often sod-seed it into bermudagrass for late-winter grazing. Much of that eastern half runs cow-calf herds on improved pasture.</p><p>For the drier South Texas, Edwards Plateau and North Texas country, the same guide lists Old World bluestems, buffelgrass, kleingrass and lovegrasses. Up north, winter wheat pasture carries stocker calves from fall into early spring, and Panhandle feedyards finish many of them.</p><p>The AgriLife guide also notes that forage grows little in fall, winter and early spring, so many herds feed hay, silage or cubes through those months. It warns that cool-season pasture is riskier because fall rainfall is inconsistent. In a dry fall, stocker buyers may have less grazing to fill, and that can weigh on light-calf prices in Texas even when the national market is steady.</p>"
+   },
+   {
+    "id": "tx-haul",
+    "h": "Where Texas calves go and what freight costs",
+    "html": "<p>A calf born near Tyler or Nacogdoches may be weaned there, grazed on wheat near Vernon or Amarillo, and finished in a Panhandle yard. Each move is a truck ride, and buyers take the freight out of their bid. A 2023 University of Nebraska analysis put recent hauling bids at $2 to $4.50 per loaded mile, with a pot-belly trailer carrying about 50,000 lb.</p><p>Run the numbers on a 500-mile haul at $3 a loaded mile, the middle of that range. The trip costs $1,500, and spread over 500 cwt of calves that is about $3 per cwt. So the same 550 lb steer can bring a few dollars less per cwt in deep East Texas than at a barn a day closer to the feedyards. Even lots that fill a trailer help close the gap, which is one reason <a href=\"/livestock-auctions/\">sale barns</a> sort calves into load lots. For a neighboring market, see <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are cattle prices in Texas often different from Oklahoma or Kansas?",
+    "Texas covers very different country. East Texas calves sell far from the Panhandle feedyards, so freight and shrink come out of the bid, while calves near wheat pasture and feedlots have more buyers close by."
+   ],
+   [
+    "How many cattle are in Texas?",
+    "USDA NASS counted 12.1 million head of cattle and calves in Texas on January 1, 2026, including 4.045 million beef cows. By our count of that report, both are the largest of any state."
+   ],
+   [
+    "When do Texas ranchers sell calves?",
+    "Most spring-born calves sell in the fall, while some go to wheat pasture as stockers and sell again in late winter or spring. Dry falls that limit winter grazing push more light calves to market at once."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "About TCFA, Texas Cattle Feeders Association",
+    "https://www.tcfa.org/about-us.html"
+   ],
+   [
+    "Forage Species for Texas, Corriher-Olson and Redmon, Texas A&M AgriLife Extension, SCS-2015-01",
+    "https://forages.tamu.edu/wp-content/uploads/sites/26/legacy-files/PDF/Forage%20Species%20for%20Texas_Final[2].pdf"
+   ],
+   [
+    "The Changing Cost of Cattle Transportation, Elliott Dennis, UNL Center for Agricultural Profitability, 2023",
+    "https://cap.unl.edu/news/changing-cost-cattle-transportation/"
+   ]
+  ]
+ },
+ "/cattle-prices/oklahoma/": {
+  "sections": [
+   {
+    "id": "ok-herd",
+    "h": "Oklahoma cattle numbers behind the market report",
+    "html": "<p>Oklahoma runs one of the biggest cow herds in the country. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 1.966 million beef cows that have calved on January 1, 2026, and 4.65 million head of cattle and calves in all. By our count of that report's state tables, Oklahoma is second only to Texas in beef cows and fifth in total cattle. The 2025 calf crop was 1.84 million head.</p><p>What sets Oklahoma apart is the stocker trade. Oklahoma feedlots held only 330,000 head on January 1, 2026, a small number next to its cow herd. Many calves born here, and many shipped in from the Southeast, are grown on grass or wheat before they move on to feedyards in the Panhandle and Kansas. That middle step is what an Oklahoma cattle market report is really tracking much of the year.</p>"
+   },
+   {
+    "id": "ok-wheat",
+    "h": "How wheat pasture moves the Oklahoma cattle market report",
+    "html": "<p>Winter wheat pasture is the reason the Oklahoma cattle market report swings in the fall. OSU's stocker budget runs a 450 lb steer on wheat from November 1 to March 1, 120 days, gaining about 2 lb a day to sell near 669 lb after a 3% shrink. When wheat comes up on time, stocker buyers chase light calves in October and November. When planting is late or dry, those buyers can hold back and light-calf bids soften.</p><p>The other date to watch is first hollow stem in late winter. OSU wheat specialists say grazing past that stage can cut grain yield by 1% to 5% a day, so dual-purpose growers pull cattle off on time. That can send a wave of heavier feeders to market in late winter and early spring.</p><p>OSU's own example shows the math. A 450 lb steer bought at $288 per cwt costs $1,296. Sold at 669 lb for $243 per cwt in March, it brings about $1,626. That leaves roughly $330 a head to cover wheat pasture, interest, vet work and the 2% death loss the budget assumes. Those prices came from 2021 futures, so plug in this week's numbers from the table above before you bid on light calves.</p>"
+   },
+   {
+    "id": "ok-okc",
+    "h": "Why Oklahoma City sets the stocker price",
+    "html": "<p>The Oklahoma National Stockyards opened west of downtown Oklahoma City in October 1910. The Oklahoma Historical Society describes it as the largest stocker-feeder cattle market, with about half a million head arriving each year. With that many buyers at one sale, OKC prices are widely watched as a reference for stocker cattle in the region, and many <a href=\"/livestock-auctions/\">Oklahoma sale barns</a> trade in relation to it.</p><p>Geography helps too. Oklahoma calves are a day or less from the feedyards of the Texas Panhandle and western Kansas, where the Texas Cattle Feeders Association says its members market about 25% of U.S. fed cattle. A shorter haul means less shrink and a smaller trucking bill, which is one reason Oklahoma feeders often bring more than similar cattle from Tennessee or Alabama. See <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> for the neighboring market.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why do Oklahoma calf prices change so much in the fall?",
+    "Stocker buyers bid for light calves to put on winter wheat pasture. If wheat is late or short of rain, that demand falls and calf prices slip."
+   ],
+   [
+    "What is the largest cattle auction in Oklahoma?",
+    "The Oklahoma National Stockyards in Oklahoma City, which the Oklahoma Historical Society calls the largest stocker-feeder cattle market, with about half a million head a year."
+   ],
+   [
+    "How many beef cows are in Oklahoma?",
+    "USDA NASS counted 1.966 million beef cows in Oklahoma on January 1, 2026. By our count of that report, only Texas had more."
+   ],
+   [
+    "When do cattle come off wheat pasture in Oklahoma?",
+    "Dual-purpose wheat is grazed until first hollow stem in late winter, which OSU says varies by year, variety and planting date. Stocker budgets often assume November 1 to March 1."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Should I Buy or Retain Stockers to Graze Wheat Pasture?, Oklahoma State University Extension",
+    "https://extension.okstate.edu/fact-sheets/should-i-buy-or-retain-stockers-to-graze-wheat-pasture"
+   ],
+   [
+    "First Hollow Stem: A Critical Wheat Growth Stage for Dual-Purpose Producers, OSU Extension",
+    "https://extension.okstate.edu/fact-sheets/first-hollow-stem-a-critical-wheat-growth-stage-for-dual-purpose-producers"
+   ],
+   [
+    "Oklahoma National Stockyards, Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+    "https://www.okhistory.org/publications/enc/entry.php?entry=OK067"
+   ],
+   [
+    "About TCFA, Texas Cattle Feeders Association",
+    "https://www.tcfa.org/about-us.html"
+   ]
+  ]
+ },
+ "/cattle-prices/kentucky/": {
+  "sections": [
+   {
+    "id": "ky-herd",
+    "h": "Kentucky cattle herd and where KY cattle prices come from",
+    "html": "<p>Kentucky is a cow-calf state. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 862,000 beef cows that have calved on January 1, 2026, tenth in the nation by our count of that report, and 1.82 million cattle and calves in all. The 2025 calf crop was 860,000 head. Kentucky finishes few cattle, so most of those calves sell as feeders, and KY cattle prices are set by buyers who will ship them west to grow and finish.</p><p>That is why Kentucky barns trade so many 400 to 600 lb calves, and why the light-calf price matters so much to Kentucky farm income. The weekly table on this page shows those weights.</p>"
+   },
+   {
+    "id": "ky-season",
+    "h": "Why KY cattle prices are lowest in the fall",
+    "html": "<p>Most Kentucky herds calve in spring and wean in the fall, so big runs come to market from September into December. University of Kentucky livestock marketing specialist Kenny Burdine explains that calf prices usually hit their seasonal low in the fall, when grazing is over and feed cost drives what buyers will pay. They tend to reach their high in spring, when stocker operators need calves for grass and cheap gains.</p><p>That gives Kentucky farmers a choice. A fall calf can be sold at weaning, or wintered on stockpiled fescue and hay and sold in spring. Burdine notes high feed prices make the seasonal swing bigger, so the spring premium grows in exactly the years when wintering costs the most.</p><p>A quick test before you hold calves: say a 500 lb calf is wintered to 650 lb. Holding pays only if the 650 lb calf in spring brings more than the 500 lb calf would have at weaning, plus the hay, feed, vet work, interest and death loss for those extra 150 lb. If every bale has to be bought, selling at weaning often wins.</p>"
+   },
+   {
+    "id": "ky-cph",
+    "h": "How the Kentucky CPH-45 program adds value",
+    "html": "<p>CPH-45 stands for Certified Preconditioned for Health. A 2001 UK College of Agriculture article lays out the rules: calves weaned at least 45 days, able to drink from a water trough, vaccinated, dehorned and castrated, with heifers guaranteed open. The farmer and county Extension agent sign the certificate, and the calves wear a special ear tag. UK Cooperative Extension, the Kentucky Department of Agriculture and the Kentucky Cattlemen's Association run the program.</p><p>Does it pay? A UK Extension report on the 2017-18 season counted 10,144 head sold in 15 CPH-45 sales at six Kentucky locations, with an estimated net added return of $104.86 per head. Buyers pay more because weaned, vaccinated calves are less likely to get sick after the long ride to <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a>, Kansas or Texas. For KY cattle prices next to a neighbor's, see <a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When are KY cattle prices highest?",
+    "Calf prices usually peak in spring, when stocker buyers want calves for grass, and bottom in the fall when most spring-born Kentucky calves are weaned and sold."
+   ],
+   [
+    "What is a CPH-45 sale in Kentucky?",
+    "A sale of Certified Preconditioned for Health calves that were weaned at least 45 days, vaccinated, dehorned and castrated, with a certificate signed by the farmer and county Extension agent."
+   ],
+   [
+    "How many beef cows are in Kentucky?",
+    "USDA NASS counted 862,000 beef cows in Kentucky on January 1, 2026, tenth among states by our count of that report."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "The Seasonality of Calf Prices and Factors Unique to 2022/2023, Kenny Burdine, University of Kentucky, 2022",
+    "https://u.osu.edu/beef/?p=13719"
+   ],
+   [
+    "Certified Preconditioned for Health calf sales aid image of state's beef cattle industry, UK College of Agriculture, 2001",
+    "https://news.mgcafe.uky.edu/article/certified-preconditioned-health-calf-sales-aid-image-states-beef-cattle-industry"
+   ],
+   [
+    "CPH-45 success story, Kentucky Extension Reporting System",
+    "https://kers.ca.uky.edu/core/reports/Story/s/2496/2025"
+   ]
+  ]
+ },
+ "/cattle-prices/tennessee/": {
+  "sections": [
+   {
+    "id": "tn-herd",
+    "h": "Tennessee cattle herd size and rank",
+    "html": "<p>Cattle are raised in all 95 Tennessee counties. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> put Tennessee at 818,000 beef cows that have calved on January 1, 2026, twelfth in the nation by our count of that report, and 1.56 million head of cattle and calves in all. The 2025 calf crop was 800,000 head. A University of Tennessee fact sheet ranks cattle and calves second only to soybeans in state cash receipts, at $876.7 million in 2023.</p><p>UT lists cow-calf, stocker, backgrounding, finishing, seedstock and heifer development enterprises in the state. Most Tennessee calves still leave as feeders, so cattle prices in Tennessee behave like a feeder market first. That is why the weekly table above is mostly 300 to 700 lb calves.</p>"
+   },
+   {
+    "id": "tn-lots",
+    "h": "Why load lots raise cattle prices in Tennessee",
+    "html": "<p>Many Tennessee herds are too small to fill a truck on their own. A buyer filling a pot-belly trailer wants a uniform load of about 50,000 lb, and calves bought one or two at a time have to be sorted, commingled and sometimes doctored. That extra work and health risk shows up as a lower bid.</p><p>Tennessee answers with graded feeder sales and video sales that pool calves from many farms into even lots, and USDA AMS publishes separate Tennessee graded feeder cattle reports. A UT Extension study (W805, 2019) of the Tennessee Beef Alliance, which Tennessee Livestock Producers sells by video, found an average added value of $79 per head, 9.52% above the state weekly average, from 2006 to 2018. Calves were weaned and bunk broke at least 45 days, vaccinated twice for clostridial and respiratory disease, dewormed, castrated, dehorned and tagged.</p><p>Put that in per-hundredweight terms. On a 600 lb calf, $79 a head is about $13 per cwt. The premium ran from $4.61 per cwt at the December 2008 sale to $17.95 per cwt in October 2013, and topped $10 per cwt in 9 of 13 years for the August and December sales. Weigh that against 45 days of feed and two rounds of vaccine.</p>"
+   },
+   {
+    "id": "tn-haul",
+    "h": "Where Tennessee calves go after the sale",
+    "html": "<p>Grain finishing is concentrated in the Plains, so most Tennessee feeder calves are headed for a long truck ride once they sell. Buyers bid with that trip in mind: freight, shrink and the chance a calf breaks with respiratory disease after commingling all come off the top.</p><p>That is where preconditioning earns its keep. In the Tennessee Beef Alliance rules, calves are pulled off feed the evening before shipping and left on pasture, hay and water, and health records go to the pooling site ahead of the sale. Details like that let a distant buyer trust a lot they cannot see. For a neighbor's view, see <a href=\"/cattle-prices/kentucky/\">KY cattle prices</a> or the full <a href=\"/cattle-prices/\">cattle price list by state</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are cattle prices in Tennessee lower than in Oklahoma?",
+    "Most Tennessee calves ship a long way to Plains feedlots. Buyers subtract freight, shrink and sickness risk, and small lots that must be sorted add more cost."
+   ],
+   [
+    "What is a graded feeder cattle sale in Tennessee?",
+    "A sale where calves from many farms are graded and grouped into uniform lots, often load lots, so buyers can fill trucks with matched cattle. USDA AMS reports these sales separately."
+   ],
+   [
+    "How many cattle are in Tennessee?",
+    "USDA NASS counted 1.56 million cattle and calves in Tennessee on January 1, 2026, including 818,000 beef cows."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Tennessee Cattle Fact Sheet, University of Tennessee Department of Agricultural and Resource Economics, 2025",
+    "https://arec.tennessee.edu/wp-content/uploads/sites/17/2023/10/FINAL_CattleFactSheet.pdf"
+   ],
+   [
+    "Adding Value Through Cooperative Feeder Cattle Marketing, W805, Griffith and Ferguson, UT Extension, 2019",
+    "https://utbeef.tennessee.edu/wp-content/uploads/sites/127/2020/11/Cooperative-Marketing-W805.pdf"
+   ]
+  ]
+ },
+ "/cattle-prices/missouri/": {
+  "sections": [
+   {
+    "id": "mo-herd",
+    "h": "Missouri cattle prices start with the third-largest cow herd",
+    "html": "<p>The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> shows 1.806 million Missouri beef cows that had calved as of January 1, 2026, out of 3.85 million cattle and calves statewide. By our count of that report, that makes Missouri third in beef cows, behind Texas and Oklahoma, and sixth in total cattle. The 2025 calf crop was 1.74 million head.</p><p>Missouri sits closer to the Plains feedyards than most of the Southeast, and much of the state is pasture that can grow calves before they ship. Joplin Regional Stockyards, near Carthage in the southwest, has its own USDA feeder cattle report, so you can compare one big barn with the statewide Missouri cattle prices on this page.</p>"
+   },
+   {
+    "id": "mo-fescue",
+    "h": "How fescue shapes Missouri cattle prices through the year",
+    "html": "<p>Tall fescue is adapted statewide in Missouri and is the base of many pastures. University of Missouri forage specialist Rob Kallenbach notes that fescue makes about 70% of its growth between April 1 and June 15 and is most nutritious in early spring and again in fall. Its waxy leaves hold quality into winter, so many herds stockpile fall growth for winter grazing and feed hay when it runs out.</p><p>Most tall fescue carries a toxic endophyte that cuts weight gains and milk yield, so calves on toxic fescue with their mothers can wean lighter than calves on better grass. Say a calf weans 40 lb lighter and the market is $3.50 a pound: that is $140 less at the sale. Calves grown out on spring grass often come back to market in summer as heavier yearlings, which is when Missouri cattle prices for 700 to 800 lb steers get their test.</p>"
+   },
+   {
+    "id": "mo-sms",
+    "h": "What Show-Me-Select heifers bring in Missouri",
+    "html": "<p>The Show-Me-Select Replacement Heifer Program started in 1996 as a statewide MU Extension program, run with regional livestock specialists and local veterinarians. Heifers are certified on a set reproductive program and other standards, then sold as bred heifers at regional sales.</p><p>An MU analysis of 2,927 certified heifers sold at Missouri auctions from 2018 to 2024 found an average premium of $420.58 over comparable noncertified bred heifers, in January 2025 dollars. Most of them, 2,088, sold in the Northeast region, where the premium was $230.69. It was largest in the Southwest at $1,240.65 on 173 head and smallest in North Central at $150.39. Artificial insemination added about $114.50, and a known fetal sex added $143. If you keep back heifers, weigh that premium against what a steer of the same weight brings on this page. Compare with <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a> to the south.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many beef cows are in Missouri?",
+    "USDA NASS counted 1.806 million beef cows in Missouri on January 1, 2026. By our count of that report, only Texas and Oklahoma had more."
+   ],
+   [
+    "Why are Missouri calves often lighter at weaning?",
+    "Most tall fescue, the base of many Missouri pastures, carries a toxic endophyte that lowers weight gains, and fescue makes most of its growth in spring."
+   ],
+   [
+    "What is a Show-Me-Select heifer?",
+    "A Missouri bred heifer certified under a University of Missouri Extension program with a set reproductive program. MU found they averaged $420.58 more than comparable noncertified heifers from 2018 to 2024."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Forage of the Month: Tall Fescue, Rob Kallenbach, University of Missouri IPM",
+    "https://ipm.missouri.edu/cropPest/2011/4/Forage-of-the-Month-Tall-Fescue"
+   ],
+   [
+    "Greater marketing prospects, premium value for Missouri-produced heifers, MU Extension, 2025",
+    "https://extension.missouri.edu/news/greater-marketing-prospects-premium-value-for-missouri-produced-heifers"
+   ],
+   [
+    "Joplin Regional Stockyards Feeder Cattle, Carthage, MO, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/viewReport/1245"
+   ]
+  ]
+ },
+ "/cattle-prices/north-carolina/": {
+  "sections": [
+   {
+    "id": "nc-herd",
+    "h": "North Carolina cattle herd at a glance",
+    "html": "<p>North Carolina has a small cattle herd for its size. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 690,000 head of cattle and calves on January 1, 2026, and a 2025 calf crop of 325,000. NASS no longer publishes a separate North Carolina beef cow number in that report; its last county estimates showed 341,000 beef cows on January 1, 2023, down from 361,000 a year earlier.</p><p>The herd sits mostly in the Piedmont and foothills. Randolph County had 15,100 beef cows in 2023 and Chatham 15,000, followed by Wilkes, Iredell, and Duplin and Surry tied for fifth. NC State Extension says cow-calf and backgrounding are the most common operations in the state, and some farms finish cattle on pasture for local beef.</p><p>So North Carolina is mostly a calf-selling state, and North Carolina cattle prices at the barn reflect what an out-of-state buyer can pay after trucking. Watch how the gap between light and heavy calves in the weekly table compares with the Plains states.</p>"
+   },
+   {
+    "id": "nc-price",
+    "h": "Why North Carolina cattle prices trail the Plains",
+    "html": "<p>North Carolina calves are a long way from the feedlots. An NC State Extension article notes grain finishing happens mostly in the Midwest, near the grain. A truck from Statesville to western Kansas runs well over 1,000 miles. Trucking bids ran $2 to $4.50 per loaded mile in the range a University of Nebraska economist reported in 2023. Take $3 a mile: that trip costs about $3,000 for a 50,000 lb load, or $6 per cwt before shrink.</p><p>Clemson Extension points out that sickness rates, and the costs that follow, climb as the distance to the buyer grows, so far-off calves get priced for both. Small herds add to it. Three or four calves from one farm can't fill a load, and order buyers charge for sorting and commingling. That helps explain why North Carolina cattle prices for single lots at a weekly barn often run under the same weight in <a href=\"/cattle-prices/virginia/\">Virginia</a> graded sales.</p>"
+   },
+   {
+    "id": "nc-sales",
+    "h": "Graded and value-added feeder calf sales in North Carolina",
+    "html": "<p>The fix is to sell bigger, cleaner lots. NC State Extension lists the State-Graded Feeder Calf Sale program run through the NC Department of Agriculture, plus monthly video auctions such as Mid-Atlantic Cattle Sales and Southeast Livestock Exchange. NCDA livestock specialists help qualify calves for NC Value-Added sales and help producers enroll in a USDA program so calves can be age and source verified. Animals sold through the Got To Be NC Livestock Tag Program must carry the official tag, bought by the producer before the sale.</p><p>Graded sales pool calves from many farms by weight, sex and grade, so a buyer can fill a truck with matched cattle. If you sell five calves a year, a graded or value-added sale is often worth the extra drive. Your county Extension agent can tell you which sales take small consignments and what health work they require. See the <a href=\"/livestock-auctions/\">sale barn list</a> for barns with USDA reports.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are North Carolina cattle prices lower than Texas or Oklahoma?",
+    "Most North Carolina feeder calves are finished in Midwest and Plains feedlots more than 1,000 miles away, and buyers subtract freight, shrink and health risk. Small lots that must be sorted cost buyers more too."
+   ],
+   [
+    "How many cattle are in North Carolina?",
+    "USDA NASS counted 690,000 cattle and calves in North Carolina on January 1, 2026. The last county estimates showed 341,000 beef cows in 2023."
+   ],
+   [
+    "What is a graded feeder calf sale in North Carolina?",
+    "A sale run through the NC Department of Agriculture's State-Graded Feeder Calf Sale program, where calves are graded and grouped with others of the same type into larger lots that fill trucks."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "North Carolina Beef Cow County Estimates, USDA NASS",
+    "https://www.nass.usda.gov/Statistics_by_State/North_Carolina/Publications/County_Estimates/Beef.pdf"
+   ],
+   [
+    "Beef Economics and Marketing, NC State Extension",
+    "https://beef.ces.ncsu.edu/beef-economics-marketing/"
+   ],
+   [
+    "Who Put That Steak on My Plate?, NC State Extension Rutherford County, 2021",
+    "https://rutherford.ces.ncsu.edu/2021/05/who-put-that-steak-on-my-plate"
+   ],
+   [
+    "Livestock Marketing, NC Department of Agriculture and Consumer Services",
+    "https://ncagr.gov/divisions/marketing/livestock"
+   ],
+   [
+    "The Changing Cost of Cattle Transportation, Elliott Dennis, UNL Center for Agricultural Profitability, 2023",
+    "https://cap.unl.edu/news/changing-cost-cattle-transportation/"
+   ],
+   [
+    "Tracking Feeder Cattle Basis in South Carolina: It's More Than Transportation Costs, Clemson Extension, 2025",
+    "https://lgpress.clemson.edu/publication/tracking-feeder-cattle-basis-in-south-carolina-its-more-than-transportation-costs/"
+   ]
+  ]
+ },
+ "/cattle-prices/virginia/": {
+  "sections": [
+   {
+    "id": "va-herd",
+    "h": "Virginia cattle numbers and rank",
+    "html": "<p>Virginia started 2026 with 1.32 million cattle and calves, including 575,000 beef cows that have calved, per the <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a>. The 2025 calf crop was 590,000 head. By our count of the 30 states with a published beef cow number in that report, Virginia ranks 18th.</p><p>Most Virginia calves sell as feeders to buyers who truck them west. So Virginia cattle prices start from what a Plains or Corn Belt feeder can pay, less freight and the risk the calves get sick on the way. Where Virginia stands out is in how it sells: graded sales, a state preconditioning program and truckload phone auctions.</p>"
+   },
+   {
+    "id": "va-graded",
+    "h": "How graded sales set Virginia cattle prices",
+    "html": "<p>The Virginia Department of Agriculture and Consumer Services calls its graded feeder cattle sales a cooperative marketing program, with each animal evaluated and USDA feeder cattle standards applied the same way at every sale. Its December 2026 schedule listed 13 locations, including Abingdon, Front Royal, Culpeper, Blackstone and Rockingham. Because cattle are sorted into lots of the same grade and weight, Virginia cattle prices at graded sales often top a weekly barn for the same weight.</p><p>The Virginia Quality Assured program, started in 1997 by Virginia Cooperative Extension and the Virginia Cattlemen's Association, goes further. Under its 2022 guidelines, calves are weaned at least 45 days, boostered for blackleg, given a modified-live respiratory vaccine and a Mannheimia vaccine at least 21 days before delivery, dewormed, dehorned and healed from castration, and the farmer must hold BQA certification. A 2016 Virginia Tech report said VQA had marketed more than 125,000 head and brought $6.4 million in added income, roughly $51 a head. Qualifying cattle get purple tags.</p>"
+   },
+   {
+    "id": "va-tel",
+    "h": "How Virginia sells calves by the truckload",
+    "html": "<p>Eligible Virginia calves can also go through the Virginia Cattlemen's Association Tel-O-Auction. Virginia Tech describes cattle with similar traits being grouped and offered in truckload lots at scheduled sales, with the local livestock market sorting, weighing and loading them. A buyer filling a feedyard order gets a matched load in one purchase instead of piecing it together calf by calf.</p><p>The purple tag carries weight in that kind of sale. A buyer who never sees the calves in person is relying on the health work being done, and VQA rules spell it out down to which ear the tag goes in: right for steers, left for heifers. Compare with <a href=\"/cattle-prices/north-carolina/\">North Carolina cattle prices</a> and <a href=\"/cattle-prices/tennessee/\">Tennessee</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What does a purple tag mean on Virginia calves?",
+    "It marks calves enrolled in the Virginia Quality Assured program, which requires 45-day weaning, set vaccinations, dehorning, healed castration and BQA-certified producers."
+   ],
+   [
+    "Why do Virginia graded sales bring more than a weekly barn?",
+    "Calves are graded to USDA feeder cattle standards and sold in lots of the same grade and weight, so buyers can fill trucks with matched cattle and spend less on sorting and health risk."
+   ],
+   [
+    "How many beef cows are in Virginia?",
+    "USDA NASS counted 575,000 beef cows in Virginia on January 1, 2026, and 1.32 million cattle and calves in all."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Graded Feeder Cattle Sales, Virginia Department of Agriculture and Consumer Services",
+    "https://www.vdacs.virginia.gov/livestock/feedersales.shtml"
+   ],
+   [
+    "VQA Guidelines 2022, 45-day wean, Virginia Cooperative Extension",
+    "https://russell.ext.vt.edu/content/dam/russell_ext_vt_edu/files/anr-files/VQA%20Guidelines%202022%20-%2045%20day%20wean.pdf"
+   ],
+   [
+    "Adding value pays off for Virginia cattle producers, Virginia Tech, 2016",
+    "https://news.vt.edu/articles/2016/01/010816-ext-addingvalue.html"
+   ]
+  ]
+ },
+ "/cattle-prices/mississippi/": {
+  "sections": [
+   {
+    "id": "ms-herd",
+    "h": "Mississippi cattle herd and who raises it",
+    "html": "<p>Mississippi is a small-herd cattle state. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> puts the state at 800,000 cattle and calves on January 1, 2026. Mississippi farms calved 345,000 head in 2025. NASS has stopped publishing a separate Mississippi beef cow number; the last state figure was 424,000 beef cows on January 1, 2024.</p><p>A 2023 Mississippi State University Extension report counts nearly 16,000 beef cattle operations in the state, led by Scott, Jones, Tate, Hinds and Walthall counties. The same report says Mississippi producers grow more than 400,000 stocker cattle a year, so the state both sells calves and buys them to put weight on.</p><p>Set those numbers side by side. The state's own calf crop was 345,000 head in 2025, yet stocker growers run more than 400,000 a year, which suggests many stockers on Mississippi ryegrass are bought from outside the state. That demand helps support Mississippi cattle prices for light calves in the fall. Weather can cut it short: MSU reported that hard freezes in the winter of 2022-23 cost producers four to six weeks of grazing.</p>"
+   },
+   {
+    "id": "ms-grass",
+    "h": "How ryegrass and hay drive Mississippi cattle prices",
+    "html": "<p>In winter the Mississippi stocker business runs on annual ryegrass, which MSU forage specialist Rocky Lemus calls the backbone of the stocker cattle industry in the southern U.S. Planted from mid-September to early October, a good stand can carry 800 to 1,200 lb of cattle per acre, about 1.5 to 2 head of 600 lb calves, with enough rain and fertilizer.</p><p>Stocker buyers can turn that into a bid. If an acre carries 1.5 to 2 calves through the winter, they know how many light calves they need in October. A dry fall that delays planting shrinks that number, and bids for 400 to 500 lb calves at Mississippi barns can soften with it.</p><p>Hay is the other cost. MSU says limited rotational grazing leaves most farms feeding hay 90 to 110 days a year. In a short hay year, that bill rises, and some cow-calf herds may sell calves or cull cows earlier than planned.</p>"
+   },
+   {
+    "id": "ms-haul",
+    "h": "Why Mississippi calves sell under Plains prices",
+    "html": "<p>Mississippi calves that leave the state for feedyards in Kansas or the Texas Panhandle face a long haul, and buyers price in the freight and shrink. The ryegrass system offers a partial answer. A calf grown to 600 lb or more over the winter puts more pounds on the same truck, so freight per cwt drops compared with shipping a 400 lb calf in the fall.</p><p>Weaned, vaccinated calves also draw more feedlot buyers, since they hold up better after the trip. Compare Mississippi cattle prices with <a href=\"/cattle-prices/alabama/\">Alabama cattle prices</a> or check the <a href=\"/livestock-auctions/\">sale barn list</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are Mississippi cattle prices lower than Oklahoma?",
+    "Most Mississippi feeder cattle ship a long way to Plains feedlots, and buyers subtract freight, shrink and health risk from what they bid."
+   ],
+   [
+    "How many cattle are in Mississippi?",
+    "USDA NASS counted 800,000 cattle and calves in Mississippi on January 1, 2026. The last state beef cow figure was 424,000 head in 2024."
+   ],
+   [
+    "When is the best time to sell calves in Mississippi?",
+    "It depends on your feed. Light calves often draw stocker buyers in early fall when ryegrass is ready, while calves grown on winter ryegrass can sell heavier in spring."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Mississippi Cattle, January 2025, USDA NASS",
+    "https://data.nass.usda.gov/Statistics_by_State/Mississippi/Publications/Livestock_Releases/Cattle/2025/mscattlejan25.pdf"
+   ],
+   [
+    "State's beef cattle industry faces high production costs, MSU Extension, 2023",
+    "https://extension.msstate.edu/news/feature-story/2023/states-beef-cattle-industry-faces-high-production-costs"
+   ],
+   [
+    "Annual Ryegrass: Staple for Winter Grazing in the South, Rocky Lemus, MSU Forage News, 2020",
+    "https://extension.msstate.edu/newsletters/forage-news/2020/annual-ryegrass-staple-for-winter-grazing-the-south"
+   ]
+  ]
+ },
+ "/cattle-prices/alabama/": {
+  "sections": [
+   {
+    "id": "al-herd",
+    "h": "Alabama cattle herd and the counties that lead it",
+    "html": "<p>Cattle are raised across Alabama. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 1.2 million cattle and calves on January 1, 2026, including 648,000 beef cows that have calved, unchanged from a year earlier. The 2025 calf crop was 570,000 head. The Alabama Cattlemen's Association, citing USDA, reports 17,972 farms with beef cows and a network of 22 livestock auctions.</p><p>The north Alabama hill country holds the most cattle. USDA county numbers from 2024, cited by the association, put DeKalb County first with 54,000 head, then Cullman, Chambers, Marshall and Montgomery.</p><p>Alabama comes in 14th for beef cows, by our count of the states NASS lists separately in its January 2026 report. The association puts the whole cattle industry at $2.4 billion and says beef cattle rank second only to broilers among Alabama farm commodities.</p>"
+   },
+   {
+    "id": "al-grass",
+    "h": "How Alabama's climate shapes cattle prices",
+    "html": "<p>Alabama averages more than 55 inches of rain a year, and the association notes the mild climate allows grazing for nearly the entire year. Hay is still the main winter feed; the association lists 1.976 million tons cut in 2026 from 760,000 acres.</p><p>That climate shapes Alabama cattle prices. A farm that can carry calves through winter on ryegrass or small grains does not have to sell light calves into a crowded fall market. It can sell heavier feeders in spring, when stocker and feedlot demand is usually stronger. A farm short on winter forage sells at weaning and takes the fall price.</p><p>Before planting winter annuals for calves, price the seed, fertilizer and the hay you will still need, then divide by the pounds you expect to add. If a 500 lb steer gains 200 lb by spring, each of those pounds has to cover its share of the bill and still beat the fall sale. The calculator on this page lets you plug in your own weights.</p>"
+   },
+   {
+    "id": "al-haul",
+    "h": "Where Alabama calves go and the freight math",
+    "html": "<p>The Alabama Cattlemen's Association says many cow-calf producers ship calves to Midwest stocker programs or straight to feedlots. Alabama Extension adds that southeastern cattle make up roughly 25% of calves fed in U.S. feedlots. Its Pasture to Rail program ships calves to a feedyard in Montezuma, Kansas, a 15 to 25 hour trip, with a minimum load of 47,500 lb. At 600 lb each, that minimum is about 79 calves, more than many Alabama herds wean in a year.</p><p>Distance is a big reason Alabama cattle prices run under Plains prices. A 2023 University of Nebraska analysis put recent hauling bids at $2 to $4.50 per loaded mile. At $3 a mile, a 900-mile haul costs $2,700, about $5.70 per cwt on a 47,500 lb load. Weaned, vaccinated calves sold in full loads take the smallest hit. Compare with <a href=\"/cattle-prices/mississippi/\">Mississippi</a> and <a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are Alabama cattle prices lower than Texas or Oklahoma?",
+    "Many Alabama feeder calves are finished in Plains feedlots, a 15 to 25 hour haul for Pasture to Rail cattle, and buyers subtract freight, shrink and health risk from their bids."
+   ],
+   [
+    "How many cattle are in Alabama?",
+    "USDA NASS counted 1.2 million cattle and calves in Alabama on January 1, 2026, including 648,000 beef cows."
+   ],
+   [
+    "What is Alabama Pasture to Rail?",
+    "An Alabama Extension retained ownership program that ships producers' calves to a Kansas feedyard and returns feedlot performance, health and carcass data."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Alabama Beef Cattle Facts, Alabama Cattlemen's Association",
+    "https://www.bamabeef.org/p/about/alabama-beef-cattle-facts"
+   ],
+   [
+    "Alabama Pasture to Rail Program, Alabama Cooperative Extension System",
+    "https://www.aces.edu/blog/topics/beef/alabama-pasture-to-rail-program/"
+   ],
+   [
+    "The Changing Cost of Cattle Transportation, Elliott Dennis, UNL Center for Agricultural Profitability, 2023",
+    "https://cap.unl.edu/news/changing-cost-cattle-transportation/"
+   ]
+  ]
+ },
+ "/cattle-prices/iowa/": {
+  "sections": [
+   {
+    "id": "ia-herd",
+    "h": "Iowa cattle numbers: a feeding state with a cow herd",
+    "html": "<p>Iowa is a buyer of feeder cattle as much as a seller. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 3.45 million cattle and calves on January 1, 2026, with 1.18 million head on feed. By our count of that report, Iowa is eighth in total cattle and fourth in cattle on feed, behind Nebraska, Texas and Kansas. Iowa also had 815,000 beef cows that have calved and a 2025 calf crop of 1 million head.</p><p>The Iowa Beef Center notes the 2022 Census of Agriculture counted 4,102 Iowa operations selling cattle for slaughter, the most of any state. Iowa cattle and calves brought $5.877 billion in cash receipts in 2023, according to the Iowa Beef Industry Council.</p>"
+   },
+   {
+    "id": "ia-regions",
+    "h": "Where Iowa cattle are fed and where cows graze",
+    "html": "<p>The two halves of the Iowa cattle business sit in different corners. Iowa Beef Center analysis of the 2022 Census shows feeding operations concentrated in northwest, northeast and east central Iowa. Sioux County alone sold 344,902 head for slaughter, followed by Lyon and Dubuque. Beef cows are concentrated in the northeast and south-central parts of the state, and Jackson County led with 26,607 beef cows.</p><p>Most Iowa cow herds are small: 69.7% of beef cow operations run fewer than 50 cows. With feedlots in the same state, many of those calves have a shorter trip to a buyer than Southeast calves do.</p><p>Fed cattle sales are concentrated too. The top five counties made up 35.5% of Iowa's head sold for slaughter in the 2022 Census, and Iowa ranked fifth in the nation in that count. When northwest Iowa feeders refill pens, local bids for heavy feeders can move apart from the light-calf market. The weekly table here reflects that mix, with more heavy feeders and fed cattle than a Southeast state shows.</p>"
+   },
+   {
+    "id": "ia-price",
+    "h": "Why Iowa cattle prices run strong for feeders",
+    "html": "<p>Iowa cattle prices for feeder steers often hold up well against the national average because the buyers are close. A calf sold at a northwest Iowa barn may not travel far to the yard that finishes it, while a calf trucked in from the Southeast carries hundreds of miles of freight and shrink in its cost. A local calf saves the buyer much of that.</p><p>Feed is the other driver. Economist Brenda Boetel, writing in the Ohio BEEF Cattle Letter in 2019, found corn prices tend to move opposite feeder cattle prices, and the premium for lightweight calves shrinks when corn is high. So in a high-corn year, Iowa buyers may favor heavier feeders that need fewer days on feed. Fed cattle trade follows packer demand, so watch slaughter steer prices alongside this page. Compare with <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a> to the south and <a href=\"/hay-prices/iowa/\">Iowa hay prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are Iowa cattle prices often higher than in the Southeast?",
+    "Iowa calves are close to the feedlots that buy them, so buyers pay less freight and the cattle shrink less on the trip."
+   ],
+   [
+    "How many cattle are on feed in Iowa?",
+    "USDA NASS counted 1.18 million head on feed in Iowa on January 1, 2026, fourth among states by our count of that report."
+   ],
+   [
+    "Where are most beef cows in Iowa?",
+    "The Iowa Beef Center's look at the 2022 Census found beef cows concentrated in northeast and south-central Iowa. Jackson County had the most, 26,607 head."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Iowa feedlot operations in the 2022 Census, Iowa Beef Center Growing Beef, May 2024",
+    "https://www.iowabeefcenter.org/gb/2024/May2024Census.html"
+   ],
+   [
+    "Iowa beef cow operations in the 2022 Census, Iowa Beef Center Growing Beef, June 2024",
+    "https://iowabeefcenter.org/gb/2024/June2024Census.html"
+   ],
+   [
+    "Iowa Cattle Industry Facts, Iowa Beef Industry Council",
+    "https://www.iabeef.org/raising-beef/cattle-industry-facts"
+   ],
+   [
+    "Corn Price Impact on Feeder Cattle Prices, Brenda Boetel, Ohio BEEF Cattle Letter, 2019",
+    "https://u.osu.edu/beef/?p=7228"
+   ]
+  ]
+ },
+ "/cattle-prices/arkansas/": {
+  "sections": [
+   {
+    "id": "ar-herd",
+    "h": "Arkansas cattle herd and typical farm size",
+    "html": "<p>Arkansas runs a sizable cow herd on a lot of small farms. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\">USDA NASS January 2026 Cattle report</a> counted 848,000 beef cows that have calved on January 1, 2026, unchanged from 2025 and eleventh in the nation by our count of that report. The state had 1.56 million cattle and calves in all, and a 2025 calf crop of 740,000 head.</p><p>The University of Arkansas Division of Agriculture says the average Arkansas beef herd is 35 head, 80% of farms have fewer than 50 head, and about 97% are family owned and operated. Most of those calves sell as feeders through local barns, and that small herd size shapes how Arkansas cattle prices behave in the ring.</p>"
+   },
+   {
+    "id": "ar-lots",
+    "h": "Why small lots move Arkansas cattle prices",
+    "html": "<p>A 35-cow herd weans maybe 30 calves a year, steers and heifers in a spread of weights. That is not a truckload. A feedlot buyer wants a uniform load near 50,000 lb, so an order buyer at an Arkansas barn has to buy calves from many farms, sort them, and often doctor them before shipping. That cost comes out of the bid.</p><p>Count it out. A 50,000 lb load holds about 90 calves at 550 lb. With an average herd weaning around 30, it takes three or more farms selling matched calves the same week to make one load. On this page, Arkansas cattle prices for single head and small lots often run under bigger groups of the same weight and grade. Weaning, vaccinating and pooling calves with neighbors narrows that gap, and your county Extension office can point you to group sales.</p>"
+   },
+   {
+    "id": "ar-grass",
+    "h": "Fescue, bermudagrass and the Arkansas calf calendar",
+    "html": "<p>Arkansas pastures lean on tall fescue and bermudagrass. The Division of Agriculture says tall fescue is found statewide but is not well adapted to droughty soils in southern Arkansas, and that the common Ky-31 variety produces toxic alkaloids that lower livestock performance. Many north Arkansas herds graze fescue in spring and fall and bermudagrass in summer.</p><p>Most spring-born calves sell in the fall. University of Kentucky economist Kenny Burdine notes calf prices usually bottom then and peak in spring, when buyers want cattle for grass. Calves wintered on stockpiled fescue or hay can catch that spring market if the feed is cheap. Western Arkansas herds also sit closer to Oklahoma and Kansas feedyards than most of the Southeast. Compare with <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> and <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why do small lots sell for less at Arkansas sale barns?",
+    "Buyers need uniform truckloads of about 50,000 lb. Calves bought one or two at a time must be sorted, commingled and often treated, and that cost comes off the bid."
+   ],
+   [
+    "How many beef cows are in Arkansas?",
+    "USDA NASS counted 848,000 beef cows in Arkansas on January 1, 2026, eleventh among states by our count of that report."
+   ],
+   [
+    "When do Arkansas calves sell for the most?",
+    "Calf prices usually run higher in spring than in the fall run, so calves that can be wintered cheaply on stockpiled fescue or hay may bring more in spring."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Beef Production in Arkansas, University of Arkansas Division of Agriculture",
+    "https://uaex.uada.edu/farm-ranch/animals-forages/beef-cattle"
+   ],
+   [
+    "Tall Fescue, Forages ID Database, University of Arkansas Division of Agriculture",
+    "https://uaex.uada.edu/farm-ranch/resource-library/forages-id-database/tall-fescue.aspx"
+   ],
+   [
+    "The Seasonality of Calf Prices and Factors Unique to 2022/2023, Kenny Burdine, University of Kentucky, 2022",
+    "https://u.osu.edu/beef/?p=13719"
+   ]
+  ]
+ }
+}

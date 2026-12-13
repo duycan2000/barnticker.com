@@ -1,0 +1,397 @@
+{
+ "/livestock-auctions/": {
+  "sections": [
+   {
+    "id": "howsale",
+    "h": "How a livestock auction works, from unloading to your check",
+    "html": "<p>Most livestock auctions follow the same basic order. You haul in, usually the evening before or the morning of the sale. Yard crews check you in, pen your animals by class, sex and size, and record who owns what. In brand-inspection states an inspector checks marks before the cattle change hands.</p><p>On sale day each lot comes through the ring and sells to the high bid, usually quoted per hundredweight for feeder and slaughter cattle. The bid times the scale weight is your gross. Under USDA Packers and Stockyards rules, those scales must be tested twice a year, at least 120 days apart, and a market selling on commission must pay you and send a detailed sales report by the next business day. The report lists number, weight and price, plus any commission or yardage charges.</p><p>Buyers' payments go into a custodial account for shippers' proceeds, which the market has to reconcile monthly, and the market must carry a bond of at least $10,000.</p><p>Shrink starts when you load. Mississippi State Extension notes calves can shrink up to 10% overnight and as much as 6% over six hours before the sale. A 550 lb calf that loses 6% crosses the scale at 517 lb, so you are paid on 33 fewer pounds at whatever the bid is.</p>"
+   },
+   {
+    "id": "fees",
+    "h": "Sale barn fees: commission, yardage, brand inspection and checkoff",
+    "html": "<p>The hammer price is not what lands in your account. A University of Wyoming Extension bulletin (B-1303, 2017) priced out selling calves at an auction 200 miles away and listed these charges:</p><ul><li><b>Commission:</b> $13.50 a head for calves under 999 lb</li><li><b>Yardage:</b> $2.50</li><li><b>Brand inspection:</b> $1.50 a head</li><li><b>Beef checkoff:</b> $1.00 a head</li><li><b>Insurance:</b> $0.76 a head</li><li><b>Trucking:</b> $3.50 per loaded mile, about 85 head on the truck</li></ul><p>Add it up and the fixed charges come to $19.26 a head. Trucking is 200 miles times $3.50, or $700, split over 85 calves: about $8.24 a head. That is roughly $27.50 a calf before the first bid. The same bulletin says marketing costs can cut 5% to 15% off the offer price.</p><p>Some barns charge a percentage instead of a flat fee, so ask for the fee sheet before you haul heavy or high-value cattle. Say a calf grosses $1,500: a 2% commission would be $30, more than double a $13.50 flat rate. The Beef Board says the $1 checkoff is due each time cattle sell, usually collected by the buyer from the seller, unless the seller provides a non-producer status form.</p>"
+   },
+   {
+    "id": "pickbarn",
+    "h": "How to choose a sale barn for your cattle",
+    "html": "<p>A good sale barn for you is one with plenty of active buyers for the kind of cattle you sell. An Oklahoma study of over 6,000 lots at eight auctions from 2010 to 2013, summarized by Kansas State in 2016, found basis rose $0.64 per cwt for every extra 100,000 acres of wheat within 100 miles, because wheat pasture brings stocker buyers. Basis fell $0.07 per cwt for each mile the barn sat from a four-lane highway.</p><p>Lot size matters as much as location. In December 2000 sales at Joplin Regional Stockyards, cited by Oklahoma State (AGEC-583), 5-head lots brought $0.60 per cwt more than single head, and the premium peaked near 65 head at $4.79.</p><p>Before you pick, compare the same class and weight at two or three barns on BarnTicker for several weeks, then subtract each barn's fees and your trucking. The barn with the top price is not always the one that pays the most net. Our <a href=\"/cattle-prices/\">feeder cattle prices by state</a> show where your area sits among livestock auctions nationwide.</p>"
+   },
+   {
+    "id": "specials",
+    "h": "Weekly sales, special feeder sales and video auctions",
+    "html": "<p>A weekly sale takes any number of cattle in any shape. Special feeder sales sort, grade, weigh and pen cattle before the sale, and many require a vaccination and weaning program. Oklahoma State (AGEC-583, 2017) reports preconditioned calves at Joplin Regional Stockyards averaged about $2.59 per cwt more than non-preconditioned calves from December 1997 to March 2001. The same fact sheet puts the program cost near $60 a head, so run your own numbers.</p><p>The December 2000 Joplin data it cites also show what buyers mark down: sick-looking calves by $13.88 per cwt, bulls $4.52 under steers, and mixed horned and dehorned lots $6.14.</p><p>Video and internet auctions sell truckload lots that ship straight from the farm, which cuts shrink and commingling. Mississippi State says consignors need uniform truckloads, accurate descriptions and good video, and that marketing costs generally run higher than at tele-auctions. A study of western video sales from 1997 to 2013 found sellers took a discount close to the cost of shipping calves to feedlot country.</p>"
+   },
+   {
+    "id": "reporter",
+    "h": "How USDA market reporters cover a livestock auction",
+    "html": "<p>The prices on BarnTicker start with a USDA Market News reporter. According to the AMS reporter handbook, reporters collect sale type, class, quality, quantity, weight and price, by watching in person or by video, phone, email or secure electronic submissions. Grades follow USDA standards where they apply.</p><p>Odd sales get checked. A price that looks out of line is confirmed with both trade partners, and validated sales that still do not represent the market are dropped. Reporters also judge whether a class has enough head to report. Because an auction is a public venue, the confidentiality rules that cover private cattle trades do not apply, and the livestock auction report is due within 12 hours after the sale ends. See <a href=\"/about/data/\">how BarnTicker uses these reports</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How much does it cost to sell cattle at a livestock auction?",
+    "A 2017 University of Wyoming Extension example came to $19.26 a head for commission, yardage, brand inspection, checkoff and insurance, plus about $8.24 a head for trucking 200 miles. Every barn has its own fee sheet, so ask before you haul."
+   ],
+   [
+    "How fast does a sale barn pay you?",
+    "USDA Packers and Stockyards rules require a market selling on commission to pay you and send a detailed sales report by the next business day after the sale."
+   ],
+   [
+    "What is the $1 beef checkoff at the sale barn?",
+    "Every time cattle are sold, $1 a head is due for the Beef Checkoff, usually collected by the buyer from the seller. A seller who is not a producer can provide a non-producer status form instead."
+   ],
+   [
+    "Are video auctions better than selling at the sale barn?",
+    "Video auctions suit sellers with uniform truckload lots because cattle ship from the ranch with less shrink. Small or mixed groups usually do better at a local livestock auction or special sale."
+   ],
+   [
+    "Where do livestock auction prices on BarnTicker come from?",
+    "They come from USDA AMS Market News livestock auction reports, which are released within 12 hours of a sale and built from the class, grade, weight and price of each lot."
+   ]
+  ],
+  "sources": [
+   [
+    "Which Market Gives Me the Best Price for My Cattle? (B-1303), University of Wyoming Extension, 2017",
+    "https://www.wyoextension.org/publications/html/B1303"
+   ],
+   [
+    "Market Agency Selling on Commission, USDA AMS Packers and Stockyards Division",
+    "https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency"
+   ],
+   [
+    "Custodial Accounts fact sheet, USDA AMS, 2019",
+    "https://www.ams.usda.gov/sites/default/files/media/CustodialAccountsFactSheet.pdf"
+   ],
+   [
+    "Marketing Feeder Calves (P2552), Mississippi State University Extension",
+    "https://extension.msstate.edu/publications/marketing-feeder-calves"
+   ],
+   [
+    "Economic Value of Preconditioning Feeder Calves (AGEC-583), Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/economic-value-of-preconditioning-feeder-calves"
+   ],
+   [
+    "Studies evaluate feeder cattle basis and factors impacting calf prices in a video auction, Kansas State University, 2016",
+    "https://www.k-state.edu/news/beef-tips/articles/2016/11/studies-evaluate-feeder-cattle-basis-and-factors-impacting-calf-prices-in-a-video-auction.html"
+   ],
+   [
+    "Who pays into the Beef Checkoff?, Cattlemen's Beef Board",
+    "https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff"
+   ],
+   [
+    "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
+   ]
+  ]
+ },
+ "/cattle-prices/": {
+  "sections": [
+   {
+    "id": "season",
+    "h": "When feeder cattle prices peak and dip during the year",
+    "html": "<p>Feeder cattle prices usually run highest in spring and lowest in fall. Most beef calves are born in spring and weaned in fall, so the biggest supply hits sale barns at the same time. University of Arkansas Extension (FSA3159) built a seasonal index from 2011 to 2020 Arkansas sales:</p><ul><li>500 to 600 lb steers: high in March at 6.0% over the yearly average, low in September at 5.4% under</li><li>400 to 500 lb steers: March high of 6.0%, September low of 4.8%</li><li>700 to 800 lb steers: March only 1.6% over, December 1.4% under</li></ul><p>Try it on a calf. If 500 to 600 lb steers average $300 per cwt over a year, the index puts March near $318 and September near $284. On a 550 lb calf that gap is about $188 a head. Heavy feeders barely move, so the seasonal swing is mostly a lightweight calf story.</p><p>Seasonality is a tendency, not a rule. University of Florida figures show October prices in the Southern Plains averaged 96% of the yearly average from 2014 to 2023, but ranged from 86% to 108%.</p>"
+   },
+   {
+    "id": "drivers",
+    "h": "What moves feeder cattle prices besides calf supply",
+    "html": "<p>A feeder calf is worth what a feedlot expects to make finishing it. That comes down to the expected fed cattle price, the cost of gain and the price paid for the calf. When fed cattle futures climb, feeder bids tend to follow. When feed gets dear, they slip.</p><p>Corn is the big feed cost. Economist Brenda Boetel, writing in the Ohio BEEF Cattle Letter in 2019, notes corn has typically moved opposite both fed and feeder cattle prices, and that the premium for lightweight calves shrinks when corn is high. Buyers would rather buy pounds than grow them on expensive feed, so heavier feeders can hold value better in a high-corn year.</p><p>Grass counts as well. In Oklahoma sales studied from 2010 to 2013, each extra 100,000 acres of wheat within 100 miles of a barn added $0.64 per cwt to local basis, because stocker operators need calves to graze it.</p>"
+   },
+   {
+    "id": "regions",
+    "h": "Why feeder cattle prices differ from state to state",
+    "html": "<p>Most cattle are finished in the Plains, so calves raised far from feedlots carry a freight bill in their price. Research on western video sales from 1997 to 2013 found ranchers took a discount close to the cost of shipping calves to feedlot and packing country.</p><p>Basis is the gap between a local cash price and the feeder futures price. Clemson Extension (2025) explains that South Carolina basis often strengthens early in the year and weakens through summer and fall, and that quality and local supply move it as well as distance. Sickness costs also rise with distance to the buyer, so a feedlot sourcing close to home has reason to pay nearby sellers more.</p><p>Herd size shapes how many buyers show up. On January 1, 2026, by our count of the USDA NASS state table, the most cattle were in Texas (12.10 million head), then Nebraska (6.15 million), Kansas (5.85 million), California (5.05 million) and Oklahoma (4.65 million). Compare <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> with <a href=\"/cattle-prices/missouri/\">Missouri</a> or <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> to see how far apart feeder cattle prices for the same weight can be.</p>"
+   },
+   {
+    "id": "cycle",
+    "h": "The 2026 cattle herd and the cattle cycle",
+    "html": "<p>Feeder cattle prices follow the cattle cycle. When the cow herd shrinks, fewer calves are born and prices rise; high prices then pay ranchers to keep heifers and the herd rebuilds. USDA NASS put all US cattle and calves at 86.2 million head on January 1, 2026, down from 86.5 million a year earlier. Beef cows fell 1% to 27.6 million, and the 2025 calf crop was 32.9 million, down 2%.</p><p>Two numbers hint at what comes next. Beef replacement heifers were up 1% to 4.71 million, and the feeder supply outside feedlots was up 1% to 24.5 million. Heifers kept for breeding do not go to the sale barn, which can keep feeder supplies tight for a while even after rebuilding starts.</p><p>A small herd also raises the value of extra work on calves. Kansas State's 2016 summary of western video sales from 1997 to 2013 found value-added premiums fell $0.08 per cwt for each additional million head in the national herd, so preconditioning tends to pay best when cattle are scarce.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What month are feeder cattle prices highest?",
+    "Lightweight feeder cattle usually peak in March. A University of Arkansas index for 2011 to 2020 put 500 to 600 lb steers 6.0% above the yearly average in March and 5.4% below in September."
+   ],
+   [
+    "Why are feeder cattle prices so high?",
+    "The US herd is small. USDA NASS counted 86.2 million cattle and calves on January 1, 2026, with 27.6 million beef cows, down 1% from 2025, so fewer calves reach the sale barn."
+   ],
+   [
+    "How does the corn price affect feeder cattle prices?",
+    "High corn raises the cost of gain in the feedlot, so buyers pay less for feeder cattle, and the premium for light calves shrinks the most."
+   ],
+   [
+    "What is feeder cattle basis?",
+    "Basis is the local cash price minus the feeder cattle futures price. A $220 per cwt cash price against $218 futures is a +$2 basis."
+   ],
+   [
+    "Which state has the most cattle?",
+    "Texas, with 12.10 million head on January 1, 2026, according to USDA NASS. By our count of that report, Nebraska and Kansas come next."
+   ]
+  ],
+  "sources": [
+   [
+    "Trends in Arkansas Cattle Markets: Feeder Cattle Price Seasonality, 2011-2020 (FSA3159), University of Arkansas, 2021",
+    "https://www.uaex.uada.edu/publications/pdf/FSA3159.pdf"
+   ],
+   [
+    "Seasonality in Feeder Cattle Prices, University of Florida IFAS via Ohio BEEF Cattle Letter, 2024",
+    "https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices"
+   ],
+   [
+    "Corn Price Impact on Feeder Cattle Prices, Ohio BEEF Cattle Letter, 2019",
+    "https://u.osu.edu/beef/?p=7228"
+   ],
+   [
+    "Studies evaluate feeder cattle basis and factors impacting calf prices in a video auction, Kansas State University, 2016",
+    "https://www.k-state.edu/news/beef-tips/articles/2016/11/studies-evaluate-feeder-cattle-basis-and-factors-impacting-calf-prices-in-a-video-auction.html"
+   ],
+   [
+    "Tracking Feeder Cattle Basis in South Carolina (LGP 1212), Clemson Extension, 2025",
+    "https://lgpress.clemson.edu/publication/tracking-feeder-cattle-basis-in-south-carolina-its-more-than-transportation-costs/"
+   ],
+   [
+    "Cattle, January 1, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ]
+  ]
+ },
+ "/hay-prices/": {
+  "sections": [
+   {
+    "id": "whatsets",
+    "h": "What sets hay prices: quality, bale type and moisture",
+    "html": "<p>Two loads of hay that look alike can be worth very different money. Quality sets hay prices first, and the only way to know it is a forage test. University of Missouri Extension advises core-sampling 10 to 15 bales and sending them to a lab, at about $25 a test. USDA grades grass hay by crude protein: premium over 13%, good 9% to 13%, fair 5% to 9%, utility under 5%.</p><p>Moisture comes next. Extension horse specialists put ideal baling moisture at 12% to 18%; wetter hay can mold, which is a real risk for horses. Bale type matters too. Montana State notes small squares often carry a premium per ton over big squares or rounds because they take more labor to put up.</p><p>Outside the field, feed markets pull hay along. A Utah State model of western alfalfa (2023) found each $1 per bushel rise in corn futures went with about $12 a ton more for hay in its annual model, while bigger May 1 hay stocks pulled prices down.</p>"
+   },
+   {
+    "id": "byton",
+    "h": "Buying hay by the ton instead of by the bale",
+    "html": "<p>A bale price means nothing until you know the weight. Missouri Extension warns that not all big round bales weigh 1,000 lb and suggests assuming a bale weighs 10% less than indicated.</p><p>Take a 5x5 round bale. It holds about 98 cubic feet. Missouri puts loose bales near 9 lb of dry matter per cubic foot and very tight ones near 12 lb, so the same size bale can carry 880 to 1,180 lb of dry matter. At $60 a bale, that is roughly $102 to $136 per ton of dry matter. Weigh a few bales before you agree. Missouri also ranks barn-stored hay as the safest buy, then wrapped hay.</p><p>Freight works the same way. Say a hauler quotes $4 a loaded mile for a 150-mile trip: $600. Spread over 22 tons, that adds about $27 a ton to your hay prices. Our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a> has more on converting bale prices.</p>"
+   },
+   {
+    "id": "storage",
+    "h": "Storage losses change what cheap hay really costs",
+    "html": "<p>Cheap hay is not cheap if a quarter of it rots. Oklahoma State Extension (BAE-1716, 2017) lists dry matter losses for round bales:</p><ul><li>Outside on the ground: 5% to 20% up to 9 months, 15% to 50% at 12 to 18 months</li><li>Outside on pallets or gravel: 3% to 15%, then 12% to 35%</li><li>Covered and off the ground: 2% to 4%, then 5% to 10%</li><li>Enclosed barn: under 2%, then 2% to 5%</li></ul><p>If you pay $100 a ton and lose 20% on the ground, the hay you actually feed costs $125 a ton. Oklahoma State says ground contact can account for over half of total loss. Its advice: get bales on rock or pallets, set rows north and south at least three feet apart, and feed outside bales before spring warm-up. It also warns that hay above 20% moisture sealed under plastic can suffer heavy losses.</p>"
+   },
+   {
+    "id": "season",
+    "h": "When hay prices are usually lowest",
+    "html": "<p>Hay is often cheapest near harvest, when supply is high, and firmer in late winter as stored hay runs short. Penn State Extension (2026) tracked good grass hay at the Leola, Pennsylvania auction at $210 a ton in late August 2025, $225.64 in late November and $255.23 by late February 2026. It also saw early 2026 hay auction volume run 50% to 65% below early 2025, and was not sure whether that meant less hay or less use of auctions.</p><p>The pattern does not always hold. In the same report, premium alfalfa at New Holland fell from $385 in early December to $329.75 by early March. Utah State notes western hay prices may not change for two, three or even four months at a time. Montana State adds that weather can cause a shortage in one area while a nearby region has a big crop.</p>"
+   },
+   {
+    "id": "supply",
+    "h": "Where US hay comes from",
+    "html": "<p>A 2026 Progressive Forage review of the 2025 crop put US alfalfa and alfalfa-mix hay at about 50.2 million tons and other hay at just over 73 million tons, harvested from about 34.9 million acres. Compare <a href=\"/hay-prices/texas/\">Texas hay prices</a> with <a href=\"/hay-prices/south-dakota/\">South Dakota</a> or <a href=\"/hay-prices/nebraska/\">Nebraska</a> to see how region and hay type change the price.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When is the best time to buy hay?",
+    "Usually right after harvest in summer, when supply is highest. Penn State tracked good grass hay rising from $210 a ton in August 2025 to $255 by February 2026."
+   ],
+   [
+    "Should I buy hay by the bale or by the ton?",
+    "By the ton. Bale weights vary a lot, and Missouri Extension suggests assuming bales weigh 10% less than claimed unless you weigh them."
+   ],
+   [
+    "How much hay is lost storing round bales outside?",
+    "Oklahoma State Extension puts dry matter loss at 5% to 20% for bales on the ground up to 9 months, and 15% to 50% if they sit 12 to 18 months."
+   ],
+   [
+    "What moisture should hay be baled at?",
+    "About 12% to 18%. Wetter hay can mold, and Oklahoma State warns that hay above 20% moisture sealed under plastic can lose a lot of dry matter and quality."
+   ],
+   [
+    "How do I know if hay is worth the price?",
+    "Get a forage test. It costs about $25 a sample and tells you protein, fiber and energy so you can compare loads by quality, not looks."
+   ]
+  ],
+  "sources": [
+   [
+    "Hay: Weigh, Test and Sample Before You Buy, University of Missouri Extension, 2020",
+    "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy"
+   ],
+   [
+    "Hay Quality Designation Guidelines, USDA AMS Market News",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ],
+   [
+    "Round Bale Hay Storage (BAE-1716), Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/round-bale-hay-storage.html"
+   ],
+   [
+    "Late Winter Hay Marketing Considerations, Penn State Extension, 2026",
+    "https://extension.psu.edu/late-winter-hay-marketing-considerations"
+   ],
+   [
+    "Predicting Current and Future Alfalfa Hay Prices in Seven Western States, Utah State University Extension, 2023",
+    "https://extension.usu.edu/apec/research/current-and-future-alfalfa-hay-prices"
+   ],
+   [
+    "How a Dynamic Hay Market Affects Livestock Hay Prices, Montana State University Extension, 2023",
+    "https://montana.edu/extension/lila_extn/lila_fall_23/HowaDynamicHayMarketAffectsLivestockHayPrices.html"
+   ],
+   [
+    "Selecting Horse Hay, University of Kentucky via Extension Horses, 2020",
+    "https://horses.extension.org/selecting-horse-hay/"
+   ],
+   [
+    "US forage statistics: How 2025 shaped US forage supplies, Progressive Forage, 2026",
+    "https://www.agproud.com/articles/62889-us-forage-statistics-how-2025-shaped-us-forage-supplies"
+   ]
+  ]
+ },
+ "/hay-prices/alfalfa/": {
+  "sections": [
+   {
+    "id": "buyers",
+    "h": "Who buys each grade of alfalfa hay",
+    "html": "<p>Alfalfa hay prices split by buyer as much as by grade. USDA's alfalfa guidelines apply to hay with no more than 10% grass, and Premium hay needs an RFV of 170 to 185 and crude protein of 20% to 22%; Supreme is higher still. Utah State Extension (2023) notes most western alfalfa feeds dairy cows, beef cattle and calves. Its annual model tied hay to milk: each $1 per cwt rise in Class III milk went with about $3 a ton more for western alfalfa.</p><p>A beef cow herd seldom needs the top test. Good or Fair alfalfa, with a forage test to plan any supplement, is often the cheaper way to feed cows, though Montana State notes lower-quality hay can add supplement costs. Horse owners look at different things. Extension horse specialists advise leafy, early-cut hay for growing horses and nursing mares, later-cut hay for horses with low nutrient needs, and no mold or blister beetles at any grade.</p><p>University of Missouri Extension cites a Kansas report where buyers paid about $1 per RFV point, so 142 RFV hay sold for about $142 a ton. Treat it as a starting point, not a price.</p>"
+   },
+   {
+    "id": "cuttings",
+    "h": "First, second and third cutting alfalfa compared",
+    "html": "<p>Each cutting of alfalfa grows in different weather, so it tests and sells differently. University of Wisconsin forage data show first cut gives the biggest share of the season's yield: 43% in a three-cut system and 31% in a five-cut system.</p><p>First cut also had the best fiber digestibility in that project, averaging 49.8% NDFD, about 3.5 points above second and fourth cuts and 6.5 points above third. The catch is timing. Waiting five days on first cut added about a quarter ton of dry matter per acre but cost about 20 RFV points.</p><p>So a first cutting caught on time can be the best hay of the year, and a late one can be among the worst. Montana State notes some areas get up to three cuttings a season and others only one, which is one reason alfalfa hay prices differ by region.</p>"
+   },
+   {
+    "id": "rfvmath",
+    "h": "How to work out RFV from an alfalfa hay test",
+    "html": "<p>RFV comes from two fiber numbers on your lab sheet, ADF and NDF. Montana State's MontGuide gives the math:</p><ol><li>Digestible dry matter (DDM) = 88.9 minus 0.779 times ADF</li><li>Dry matter intake (DMI) = 120 divided by NDF</li><li>RFV = DDM times DMI, divided by 1.29</li></ol><p>Worked example: a test shows 30% ADF and 40% NDF. DDM is 88.9 minus 23.4, or 65.5. DMI is 120 divided by 40, or 3.0. RFV is 65.5 times 3.0 divided by 1.29, about 152. That lands in USDA's Good grade of 150 to 170. If the same hay tested 27% ADF and 36% NDF, RFV would be about 175, in the Premium range of 170 to 185.</p><p>A few points of fiber can move a load a whole grade, which is why buyers ask for a test before they talk price. University of Missouri Extension notes a lab report also gives RFQ, relative forage quality, which helps with ration balancing.</p>"
+   },
+   {
+    "id": "leaves",
+    "h": "Why leaf loss lowers alfalfa hay prices",
+    "html": "<p>Leaves are where the money is. A Montana State MontGuide from 1993 says leaves hold about 70% of alfalfa's nutritive value, and leaf share drops from over 40% of dry matter at bud to under 20% at full bloom.</p><p>Leaves shatter when hay is raked or baled too dry. The guide says even a well-run operation can lose up to 40% of leaves, and rained-on hay that must be turned can lose over 60%. In a California trial it cites, baling hay too dry cost 34% of dry matter and 44% of crude protein. Stemmy, bleached alfalfa sells at a discount for that reason, even when the bale looks full.</p>"
+   },
+   {
+    "id": "where",
+    "h": "Where alfalfa is grown and how exports affect alfalfa hay prices",
+    "html": "<p>A 2026 Progressive Forage review of the 2025 crop put US alfalfa and alfalfa-mix production at about 50.2 million tons, up just under 1%. South Dakota (3.58 million tons) and Idaho (3.57 million tons) led, followed by Nebraska, California and Montana. See <a href=\"/hay-prices/south-dakota/\">South Dakota</a>, <a href=\"/hay-prices/nebraska/\">Nebraska</a> and <a href=\"/hay-prices/montana/\">Montana hay prices</a> for those markets.</p><p>Western alfalfa also competes with overseas buyers. The same review put US alfalfa exports through November 2025 at just under 1.95 million metric tons, with China taking about 45%. Utah State found Utah exports have run 10% to 20% of production, and western state prices move together closely: Utah's correlation with Oregon was 0.94, so alfalfa hay prices in one western state are a good hint for its neighbors.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is a good RFV for alfalfa hay?",
+    "USDA calls alfalfa Premium at 170 to 185 RFV and Supreme above 185. Good is 150 to 170, which suits many beef cows and horses."
+   ],
+   [
+    "Is second cutting alfalfa better than first cutting?",
+    "Not always. University of Wisconsin data show first cut has the highest fiber digestibility, but it loses quality fastest if cutting is late, so later cuttings are often more consistent."
+   ],
+   [
+    "Is alfalfa hay good for horses?",
+    "It can be, if it is clean. Extension horse specialists warn about mold and blister beetles, which can be fatal to horses, and suggest leafy, early-cut hay mainly for growing horses and nursing mares."
+   ],
+   [
+    "Which state produces the most alfalfa hay?",
+    "In 2025 South Dakota and Idaho each produced about 3.6 million tons, according to a 2026 Progressive Forage review of the crop."
+   ],
+   [
+    "Why does leafy alfalfa cost more?",
+    "Leaves hold about 70% of alfalfa's nutritive value, per a 1993 Montana State guide, so hay that kept its leaves tests higher in protein and RFV."
+   ]
+  ],
+  "sources": [
+   [
+    "Hay Quality Designation Guidelines, USDA AMS Market News",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ],
+   [
+    "Predicting Current and Future Alfalfa Hay Prices in Seven Western States, Utah State University Extension, 2023",
+    "https://extension.usu.edu/apec/research/current-and-future-alfalfa-hay-prices"
+   ],
+   [
+    "Selecting Horse Hay, University of Kentucky via Extension Horses, 2020",
+    "https://horses.extension.org/selecting-horse-hay/"
+   ],
+   [
+    "Hay: Weigh, Test and Sample Before You Buy, University of Missouri Extension, 2020",
+    "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy"
+   ],
+   [
+    "Seven Unique Factors of First-Cut Alfalfa, University of Wisconsin Extension",
+    "https://cropsandsoils.extension.wisc.edu/articles/seven-unique-factors-of-first-cut-alfalfa"
+   ],
+   [
+    "Alfalfa Hay Quality Testing (MontGuide C-9), Montana State University, 1993",
+    "https://animalrangeextension.montana.edu/forage/documents/alflafa%20hay%20quality%20testing.pdf"
+   ],
+   [
+    "How a Dynamic Hay Market Affects Livestock Hay Prices, Montana State University Extension, 2023",
+    "https://montana.edu/extension/lila_extn/lila_fall_23/HowaDynamicHayMarketAffectsLivestockHayPrices.html"
+   ],
+   [
+    "US forage statistics: How 2025 shaped US forage supplies, Progressive Forage, 2026",
+    "https://www.agproud.com/articles/62889-us-forage-statistics-how-2025-shaped-us-forage-supplies"
+   ]
+  ]
+ },
+ "/sheep-goat-prices/": {
+  "sections": [
+   {
+    "id": "holidays",
+    "h": "Holidays that move sheep and goat prices",
+    "html": "<p>Much of the demand behind sheep and goat prices comes from holiday meals, and each holiday wants a different animal. Penn State Extension (2024) lists what buyers look for:</p><ul><li><b>Western Easter:</b> milk-fed kids of 20 to 40 lb (30 lb ideal) and lambs of 30 to 45 lb</li><li><b>Orthodox Easter:</b> a bit heavier, kids 25 to 50 lb and lambs 40 to 55 lb</li><li><b>Ramadan and Eid al-Fitr:</b> lambs 60 to 80 lb, goats about 60 lb, weaned and not overly fat</li><li><b>Eid al-Adha:</b> lambs and goats over 60 lb, yearlings preferred, ideally not docked or castrated</li><li><b>Christmas:</b> milk-fed lambs of 40 to 60 lb and kids under 50 lb</li></ul><p>Oklahoma State Extension (AGEC-622, 2017) says goat prices often rise in the two to three weeks before a holiday, even in a seasonally weak month. Some holiday dates shift by weeks from year to year, so check them before you plan breeding.</p><p>Penn State also advises selling lambs intact, with tails on and males not castrated, for the highest prices in ethnic markets. Sell them live, since state law generally bars selling meat not processed under USDA inspection, and some buyers want halal or kosher processing.</p>"
+   },
+   {
+    "id": "goatseason",
+    "h": "The seasonal pattern in goat prices at San Angelo and New Holland",
+    "html": "<p>Goat prices follow a spring high and a summer low. Oklahoma State found prices peak in spring, before most of the year's kids are ready, then slide after kidding season to a low in mid-summer or early fall. Heavier weight classes peak later because those kids need more time to grow.</p><p>The swing is bigger in the Southwest. At San Angelo, Texas, spring highs typically run more than 10% over the yearly average. At New Holland, Pennsylvania, the peak is only about 5%, but the swing is steadier and lasts longer. Say a 60 lb kid would bring $300 at the yearly average: a 10% spring premium is worth about $30 a head over an average week, and more against the summer low.</p>"
+   },
+   {
+    "id": "hairwool",
+    "h": "Hair sheep versus wool lambs at the sheep and goat auction",
+    "html": "<p>Hair lambs and wool lambs do not sell the same. A study of San Angelo sales by Waldron, Thompson and Hogan (Sheep and Goat Research Journal, 2016) found hair lambs averaged $3.42 per cwt under wool lambs. The gap depends on weight: hair lambs brought $3.18 more in the 40 to 50 lb class but $9.09 less at 90 to 100 lb.</p><p>Season matters too. In June hair lambs sold $11.58 per cwt under wool lambs, while in January and February they sold higher. The hair share of lambs sold at San Angelo rose from 41% in 2010 to 65% in 2014. A 2015 AgriLife Today article notes hair sheep need no shearing and can lamb year-round, and some West Texas producers appear to have restocked with hair sheep after the 2011 drought.</p><p>The same article explains the price gap: wool lambs of 70 to 100 lb draw both slaughter buyers and feedlot buyers, while hair lambs that size mostly draw slaughter buyers. Both types brought the best price per pound around 50 to 55 lb, and prices drop sharply from June through August when most lambs come to market. Wool lamb sellers also earn more for large, uniform lots, while hair lambs showed no such premium because buyers often fill specific orders.</p>"
+   },
+   {
+    "id": "flock",
+    "h": "How many sheep and goats the US has in 2026",
+    "html": "<p>Next to cattle, the sheep and goat business is small. USDA NASS counted 4.99 million sheep and lambs on January 1, 2026, down 1%, and a 2025 lamb crop of 3.03 million. All goats totaled 2.51 million, up 1%, with meat and other goats at 2.01 million, up 2%. Angora goats fell 11% to 89,000.</p><p>By our count of that report's state tables, Texas leads both species, with 700,000 sheep and 760,000 meat goats. California, Colorado, Wyoming and Utah follow for sheep, and Oklahoma, California and Missouri for meat goats. AgriLife Today has called the San Angelo auction the largest sheep and goat market in the country, which is why its USDA report is watched closely for sheep and goat prices. Many cattle barns on our <a href=\"/livestock-auctions/\">livestock auctions</a> list also sell sheep and goats.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When are goat prices highest?",
+    "Usually in spring, before most kids reach market. Oklahoma State found San Angelo spring highs typically run more than 10% above the yearly average, with lows in mid-summer or early fall."
+   ],
+   [
+    "What size goat do buyers want for Easter?",
+    "For Western Easter, milk-fed kids of 20 to 40 lb, with 30 lb ideal, according to Penn State Extension. Orthodox Easter buyers take kids up to about 50 lb."
+   ],
+   [
+    "What do buyers want for Eid al-Adha?",
+    "Lambs and goats over 60 lb, preferably yearlings, according to Penn State Extension. Buyers prefer animals that were not docked or castrated."
+   ],
+   [
+    "Do hair sheep sell for less than wool lambs?",
+    "On average yes, by $3.42 per cwt in a San Angelo study, but light hair lambs of 40 to 50 lb sold for more than wool lambs of the same weight."
+   ],
+   [
+    "How many goats are in the US?",
+    "USDA NASS counted 2.51 million goats on January 1, 2026, including 2.01 million meat and other goats. Texas had 760,000 meat goats."
+   ]
+  ],
+  "sources": [
+   [
+    "Marketing Lamb and Goat for Holidays, Penn State Extension, 2024",
+    "https://extension.psu.edu/marketing-lamb-and-goat-for-holidays"
+   ],
+   [
+    "Meat Goat Marketing and Price Seasonality (AGEC-622), Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/meat-goat-marketing-and-price-seasonality"
+   ],
+   [
+    "Factors Affecting Price Differences Between Wool and Hair Lambs in San Angelo, Texas, Sheep and Goat Research Journal, 2016",
+    "https://legacy.research.agrilife.org/wp-content/uploads/sites/4/2011/11/Factors-affecting-price-differences-between-wool-and-hair-lambs-in-San-Angelo-Texas.pdf"
+   ],
+   [
+    "Expert: White wooly sheep don't reflect today's sheep industry, Texas A&M AgriLife Today, 2015",
+    "https://agrilifetoday.tamu.edu/?p=306697"
+   ],
+   [
+    "Sheep and Goats, January 1, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.txt"
+   ]
+  ]
+ }
+}

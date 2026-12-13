@@ -1,0 +1,160 @@
+{
+  "path": "/learn/hay-prices/do-cows-eat-hay/",
+  "kind": "article",
+  "kw": "do cows eat hay",
+  "title": "Do Cows Eat Hay? Yes, 27 to 34 lb a Day: Simple Math",
+  "desc": "Do cows eat hay? Yes, about 2 to 2.5% of body weight a day in dry matter. Intake table, winter hay math, feeder waste, alfalfa and moldy hay rules.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Do cows eat hay",
+      "/learn/hay-prices/do-cows-eat-hay/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "Do cows eat hay?",
+  "h1plain": "Do cows eat hay?",
+  "lede": "Do cows eat hay? Yes. Hay is the main winter feed for beef cows, and a cow eats about 2 to 2.5% of her body weight in hay dry matter a day, or 27 to 34 lb of hay for a 1,200 lb cow. Below are the intake table, the winter math for a herd, how much each feeder wastes, and when alfalfa or moldy hay is safe to feed.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From extension and USDA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "yes",
+      "title": "Do cows eat hay? Yes, and here is when",
+      "html": "<div class=\"prose\"><p>Cows eat hay any time grass can't carry them: through the winter, in a drought, when snow covers the pasture, or when cattle are penned. Hay is grass or legume cut and dried while it still has feed value, so to a cow it is just stored pasture. Most cow-calf herds in the northern half of the US feed it for several months every year.</p><p>Cows also eat straw, but straw is a different feed. It is the stalk left after a grain crop is harvested, and it is low in energy and protein. Nebraska Extension puts wheat straw intake at only 1.6 to 1.8% of body weight, because cows can't eat much of it. Our guide on <a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">the difference between hay and straw</a> explains where each one fits.</p><p>So the real questions are how much hay a cow eats, which hay, and how much of what you buy ends up trampled into the mud. The sections below answer each one with extension numbers and worked math, and the checklist at the end puts it in order for feeding day.</p></div>"
+    },
+    {
+      "id": "per-day",
+      "title": "How much hay does a cow eat a day?",
+      "html": "<div class=\"prose\"><p>A beef cow eats roughly 2 to 2.5% of her body weight a day in hay dry matter. A 1,200 lb cow on average hay eats about 24 to 30 lb of dry matter, which is 27 to 34 lb of hay as it comes out of the bale. The exact figure depends on two things: how good the hay is and whether she is nursing a calf.</p><p>Oklahoma State University's <a href=\"https://extension.okstate.edu/fact-sheets/supplementing-beef-cows.html\" target=\"_blank\" rel=\"noopener\">beef supplementation fact sheet (AFS-3010)</a> gives these intake levels, on a dry matter basis:</p><div class=\"tbl\"><table><thead><tr><th>Forage quality</th><th>Dry (pregnant) cow</th><th>Lactating cow</th></tr></thead><tbody><tr><td>Low, under 52% TDN</td><td>1.8% of body weight</td><td>2.2%</td></tr><tr><td>Average, 52 to 59% TDN</td><td>2.2%</td><td>2.5%</td></tr><tr><td>High, over 59% TDN</td><td>2.5%</td><td>2.7%</td></tr><tr><td>Lush pasture or silage</td><td>2.5%</td><td>2.7%</td></tr></tbody></table></div><p>Better hay gets eaten faster, so the cow eats more of it. Poor, stemmy hay sits in the rumen longer and fills her up sooner. That is why a cow on low-quality hay can lose condition even with hay in front of her all day.</p><p><a href=\"https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> uses nearly the same bands: 1.8% for dry cows and about 2.0% for lactating cows on low-quality forage, and 2.0 to 2.3% for dry cows and 2.3 to 2.5% for lactating cows on average forage. If you have a forage test, use the TDN on the report to pick your row. If you don't, assume average hay and check the cows' body condition every few weeks.</p></div>",
+      "src": "Sources: Oklahoma State University AFS-3010; Nebraska Extension BeefWatch, Jan 2024"
+    },
+    {
+      "id": "formula",
+      "title": "How much hay will a cow eat a day: the formula",
+      "html": "<div class=\"prose\"><p>Intake tables are in dry matter. Hay on a scale also holds water, and some of it gets wasted. Three steps turn the table into pounds you actually put out:</p><ol><li><b>Dry matter (lb) = body weight x intake %.</b> A 1,200 lb lactating cow on 59% TDN hay: 1,200 x 0.025 = 30 lb.</li><li><b>As-fed hay (lb) = dry matter ÷ dry matter fraction.</b> Hay at 88% dry matter: 30 ÷ 0.88 = 34 lb.</li><li><b>Add feeding waste.</b> Nebraska adds at least 10%, which brings it to about 37 lb a head a day.</li></ol><p>Nebraska's example goes on to a 200-cow herd: 200 x 37 lb ÷ 2,000 = about 3.7 tons of hay a day. Here is the same math for three cow sizes, at 88% dry matter and 10% waste:</p><div class=\"tbl\"><table><thead><tr><th>Cow weight</th><th>Intake</th><th>Dry matter</th><th>As-fed hay</th><th>With 10% waste</th></tr></thead><tbody><tr><td>1,000 lb</td><td>2.0%</td><td>20 lb</td><td>22.7 lb</td><td>25.0 lb</td></tr><tr><td>1,000 lb</td><td>2.5%</td><td>25 lb</td><td>28.4 lb</td><td>31.3 lb</td></tr><tr><td>1,200 lb</td><td>2.0%</td><td>24 lb</td><td>27.3 lb</td><td>30.0 lb</td></tr><tr><td>1,200 lb</td><td>2.5%</td><td>30 lb</td><td>34.1 lb</td><td>37.5 lb</td></tr><tr><td>1,400 lb</td><td>2.0%</td><td>28 lb</td><td>31.8 lb</td><td>35.0 lb</td></tr><tr><td>1,400 lb</td><td>2.5%</td><td>35 lb</td><td>39.8 lb</td><td>43.8 lb</td></tr></tbody></table></div><p class=\"note\">Our arithmetic from the Nebraska Extension method. Use 2.0% for a dry cow on average hay and 2.5% for a lactating cow on good hay. Waste can run far above 10% with an open ring feeder, as the feeder section shows.</p><p>Weigh the cow, or at least a few cows, before you trust the table. A herd you think averages 1,200 lb may run 1,350 lb, and that is another 3 to 4 lb of hay a head every day.</p></div>"
+    },
+    {
+      "id": "winter",
+      "title": "How much hay does a cow eat over a winter?",
+      "html": "<div class=\"prose\"><p>Multiply the daily figure by the number of feeding days. Take a dry, pregnant 1,200 lb cow on average hay at 2.2% of body weight. That is 26.4 lb of dry matter, 30 lb as fed, and 33 lb with 10% waste. Over a 150-day winter she needs 33 x 150 = 4,950 lb, or about 2.5 tons.</p><div class=\"tbl\"><table><thead><tr><th>Herd</th><th>Lb a day (33 per cow)</th><th>150 days</th><th>Tons</th><th>1,100 lb round bales</th></tr></thead><tbody><tr><td>1 cow</td><td>33</td><td>4,950 lb</td><td>2.5</td><td>4.5</td></tr><tr><td>20 cows</td><td>660</td><td>99,000 lb</td><td>49.5</td><td>90</td></tr><tr><td>30 cows</td><td>990</td><td>148,500 lb</td><td>74.3</td><td>135</td></tr><tr><td>50 cows</td><td>1,650</td><td>247,500 lb</td><td>123.8</td><td>225</td></tr></tbody></table></div><p class=\"note\">Our arithmetic. Bale counts assume an average as-fed weight of 1,100 lb and are rounded. Weigh your own bales: the same size can vary by a few hundred pounds.</p><p>Bale weight is where most hay budgets go wrong. Our guide on <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a> has the chart by size and density, and <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay are in a ton</a> does the conversion the other way.</p><p>To put a dollar figure on it, multiply tons by a per-ton price. At {{rvName}} on {{rvDate}}, large round grass hay averaged {{rvGrassRound}} a ton and alfalfa {{rvAlfRound}} a ton, from the USDA AMS Market News report. A 30-cow herd that needs 74.3 tons pays that per-ton price 74 times over, so a $10 a ton difference between two loads is about $740 for the winter. Current averages for every auction we track are on the <a href=\"/hay-prices/\">hay prices</a> page.</p></div>",
+      "sub": "Worked herd math from the daily intake numbers"
+    },
+    {
+      "id": "bales-waste",
+      "title": "Do cows eat hay bales whole? Feeding waste by feeder",
+      "html": "<div class=\"prose\"><p>Set a round bale out with no feeder and cows will eat from it, but they also pull hay out, lie on it and soil it. The feeder you use changes how much of the bale reaches the cow. Oklahoma State's <a href=\"https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste\" target=\"_blank\" rel=\"noopener\">hay feeder design fact sheet (ANSI-9413, Oct 2023)</a> collected four trials:</p><div class=\"tbl\"><table><thead><tr><th>Trial</th><th>Feeder</th><th>Hay wasted, % of bale</th></tr></thead><tbody><tr><td>Moore and Sexten, 2015, fescue hay</td><td>Open ring</td><td>19.2%</td></tr><tr><td>Moore and Sexten, 2015</td><td>Tapered, sheeted</td><td>13.6%</td></tr><tr><td>Moore and Sexten, 2015</td><td>Chain, sheeted</td><td>8.9%</td></tr><tr><td>Sexten et al., 2021, 96 hours</td><td>Open steel or poly ring</td><td>about 20.4%</td></tr><tr><td>Sexten et al., 2021</td><td>Sheeted</td><td>12.4%</td></tr><tr><td>Sexten et al., 2021</td><td>Basket, sheeted</td><td>5.5%</td></tr><tr><td>Buskirk et al., 2003</td><td>Basket, sheeted</td><td>2.84%</td></tr></tbody></table></div><p>Oklahoma State priced the difference. With a $70 bale of native grass hay and 200 bales fed over a winter, waste from an open feeder was worth about $14 a bale, or $2,800. A sheeted-bottom feeder cut that to $8.68 a bale ($1,736), and a basket feeder with sheeting to $3.85 a bale ($770). On those numbers a better feeder can pay for itself in one winter.</p><p>Access time matters too. <a href=\"https://extension.umn.edu/beef-nutrition/efficiently-feeding-hay-cattle\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> says cattle with free-choice access to round bale feeders typically waste about 25% of each bale, and limiting access to 8 to 12 hours out of 24 drops waste to about 10%. That only works if you can reliably keep cattle away from the feeders the rest of the day and every cow can eat at once. Minnesota calls for at least two linear feet of feeding space per mature cow.</p><p>Storage loss comes before feeding loss. Minnesota points out that the outer six inches of a round bale holds about 25% of the hay in a six-foot bale and about 35% in a five-foot bale. Weathering on the outside of a bale stored on bare ground is lost feed, so keep bales off the ground and out of the rain where you can.</p></div>",
+      "src": "Sources: Oklahoma State University ANSI-9413; University of Minnesota Extension"
+    },
+    {
+      "id": "alfalfa",
+      "title": "Can cows eat alfalfa hay?",
+      "html": "<div class=\"prose\"><p>Yes. Cows eat alfalfa hay readily, and it is one of the cheapest ways to add protein to a ration built on grass hay or dormant range. Oklahoma State's fact sheet calls alfalfa hay and alfalfa pellets excellent supplements for moderate- to low-quality roughage, and cites Kansas State research that found alfalfa equal to grain and soybean meal mixtures with the same protein percentage.</p><p>Alfalfa varies a lot. In samples shown by <a href=\"https://extension.okstate.edu/programs/beef-extension/ranchers-thursday-lunchtime-series/site-files/docs/supplementing-alfalfa-ranchers-lunchtime-series.pdf\" target=\"_blank\" rel=\"noopener\">Oklahoma State Extension</a>, crude protein ran from 15.0% to 22.9%, and the specialists set 18% crude protein or more as the mark for a supplement-grade alfalfa. Most of the feed value is in the leaves; the stems are much like grass hay. A forage test tells you which kind you bought. For how alfalfa compares with a grass hay, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p><p>How much alfalfa to feed as a supplement: in a Kansas State study of 1,100 lb cows on dormant range, cited by Oklahoma State, cows in good condition got 7.92 lb a day and cows that needed to gain got 10.56 lb a day. You don't have to feed it every day. <a href=\"https://cropwatch.unl.edu/2023/pasture-and-forage-minute-considerations-grazing-after-fall-fertilizers-using-alfalfa-protein\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> says supplementing three times a week is just as effective as daily feeding when the animal's needs are met, and that only enough alfalfa should be fed to cover the protein shortfall.</p></div>"
+    },
+    {
+      "id": "straight-alfalfa",
+      "title": "Can cows eat straight alfalfa hay?",
+      "html": "<div class=\"prose\"><p>Cattle can eat a diet of mostly alfalfa hay, but there are two things to weigh. The first is cost. Alfalfa usually sells for more per ton than grass hay, and a dry beef cow in mid-pregnancy often needs far less protein than good alfalfa supplies. Feeding more than she needs spends money on protein she can't use. Compare the alfalfa and grass columns on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page before you decide.</p><p>The second is bloat. The big bloat risk with alfalfa comes from grazing it. Nebraska Extension's <a href=\"https://extensionpubs.unl.edu/publication/g2018/pdf/view\" target=\"_blank\" rel=\"noopener\">bloat guide (G2018, 2024)</a> ties pasture, or frothy, bloat to lush legumes such as alfalfa and clover, especially when the plants are wet from dew, rain or irrigation. Dry hay is part of the prevention: Nebraska recommends filling cattle with dry hay or grass before turning them onto high-risk pasture and offering baled forage free choice for several days first.</p><p>Dry alfalfa hay is safer than fresh alfalfa, but not risk-free in every setting. For feedlot bloat, the same guide suggests swapping lower-quality roughage in for alfalfa hay. If cattle on heavy alfalfa start to look full on the left side, call your veterinarian and cut back the alfalfa share.</p><p>A simple rule: use grass hay as the base, add alfalfa to cover what a forage test says is missing, and save the heavier alfalfa feeding for lactating cows and thin cows that need to gain.</p></div>"
+    },
+    {
+      "id": "moldy",
+      "title": "Can cows eat moldy hay?",
+      "html": "<div class=\"prose\"><p>Sometimes, with care, but never for lactating dairy cows and with caution for pregnant cows. Cattle handle mold better than horses do, because rumen microbes break down many mycotoxins. Still, <a href=\"https://extension.msstate.edu/newsletters/forage-news/2024/how-moldy-hay-or-baleage-can-impact-livestock-production\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> warns that some molds, including Mucor and some Aspergillus species, can cause mycotic abortion in cattle, and that pregnancy raises the risk. Lactating dairy cows should never get moldy feed, so no trace of mycotoxin reaches the milk. Ochratoxin is linked mainly to deaths in young calves.</p><p>Even mold that makes no toxin costs you. Moldy hay is less palatable, so cows eat less and refuse more. Mississippi State notes that mold also lowers digestibility and destroys TDN and vitamins A, D3, E, K and thiamine.</p><p>Looking and smelling tells you there is a problem but not how bad it is, and a black light is not a good test. A diagnostic lab can count spores and check for mycotoxins for about $60 to $90 a sample, with results in roughly 5 to 10 days. Mississippi State uses these levels, in colony forming units per gram:</p><div class=\"tbl\"><table><thead><tr><th>Mold count (cfu/g)</th><th>What to do</th></tr></thead><tbody><tr><td>Under 500,000</td><td>Low risk</td></tr><tr><td>500,000 to 1 million</td><td>Relatively safe</td></tr><tr><td>1 to 2 million</td><td>Feed with caution</td></tr><tr><td>2 to 3 million</td><td>Watch animals and performance closely</td></tr><tr><td>3 to 4 million</td><td>Dilute with other feeds</td></tr><tr><td>Over 5 million</td><td>Stop feeding</td></tr></tbody></table></div><p>On mixing moldy hay into other feed, the two sources lean the same way. <a href=\"https://beef.unl.edu/beefwatch/feeding-moldy-hay\" target=\"_blank\" rel=\"noopener\">Nebraska Extension forage specialist Bruce Anderson</a> says dilution can sometimes help but you should not trick animals into eating hay they would normally refuse, and Mississippi State advises against mixing it in for the same reason. Keep the worst bales away from pregnant cows, and feed the hay the cows are willing to eat.</p><p>Prevention is cheaper than testing. Bale at 12 to 18% moisture, stack bales so air moves between them, avoid tarps that seal hay in completely, and use a preservative if you have to bale wetter than that. Mold spores are also a risk to you: Nebraska notes they can cause farmer's lung, so wear a dust mask when you break open a moldy bale.</p></div>",
+      "src": "Sources: Mississippi State University Extension Forage News; Nebraska Extension, Feb 2019"
+    },
+    {
+      "id": "checklist",
+      "title": "Hay feeding checklist for cows",
+      "html": "<div class=\"prose\"><p>Use this before the first bale goes out each winter:</p><ol><li><b>Test the hay.</b> Get crude protein and TDN on each field or cutting. That tells you which intake row to use and whether you need a protein supplement.</li><li><b>Weigh a few cows and a few bales.</b> Both numbers go into the formula, and guesses on both tend to be wrong.</li><li><b>Work out pounds per cow per day.</b> Body weight x intake %, divided by the hay's dry matter, plus waste.</li><li><b>Budget the winter.</b> Pounds a day x cows x feeding days, then divide by 2,000 for tons.</li><li><b>Match hay to the cow.</b> Put the best hay in front of lactating cows, first-calf heifers and thin cows. Dry cows in good condition can do well on average hay.</li><li><b>Add alfalfa only to cover a gap.</b> Feed enough to close the protein shortfall the test shows, as often as three times a week.</li><li><b>Pick a feeder that holds waste down.</b> A sheeted or basket feeder wasted about 3 to 14% of the bale in the Oklahoma State trials, against about 19 to 20% for open rings.</li><li><b>Check every bale for mold.</b> Keep moldy bales away from pregnant and lactating cows and test any hay you are unsure about.</li><li><b>Price the gap.</b> If you are short, compare per-ton prices on the <a href=\"/hay-prices/\">hay prices</a> page before buying by the bale.</li></ol><p>Feed costs are often a large share of a cow's yearly cost. Oklahoma State cites one Kansas study where the most profitable third of operations spent $145 less per cow on feed than the least profitable third. Most of that gap is in decisions like the ones above. Cattle values to weigh against those costs are on the <a href=\"/cattle-prices/\">cattle prices</a> page.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Does a cow eat hay every day?",
+      "In winter and in drought, yes. A cow without pasture needs feed every day, and hay is usually most of it. A 1,200 lb cow on average hay eats about 27 to 34 lb of hay as fed each day."
+    ],
+    [
+      "How much hay will a cow eat a day?",
+      "About 2 to 2.5% of her body weight in dry matter. For a 1,200 lb cow that is 24 to 30 lb of dry matter, or 27 to 34 lb of hay at 88% dry matter, plus whatever gets wasted at the feeder."
+    ],
+    [
+      "How many round bales does a cow eat in a winter?",
+      "A dry 1,200 lb cow at 33 lb a day for 150 days eats about 4,950 lb, or roughly four and a half 1,100 lb round bales. Lactating cows, bigger cows and wasteful feeders push that higher."
+    ],
+    [
+      "Can cows eat straight alfalfa hay?",
+      "They can, but it is usually expensive protein a dry cow doesn't need. Extension specialists use alfalfa to cover a protein shortfall on grass hay. Dry hay is safer than grazing lush alfalfa, which is the main bloat risk."
+    ],
+    [
+      "Can cows eat moldy hay?",
+      "Cattle tolerate mold better than horses, but some molds cause abortion and lactating dairy cows should never get moldy feed. Have doubtful hay tested; Mississippi State says stop feeding above 5 million cfu/g."
+    ]
+  ],
+  "faqTitle": "Cows and hay questions",
+  "sources": [
+    {
+      "name": "Nebraska Extension BeefWatch, Rick Rasby, Determining how much forage a beef cow needs per day (Jan 31, 2024): intake by forage quality, as-fed conversion, 200-cow example",
+      "url": "https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day"
+    },
+    {
+      "name": "Oklahoma State University Extension, David Lalman, Supplementing beef cows, AFS-3010 (Oct 2021): intake table, alfalfa as a supplement",
+      "url": "https://extension.okstate.edu/fact-sheets/supplementing-beef-cows.html"
+    },
+    {
+      "name": "Oklahoma State University Extension, Lalman and Horton, Hay feeder design effect on hay waste, ANSI-9413 (Oct 2023): waste by feeder, waste value, feed cost gap",
+      "url": "https://extension.okstate.edu/fact-sheets/hay-feeder-design-effect-on-hay-waste"
+    },
+    {
+      "name": "University of Minnesota Extension, Joe Armstrong, Efficiently feeding hay to cattle (reviewed 2026): free-choice vs limited access waste, outer six inches, feeding space",
+      "url": "https://extension.umn.edu/beef-nutrition/efficiently-feeding-hay-cattle"
+    },
+    {
+      "name": "Oklahoma State University Extension, Zook, Puffinbarger and Lalman, Supplementing alfalfa (Ranchers Thursday Lunchtime Series): alfalfa protein range, Kansas State supplement levels",
+      "url": "https://extension.okstate.edu/programs/beef-extension/ranchers-thursday-lunchtime-series/site-files/docs/supplementing-alfalfa-ranchers-lunchtime-series.pdf"
+    },
+    {
+      "name": "Nebraska Extension CropWatch, Beckman and Whitney, Pasture and Forage Minute (Dec 6, 2023): alfalfa as a protein supplement, feeding frequency",
+      "url": "https://cropwatch.unl.edu/2023/pasture-and-forage-minute-considerations-grazing-after-fall-fertilizers-using-alfalfa-protein"
+    },
+    {
+      "name": "Nebraska Extension, Rasby, Waechter-Mead and Redfern, Bloat prevention and treatment in cattle, G2018 (2024): pasture bloat, dry hay before grazing, feedlot roughage",
+      "url": "https://extensionpubs.unl.edu/publication/g2018/pdf/view"
+    },
+    {
+      "name": "Mississippi State University Extension, Rocky Lemus, How moldy hay or baleage can impact livestock production (Forage News, 2024): mycotoxins, abortion, testing, cfu levels, prevention",
+      "url": "https://extension.msstate.edu/newsletters/forage-news/2024/how-moldy-hay-or-baleage-can-impact-livestock-production"
+    },
+    {
+      "name": "Nebraska Extension, Bruce Anderson, Feeding moldy hay (Feb 1, 2019): pregnant cows, dilution, farmer's lung",
+      "url": "https://beef.unl.edu/beefwatch/feeding-moldy-hay"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-bales-bermuda-hay",
+    "beef-cows-grazing",
+    "feeder-cattle-in-pen"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

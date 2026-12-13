@@ -1,0 +1,165 @@
+{
+  "path": "/learn/hay-prices/how-long-does-a-hay-bale-last/",
+  "kind": "article",
+  "kw": "how long does a hay bale last",
+  "title": "How Long Does a Hay Bale Last? Storage Chart and 7 Tips",
+  "desc": "How long does a hay bale last? Fed before spring if stored outside, 12 to 18 months in a barn. Storage loss by method and region, plus days per bale for cows.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "How long a hay bale lasts",
+      "/learn/hay-prices/how-long-does-a-hay-bale-last/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How long does a hay bale last?",
+  "h1plain": "How long does a hay bale last?",
+  "lede": "How long does a hay bale last? An uncovered round bale on the ground should be fed before spring, while the same bale in an enclosed barn can keep 12 to 18 months and lose only 2 to 5% of its dry matter. In use, a 5x5 round bale feeds 10 cows for about 3 days. Below are storage loss charts by method and region, days-per-bale tables for cattle and horses, and the steps that make bales last longer.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From extension research and USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "storage-chart",
+      "title": "How long does a hay bale last in storage?",
+      "html": "<div class=\"prose\"><p>Storage method sets the clock. <a href=\"https://extension.okstate.edu/fact-sheets/round-bale-hay-storage.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State University Extension</a> measured dry matter loss for large round bales over two time frames: up to 9 months (fed before the spring warm-up) and 12 to 18 months. The spread is wide, so read the low number as a dry site and the high number as a wet one.</p><div class=\"tbl\"><table><thead><tr><th>Storage method</th><th>Loss, up to 9 months</th><th>Loss, 12 to 18 months</th></tr></thead><tbody><tr><td>Outside, on the ground, uncovered</td><td>5 to 20%</td><td>15 to 50%</td></tr><tr><td>Outside, raised off the ground, uncovered</td><td>3 to 15%</td><td>12 to 35%</td></tr><tr><td>Covered, on the ground</td><td>5 to 10%</td><td>10 to 15%</td></tr><tr><td>Covered, raised off the ground</td><td>2 to 4%</td><td>5 to 10%</td></tr><tr><td>Under a roof, open sides</td><td>2 to 5%</td><td>3 to 10%</td></tr><tr><td>Enclosed barn</td><td>under 2%</td><td>2 to 5%</td></tr></tbody></table></div><p>So how long does a hay bale last? A bale in an enclosed barn can go a year and a half and lose only 2 to 5% of its dry matter. A bale sitting uncovered on bare ground can lose up to half of it in the same time. University of Minnesota Extension sums up the Oklahoma work the same way: losses after 12 to 18 months run about twice the losses after nine months.</p><p>Hay does not go bad on a date. It loses feed a little at a time, and the rate depends on water. Every percent of dry matter lost is a percent of the hay you paid for or put up that the cows never eat. On a 1,000 lb bale, a 20% loss is 200 lb gone.</p></div>",
+      "src": "Source: Oklahoma State University Extension, Round bale hay storage"
+    },
+    {
+      "id": "outside",
+      "title": "How long do hay bales last outside?",
+      "html": "<div class=\"prose\"><p>Uncovered round bales outside should be fed before spring. Oklahoma State sets the target for Oklahoma at <b>March 1</b>. Up to early spring, losses stay fairly small. Once the weather warms and spring rain sets in, microbes in the wet outer layer go back to work and losses climb fast.</p><p>The damage sits in the skin of the bale. Oklahoma State found severe rot is usually confined to the outside 2 to 8 inches. That sounds thin, but the outside of a cylinder holds a lot of the hay. In a 5 ft diameter bale, the outer 4 inches is 25% of the dry matter. In a 4 ft bale, it is 31%. Minnesota puts the outer 4 inches of a 6 ft bale at about 25% of its volume.</p><div class=\"tbl\"><table><thead><tr><th>Bale diameter</th><th>Outer 2 in</th><th>Outer 4 in</th><th>Outer 6 in</th><th>Outer 8 in</th></tr></thead><tbody><tr><td>4 ft</td><td>16%</td><td>31%</td><td>44%</td><td>56%</td></tr><tr><td>5 ft</td><td>13%</td><td>25%</td><td>36%</td><td>46%</td></tr><tr><td>6 ft</td><td>11%</td><td>21%</td><td>31%</td><td>40%</td></tr></tbody></table></div><p>Read the table as the share of a bale's dry matter in each outer layer. A 4x4 bale that weathers 6 inches deep has had 44% of its hay exposed. Bigger bales lose a smaller share for the same depth, which is one reason Wisconsin and Minnesota Extension both point outdoor storage toward large, dense bales.</p><p>The bottom is the other weak spot. Oklahoma State says ground contact can cause over half of all outdoor losses, and wicking from wet soil can ruin up to 12 inches of the bottom of a bale. In a Minnesota study, bottom bales on sod went from about 18% moisture to about 32% over eight months and lost 22 to 23% of their volume to spoilage. On gravel or in a barn, the same loss was 1 to 8%.</p></div>"
+    },
+    {
+      "id": "by-region",
+      "title": "Outdoor storage by region: wet vs dry climates",
+      "html": "<div class=\"prose\"><p>Where you live changes the answer more than any other factor. Oklahoma State notes that rainfall alone is a poor predictor; rain, temperature and humidity together drive the loss. Here is what research from different states found:</p><div class=\"tbl\"><table><thead><tr><th>Region (study)</th><th>What the research found</th><th>Practical rule</th></tr></thead><tbody><tr><td>NW Oklahoma, under 25 in of rain a year, low humidity</td><td>Losses at the low end of the Oklahoma ranges</td><td>Uncovered bales on the ground can hold through winter; feed by March 1</td></tr><tr><td>SE Oklahoma, over 40 in of rain, high humidity</td><td>Losses at the high end of the ranges</td><td>Raise and cover, or feed outside bales first</td></tr><tr><td>Mississippi, mild winters, heavy rain</td><td>Unprotected outdoor round bales can lose 50 to 60% of feed value</td><td>Plan on a roof or cover for any hay kept past winter</td></tr><tr><td>Minnesota (Morris), Sept to mid-June, third-cut alfalfa</td><td>11.2% dry matter loss uncovered on sod vs 2.3% in a barn</td><td>Get bales off sod; gravel plus a cover cut loss to 4.8%</td></tr><tr><td>Nebraska, alfalfa example</td><td>Uncovered on the ground kept 87% of digestible energy; covered off the ground 97%; inside 100%</td><td>Energy loss shows up even when the bale looks fine</td></tr></tbody></table></div><p>In the humid South, the clock runs faster. Mississippi State Extension says mild winters keep microbes active longer, which is why its loss figure is so much higher than the Oklahoma range. In the dry West and Plains, a bale left outside through one winter often comes through with little loss. In both places, a bale carried into a second summer outdoors is where the big numbers come from.</p><p>Compare this with what hay costs to replace in your area on the <a href=\"/hay-prices/texas/\">Texas hay prices</a>, <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> or <a href=\"/hay-prices/montana/\">Montana hay prices</a> pages.</p></div>"
+    },
+    {
+      "id": "feeding-days",
+      "title": "How long does a bale of hay last when feeding cattle?",
+      "html": "<div class=\"prose\"><p>This is the other half of the question: how many days one bale feeds your herd. The math is one line:</p><p><b>Days per bale = bale dry matter (lb) x (1 − waste) ÷ (head x lb dry matter per head per day)</b></p><p><a href=\"https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> uses a 1,200 lb lactating cow on average-quality hay eating 2.5% of her body weight, or 30 lb of dry matter a day. It adds at least 10% for feeding waste, which it says most feeding systems have. Non-lactating cows on average hay eat less, about 2.0 to 2.3% of body weight.</p><p>The table uses medium-density round bales (10 lb/ft³) from the University of Missouri Extension weight chart: 790 lb of dry matter in a 4x5, 980 lb in a 5x5 and 1,410 lb in a 5x6. With 10% waste, each 30 lb cow uses one bale in this many days:</p><div class=\"tbl\"><table><thead><tr><th>Bale (dry matter)</th><th>1 cow</th><th>10 cows</th><th>30 cows</th></tr></thead><tbody><tr><td>4x5 (790 lb)</td><td>24 days</td><td>2.4 days</td><td>0.8 day</td></tr><tr><td>5x5 (980 lb)</td><td>29 days</td><td>2.9 days</td><td>1.0 day</td></tr><tr><td>5x6 (1,410 lb)</td><td>42 days</td><td>4.2 days</td><td>1.4 days</td></tr></tbody></table></div><p>Worked example for the 5x5: 980 x 0.9 = 882 lb of hay the cows actually eat. Ten cows at 30 lb is 300 lb a day. 882 ÷ 300 = 2.9 days. If you weighed your bales and they are tighter or looser, swap in your own weight; the <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> shows how.</p><p>Feeding method changes the waste number a lot. Mississippi State found unrolled or chopped hay fed as a three-day supply can waste 40% or more, while feeding daily brought it down to about 12%. Ring feeders held losses low even with a seven-day supply, at about 10 cows per ring. A bale that lasts 2.9 days in a ring could last closer to 2 days if you unroll three days of hay at once.</p></div>",
+      "src": "Sources: Nebraska Extension BeefWatch, Jan 31, 2024; University of Missouri Extension"
+    },
+    {
+      "id": "horses",
+      "title": "How long does a round bale last for horses?",
+      "html": "<div class=\"prose\"><p><a href=\"https://extension.umn.edu/horse-nutrition/hay-horse-diets\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> says most horses should eat about 2% of body weight in hay a day, and will eat 2 to 2.5% with free access. A 1,000 lb idle horse needs about 20 lb a day.</p><p>Horse hay is usually weighed as fed, not as dry matter. Nebraska Extension's example uses hay at 88% dry matter. At that moisture, the Missouri medium-density bales weigh about 898 lb (4x5), 1,114 lb (5x5) and 1,602 lb (5x6) as fed, by our arithmetic (dry matter ÷ 0.88).</p><div class=\"tbl\"><table><thead><tr><th>Bale</th><th>Weight as fed</th><th>1 horse at 20 lb/day</th><th>4 horses</th></tr></thead><tbody><tr><td>Small square</td><td>55.5 lb</td><td>2.8 days</td><td>0.7 day</td></tr><tr><td>4x5 round</td><td>898 lb</td><td>45 days</td><td>11 days</td></tr><tr><td>5x5 round</td><td>1,114 lb</td><td>56 days</td><td>14 days</td></tr><tr><td>5x6 round</td><td>1,602 lb</td><td>80 days</td><td>20 days</td></tr></tbody></table></div><p>These days are before waste. A round bale fed free choice outside loses hay to trampling and weather, so take your own waste off the top. The small square weight is the 55.5 lb average from a grower survey by Dennis Hancock of UGA. Horse owners who buy by the small bale can count <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">flakes per bale</a> to split a day's ration.</p><p>A long-lasting round bale is also an outdoor bale for weeks. At 56 days for one horse, a 5x5 sits in the pasture through about two months of weather. Feed it under a roof or with a cover over the feeder if you can.</p></div>"
+    },
+    {
+      "id": "bale-length",
+      "title": "How long is a bale of hay? Bale dimensions",
+      "html": "<div class=\"prose\"><p>Some people asking how long a hay bale lasts really want to know how long a hay bale is, end to end. It depends on the bale type:</p><ul><li><b>How long is a square bale of hay:</b> two-string small squares are 14 by 18 inches and 30 to 40 inches long, from the UGA survey reported in Progressive Forage. Those bales averaged 55.5 lb.</li><li><b>Round bales:</b> named width by diameter. A 4x5 is 4 ft wide and 5 ft across the face. Common sizes run from 4x4 to 5x6.</li><li><b>Large squares:</b> named height by width by length. The Minnesota storage study used 3 x 4 x 8 ft bales, so a large square is about 8 ft long.</li></ul><p>More sizes and weights are in <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big is a bale of hay</a>. If you buy by the bale, convert to a price per ton with <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay in a ton</a>.</p></div>"
+    },
+    {
+      "id": "alfalfa",
+      "title": "How long does alfalfa hay last?",
+      "html": "<div class=\"prose\"><p>Dry alfalfa stored inside keeps its feed value a long time. Nebraska Extension's 2026 article puts it simply: storage conditions, not age, drive the decline in hay quality. It does not give a set number of months, because dry hay kept at steady moisture and temperature changes very slowly.</p><p>Outside is different. In Nebraska's alfalfa example with 58% TDN to start, hay kept inside stayed at 58%, covered and off the ground dropped to 56%, and uncovered on the ground fell to 50%. In the Minnesota study on third-cutting alfalfa stored eight months, barn hay interiors tested at a relative feed value of 133. Bales left uncovered on sod tested 114 inside and as low as 55 on the outer layers.</p><p>Protein also drifts down. Mississippi State reports crude protein declines about 0.25% per month in long-term storage. Alfalfa also loses leaves with every handling, and leaves hold most of the protein. Test old alfalfa before you feed it to cows or horses that need the quality, and before you price it for sale. Compare it with grass hay in <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>, and check the current <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a>.</p></div>"
+    },
+    {
+      "id": "steps",
+      "title": "Steps to make a hay bale last longer",
+      "html": "<div class=\"prose\"><ol><li><b>Bale at the right moisture.</b> Minnesota recommends 15 to 20%. Mississippi State gives 18% as the upper target for large round bales. Wet hay heats and loses dry matter in the stack before rain ever touches it; see <a href=\"/learn/hay-prices/why-do-hay-bales-catch-fire-when-wet/\">why hay bales catch fire when wet</a>.</li><li><b>Make tight bales.</b> Oklahoma State says if the surface sinks more than about half an inch under your palm, expect big outdoor losses. Keep twine wraps no more than 8 inches apart, 6 is better.</li><li><b>Use net wrap.</b> Minnesota cites a 32% cut in grass hay dry matter loss with net wrap compared with twine.</li><li><b>Get bales off the ground.</b> Pallets, used tires, posts, railroad ties or about 6 inches of crushed rock all work. Gravel, tires or pallets cut storage loss by about 5% compared with bare ground, per Minnesota.</li><li><b>Line them up right.</b> Butt bales end to end in rows running north and south, at least 3 ft between rows, in a sunny, well-drained spot. Mow between rows. South Dakota work cited by Minnesota found under 1% loss in end-to-end rows vs 4% for single bales; pyramid stacks lost over 10% in a year.</li><li><b>Cover what you keep longest.</b> A tarp can cut outdoor losses in half, and indoor storage cuts them by about two-thirds, per Minnesota. Oklahoma State priced 6-mil plastic at about $0.06 per square foot, or roughly $1.68 a bale for a stack three high and three wide.</li><li><b>Feed in the right order.</b> Feed outside bales first and barn hay last. Use the earliest-cut outside bales before spring.</li></ol></div>"
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes that shorten bale life",
+      "html": "<div class=\"prose\"><ul><li><b>Stacking uncovered round bales.</b> Wisconsin Extension advises against it; water runs into the gaps instead of off the bales.</li><li><b>East-west rows kept into summer.</b> Oklahoma State saw severe rot on the north face of bales in east-west rows.</li><li><b>Storing under trees.</b> Shade keeps bales wet. Wisconsin recommends a sunny spot.</li><li><b>Sealing plastic over wet hay.</b> Oklahoma State says not to seal plastic over hay above 20% moisture.</li><li><b>Putting out too many days at once.</b> The Mississippi State feeding data shows waste jumping from about 12% fed daily to 40% or more for a three-day supply unrolled.</li><li><b>Trusting a forage test from the bale core.</b> Nebraska warns that cattle sort out the weathered outside, so a test can overstate what they actually eat.</li></ul></div>"
+    },
+    {
+      "id": "cost",
+      "title": "What a short-lived bale costs",
+      "html": "<div class=\"prose\"><p>Storage loss is easy to price. Multiply the share lost by what the hay is worth per ton. Oklahoma State's table: at $80 a ton, a 10% loss costs $8 a ton, 20% costs $16, and 40% costs $32. At $120 a ton, the same 40% is $48.</p><p>Mississippi State ran it at herd scale. Thirty cows fed for 180 days need about 77 tons of barn-stored hay at a 5% loss, but 117 tons of exposed hay at a 35% loss. That is 40 extra tons to put up or buy.</p><p>Plug in a live price. Large round grass hay averaged {{rvGrassRound}} a ton at the {{rvName}} on {{rvDate}} and {{dkGrassRound}} at the {{dkName}} on {{dkDate}}. Alfalfa rounds averaged {{rvAlfRound}} at Rock Valley. At those prices, each 10% lost is a tenth of the price per ton. See every auction on the <a href=\"/hay-prices/\">hay prices</a> page, or the latest <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a>, <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota</a> and <a href=\"/hay-auctions/pipestone-mn/\">Pipestone</a> reports.</p></div>",
+      "sub": "Live USDA Market News averages for large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    }
+  ],
+  "faq": [
+    [
+      "How long do hay bales last outside?",
+      "Uncovered round bales on the ground should be fed before spring; Oklahoma State targets March 1. Over 12 to 18 months they can lose 15 to 50% of their dry matter. Raising bales off the ground and covering them cuts that to 5 to 10%."
+    ],
+    [
+      "How long can hay be stored in a barn?",
+      "In an enclosed barn, Oklahoma State measured under 2% loss for up to 9 months and 2 to 5% at 12 to 18 months. Nebraska Extension says dry hay stored inside keeps its quality a long time, because storage, not age, drives the decline."
+    ],
+    [
+      "How long is a square bale of hay?",
+      "A two-string small square is 14 by 18 inches and 30 to 40 inches long, and weighs about 55 lb on average. Large square bales are often 3 x 4 x 8 ft, about 8 feet long."
+    ],
+    [
+      "How long does a round bale last for 10 cows?",
+      "A medium-density 5x5 with about 980 lb of dry matter lasts roughly 3 days for 10 lactating 1,200 lb cows eating 30 lb a day, after 10% waste. A 5x6 lasts about 4 days."
+    ],
+    [
+      "How long does alfalfa hay last?",
+      "Kept dry and inside, alfalfa holds its feed value for a long time. Stored uncovered on the ground, a Nebraska example dropped from 58% to 50% TDN. Test older alfalfa before feeding it to animals that need high quality."
+    ]
+  ],
+  "faqTitle": "Hay bale storage and feeding questions",
+  "sources": [
+    {
+      "name": "Oklahoma State University Extension, Raymond L. Huhnke, Round bale hay storage: loss by storage method and time, weathered layer table, site, row and cover advice, cost tables",
+      "url": "https://extension.okstate.edu/fact-sheets/round-bale-hay-storage.html"
+    },
+    {
+      "name": "Mississippi State University Extension, Rocky Lemus, Hay storage: dry matter losses and quality changes (P2540): Mississippi losses, moisture, protein decline, feeding losses, 30 cow example",
+      "url": "https://extension.msstate.edu/publications/hay-storage-dry-matter-losses-and-quality-changes"
+    },
+    {
+      "name": "University of Minnesota Extension, Preserving the value of dry stored hay (reviewed 2018): Morris alfalfa study, net wrap, tarp and stacking results",
+      "url": "https://extension.umn.edu/forage-harvest-and-storage/preserving-value-dry-stored-hay"
+    },
+    {
+      "name": "Nebraska Extension, Beckman, Volesky and Redfearn, Why storage, not age, determines hay quality (Mar 1, 2026): alfalfa TDN by storage method",
+      "url": "https://beef.unl.edu/why-storage-not-age-determines-hay-quality/"
+    },
+    {
+      "name": "Nebraska Extension BeefWatch, Rick Rasby, Determining how much forage a beef cow needs per day (Jan 31, 2024): intake and waste figures",
+      "url": "https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day"
+    },
+    {
+      "name": "University of Wisconsin-Madison Extension, Craig Saxe, Big bale storage losses: how different options stack up: outdoor storage advice",
+      "url": "https://cropsandsoils.extension.wisc.edu/articles/big-bale-storage-losses-how-different-options-stack-up"
+    },
+    {
+      "name": "University of Minnesota Extension, Martinson and McIntosh, Hay in horse diets (reviewed 2023): horse hay intake",
+      "url": "https://extension.umn.edu/horse-nutrition/hay-horse-diets"
+    },
+    {
+      "name": "University of Missouri Extension, The skinny on what your hay bales really weigh (Feb 19, 2025): round bale dry matter weights",
+      "url": "https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh"
+    },
+    {
+      "name": "UGA, Dennis Hancock, Progressive Forage (May 1, 2018): small square bale size and weight survey",
+      "url": "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up, usually the same evening or the next morning. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-hay-bales-for-sale",
+    "hay-field-round-bales",
+    "small-square-hay-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

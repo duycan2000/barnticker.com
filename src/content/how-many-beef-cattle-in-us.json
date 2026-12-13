@@ -1,0 +1,151 @@
+{
+  "path": "/learn/cattle-prices/how-many-beef-cattle-are-in-the-us/",
+  "kind": "article",
+  "kw": "how many beef cattle are in the us",
+  "title": "How Many Beef Cattle Are in the US? 2026 USDA Count",
+  "desc": "How many beef cattle are in the US? 27.6 million beef cows on Jan 1, 2026, in a herd of 86.2 million. State table, herd math, weights and breeds.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Beef cattle in the US",
+      "/learn/cattle-prices/how-many-beef-cattle-are-in-the-us/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "How many beef cattle are in the US?",
+  "h1plain": "How many beef cattle are in the US?",
+  "lede": "How many beef cattle are in the US? USDA counted 27.6 million beef cows on January 1, 2026, out of 86.2 million cattle and calves in total, and roughly 72.7 million of those animals are on the beef side once you take out dairy cows and dairy heifers. Below are the full USDA breakdown, the formula to run it yourself, a state table, and how much beef cattle weigh, eat and take to raise.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From USDA NASS and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "count",
+      "title": "How many beef cattle are in the US right now?",
+      "html": "<div class=\"prose\"><p>The official count comes once a year. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt\" target=\"_blank\" rel=\"noopener\">USDA NASS Cattle report released January 30, 2026</a> puts beef cows that have calved at 27.6 million head (27,607,200) on January 1, 2026, down 1% from 27.9 million a year earlier. All cattle and calves, beef and dairy together, came to 86.2 million head, about 0.4% fewer than the 86.5 million counted on January 1, 2025.</p><p>Beef cows are the number most people mean, because they are the breeding herd. Every steer in a feedlot and every heifer at a sale barn started with one of them. But the beef side of the business holds far more animals than its cows. Here is how the January 1, 2026 count breaks down:</p><div class=\"tbl\"><table><thead><tr><th>Class (Jan 1, 2026)</th><th>Head</th><th>Change vs 2025</th></tr></thead><tbody><tr><td>All cattle and calves</td><td>86,155,300</td><td>about -0.4%</td></tr><tr><td>Beef cows that have calved</td><td>27,607,200</td><td>-1%</td></tr><tr><td>Milk cows that have calved</td><td>9,568,300</td><td>+2%</td></tr><tr><td>Heifers kept as beef cow replacements</td><td>4,714,200</td><td>+1%</td></tr><tr><td>Heifers kept as milk cow replacements</td><td>3,904,600</td><td>0%</td></tr><tr><td>Other heifers, 500 lb and over</td><td>9,397,900</td><td>-2%</td></tr><tr><td>Steers, 500 lb and over</td><td>15,601,400</td><td>-1%</td></tr><tr><td>Bulls, 500 lb and over</td><td>2,014,700</td><td>0%</td></tr><tr><td>Calves under 500 lb</td><td>13,347,000</td><td>0%</td></tr><tr><td>Cattle on feed (included above)</td><td>13,847,900</td><td>-3%</td></tr></tbody></table></div><p class=\"note\">Source: USDA NASS, Cattle (Jan 30, 2026). Cattle on feed are steers and heifers already counted in the rows above, not extra animals. The 2025 calf crop was 32.9 million head, down 2% from 2024.</p><p>The heifer numbers tell you where the herd is headed. Ranchers held back 4.7 million heifers to become beef cows, 1% more than a year earlier. That is the first small sign of rebuilding, but beef cow numbers themselves still fell.</p></div>"
+    },
+    {
+      "id": "formula",
+      "title": "How to estimate the total beef herd: formula and worked example",
+      "html": "<div class=\"prose\"><p>USDA does not publish a single line called \"beef cattle.\" It counts cows, heifers, steers, bulls and calves, and only splits beef from dairy for cows and replacement heifers. You can get a working estimate of the beef side yourself in three steps.</p><p><b>Beef-side cattle ≈ all cattle and calves − milk cows − milk cow replacement heifers</b></p><ol><li>Start with all cattle and calves: 86,155,300.</li><li>Subtract milk cows: 86,155,300 − 9,568,300 = 76,587,000.</li><li>Subtract heifers kept to become milk cows: 76,587,000 − 3,904,600 = 72,682,400.</li></ol><p>That leaves roughly 72.7 million head on the beef side: beef cows, their replacement heifers, bulls, calves, and the steers and heifers being grown and fed for beef. Treat it as an upper bound. Some of the steers and calves in that number are dairy-bred animals raised for beef, and USDA does not separate them, so the true count of beef-breed cattle is lower.</p><p class=\"note\">Our own arithmetic from the USDA NASS January 1, 2026 table. Run the same three steps on next year's report when it comes out in late January.</p><p>A second quick check is the share of the herd that is beef cows: 27.6 million ÷ 86.2 million is about 32%. Roughly one animal in three in the US cattle count is a beef cow. Milk cows are about 11%.</p><p>For one state, divide that state's beef cows by the national total. Texas has 4,045,000 beef cows, so 4,045,000 ÷ 27,607,200 = 14.7% of the US beef cow herd sits in one state.</p></div>"
+    },
+    {
+      "id": "states",
+      "title": "Beef cattle by state: typical ranges and the top 10",
+      "html": "<div class=\"prose\"><p>The beef cow herd is concentrated in the Plains and the South. These are the ten states with the most beef cows on January 1, 2026, from the same USDA report:</p><div class=\"tbl\"><table><thead><tr><th>Rank</th><th>State</th><th>Beef cows</th><th>All cattle and calves</th></tr></thead><tbody><tr><td>1</td><td>Texas</td><td>4,045,000</td><td>12,100,000</td></tr><tr><td>2</td><td>Oklahoma</td><td>1,966,000</td><td>4,650,000</td></tr><tr><td>3</td><td>Missouri</td><td>1,806,000</td><td>3,850,000</td></tr><tr><td>4</td><td>Nebraska</td><td>1,560,000</td><td>6,150,000</td></tr><tr><td>5</td><td>South Dakota</td><td>1,450,000</td><td>3,550,000</td></tr><tr><td>6</td><td>Montana</td><td>1,232,000</td><td>2,140,000</td></tr><tr><td>7</td><td>Kansas</td><td>1,145,000</td><td>5,850,000</td></tr><tr><td>8</td><td>North Dakota</td><td>891,000</td><td>1,730,000</td></tr><tr><td>9</td><td>Florida</td><td>872,000</td><td>1,580,000</td></tr><tr><td>10</td><td>Kentucky</td><td>862,000</td><td>1,820,000</td></tr></tbody></table></div><p>The top five states hold 10.8 million beef cows between them, about 39% of the national herd (our arithmetic). Notice the gap between the two columns. Nebraska and Kansas rank 4th and 7th for beef cows but 2nd and 3rd for all cattle, because they are feedlot states: calves raised elsewhere are shipped there to be finished on grain. Iowa is similar, with 815,000 beef cows but 3.45 million cattle in total.</p><p>Mid-size cow-calf states, mostly in the South, sit in a band of roughly 440,000 to 850,000 beef cows each:</p><div class=\"tbl\"><table><thead><tr><th>State</th><th>Beef cows</th><th>All cattle and calves</th></tr></thead><tbody><tr><td>Arkansas</td><td>848,000</td><td>1,560,000</td></tr><tr><td>Tennessee</td><td>818,000</td><td>1,560,000</td></tr><tr><td>Iowa</td><td>815,000</td><td>3,450,000</td></tr><tr><td>Alabama</td><td>648,000</td><td>1,200,000</td></tr><tr><td>Virginia</td><td>575,000</td><td>1,320,000</td></tr><tr><td>Georgia</td><td>441,000</td><td>970,000</td></tr></tbody></table></div><p>USDA does not break out beef cows for some smaller states. Mississippi (800,000 cattle and calves) and North Carolina (690,000) are grouped with \"other states\" in the beef cow table, so we leave their beef cow counts out rather than guess.</p><p>To see what those cattle bring at auction, open the state price pages: <a href=\"/cattle-prices/texas/\">Texas cattle prices</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a>, <a href=\"/cattle-prices/missouri/\">Missouri</a>, <a href=\"/cattle-prices/kentucky/\">Kentucky</a>, <a href=\"/cattle-prices/tennessee/\">Tennessee</a> and <a href=\"/cattle-prices/arkansas/\">Arkansas</a>.</p></div>",
+      "src": "Source: USDA NASS, Cattle (Jan 30, 2026), state tables"
+    },
+    {
+      "id": "trend",
+      "title": "Is the US beef herd shrinking?",
+      "html": "<div class=\"prose\"><p>Yes, and it has been for several years. The <a href=\"https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance\" target=\"_blank\" rel=\"noopener\">USDA Economic Research Service</a> notes the herd peaked at 94.7 million head in 2019. At 86.2 million on January 1, 2026, the total is about 8.5 million head, or 9%, below that peak (our arithmetic). The last low point, 88.2 million on January 1, 2014, was the smallest herd since 1952 according to ERS. The 2026 count is below even that.</p><p>Fewer cows mean fewer calves the next year. The 2025 calf crop was 32.9 million head, 2% under 2024. Cattle on feed on January 1 were down 3%. Rebuilding takes years because a heifer kept back this fall will not have her first calf until she is about two. Our guide on <a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">how many calves a cow can have</a> walks through that timeline.</p><p>For what calves and fed cattle are bringing now, check the current USDA auction numbers on <a href=\"/cattle-prices/\">cattle prices</a> rather than any figure typed into an article.</p></div>"
+    },
+    {
+      "id": "what-is",
+      "title": "What is beef cattle?",
+      "html": "<div class=\"prose\"><p>Beef cattle are cattle bred and raised for meat, as opposed to dairy cattle, which are bred for milk. In USDA's count the split shows up in the cows: 27.6 million beef cows and 9.6 million milk cows on January 1, 2026.</p><p>A beef animal usually passes through several owners. The <a href=\"https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance\" target=\"_blank\" rel=\"noopener\">ERS sector overview</a> lays out the chain:</p><ul><li><b>Cow-calf:</b> a herd of beef cows raises calves, mostly on grass and other forage. Most calves are born in spring and weaned at 3 to 7 months.</li><li><b>Stocker:</b> weaned calves graze for 3 to 4 months.</li><li><b>Backgrounding:</b> 90 to 120 days on hay, silage and some grain.</li><li><b>Feedlot:</b> 90 to 300 days on a ration of 70 to 90% grain and protein concentrates, gaining 2.5 to 4 lb a day.</li></ul><p>Most cow-calf herds are small. ERS reports about 47 beef cows per operation from the 2022 Census of Agriculture. Operations with 100 or more cows are only 10.5% of beef operations, yet they hold 60.5% of the beef cows. Feedlots are the opposite: lots that sell 1,000 or more head are 7% of feedlots but market about 88% of fed cattle.</p><p>Cows leave the beef herd too. When a cow comes up open or gets old she is sold as a slaughter cow; see <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a>.</p></div>"
+    },
+    {
+      "id": "weight",
+      "title": "How much do beef cattle weigh?",
+      "html": "<div class=\"prose\"><p>At slaughter, the average animal in US commercial cattle slaughter weighed 1,432 lb live in 2025, according to the <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795870/lsan0426.txt\" target=\"_blank\" rel=\"noopener\">USDA NASS Livestock Slaughter annual summary</a>. That average covers 29.8 million head of commercial cattle slaughter and mixes steers, heifers, cows and bulls.</p><div class=\"tbl\"><table><thead><tr><th>Class (federally inspected, 2025)</th><th>Share of slaughter</th></tr></thead><tbody><tr><td>Steers</td><td>49.7%</td></tr><tr><td>Heifers</td><td>31.7%</td></tr><tr><td>Dairy cows</td><td>9.0%</td></tr><tr><td>Other cows</td><td>8.0%</td></tr><tr><td>Bulls</td><td>1.5%</td></tr></tbody></table></div><p>Finish weight depends on how the animal is fed. <a href=\"https://extension.okstate.edu/fact-sheets/finishing-beef-cattle-on-the-farm.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State University Extension</a> says forage-finished cattle are often slaughtered near 1,000 lb, while grain-finished cattle averaged about 1,100 lb in a review of 23 studies. That review mixes older studies; the 2025 USDA slaughter average above is the better guide to what cattle weigh at market today.</p><p>Live weight is not what ends up in the freezer. Oklahoma State gives a worked example: a 1,300 lb steer with an 806 lb carcass dresses at 62%, and yields about 50%, or roughly 650 lb, of retail beef. Dressing percentage runs 58 to 66% in general.</p><p>Across the country, US commercial beef production was 26.0 billion lb in 2025. Divide by 29.8 million head and that is about 873 lb of beef per animal slaughtered (our arithmetic).</p></div>"
+    },
+    {
+      "id": "breeds",
+      "title": "What is the best breed of beef cattle?",
+      "html": "<div class=\"prose\"><p>There is no single best beef cattle breed. <a href=\"https://fieldreport.caes.uga.edu/publications/C859/selecting-a-beef-breed/\" target=\"_blank\" rel=\"noopener\">University of Georgia Extension Circular 859, Selecting a Beef Breed</a> answers the question with \"It depends!\" and tells producers to choose on profit in their own environment. It sorts breeds into three groups:</p><div class=\"tbl\"><table><thead><tr><th>Group</th><th>Examples</th><th>Strengths</th><th>Drawbacks</th></tr></thead><tbody><tr><td>British</td><td>Angus, Hereford, Shorthorn</td><td>Low birth weight, high fertility, moderate milk and frame</td><td>Slower growth</td></tr><tr><td>European (Continental)</td><td>Charolais, Gelbvieh, Simmental, Limousin</td><td>Fast growth, larger frame, more milk</td><td>More calving difficulty, higher upkeep</td></tr><tr><td>Zebu</td><td>Brahman; Brangus and Santa Gertrudis as composites</td><td>Heat and harsh-climate tolerance, most heterosis in crosses</td><td>Slower growth, poorer carcass quality</td></tr></tbody></table></div><p>UGA's rule for picking: match milk and growth to your forage. A fast-growing, heavy-milking breed on poor pasture loses money. Choose cattle you can manage and sell locally, and put coat color low on the list.</p><p>Most commercial herds cross breeds. In a comparison UGA adapted from Ritchie (1986), crossbred cows weaned more pounds of calf per cow than purebred Hereford cows. UGA's conclusion is that crossbreeding raises production faster and more cheaply than selecting for growth within one breed.</p><p>So the best cattle for beef depend on the place. UGA credits Zebu breeds with adapting to adverse environments, which is why they suit hot, humid country, while British breeds bring the fertility and easy calving that a cow herd lives on.</p></div>"
+    },
+    {
+      "id": "raise",
+      "title": "How to raise beef cattle and how long it takes",
+      "html": "<div class=\"prose\"><p>Raising cattle for beef follows the same stages the industry uses, just on one place. A simple plan for a few head:</p><ol><li>Buy weaned calves or raise them from your own cows. ERS puts weaning at 3 to 7 months.</li><li>Grow them on grass. Oklahoma State says pasture takes about 1 to 10 acres per calf depending on management, and hay is often needed for two to four months of winter.</li><li>Finish them on forage or grain. On the farm, step up from roughage to the final grain diet over three weeks and keep 10 to 15% roughage in the ration, per Oklahoma State.</li><li>Book a processor early and plan freezer space for about 650 lb of retail beef from a 1,300 lb steer.</li></ol><p><b>How long does it take to raise beef cattle?</b> Do the math from weights and gains. Oklahoma State shows that a calf gaining 1.5 lb a day takes 367 days to go from 500 lb to 1,000 lb on forage. Add that to about 7 months before weaning and a grass-finished steer is near 19 months old at slaughter (our arithmetic).</p><p>A grain-fed example: a calf weaned at 6 months, grazed 4 months as a stocker, then fed 180 days in a feedlot is about 16 months old at finish. The ERS feedlot range of 90 to 300 days is why the real answer runs from a little over a year to two years.</p><p>Feeding costs a lot of hay along the way. Our <a href=\"/hay-prices/\">hay prices</a> page has current USDA hay auction prices if you are budgeting winter feed.</p></div>"
+    },
+    {
+      "id": "eat",
+      "title": "What do beef cattle eat?",
+      "html": "<div class=\"prose\"><p>Mostly grass and hay for most of their lives, then grain at the end for most of them. Cow-calf herds run on pasture, range and stored forage, usually on land not suited to crops, according to ERS. Our guide on <a href=\"/learn/hay-prices/do-cows-eat-hay/\">whether cows eat hay</a> covers winter feeding.</p><p>In the feedlot the diet flips. Oklahoma State describes a typical feedlot diet as 6 to 12% roughage, up to 50% byproducts such as distillers' grains or corn gluten feed, and 50% or more cereal grain, mostly corn. ERS says feedlot cattle eat about 6 lb of dry matter for every pound they gain.</p><div class=\"tbl\"><table><thead><tr><th>Feeding system</th><th>Typical gain</th><th>Source</th></tr></thead><tbody><tr><td>Pasture, 23-study average</td><td>1.55 lb/day</td><td>Oklahoma State</td></tr><tr><td>Pasture plus 1 to 1.5% of body weight in concentrate</td><td>2.5 to 3.6 lb/day</td><td>Oklahoma State</td></tr><tr><td>Feedlot</td><td>2.5 to 4 lb/day</td><td>ERS</td></tr></tbody></table></div><p>Water matters as much as feed. Oklahoma State notes a finishing calf near 1,000 lb can drink more than 20 gallons a day in hot weather. For how the feedlot stage works as a business, see <a href=\"/learn/cattle-prices/what-is-cattle-feeding/\">what cattle feeding is</a>.</p></div>"
+    },
+    {
+      "id": "slaughter",
+      "title": "How are beef cattle slaughtered?",
+      "html": "<div class=\"prose\"><p>In a federally inspected plant, cattle must be made unconscious before they are shackled, hoisted and bled. <a href=\"https://www.fsis.usda.gov/sites/default/files/media_file/2021-07/Humane-handling-Consciousness-and-Stunning-20210406.pdf\" target=\"_blank\" rel=\"noopener\">USDA FSIS humane handling guidance</a> lists four approved stunning methods: carbon dioxide gas (9 CFR 313.5), captive bolt (9 CFR 313.15), gunshot (9 CFR 313.16) and electric current (9 CFR 313.30).</p><p>FSIS inspection staff watch whether each animal stays unconscious through shackling, sticking and bleeding. If an animal is conscious after a stun attempt, they take a regulatory control action and write up the noncompliance.</p><p>Oklahoma State recommends aging the carcass 7 to 15 days for tenderness. Aging stops once the meat is frozen, and processor cooler space often limits how long it can hang.</p></div>"
+    },
+    {
+      "id": "prices",
+      "title": "Where to see what beef cattle are selling for",
+      "html": "<div class=\"prose\"><p>Herd size moves prices, but the count only comes once a year. Weekly prices come from the sale barns. The <a href=\"/cattle-prices/\">cattle prices</a> page shows the latest USDA AMS auction reports for feeder steers and heifers by weight, slaughter cows and bred cows.</p><p>For single barns, <a href=\"/livestock-auctions/\">livestock auctions</a> lists recent USDA-reported sales, such as <a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre, South Dakota</a>, <a href=\"/livestock-auctions/missouri/springfield/\">Springfield, Missouri</a> and <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo, Texas</a>. If you are selling calves, timing matters too; see <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a>. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many beef cattle in the US are there in 2026?",
+      "USDA NASS counted 27.6 million beef cows that have calved on January 1, 2026, plus 4.7 million heifers kept as beef replacements. All cattle and calves, including dairy, totaled 86.2 million."
+    ],
+    [
+      "Which state has the most beef cattle?",
+      "Texas, by a wide margin: 4.05 million beef cows and 12.1 million cattle and calves on January 1, 2026. Oklahoma and Missouri are next for beef cows."
+    ],
+    [
+      "How much do beef cattle weigh at slaughter?",
+      "The average live weight of US commercial cattle slaughter was 1,432 lb in 2025, per USDA NASS. Forage-finished cattle are often slaughtered nearer 1,000 lb."
+    ],
+    [
+      "How long does it take to raise a beef steer?",
+      "Roughly 16 to 19 months from birth in typical grain-fed and grass-fed examples, using ERS stage lengths and Oklahoma State gain figures. Feedlot time alone ranges from 90 to 300 days."
+    ],
+    [
+      "When does USDA release the cattle count?",
+      "The annual Cattle report comes out at the end of January with numbers as of January 1. The 2026 report was released January 30, 2026."
+    ]
+  ],
+  "faqTitle": "Beef cattle count questions",
+  "sources": [
+    {
+      "name": "USDA NASS, Cattle (released Jan 30, 2026): Jan 1, 2026 inventory by class and state, 2025 calf crop",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+    },
+    {
+      "name": "USDA Economic Research Service, Cattle & Beef: Sector at a glance: production stages, herd size, feedlot shares, 2014 low and 2019 peak",
+      "url": "https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance"
+    },
+    {
+      "name": "USDA NASS, Livestock Slaughter 2025 Summary (Apr 2026): head slaughtered, average live weight, class shares, beef production",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795870/lsan0426.txt"
+    },
+    {
+      "name": "University of Georgia Extension, Knight and Dyer, Selecting a Beef Breed, Circular 859 (rev. Dec 9, 2022): breed groups, crossbreeding comparison",
+      "url": "https://fieldreport.caes.uga.edu/publications/C859/selecting-a-beef-breed/"
+    },
+    {
+      "name": "Oklahoma State University Extension, Finishing Beef Cattle on the Farm (Jan 2026): finish weights, dressing and retail yield, rations, gains, aging",
+      "url": "https://extension.okstate.edu/fact-sheets/finishing-beef-cattle-on-the-farm.html"
+    },
+    {
+      "name": "USDA FSIS, Humane Handling: Consciousness and Stunning (2021): approved stunning methods, inspection of stunning",
+      "url": "https://www.fsis.usda.gov/sites/default/files/media_file/2021-07/Humane-handling-Consciousness-and-Stunning-20210406.pdf"
+    }
+  ],
+  "sourcesNote": "Cattle prices on BarnTicker come from USDA AMS Market News auction reports and update after each new report. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "beef-cows-grazing",
+    "beef-cattle-feedlot",
+    "hereford-heifers-pasture"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

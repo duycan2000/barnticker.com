@@ -1,0 +1,147 @@
+{
+  "path": "/learn/cattle-prices/do-cows-mourn-their-calves/",
+  "kind": "article",
+  "kw": "do cows mourn their calves",
+  "title": "Do Cows Mourn Their Calves? Signs, Days and What to Do",
+  "desc": "Do cows mourn their calves? Cows bond within hours and bawl hard for 2 to 3 days after separation. Research data, grafting steps and a calf loss checklist.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Do cows mourn their calves",
+      "/learn/cattle-prices/do-cows-mourn-their-calves/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "Do cows mourn their calves?",
+  "h1plain": "Do cows mourn their calves?",
+  "lede": "Do cows mourn their calves? Cows bond with a calf within hours of birth and react hard when it is taken away: calling, walking the fence and working to get back to it. Research on weaning shows the worst of it lasts about 2 to 3 days. Below is what the studies measure, how long the reaction lasts, how to graft a calf onto a cow that lost hers, and a checklist for the day it happens.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From extension, USDA and peer-reviewed sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "do-cows-mourn",
+      "title": "Do cows mourn their calves? What the research measures",
+      "html": "<div class=\"prose\"><p>Researchers do not use the word mourning, and none of the studies we read set out to measure grief. What they do measure is how hard a cow works to get back to her calf and how much she and the calf call, walk and stop eating after they are split up. Those numbers show a strong, fast bond and a clear, short-lived reaction when it is broken.</p><p>The bond forms quickly. A 2020 study in Scientific Reports by Wenker and co-workers, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7455555\" target=\"_blank\" rel=\"noopener\">available through the National Library of Medicine</a>, notes that the cow-calf bond develops rapidly after birth and that close contact in the first few hours is considered essential. Work cited in that paper suggests as little as 5 minutes of contact right after birth can set up a bond that holds through 12 hours apart. Early contact gives the cow the smell and taste of her calf, which is how she learns which one is hers.</p><p>The bond grows with time together. The same paper cites earlier work finding that separation responses were much stronger after 4 days of contact than when calves were taken in the first hours after birth. In the Wenker trial itself, cows that had been nursing their calves pushed a weighted gate as heavy as 45.8 kg on average to reach them, against 24.3 kg for cows kept with their calf but fitted with an udder net so it could not nurse and 21.6 kg for cows separated within 2 hours of birth. Even the cows separated early still worked to get to a calf.</p><p>So the practical answer: a cow clearly misses a calf she has raised, she shows it loudly, and in most of the research the loud part fades within a few days. Whether that is grief in the human sense is not something the data can settle.</p></div>",
+      "src": "Sources: Wenker et al., Scientific Reports (2020); Kent, Journal of Dairy Research (2020)"
+    },
+    {
+      "id": "how-long",
+      "title": "How long do cows mourn their calves?",
+      "html": "<div class=\"prose\"><p>The best numbers come from weaning, when a calf is taken away but not lost. <a href=\"https://extensionpubs.unl.edu/publication/g2057/html/view\" target=\"_blank\" rel=\"noopener\">University of Nebraska&ndash;Lincoln Extension (G2057)</a> says that with traditional weaning, where cows and calves are abruptly and permanently separated, vocalization and fence walking can last up to 3 days.</p><p>A 2020 study in Translational Animal Science by Freeman and co-workers, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8208429\" target=\"_blank\" rel=\"noopener\">on beef calves weaned at about 237 days old</a>, counted calls per hour. Before weaning, calves called about 2 to 3 times an hour. Here is what happened after:</p><div class=\"tbl\"><table><thead><tr><th>Day after weaning</th><th>Abrupt weaning, calls per hour</th><th>Nose-flap (two-step) weaning, calls per hour</th></tr></thead><tbody><tr><td>Day 1</td><td>46.5</td><td>12.8</td></tr><tr><td>Day 2</td><td>26.8</td><td>6.8</td></tr><tr><td>Days 3 to 4</td><td colspan=\"2\">All groups back to roughly 1 to 6 calls per hour, near pre-weaning levels</td></tr></tbody></table></div><p class=\"note\">Calf vocalizations from Freeman et al. (2020). Nose-flap calves settled about a day earlier than abruptly weaned calves.</p><p>Those are calf counts, but cows and calves call back and forth across the same fence. Taken together, the extension guidance and the study data line up: the heavy bawling lasts about 2 to 3 days, the worst of it is the first day, and by day 4 most pairs have quieted down. If a cow is still bawling, pacing and off feed a week later, treat it as a health or management problem and look for a cause. A sore udder, a hole in the fence or a calf she can still hear are common ones to check.</p><p>How long the reaction lasts also depends on how long she had the calf. As the section above shows, research finds a stronger response after days of nursing than after a separation in the first hours. A cow that loses a five-month-old calf has more to react to than one that loses a calf at birth.</p></div>",
+      "src": "Sources: UNL Extension G2057 (rev. July 2022); Freeman et al., Translational Animal Science (2020)"
+    },
+    {
+      "id": "loss-of-calf",
+      "title": "Do cows mourn the loss of a calf at birth?",
+      "html": "<div class=\"prose\"><p>A cow that loses her calf at or soon after birth has not had long to bond, but she is still primed to mother. That matters more to a rancher than the question of grief, because it is the window for grafting another calf onto her.</p><p>A review by John Kent in the <a href=\"https://www.cambridge.org/core/journals/journal-of-dairy-research/article/cowcalf-relationship-from-maternal-responsiveness-to-the-maternal-bond-and-the-possibilities-for-fostering/4327C5C1A5831AEA9E04E8961D7BFCFD\" target=\"_blank\" rel=\"noopener\">Journal of Dairy Research (2020)</a> describes this readiness to care for a calf, called maternal responsiveness, as something that can show up even before birth. In dairy cows the first 24 hours of contact appeared important. In Kent's own earlier work, cows that had 24 hours with a calf and were then kept apart for 3 to 4 days still accepted calves, and some took on 3 to 4 calves including their own. Kent's review also says fostering gets harder once a cow has bonded tightly to her own calf.</p><p>Calf losses are common enough that every cow-calf herd faces this. The <a href=\"https://www.aphis.usda.gov/sites/default/files/cattle_calves_deathloss_2015.pdf\" target=\"_blank\" rel=\"noopener\">USDA APHIS report on cattle and calf death loss</a> counted 2,143,700 calves that died in 2015, which was 6.2% of the calf crop. Beef operations accounted for 1,447,400 of those deaths. The leading causes of nonpredator calf deaths were:</p><div class=\"tbl\"><table><thead><tr><th>Cause</th><th>Share of nonpredator calf deaths, 2015</th></tr></thead><tbody><tr><td>Respiratory problems</td><td>26.9%</td></tr><tr><td>Calving-related problems</td><td>17.8%</td></tr><tr><td>Digestive problems</td><td>15.4%</td></tr><tr><td>Unknown nonpredator causes</td><td>14.2%</td></tr><tr><td>Weather-related</td><td>13.7%</td></tr></tbody></table></div><p>Predators took another 238,890 calves, or 11.1% of calf deaths, and coyotes were behind 53.1% of those. On a 100-cow herd, a 6.2% loss rate works out to about six dead calves a year, so most herds will have a few cows each spring that lost a calf and are still making milk. For sick young calves, see our <a href=\"/learn/cattle-prices/scours-in-calves/\">scours in calves</a> guide.</p></div>",
+      "src": "Sources: Kent, Journal of Dairy Research 87 (2020); USDA APHIS NAHMS, Death Loss in U.S. Cattle and Calves, 2015 (Dec 2017)"
+    },
+    {
+      "id": "weaning",
+      "title": "Cut the stress at weaning: fenceline and two-step methods",
+      "html": "<div class=\"prose\"><p>Most of the bawling you hear from a cow herd comes at weaning, not after a death. Two methods cut it sharply. <a href=\"https://extension.oregonstate.edu/animals-livestock/beef/strategies-easing-weaning-process-beef-calves\" target=\"_blank\" rel=\"noopener\">Oregon State University Extension's weaning guide</a> reports these vocalization rates from a study that compared methods (seconds of calling per hour per 10 calves):</p><div class=\"tbl\"><table><thead><tr><th>Weaning method</th><th>Vocalization</th></tr></thead><tbody><tr><td>Not weaned (still with cows)</td><td>0.1</td></tr><tr><td>Fenceline, on pasture</td><td>216.7</td></tr><tr><td>Total separation, on pasture</td><td>434.6</td></tr><tr><td>Total separation, drylot with hay adaptation</td><td>371.2</td></tr><tr><td>Total separation, drylot without hay adaptation</td><td>518.2</td></tr></tbody></table></div><p>Fenceline weaning cut calling roughly in half compared with total separation on pasture, and the calves gained more. Oregon State reports two-week gains of 47 lb for fenceline calves against 30 lb for calves separated completely, and fenceline calves up to 30 lb heavier at 10 weeks.</p><p>Two-step weaning uses a plastic nose flap that lets the calf graze and drink but not nurse. Oregon State cites a study where two-step calves vocalized 96.6% less and spent 78.9% less time walking than traditionally weaned calves, and spent 23.0% more time eating. Nebraska's G2057 says the flaps stay in for 10 to 14 days. The devices cost about $2 and can be reused, and the method may not suit calves under 425 lb. Weight gain results were mixed.</p><p>To set up a fenceline weaning, Nebraska's G2057 calls for a tight 4 to 5 strand barbed wire fence reinforced with woven wire or electric, or metal panels in a corral, with enough shared fence for pairs to spread out. Calves can move to a new pasture or feedlot after about 5 to 7 days. Starting a supplement three days a week about three weeks before weaning helps the calves adjust. Our <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> guide covers calf age and timing.</p></div>",
+      "src": "Sources: Oregon State University Extension BEEF083 (reviewed 2024); UNL Extension G2057"
+    },
+    {
+      "id": "graft",
+      "title": "Grafting a calf onto a cow that lost hers",
+      "html": "<div class=\"prose\"><p>A cow that lost her calf and still has milk is the best home for an orphan or a twin. The <a href=\"https://webdoc.agsci.colostate.edu/ansc/CattlemansLibrary/787.pdf\" target=\"_blank\" rel=\"noopener\">Grafting Calves sheet in the Cattle Producer&#39;s Handbook</a>, written by University of Idaho Extension for the Western Beef Resource Committee, lists the usual reasons to graft: the mother dies, a calf dies, twins are born, or a cow has a bad udder or little milk. Grafting saves you from raising a bottle calf.</p><p>Smell is what decides it. The Idaho sheet says a cow's sense of smell is strong, and the time-tested method uses the dead calf's hide:</p><ol><li>Skin the dead calf, keeping the hide from over the back along with the tail. Leave the tail on, because the cow smells that area first.</li><li>Cut around the neck (the ears are not needed), around the legs and along the full length of the belly, so the piece is long enough to drape over the new calf.</li><li>Cut holes in the hide and tie it on the graft calf with string so it stays put.</li><li>Put the cow and calf together and watch that the calf nurses. Commercial synthetic pheromone products are another option where you have no hide to use.</li></ol><p>Colostrum comes first for the graft calf. <a href=\"https://extension.oregonstate.edu/catalog/pub/em-9327-beef-cow-calf-management-guide\" target=\"_blank\" rel=\"noopener\">Oregon State's beef cow-calf management guide (EM 9327)</a> says to give colostrum to any calf that has not nursed within 4 hours of birth, that colostrum is absorbed only for the first 12 hours, and that a 75 lb calf should get 2 to 3 quarts within 4 to 6 hours of birth. Frozen colostrum should be thawed slowly.</p><p>Kent's review explains why speed helps: a cow is most open to an unfamiliar calf before she has bonded tightly to her own. A cow that lost her calf at birth is usually an easier graft than one that lost a calf she had nursed for weeks.</p></div>"
+    },
+    {
+      "id": "checklist",
+      "title": "Checklist: a cow that lost her calf",
+      "html": "<div class=\"prose\"><p>Work through this list the day you find the dead calf.</p><ol><li><b>Check the cow first.</b> If the calf died during a hard birth, look for a retained placenta. Oregon State says to call a veterinarian if it stays past 12 hours, or if it happens in more than 10% of calvings.</li><li><b>Find out why the calf died.</b> Respiratory, calving, digestive and weather problems together account for about three-quarters of nonpredator calf deaths in the USDA data. The cause tells you whether other calves are at risk.</li><li><b>Decide on a graft within the day if you can.</b> Use a twin, an orphan or a calf from a cow with little milk. Skin the dead calf before the hide is spoiled.</li><li><b>Get colostrum into the graft calf.</b> 2 to 3 quarts for a 75 lb calf within 4 to 6 hours of birth.</li><li><b>Pen the pair and watch nursing.</b> A cow that kicks the calf off needs more time, a different scent, or a different calf.</li><li><b>If there is no graft, watch her udder</b> as she dries off, and expect a few days of calling and searching. That matches what the research shows after separation.</li><li><b>Write it down.</b> Record the date, the cause and whether she raised a graft calf. You will need it at weaning.</li></ol><p class=\"note\">Steps 1 and 4 follow Oregon State EM 9327; step 2 uses the USDA APHIS 2015 death loss shares; the rest is plain herd practice built on those sources.</p></div>"
+    },
+    {
+      "id": "keep-or-cull",
+      "title": "Keep her or sell her?",
+      "html": "<div class=\"prose\"><p>Losing a calf does not make a cow a bad cow, but it does cost her a year of income. Oregon State lists \"the cow has failed to wean a calf\" among the standard reasons to cull at weaning, next to being open, unsound udder, legs, feet or teeth, poor disposition, poor calf performance, poor mothering and calving difficulty.</p><p>Weigh the cause. A cow whose calf was taken by a coyote or a storm is a different case from one that abandoned her calf or had a hard birth. Oregon State notes that dystocia occurs in about 2% of mature cows but 10% to 12% of heifers, so a first-calf heifer that lost a calf at birth may deserve a second season. Oregon State also recommends pregnancy testing 35 to 45 days after breeding so open cows can be sold rather than fed another year.</p><p>A cow that raised a graft calf has paid her way and can be judged like the rest of the herd. Herds measure this with calf crop: calves weaned divided by cows exposed to the bull, times 100, with a target of 90% to 95%. A herd with a 6% calf death rate, like the 2015 national figure, starts near the low end of that target before any open cows are counted. Our guides on <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> and <a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">how many calves a cow can have</a> go through the numbers.</p></div>"
+    },
+    {
+      "id": "value",
+      "title": "What a lost calf costs at today's prices",
+      "html": "<div class=\"prose\"><p>The cost of a lost calf is the weaned calf you did not sell, plus a year of feed for the cow. Calf prices change every week, so we do not type them here. The <a href=\"/cattle-prices/\">cattle prices</a> page shows the latest USDA auction prices for feeder steers and heifers by weight, plus slaughter cows if you decide to sell her.</p><p>To put a number on it: take the weight you would have weaned, multiply by the current price per hundredweight for that weight class, and divide by 100. A 500 lb calf at a price of P dollars per hundredweight is worth 5 times P. Use your own state for the price, such as <a href=\"/cattle-prices/texas/\">Texas cattle prices</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> or <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>.</p><p>For barn-by-barn sales, the <a href=\"/livestock-auctions/\">livestock auctions</a> pages list recent USDA-reported results, such as <a href=\"/livestock-auctions/missouri/springfield/\">Springfield, Missouri</a> and <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo, Texas</a>. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Do cows cry when their calves are taken away?",
+      "They call loudly, which ranchers call bawling. University of Nebraska Extension says calling and fence walking can last up to 3 days after an abrupt weaning, and fenceline or nose-flap weaning cuts it a lot."
+    ],
+    [
+      "How long do cows mourn their calves after weaning?",
+      "Usually 2 to 3 days of heavy calling, with the first day the worst. In one 2020 study, calf calls dropped from 46.5 an hour on day 1 to near normal by days 3 to 4."
+    ],
+    [
+      "Do cows mourn the loss of a calf that dies at birth?",
+      "No study we found measured grief after a calf's death. A cow that loses a calf at birth has had little time to bond and usually stays ready to mother, which is why that is the best time to graft another calf onto her."
+    ],
+    [
+      "Will a cow accept another calf?",
+      "Often, if you act fast and get the smell right. The standard method is to skin the dead calf and tie its hide, with the tail, over the new calf, then pen the pair and watch it nurse."
+    ],
+    [
+      "Should I cull a cow that lost her calf?",
+      "Not automatically. Failing to wean a calf is a common culling reason, but a cow that raises a graft calf, or lost hers to weather or a predator, can stay if she is sound and bred."
+    ]
+  ],
+  "faqTitle": "Cow and calf loss questions",
+  "sources": [
+    {
+      "name": "Wenker, Bokkers, Lecorps, von Keyserlingk, van Reenen, Verwer and Weary, Effect of cow-calf contact on cow motivation to reunite with their calf, Scientific Reports (Aug 28, 2020): bond formation, push-gate results",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7455555"
+    },
+    {
+      "name": "Kent, The cow-calf relationship: from maternal responsiveness to the maternal bond and the possibilities for fostering, Journal of Dairy Research 87 (2020): maternal responsiveness, first 24 hours, fostering",
+      "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/cowcalf-relationship-from-maternal-responsiveness-to-the-maternal-bond-and-the-possibilities-for-fostering/4327C5C1A5831AEA9E04E8961D7BFCFD"
+    },
+    {
+      "name": "Freeman, Poore, Pickworth and Alley, Influence of weaning strategy on behavior, humoral indicators of stress, growth, and carcass characteristics, Translational Animal Science (2020): calf calls per hour after weaning",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8208429"
+    },
+    {
+      "name": "University of Nebraska-Lincoln Extension, Wilke and Clark, Management, health, and nutritional considerations for weaning calves, G2057 (rev. July 2022): traditional, fenceline and two-step weaning",
+      "url": "https://extensionpubs.unl.edu/publication/g2057/html/view"
+    },
+    {
+      "name": "Oregon State University Extension, Riggs, Mueller and Cooke, Strategies for easing the weaning process for beef calves, BEEF083 (reviewed 2024): vocalization by weaning method, two-stage weaning",
+      "url": "https://extension.oregonstate.edu/animals-livestock/beef/strategies-easing-weaning-process-beef-calves"
+    },
+    {
+      "name": "University of Idaho Extension, Williams and Gunn, Grafting Calves, Cattle Producer's Handbook 787 (Western Beef Resource Committee): hide method",
+      "url": "https://webdoc.agsci.colostate.edu/ansc/CattlemansLibrary/787.pdf"
+    },
+    {
+      "name": "Oregon State University Extension, Beef cow-calf management guide, EM 9327: colostrum, culling reasons, dystocia, calf crop",
+      "url": "https://extension.oregonstate.edu/catalog/pub/em-9327-beef-cow-calf-management-guide"
+    },
+    {
+      "name": "USDA APHIS NAHMS, Death loss in U.S. cattle and calves due to predator and nonpredator causes, 2015 (Dec 2017): calf death counts and causes",
+      "url": "https://www.aphis.usda.gov/sites/default/files/cattle_calves_deathloss_2015.pdf"
+    }
+  ],
+  "sourcesNote": "Cattle prices on BarnTicker come from USDA AMS Market News auction reports and update after each new report. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "beef-cows-grazing",
+    "hereford-heifers-pasture",
+    "feeder-calves-at-auction"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

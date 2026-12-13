@@ -1,0 +1,175 @@
+{
+  "path": "/learn/cattle-prices/what-is-cattle-feeding/",
+  "kind": "article",
+  "kw": "what is cattle feeding",
+  "title": "What Is Cattle Feeding? The 2% Rule, Grain and Hay Math",
+  "desc": "What is cattle feeding? Feedlot rations of 70–90% grain, how much hay and grain cattle eat per day, creep feed, cake, liquid feed and the cost math.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Cattle feeding",
+      "/learn/cattle-prices/what-is-cattle-feeding/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "What is cattle feeding?",
+  "h1plain": "What is cattle feeding?",
+  "lede": "What is cattle feeding? In the beef business it is the feedlot stage, where weaned calves and yearlings eat a ration of 70 to 90% grain and protein concentrates for 90 to 300 days before slaughter. On a farm it also means how you feed any cow: about 2% of body weight in dry matter a day, mostly forage, with grain and supplements filling the gaps. Below are the intake rules, grain and creep feed math, cake and liquid feed, dairy rations and the cost per head.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "From extension and USDA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "definition",
+      "title": "What is cattle feeding? The plain definition",
+      "html": "<div class=\"prose\"><p>Cattle feeding has two meanings, and it helps to know which one you are reading about. In the beef business, it usually means the feedlot stage: putting weaned calves or yearlings in pens and feeding them a high-grain ration until they are ready for slaughter. The <a href=\"https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance\" target=\"_blank\" rel=\"noopener\">USDA Economic Research Service</a> describes feedlot rations as generally 70 to 90% grain and protein concentrates, with grain, silage, hay or protein supplement in the mix. The goal is a carcass that grades USDA Select or better.</p><p>The broader meaning is simply how you feed any cow, calf or bull on the place: pasture, hay, silage, grain and the supplements that fill the gaps. A cow-calf herd is in the cattle feeding business every winter, even if no animal ever sees a feedlot.</p><p>Both meanings come back to the same arithmetic. A bovine eats a fairly predictable amount of dry matter per day, based on its weight, its stage of life and how good the feed is. Everything else in this guide (how much hay, how much grain, when to add a supplement) is built on that number.</p></div>"
+    },
+    {
+      "id": "stages",
+      "title": "How beef cattle are fed from birth to finish",
+      "html": "<div class=\"prose\"><p>A beef animal usually moves through several feeding stages. ERS lays out the typical path:</p><div class=\"tbl\"><table><thead><tr><th>Stage</th><th>What they eat</th><th>How long</th></tr></thead><tbody><tr><td>Cow-calf</td><td>Milk plus pasture; mostly grass and forage, little or no grain</td><td>Birth to weaning at 3 to 7 months</td></tr><tr><td>Stocker</td><td>Grazed grass</td><td>3 to 4 months</td></tr><tr><td>Backgrounding</td><td>Dry forage, silage and some grain</td><td>90 to 120 days</td></tr><tr><td>Feedlot (finishing)</td><td>70 to 90% grain and protein concentrates</td><td>90 to 300 days</td></tr></tbody></table></div><p>In the feedlot, ERS puts average gain at 2.5 to 4 lb a day on about 6 lb of dry matter feed per pound of gain. How long an animal stays depends on its weight and age at placement, genetics, weather, the ration and the carcass grade the buyer wants.</p><p>Feeding is concentrated in big yards. In the 2022 Census of Agriculture, feedlots with sales of 1,000 or more head were 7% of feedlots but marketed about 88% of fed cattle. Most feedlots are small, but most fed cattle come from large ones. Two of the photos on this page show cattle on feed in Texas and New Mexico yards.</p><p>Not every animal takes that path. Some calves are sold at weaning, some are finished on grass, and some are finished on the farm for freezer beef. Our guide on <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> covers the first handoff.</p></div>"
+    },
+    {
+      "id": "how-much",
+      "title": "How much to feed cattle: the dry matter rule",
+      "html": "<div class=\"prose\"><p>Start with dry matter intake, the weight of feed with the water taken out. <a href=\"https://beef.unl.edu/cattleproduction/forageconsumed-day\" target=\"_blank\" rel=\"noopener\">University of Nebraska–Lincoln</a> gives these daily intakes for beef cows as a share of body weight:</p><div class=\"tbl\"><table><thead><tr><th>Forage</th><th>Dry cow</th><th>Nursing cow</th></tr></thead><tbody><tr><td>Low quality (52% TDN or less)</td><td>1.8%</td><td>About 2.0%</td></tr><tr><td>Average quality (52 to 59% TDN)</td><td>2.0 to 2.1%</td><td>About 2.3%</td></tr><tr><td>Wheat straw (4% protein)</td><td>1.6 to 1.8%</td><td>Not given</td></tr><tr><td>Corn silage (about 70% TDN)</td><td>Not given</td><td>2.5 to 2.7%</td></tr></tbody></table></div><p>TDN stands for total digestible nutrients, a measure of energy. Better feed is eaten in larger amounts because it passes through the rumen faster.</p><p><b>Worked example.</b> A 1,200 lb nursing cow on average hay at 55% TDN eats about 1,200 × 0.023 = 28 lb of dry matter a day. Hay is roughly 88% dry matter, so that is 28 ÷ 0.88 = about 32 lb of hay as fed. Nebraska carries the math to a herd: 200 cows at 32 lb each eat about 3.2 tons a day, before any waste.</p><p>Stage of production moves the number. <a href=\"https://extension.okstate.edu/fact-sheets/nutrient-requirements-of-beef-cattle\" target=\"_blank\" rel=\"noopener\">Oklahoma State University's E-974</a> shows intake on low-quality forage at about 1.75% of body weight in late gestation, 2.5% in early lactation and 2.1% in late lactation. Fleshy cattle eat 2.5 to 5% less than cattle in average or thin condition. Oklahoma State also says a cow in milk needs about 50% more energy than a dry cow and, in early lactation, nearly twice the protein.</p><p>To turn that intake into dollars, see our guide on <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay are in a ton</a> and the hay cost math further down.</p></div>"
+    },
+    {
+      "id": "what-to-feed-beef",
+      "title": "What do you feed cattle? Beef cows and calves",
+      "html": "<div class=\"prose\"><p>For beef cows the answer is forage first: pasture in the growing season and hay or silage in winter. Grain and supplements fill in what the forage is missing. The order of business, according to Oklahoma State, is protein before energy. Energy supplements do not work well if the diet is short on protein.</p><p>A hay test tells you which gap you have. In <a href=\"https://extension.okstate.edu/fact-sheets/supplementing-beef-cows.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State's Supplementing Beef Cows (AFS-3010)</a>, late-winter native range runs about 4% protein and 49% TDN, and forage protein can fall to 3 to 4% in midwinter. Fertilized fescue or stockpiled bermudagrass runs 9 to 14% protein. E-974 uses a floor of 7.5% crude protein in the diet, because diets lower in protein can compromise rumen fermentation. A hay analysis costs $15 to $70 a sample, which is cheap next to a winter of guessing.</p><p>Oklahoma State's rules of thumb from AFS-3010:</p><ul><li>When forage protein is below what the cow needs, feed a protein supplement. Plant protein (soybean meal, cottonseed meal, alfalfa) beats urea when the supplement is 0.5% of body weight or less.</li><li>When forage protein is above 8%, gestating cows can use energy feeds such as corn, milo, soybean hulls or wheat middlings instead.</li><li>Price supplements by the pound of protein, not by the bag. A 20% feed at $300 a ton costs $0.75 per pound of protein; a 38% feed at $380 a ton costs $0.50.</li></ul><p>The payoff can be large. In one Oklahoma State winter study, cows fed 2 lb a day of a 40% protein supplement gained 23 lb in late gestation while unsupplemented cows lost 153 lb, and their calves weaned at 484 lb versus 448 lb. Nutrition makes up nearly 40% of the operating cost of a cow-calf herd on average, so this is where the money goes.</p><p>Hay type matters too; our <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a> guide compares the two, and <a href=\"/learn/hay-prices/do-cows-eat-hay/\">do cows eat hay</a> covers winter hay feeding.</p></div>"
+    },
+    {
+      "id": "concentrate",
+      "title": "What is concentrate feed for cattle?",
+      "html": "<div class=\"prose\"><p>A concentrate is a feed that packs a lot of energy or protein into a small amount of dry matter, compared with hay or grass. There are two kinds:</p><ul><li><b>Energy concentrates:</b> grains and byproducts such as corn, milo, soybean hulls and wheat middlings, the energy feeds Oklahoma State lists.</li><li><b>Protein concentrates:</b> oilseed meals such as soybean meal and cottonseed meal, and the cubes made from them.</li></ul><p>Forage is the bulky part of the ration and concentrate is the dense part. A feedlot ration is mostly concentrate (ERS: 70 to 90% grain and protein concentrates). A cow wintering on hay may get only a couple of pounds a day.</p><p>The more concentrate in the diet, the more care it takes. Oklahoma State's AFS-3010 warns that feeding a high rate of energy feed every few days, instead of daily, can cause digestive upset and founder.</p></div>"
+    },
+    {
+      "id": "grain",
+      "title": "How much grain to feed cattle",
+      "html": "<div class=\"prose\"><p>It depends on the job. A cow on decent hay may need none. A calf being finished needs a lot, introduced slowly.</p><p>For finishing cattle on the farm, <a href=\"https://extension.okstate.edu/fact-sheets/finishing-beef-cattle-on-the-farm.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State's AFS-3303</a> gives these guidelines:</p><ul><li>Move from a roughage diet to the final high-concentrate diet over about three weeks. On self-feeders, allow at least 20 days of adjustment.</li><li>Keep 10 to 15% roughage in the final diet to protect the rumen and reduce acidosis risk. Commercial feedlot finishing diets typically run 6 to 12% roughage.</li><li>Feed at least twice a day unless the diet limits its own intake.</li><li>A finishing calf near 1,000 lb can drink more than 20 gallons of water a day in hot weather.</li></ul><p>Grain on pasture is a middle road. Studies Oklahoma State cites fed concentrate at 0.75%, 1% and 1.5% of body weight a day to cattle on grass. For a 900 lb steer, 1% of body weight is 9 lb of grain a day.</p><p>Grain also speeds things up. Across 23 studies in AFS-3303, cattle on pasture gained 1.55 lb a day against 2.54 lb in high-concentrate confinement. Forage-finished cattle finished around 1,000 lb live; grain-finished cattle around 1,100 lb. At 1.5 lb a day, a 500 lb calf needs 367 days on forage to reach 1,000 lb.</p><p>For supplementing cows with protein cubes, AFS-3010 caps a single feeding at 1% of body weight, which is 11 lb for an 1,100 lb cow.</p></div>"
+    },
+    {
+      "id": "creep",
+      "title": "What is creep feed for cattle?",
+      "html": "<div class=\"prose\"><p>Creep feed is feed for nursing calves that the cows cannot reach. <a href=\"https://extension.msstate.edu/publications/creep-feeding-beef-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> defines creep feeding as supplementing nursing beef calves, using a feeder or creep gate that keeps adult cattle out. It can be a concentrate or high-quality forage the calves graze ahead of the cows (creep grazing). Mississippi State notes that by 3 to 4 months of age, the cow's milk supplies only about half the nutrients a calf needs for maximum growth.</p><p>Whether it pays is a math problem. <a href=\"https://beef.unl.edu/creep-feeding-beef-calves-profit-or-expense\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> puts creep feed conversion at 4:1 to 10:1 and uses 8:1 as an average: 8 lb of creep feed for each extra pound of calf. In its example, calves wean at 565 lb instead of 500 lb, a 65 lb gain that takes 520 lb of feed.</p><p><b>Do the math for your place:</b> extra lb × price per lb of calf, minus lb of creep × price per lb of feed. Leave out feeder, equipment and labor at first, then subtract them. Nebraska lists when creep feeding tends to pay: calves born early that nurse into late summer and fall when grass quality drops, drought or short feed, a market that pays for heavier calves, and high calf prices with low feed prices. It also warns that heavier calves can hit a price slide and that overly fleshy calves can lose value.</p><p>Calf prices by weight are on the <a href=\"/cattle-prices/\">cattle prices</a> page, which you need for the first half of that formula.</p></div>"
+    },
+    {
+      "id": "cake-liquid",
+      "title": "What is cake feed and liquid feed for cattle?",
+      "html": "<div class=\"prose\"><p><b>Cake</b> is the ranch word for range cubes: pressed pellets of protein supplement, fed by hand on the ground or from a cake feeder. <a href=\"https://pubs.nmsu.edu/_circulars/CR571/\" target=\"_blank\" rel=\"noopener\">New Mexico State University's Circular 571</a> calls cubes the most common dry form of hand-fed range protein supplement. Oklahoma State classes 38% protein cubes as high-protein and 20% cubes as moderate-protein; one example in AFS-3010 feeds spring-calving cows 2 to 3 lb a day of high-protein cubes from December through April.</p><p>You do not have to cake every day. New Mexico State and San Angelo research found that feeding protein once a week gave the same cow performance as feeding three times a week or daily. Oklahoma State found the same pattern: cows fed three times a week did as well as cows fed six times. That only holds for plant-protein supplements, not high-urea products or high rates of grain.</p><p><b>Liquid feed</b> is a self-fed supplement, usually molasses-based, offered in lick tanks. The <a href=\"https://rcrec-ona.ifas.ufl.edu/media/rcrec-onaifasufledu/pdf/Guidelines-to-Selecting-Liquid-Feed-For-Winter-Supplementation-of-Producing-Beef-Cows.pdf\" target=\"_blank\" rel=\"noopener\">University of Florida IFAS guidelines (ANS-13)</a> name cane, citrus, beet and corn molasses as good bases. For cows on bahiagrass pasture, Florida calls for a liquid feed with 15 to 20% crude protein, aiming at 0.75 to 1.0 lb of crude protein a cow a day. Florida also warns not to feed high-urea liquid feeds to hungry cattle.</p><p>Self-fed means uneven. New Mexico State's comparison:</p><div class=\"tbl\"><table><thead><tr><th>Supplement</th><th>Daily intake range</th><th>Cows eating none</th></tr></thead><tbody><tr><td>Liquid</td><td>0 to 5.8 lb</td><td>23.5%</td></tr><tr><td>Hand-fed dry (cubes)</td><td>0 to 3.5 lb</td><td>5.0%</td></tr><tr><td>Molasses blocks</td><td>0 to 6.0 lb</td><td>14.3%</td></tr></tbody></table></div><p>The trade is labor against control. In NMSU's one-week example, feeding daily cost $289.80, three times a week $124.20, once a week $76.80, and dealer-delivered self-fed product $70.80 in driving and labor.</p></div>"
+    },
+    {
+      "id": "green-feed",
+      "title": "What is green feed for cattle?",
+      "html": "<div class=\"prose\"><p>Green feed means forage fed fresh or nearly fresh: grazed pasture, or green chop, which is a crop cut and hauled to the cattle the same day.</p><p>The main risk is nitrate, especially in drought-stressed small grains. <a href=\"https://www.ndsu.edu/agriculture/sites/default/files/2026-11/as1256.pdf\" target=\"_blank\" rel=\"noopener\">NDSU Extension (AS1256)</a> says oats and barley can build nitrates to toxic levels under stress. Its advice:</p><ul><li>Test drought-stressed small grains for nitrate before feeding.</li><li>Ensiling cuts nitrate by about 50%, so silage is safer than green chop. Let suspect silage ferment a full three weeks.</li><li>Do not feed green chop that has heated after cutting or been held overnight.</li><li>Introduce high-nitrate feed slowly, feed it more often and dilute it with other feed. Feed above 2,000 ppm nitrate-nitrogen should not go to pregnant animals.</li></ul><p>In NDSU's 2017 drought samples, nine oat samples averaged 10.8% crude protein and 61.4% TDN, which is good feed when the nitrate test clears it.</p></div>"
+    },
+    {
+      "id": "dairy",
+      "title": "What to feed dairy cattle",
+      "html": "<div class=\"prose\"><p>Dairy cows eat the same kinds of feed as beef cows but far more of it, mixed more precisely. Most large dairies feed a total mixed ration. <a href=\"https://extension.umn.edu/dairy-milking-cows/feeding-total-mixed-rations\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> defines a TMR as one mix that combines forages, grains, protein feeds, minerals, vitamins and additives to a set nutrient content, and says a correctly balanced TMR can raise milk by 1 to 2.5 kg per cow a day.</p><p>Minnesota's practical points:</p><ul><li>Group cows by stage: at least three milking groups plus dry cows. Fresh cows are days 1 to 21 after calving; the high group runs to about 180 days in milk.</li><li>Formulate the milking ration about 20% above the group's average milk, and about 30% above for first-calf heifers.</li><li>Aim for a TMR of 50 to 55% dry matter; drier mixes let cows sort.</li><li>Feed at least twice a day, and push feed up 6 or more times a day.</li><li>Test silage and wet feeds for moisture once or twice a week and reformulate if intake drifts 5% from plan.</li></ul><p>Milk cows leave the herd eventually too; see <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> for how they are sold and priced.</p></div>"
+    },
+    {
+      "id": "best-feed",
+      "title": "What is the best feed for cattle?",
+      "html": "<div class=\"prose\"><p>The best feed is the cheapest one that meets the animal's needs at its stage. That makes it a cost per nutrient question, not a brand question. A good feed for cattle in one barn can be a waste in another.</p><ol><li><b>Weigh the animals or estimate weight,</b> and note the stage: dry, late gestation, nursing, growing or finishing.</li><li><b>Estimate dry matter intake</b> from the table above (for example 2.3% for a nursing cow on average hay).</li><li><b>Test the forage.</b> Protein below about 7.5 to 8% points to a protein supplement; above 8% opens up energy feeds for gestating cows.</li><li><b>Price supplements per pound of protein or energy,</b> including delivery and labor.</li><li><b>Check the result:</b> body condition, calf weaning weights, daily gain on feeders.</li></ol><p>In short, following Oklahoma State: meet protein first, then energy, with forage as the base of the ration and grain only where the gain is worth paying for.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "Feed cost math with live hay prices",
+      "html": "<div class=\"prose\"><p>Hay is the biggest feed bill on most cow-calf places, so use real prices. At {{rvName}} on {{rvDate}}, large round grass hay averaged {{rvGrassRound}} a ton and alfalfa {{rvAlfRound}} a ton, from the USDA report. At {{dkName}} on {{dkDate}}, grass rounds averaged {{dkGrassRound}} a ton.</p><p><b>Daily hay cost per cow = lb of hay a day ÷ 2,000 × $/ton.</b> The 1,200 lb nursing cow above eats about 32 lb as fed, which is 0.016 ton. Multiply 0.016 by the price per ton: at the Rock Valley grass average of {{rvGrassRound}} a ton, her daily hay cost before waste is 0.016 times that price. Over a 120-day winter, she eats about 3,840 lb, or 1.92 tons.</p><p>One 1,100 lb round bale of grass at Rock Valley prices worked out to about {{rvGrassBale1100}}; at 32 lb a day, that bale feeds one cow about 34 days. Our <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> shows how to check your bale size, and current reports are on <a href=\"/hay-prices/\">hay prices</a> and in the <a href=\"/learn/hay-prices/\">hay price guides</a>.</p><p>On the selling side, feed only pays if the cattle bring more. Check feeder and fed cattle prices by state, such as <a href=\"/cattle-prices/texas/\">Texas</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> or <a href=\"/cattle-prices/kentucky/\">Kentucky</a>, and recent sales at barns like <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo, Texas</a>. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is cattle feeding in simple terms?",
+      "In the beef industry it is the feedlot stage, where weaned calves or yearlings are fed a ration of 70 to 90% grain and protein concentrates for 90 to 300 days before slaughter. More broadly, it is how any cattle are fed."
+    ],
+    [
+      "How to feed cattle in winter?",
+      "Base the ration on hay or silage at about 2% of body weight in dry matter, test the hay, and add protein first if hay protein is low. Cubes can be fed as little as three times a week, or even once."
+    ],
+    [
+      "What is cattle creep feed?",
+      "Feed offered to nursing calves through a feeder or gate the cows cannot get through. Nebraska Extension uses about 8 lb of creep feed per extra pound of weaning weight as an average."
+    ],
+    [
+      "What to feed beef cattle for finishing?",
+      "A high-concentrate grain ration, worked up from roughage over about three weeks, with 10 to 15% roughage in the final diet for on-farm finishing, per Oklahoma State."
+    ],
+    [
+      "What is a good feed for cattle on a budget?",
+      "Good forage plus the cheapest supplement per pound of the nutrient the forage lacks. A hay test at $15 to $70 a sample tells you which nutrient that is."
+    ]
+  ],
+  "faqTitle": "Cattle feeding questions",
+  "sources": [
+    {
+      "name": "University of Nebraska–Lincoln Beef, Rick Rasby, Determining how much forage a beef cow consumes each day (Apr 2, 2020): intake as % of body weight, as-fed math",
+      "url": "https://beef.unl.edu/cattleproduction/forageconsumed-day"
+    },
+    {
+      "name": "Oklahoma State University Extension, David Lalman, Supplementing beef cows, AFS-3010 (Oct 2021): protein first, hay quality, cube rates, feeding interval, cost per lb of protein",
+      "url": "https://extension.okstate.edu/fact-sheets/supplementing-beef-cows.html"
+    },
+    {
+      "name": "Oklahoma State University Extension, Lalman and Holder, Nutrient requirements of beef cattle, E-974 (May 2025): intake by stage, protein floor, lactation needs",
+      "url": "https://extension.okstate.edu/fact-sheets/nutrient-requirements-of-beef-cattle"
+    },
+    {
+      "name": "Oklahoma State University Extension, Finishing beef cattle on the farm, AFS-3303: grain step-up, roughage share, gains, finish weights, water",
+      "url": "https://extension.okstate.edu/fact-sheets/finishing-beef-cattle-on-the-farm.html"
+    },
+    {
+      "name": "Nebraska Extension, Sperber and Rasby, Creep feeding beef calves: profit or expense? (Jul 1, 2025): conversion and economics",
+      "url": "https://beef.unl.edu/creep-feeding-beef-calves-profit-or-expense"
+    },
+    {
+      "name": "Mississippi State University Extension, Creep feeding beef calves, P2524: definition, milk supplies about half of calf needs",
+      "url": "https://extension.msstate.edu/publications/creep-feeding-beef-calves"
+    },
+    {
+      "name": "New Mexico State University, Marcy Ward, Beef cattle supplement delivery systems, Circular 571 (rev. Apr 2020): cubes, liquid, blocks, feeding frequency, labor cost",
+      "url": "https://pubs.nmsu.edu/_circulars/CR571/"
+    },
+    {
+      "name": "University of Florida IFAS, Pate and Kunkle, Guidelines to selecting liquid feed for winter supplementation of producing beef cows, ANS-13 (Sep 1993)",
+      "url": "https://rcrec-ona.ifas.ufl.edu/media/rcrec-onaifasufledu/pdf/Guidelines-to-Selecting-Liquid-Feed-For-Winter-Supplementation-of-Producing-Beef-Cows.pdf"
+    },
+    {
+      "name": "USDA Economic Research Service, Cattle & beef: sector at a glance (May 22, 2025): stages, feedlot rations, days on feed, gains, feedlot concentration",
+      "url": "https://ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance"
+    },
+    {
+      "name": "University of Minnesota Extension, Jim Linn, Feeding total mixed rations (reviewed 2026): dairy TMR, grouping, bunk management",
+      "url": "https://extension.umn.edu/dairy-milking-cows/feeding-total-mixed-rations"
+    },
+    {
+      "name": "NDSU Extension, Meehan, Friskop, Hoppe and Rogers, Managing stressed or damaged crops for livestock feed, AS1256 (rev. Nov 2026): nitrate, green chop, oat forage values",
+      "url": "https://www.ndsu.edu/agriculture/sites/default/files/2026-11/as1256.pdf"
+    }
+  ],
+  "sourcesNote": "Hay prices on this page come from USDA AMS Market News hay auction reports and update after each new report. Cattle prices are on <a href=\"/cattle-prices/\">cattle prices</a>.",
+  "images": [
+    "feeder-cattle-feedlot-texas",
+    "beef-cattle-feedlot",
+    "feeder-cattle-in-pen"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

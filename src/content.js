@@ -24,8 +24,22 @@ import CALVES_PER_COW from "./content/calves-per-cow.json";
 import WEAN_CALVES from "./content/wean-calves.json";
 import CULL_COW from "./content/cull-cow.json";
 import LEARN_CATTLE_PRICES from "./content/learn-cattle-prices.json";
+import G_COWS_MOURN_CALVES from "./content/cows-mourn-calves.json";
+import G_LONGHORN_BEEF from "./content/longhorn-beef.json";
+import G_HAY_BALE_FIRE from "./content/hay-bale-fire.json";
+import G_CATTLE_PRICES_GO_DOWN from "./content/cattle-prices-go-down.json";
+import G_BALES_IN_A_TON from "./content/bales-in-a-ton.json";
+import G_HAY_BALE_LAST from "./content/hay-bale-last.json";
+import G_GOATS_ALFALFA_HAY from "./content/goats-alfalfa-hay.json";
+import G_HOW_TO_GROW_HAY from "./content/how-to-grow-hay.json";
+import G_SCOURS_IN_CALVES from "./content/scours-in-calves.json";
+import G_CATTLE_FEEDING from "./content/cattle-feeding.json";
+import G_DAIRY_COW_CALVES from "./content/dairy-cow-calves.json";
+import G_HOW_TO_MAKE_HAY from "./content/how-to-make-hay.json";
+import G_DO_COWS_EAT_HAY from "./content/do-cows-eat-hay.json";
+import G_HOW_MANY_BEEF_CATTLE_IN_US from "./content/how-many-beef-cattle-in-us.json";
 
-const SPECS = [BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
+const SPECS = [BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, G_COWS_MOURN_CALVES, G_LONGHORN_BEEF, G_HAY_BALE_FIRE, G_CATTLE_PRICES_GO_DOWN, G_BALES_IN_A_TON, G_HAY_BALE_LAST, G_GOATS_ALFALFA_HAY, G_HOW_TO_GROW_HAY, G_SCOURS_IN_CALVES, G_CATTLE_FEEDING, G_DAIRY_COW_CALVES, G_HOW_TO_MAKE_HAY, G_DO_COWS_EAT_HAY, G_HOW_MANY_BEEF_CATTLE_IN_US, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
 export const CONTENT = Object.fromEntries(SPECS.map((s) => [s.path, s]));
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

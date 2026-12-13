@@ -1,0 +1,157 @@
+{
+  "path": "/learn/hay-prices/how-many-bales-of-hay-in-a-ton/",
+  "kind": "article",
+  "kw": "how many bales of hay in a ton",
+  "title": "How Many Bales of Hay in a Ton? Chart and Formula",
+  "desc": "How many bales of hay in a ton? About 36 small squares at 55 lb, or 1.3 to 2.3 round bales. Chart, bales-per-ton formula and price per bale math.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Bales in a ton",
+      "/learn/hay-prices/how-many-bales-of-hay-in-a-ton/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How many bales of hay in a ton?",
+  "h1plain": "How many bales of hay in a ton?",
+  "lede": "How many bales of hay in a ton depends on what one bale weighs: divide 2,000 lb by the bale weight. That works out to about 36 small square bales at 55 lb, 2.3 round bales at 880 lb (a typical 4x5), or 1.3 round bales at 1,584 lb (a typical 5x6). Below is a chart by bale type, a lookup table by weight, a worked example, and how to turn a price per ton into a price per bale.",
+  "upd": [
+    "Updated <b>Dec 13, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "quick-chart",
+      "title": "How many bales of hay in a ton? Quick chart",
+      "html": "<div class=\"prose\"><p>A ton is 2,000 lb, so the count depends only on what one bale weighs. The table below uses published bale weights: small squares from a grower survey by UGA forage specialist Dennis Hancock in <a href=\"https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf\" target=\"_blank\" rel=\"noopener\">Progressive Forage</a>, and round and large square bales from Texas A&amp;M AgriLife's <a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">FORAGEFAX bale weight paper</a>.</p><div class=\"tbl\"><table><thead><tr><th>Bale type</th><th>Typical weight</th><th>Bales in a ton</th></tr></thead><tbody><tr><td>Light small square (2-string)</td><td>40 lb</td><td>50</td></tr><tr><td>Average small square (2-string, survey average)</td><td>55.5 lb</td><td>36</td></tr><tr><td>Heavy small square</td><td>60 lb</td><td>33</td></tr><tr><td>Very heavy small square (often 3-string)</td><td>80 lb</td><td>25</td></tr><tr><td>Round 4x4</td><td>563 lb</td><td>3.6</td></tr><tr><td>Round 4x5</td><td>880 lb</td><td>2.3</td></tr><tr><td>Round 5x5</td><td>1,100 lb</td><td>1.8</td></tr><tr><td>Round 4x6</td><td>1,267 lb</td><td>1.6</td></tr><tr><td>Round 5x6</td><td>1,584 lb</td><td>1.3</td></tr><tr><td>Large square 3x3x8</td><td>807 lb</td><td>2.5</td></tr><tr><td>Large square 3x4x8</td><td>1,076 lb</td><td>1.9</td></tr><tr><td>Large square 4x4x8</td><td>1,435 lb</td><td>1.4</td></tr></tbody></table></div><p>Round bales are written width by diameter, and large squares height by width by length. Treat every row as a starting point. Two bales of the same size can be hundreds of pounds apart, which changes the count more than most buyers expect. The sections below show the formula, how density and moisture move it, and how to get a real number from your own hay.</p></div>",
+      "src": "Sources: UGA / Progressive Forage (2018); Texas A&amp;M AgriLife FORAGEFAX (June 2022)"
+    },
+    {
+      "id": "formula",
+      "title": "Bales per ton formula and a worked example",
+      "html": "<div class=\"prose\"><p>One formula covers every bale type:</p><p><b>Bales per ton = 2,000 ÷ weight of one bale (lb)</b></p><p>Turn it around when you know the count and want the tonnage:</p><p><b>Tons = number of bales x weight of one bale (lb) ÷ 2,000</b></p><ol><li>Weigh a few bales, or pick a weight from the chart above. Say your small squares average 52 lb.</li><li>Divide 2,000 by 52. That is 38.5 bales in a ton.</li><li>Round up when you are buying a ton. You cannot buy half a bale, so you need 39 bales to be sure of 2,000 lb.</li><li>Check the tonnage of a load. A stack of 300 bales at 52 lb is 300 x 52 ÷ 2,000 = 7.8 tons.</li></ol><p>The same steps work for round bales. A seller has 40 round bales that average 1,150 lb. That is 40 x 1,150 ÷ 2,000 = 23 tons, or 1.74 bales per ton. If the seller had guessed 1,300 lb a bale, the load would have been billed as 26 tons, 3 tons that do not exist.</p><p>Keep the units straight. The formula needs pounds for the bale and 2,000 for the ton, the short ton US hay prices are quoted in. If a bale weight is given in kilograms, multiply by 2.2046 first.</p></div>"
+    },
+    {
+      "id": "lookup",
+      "title": "Bales-per-ton lookup table by bale weight",
+      "html": "<div class=\"prose\"><p>Weigh one bale, or the average of several, then read across. This is the formula already worked out, so you can check a quote in the field without a calculator.</p><div class=\"tbl\"><table><thead><tr><th>Small square weight</th><th>Bales in a ton</th></tr></thead><tbody><tr><td>35 lb</td><td>57.1</td></tr><tr><td>40 lb</td><td>50.0</td></tr><tr><td>45 lb</td><td>44.4</td></tr><tr><td>50 lb</td><td>40.0</td></tr><tr><td>55 lb</td><td>36.4</td></tr><tr><td>60 lb</td><td>33.3</td></tr><tr><td>65 lb</td><td>30.8</td></tr><tr><td>70 lb</td><td>28.6</td></tr><tr><td>75 lb</td><td>26.7</td></tr><tr><td>80 lb</td><td>25.0</td></tr><tr><td>90 lb</td><td>22.2</td></tr><tr><td>100 lb</td><td>20.0</td></tr></tbody></table></div><div class=\"tbl\"><table><thead><tr><th>Round or large square weight</th><th>Bales in a ton</th></tr></thead><tbody><tr><td>500 lb</td><td>4.00</td></tr><tr><td>600 lb</td><td>3.33</td></tr><tr><td>700 lb</td><td>2.86</td></tr><tr><td>800 lb</td><td>2.50</td></tr><tr><td>900 lb</td><td>2.22</td></tr><tr><td>1,000 lb</td><td>2.00</td></tr><tr><td>1,100 lb</td><td>1.82</td></tr><tr><td>1,200 lb</td><td>1.67</td></tr><tr><td>1,300 lb</td><td>1.54</td></tr><tr><td>1,400 lb</td><td>1.43</td></tr><tr><td>1,500 lb</td><td>1.33</td></tr><tr><td>1,600 lb</td><td>1.25</td></tr><tr><td>1,700 lb</td><td>1.18</td></tr></tbody></table></div><p>Notice how fast the small square count moves. Going from 50 lb to 60 lb bales drops the count from 40 to 33.3 bales a ton. If you pay by the bale, those 6.7 missing bales per ton are the difference between a fair price and an expensive one.</p></div>"
+    },
+    {
+      "id": "small-squares",
+      "title": "How many small square bales are in a ton of hay?",
+      "html": "<div class=\"prose\"><p>Usually 30 to 50, with about 36 as a middle figure. Hancock's survey of hay growers found two-string small squares measured 14 by 18 inches and 30 to 40 inches long. They averaged 55.5 lb at about 9.7 lb/ft³ as fed. Over 70% of growers said their bales weighed 40 to 60 lb, which is 33 to 50 bales a ton.</p><p>About 5% of growers in the survey reported bales of 80 lb or more, 25 bales a ton or fewer. Nearly every grower in the survey made mostly two-string bales, and one of the growers making 80-plus-pound bales made three-string bales. So if you are buying three-string bales, expect a much lower count per ton than with the common two-string size.</p><p>Length matters too. <a href=\"https://cfaes.osu.edu/fact-sheet/purchasing-hay-equipment-balers\" target=\"_blank\" rel=\"noopener\">Ohio State University Extension</a> gives small squares as generally 14 inches high, 18 inches wide and about 24 to 36 inches long. A 30-inch bale and a 40-inch bale from the same baler can be a third apart in volume, so measure length before you compare two sellers. For full bale dimensions see <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big is a bale of hay</a>, and for feeding by the flake see <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes in a bale of hay</a>.</p></div>"
+    },
+    {
+      "id": "round-bales",
+      "title": "How many round bales are in a ton of hay?",
+      "html": "<div class=\"prose\"><p>Between about 1.2 and 4.4, depending on size and how tight the bales are. <a href=\"https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension</a> publishes dry matter weights for round bales at four densities. Dividing 2,000 by each weight gives the number of bales per ton of dry matter:</p><div class=\"tbl\"><table><thead><tr><th>Bale (width x diameter)</th><th>Loose, 9 lb/ft³</th><th>Medium, 10 lb/ft³</th><th>Firm, 11 lb/ft³</th><th>Tight, 12 lb/ft³</th></tr></thead><tbody><tr><td>4x4</td><td>4.44</td><td>4.00</td><td>3.64</td><td>3.33</td></tr><tr><td>4x5</td><td>2.82</td><td>2.53</td><td>2.33</td><td>2.13</td></tr><tr><td>4x6</td><td>1.96</td><td>1.77</td><td>1.61</td><td>1.47</td></tr><tr><td>5x5</td><td>2.27</td><td>2.04</td><td>1.85</td><td>1.69</td></tr><tr><td>5x6</td><td>1.57</td><td>1.42</td><td>1.28</td><td>1.18</td></tr></tbody></table></div><p>A loose 4x5 takes 2.82 bales to make a ton of dry matter. A tight one takes 2.13. On 20 tons of hay that is 56 bales versus 43, from bales that look the same on the trailer.</p><p>Diameter does more than width. A 4x6 holds about 44% more hay than a 4x5, so you need far fewer of them per ton. The full weight chart is in our guide to <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a>.</p></div>",
+      "src": "Source: University of Missouri Extension, Feb 19, 2025"
+    },
+    {
+      "id": "density-moisture",
+      "title": "Why the count changes: density and moisture",
+      "html": "<div class=\"prose\"><p>Bale size is easy to see. Density and moisture are not, and both change how many bales are in a ton of hay.</p><p><b>Density.</b> Texas A&amp;M weighed out a 5x5 bale at six densities, from 935 lb at 9.53 lb/ft³ to 1,210 lb at 12.33 lb/ft³. That is 2.14 bales per ton at the loose end and 1.65 at the tight end. Missouri gives a press test to judge it by hand:</p><ul><li>The bale dents and stays dented when you push on it: about 9 lb/ft³ or less.</li><li>It gives slightly but is firmer: about 10.</li><li>It is solid but a spike can dent it: about 11.</li><li>A spike can barely enter: 12 or more.</li></ul><p><b>Moisture.</b> A ton on a scale includes water. The Missouri figures above are dry matter. To find what a bale weighs as baled, divide its dry matter by one minus the moisture fraction. A firm 4x5 with 860 lb of dry matter at 15% moisture weighs 860 ÷ 0.85 = 1,012 lb on the scale, so a scale ton is 1.98 of those bales. A ton of that hay holds 1,700 lb of dry matter and 300 lb of water.</p><p>This is why a ton of wet hay is a bad deal even at a fair price per ton: you pay for water. Ask for a forage test with moisture and dry matter when you buy in volume, and compare sellers on cost per ton of dry matter.</p></div>"
+    },
+    {
+      "id": "price",
+      "title": "From price per ton to price per bale",
+      "html": "<div class=\"prose\"><p>Once you know bales per ton, converting prices is one step:</p><ul><li><b>Price per bale = price per ton ÷ bales per ton</b></li><li><b>Price per ton = price per bale x bales per ton</b></li></ul><p>Live example from USDA AMS Market News: at the <a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> on {{rvDate}}, large round grass hay averaged {{rvGrassRound}} per ton and alfalfa {{rvAlfRound}} per ton. At 1.8 bales per ton (1,100 lb bales), a grass bale works out to about {{rvGrassBale1100}} and an alfalfa bale to about {{rvAlfBale1100}}.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Grass $/ton</th><th>880 lb bale (2.3 per ton)</th><th>1,100 lb bale (1.8 per ton)</th><th>1,584 lb bale (1.3 per ton)</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>{{rvGrassRound}}</td><td>{{rvGrassBale880}}</td><td>{{rvGrassBale1100}}</td><td>{{rvGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>{{dkGrassRound}}</td><td>{{dkGrassBale880}}</td><td>{{dkGrassBale1100}}</td><td>{{dkGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>{{psGrassRound}}</td><td>{{psGrassBale880}}</td><td>{{psGrassBale1100}}</td><td>{{psGrassBale1584}}</td></tr></tbody></table></div><p class=\"note\">Simple average of large round bale lots in each auction's latest USDA AMS report. Single lots sell well above or below the average depending on quality and test.</p><p>Small squares go the other way, since they are usually quoted by the bale. Take any per-bale quote. At 36 bales a ton, the ton price is 36 times the bale price. If the bales really weigh 45 lb, there are 44.4 in a ton, so the same bale price works out to about 23% more per ton than you thought. Texas A&amp;M ran the round bale version: at $50 a bale, the cost was $177.56 a ton for a 563 lb 4x4 and $63.13 a ton for a 1,584 lb 5x6.</p><p>Compare any per-bale quote with current auction averages on the <a href=\"/hay-prices/\">hay prices</a> page or the <a href=\"/hay-prices/alfalfa/\">alfalfa hay price</a> page before you agree to it.</p></div>",
+      "sub": "Live USDA Market News averages for large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports"
+    },
+    {
+      "id": "by-region",
+      "title": "How many bales are in a ton of hay by region and state",
+      "html": "<div class=\"prose\"><p>The bale count per ton does not follow state lines, but how hay is sold does. In Hancock's survey, every grower who answered from west of Interstates 29 and 35 sold small squares only by the ton. East of that line, only one grower sold only by the ton, and over 75% of all growers sold mainly by the bale. So in the West you mostly get a ton price and the bale count is the seller's problem. In the East you usually get a bale price and need the count to know what you are paying.</p><p>The survey also looked at truck loads. Loads of two-string bales under 60 lb ran 525 to 756 bales and averaged nearly 32,000 lb, about 16 tons. Loads of 60 to 80 lb bales ran 430 to 640 bales and averaged over 36,000 lb, about 18 tons. Most states cap cargo at about 45,000 lb a load.</p><p>The three hay auctions BarnTicker tracks, in Iowa, South Dakota and Minnesota, all report large round and square bales in dollars per ton. For current averages by state see <a href=\"/hay-prices/iowa/\">Iowa hay prices</a>, <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a>, <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> and <a href=\"/hay-prices/texas/\">Texas hay prices</a>.</p><p>Round bale sizes do not change much by region either. Ohio State lists 4x5 and 4x6 as the common round bale sizes, and the Texas A&amp;M and Missouri tables cover the same range. What changes from farm to farm is the density each baler and operator gets, so your own bale weights matter more than any regional average.</p></div>"
+    },
+    {
+      "id": "winter",
+      "title": "How many tons, and how many bales, you need for winter",
+      "html": "<div class=\"prose\"><p>Plan in tons first, then convert to bales. <a href=\"https://extension.psu.edu/how-much-does-that-bale-really-weigh-feeding-and-fertilizer-implications\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> gives this example: 25 beef cows eating about 30 lb of hay a day for a 150-day winter need 112,500 lb, or 56.25 tons. With loose 706.5 lb bales that is 159 bales. With really tight 942 lb bales it is 120.</p><p>Then allow for loss. <a href=\"https://ask.ifas.ufl.edu/publication/AN326\" target=\"_blank\" rel=\"noopener\">University of Florida IFAS</a> figures 10% storage loss and 5% feeding loss in its round bale example, and says storage loss runs from 5% inside a building to 29% for bales on the ground with no cover. At 10% plus 5%, a 1,000 lb bale delivers only 855 lb to the cows. Add that loss to your tons before you divide by bale weight.</p><p>Quick plan for the 25 cows: 56.25 tons, plus about 15% for loss, is roughly 65 tons. At 1.8 bales per ton (1,100 lb bales) that is about 118 bales. For how long a bale lasts once it is out in the feeder, see <a href=\"/learn/hay-prices/how-long-does-a-hay-bale-last/\">how long does a hay bale last</a>. To estimate how many bales your own fields will make, see <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">how many bales of hay per acre</a>.</p></div>"
+    },
+    {
+      "id": "weigh",
+      "title": "Weigh your bales to get the real count",
+      "html": "<div class=\"prose\"><p>Guesses are often wrong by a lot. In a Wisconsin study, <a href=\"https://fyi.extension.wisc.edu/forage/files/2014/01/Weigh-Your-Hay-Now-Save-Money-Later_fact-sheet.pdf\" target=\"_blank\" rel=\"noopener\">University of Wisconsin-Madison Extension</a> educators weighed bales in 80 trials on 27 farms from 2012 to 2014. Farmers and experts missed the real weight by about 100 lb on average, up or down. Missouri's forage specialists say guessing errors run 15 to 20%. On a 1,000 lb bale, a 100 lb miss changes the count from 2.0 to 2.2 bales per ton.</p><ul><li><b>Truck scale.</b> Weigh the truck and trailer empty and loaded at a grain elevator, truck stop or co-op. Texas A&amp;M says this usually costs less than $10 for both weights. Divide the net weight by the number of bales.</li><li><b>Portable scales.</b> The Wisconsin team set a wood cradle across two manure spreader scales and weighed each bale on it. Borrowed load cells under a platform work the same way.</li><li><b>Several bales, not one.</b> The Wisconsin trials used three random bales from each crop and cutting. Texas A&amp;M also says to weigh hay from different fields or varieties separately.</li></ul><p>Once you have an average, write it down by field and cutting. Then 2,000 divided by that number is your real bales per ton, and you can quote or check prices with confidence.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many bales are in a ton of hay?",
+      "It depends on bale weight: divide 2,000 by the weight of one bale. That is about 36 small squares at 55 lb, 2.3 round bales at 880 lb, or 1.3 round bales at 1,584 lb."
+    ],
+    [
+      "How many bales of hay are in a ton of small squares?",
+      "Usually 33 to 50. Most growers in a UGA-led survey made two-string bales of 40 to 60 lb, and the average was 55.5 lb, or 36 bales per ton. Heavy three-string bales can be 25 a ton or fewer."
+    ],
+    [
+      "How many bales in a ton of hay for round bales?",
+      "About 1.2 to 4.4 bales per ton of dry matter, from a tight 5x6 to a loose 4x4, using University of Missouri Extension weights. A common 4x5 is roughly 2.1 to 2.8."
+    ],
+    [
+      "Is it cheaper to buy hay by the bale or by the ton?",
+      "Buying by the ton lets you compare prices fairly. A per-bale price hides the weight: at $50 a bale, Texas A&amp;M found the cost ranged from $63.13 to $177.56 a ton depending on bale size."
+    ],
+    [
+      "Does wet hay change how many bales are in a ton?",
+      "Yes. Water adds weight, so fewer wet bales make a scale ton, but each holds less feed. At 15% moisture a ton of hay holds 1,700 lb of dry matter."
+    ]
+  ],
+  "faqTitle": "Bales per ton questions",
+  "sources": [
+    {
+      "name": "University of Missouri Extension, The skinny on what your hay bales really weigh (Feb 19, 2025): round bale dry matter weights by density, press test, guessing error",
+      "url": "https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife FORAGEFAX, Jason Banta, Bale weight: how important is it? (June 2022): round and large square bale weights, density example, price per ton at $50 a bale, weighing methods",
+      "url": "https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/"
+    },
+    {
+      "name": "UGA, Dennis Hancock, Progressive Forage (May 2018): small square bale survey, selling by bale vs ton, truck loads",
+      "url": "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf"
+    },
+    {
+      "name": "Ohio State University Extension, Purchasing hay equipment: balers, ANR-0223 (Mar 4, 2026): small square bale dimensions",
+      "url": "https://cfaes.osu.edu/fact-sheet/purchasing-hay-equipment-balers"
+    },
+    {
+      "name": "Penn State Extension, Barkley and Meinen, How much does that bale really weigh? (updated Nov 17, 2025): 25 cow winter feeding example",
+      "url": "https://extension.psu.edu/how-much-does-that-bale-really-weigh-feeding-and-fertilizer-implications"
+    },
+    {
+      "name": "University of Florida IFAS, Hersom, Thrift and Yelich, Implications of round bale dimensions on hay use (AN326): storage and feeding loss",
+      "url": "https://ask.ifas.ufl.edu/publication/AN326"
+    },
+    {
+      "name": "University of Wisconsin-Madison Extension, Blazek, Johnson and Wiegand, Weigh your hay now, save money later (2017): bale weight trials",
+      "url": "https://fyi.extension.wisc.edu/forage/files/2014/01/Weigh-Your-Hay-Now-Save-Money-Later_fact-sheet.pdf"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up, usually the same evening or the next morning. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "small-square-hay-bales",
+    "loading-small-square-bales",
+    "round-bales-bermuda-hay"
+  ],
+  "schema": "Article",
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+}

@@ -1,0 +1,135 @@
+{
+  "path": "/learn/cattle-prices/how-many-acres-per-cow-for-grazing/",
+  "kind": "article",
+  "kw": "how many acres per cow for grazing",
+  "title": "How Many Acres per Cow for Grazing? Simple Formula & Chart",
+  "desc": "How many acres per cow for grazing? About 1.5 to 5 acres a pair on good Eastern pasture, 20 or more on dry range. Formula, calculator and state examples.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Acres per cow for grazing",
+      "/learn/cattle-prices/how-many-acres-per-cow-for-grazing/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "How many acres per cow for grazing?",
+  "h1plain": "How many acres per cow for grazing?",
+  "lede": "How many acres per cow for grazing depends on two things: how much forage your ground grows and how much of it your cattle eat. Extension figures run from about 1.5 to 2.5 acres per cow-calf pair on improved Alabama pasture, 3 to 5 acres on Missouri fescue, and 20 acres or more per animal unit on dry Texas range. Below is the formula, a fill-in calculator, a worked example, and what rotational grazing does to the number.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From university extension publications",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "formula",
+      "title": "How many acres per cow for grazing: the formula",
+      "html": "<div class=\"prose\"><p>Every extension stocking rate method comes down to one division: how much forage the cow eats, divided by how much forage an acre gives her. Here it is in the form <a href=\"https://extension.missouri.edu/news/know-your-farms-carrying-capacity-when-raising-beef\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension</a> uses for cow-calf pairs:</p><p><b>Acres per cow = forage the cow eats in the season (lb) ÷ (forage grown per acre (lb) x utilization %)</b></p><p>Three numbers go into it, and each one can be looked up or measured:</p><ul><li><b>What the cow eats.</b> Missouri figures a dry cow eats about 2% of her body weight in forage dry matter a day and a lactating cow about 3%. A 1,200 lb cow nursing a calf eats about 36 lb a day, or about 13,140 lb over a full year.</li><li><b>What an acre grows.</b> This is pounds of dry matter per acre per year. Missouri says strong fescue stands can produce up to 4 tons an acre (about 8,000 lb); its example uses 7,500 lb. Western rangeland grows a fraction of that.</li><li><b>Utilization.</b> The share of that forage your cattle actually eat. The rest gets trampled, fouled, eaten by insects and wildlife, or left on purpose so the plants regrow. Missouri puts continuous grazing at about 30% and well-run rotations at 65% or more.</li></ul><p>Cows per acre is just the flip side: <b>cows per acre = 1 ÷ acres per cow</b>. Two acres per cow is 0.5 cows per acre.</p><p>Rangeland specialists say the same thing in animal units. <a href=\"https://extension.okstate.edu/fact-sheets/stocking-rate-determination-on-native-rangeland.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State University Extension</a> defines one animal unit (AU) as a 1,000 lb dry cow eating 26 lb of dry forage a day, which makes an animal unit month (AUM) 780 lb and an animal unit year 9,360 lb. North Dakota State uses a 1,000 lb cow with a calf at her side, eating 30 lb a day or 913 lb a month. Use whichever your state's extension office uses, because their production tables are built around it.</p></div>",
+      "src": "Sources: University of Missouri Extension (Dec 1, 2026); Oklahoma State University Extension NREM-2886 (Mar 2017)"
+    },
+    {
+      "id": "calculator",
+      "title": "Acres per cow calculator: fill in your own numbers",
+      "html": "<div class=\"prose\"><p>Work down the steps with a pencil. Each line uses the answer from the line above.</p><div class=\"tbl\"><table><thead><tr><th>Step</th><th>What to fill in</th><th>Example (Missouri fescue)</th></tr></thead><tbody><tr><td>1. Cow weight</td><td>Average weight of your cows, lb</td><td>1,200 lb</td></tr><tr><td>2. Daily intake</td><td>Weight x 0.03 if nursing a calf, x 0.02 if dry</td><td>36 lb a day</td></tr><tr><td>3. Grazing days</td><td>Days the cows are on pasture this year</td><td>365 days</td></tr><tr><td>4. Forage needed</td><td>Daily intake x grazing days</td><td>13,140 lb</td></tr><tr><td>5. Forage grown</td><td>lb dry matter per acre per year (soil survey, NRCS, extension, or your own clippings)</td><td>7,500 lb</td></tr><tr><td>6. Utilization</td><td>About 25 to 30% continuous, 35% with 4 paddocks, 50% with 8, 65% with 12</td><td>35% (4 paddocks)</td></tr><tr><td>7. Usable forage</td><td>Step 5 x step 6</td><td>2,625 lb an acre</td></tr><tr><td>8. Acres per cow</td><td>Step 4 ÷ step 7</td><td>5.0 acres</td></tr><tr><td>9. Cows per acre</td><td>1 ÷ step 8</td><td>0.2 cows per acre</td></tr></tbody></table></div><p>For a herd, multiply step 8 by the number of cows, or divide your grazing acres by step 8 to see how many cows the place carries. Missouri's 300 acre example lands on about 60 cow-calf pairs with four paddocks, which is the 5 acres a pair in the table.</p><p>Want a faster read? The table below runs step 8 for a 1,200 lb nursing cow grazing all year (13,140 lb of forage). Pick the row closest to what your ground grows and the column for how you graze.</p><div class=\"tbl\"><table><thead><tr><th>Forage grown per acre</th><th>25% use</th><th>35% use</th><th>50% use</th><th>65% use</th></tr></thead><tbody><tr><td>2,000 lb</td><td>26.3</td><td>18.8</td><td>13.1</td><td>10.1</td></tr><tr><td>4,000 lb</td><td>13.1</td><td>9.4</td><td>6.6</td><td>5.1</td></tr><tr><td>6,000 lb</td><td>8.8</td><td>6.3</td><td>4.4</td><td>3.4</td></tr><tr><td>8,000 lb</td><td>6.6</td><td>4.7</td><td>3.3</td><td>2.5</td></tr></tbody></table></div><p class=\"note\">Acres per cow, our calculation from Missouri Extension's intake and utilization figures. Grazing only part of the year? Multiply by your grazing days ÷ 365. A cow on grass for 180 days on 4,000 lb ground at 35% needs about 9.4 x 180 ÷ 365 = 4.6 acres.</p><p>Heavier cows need more ground. North Dakota State's table steps a cow with calf from 30 lb a day at 1,000 lb to 35 lb at 1,200 lb and 41 lb at 1,500 lb. Keep the bull, replacement heifers and calves in mind too. Oklahoma State suggests counting each cow as 1.4 animal units on rangeland to cover them.</p></div>"
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: how many grazing acres per cow on 300 acres",
+      "html": "<div class=\"prose\"><p>Take Missouri's farm: 300 acres of good fescue growing about 7,500 lb of dry matter an acre, run as cow-calf pairs with 1,200 lb cows. Each pair needs about 13,140 lb of forage a year. Only the utilization changes.</p><div class=\"tbl\"><table><thead><tr><th>How it's grazed</th><th>Utilization</th><th>Usable lb per acre</th><th>Acres per pair</th><th>Pairs on 300 acres</th></tr></thead><tbody><tr><td>One pasture, continuous</td><td>30%</td><td>2,250</td><td>5.8</td><td>51</td></tr><tr><td>4 paddocks</td><td>35%</td><td>2,625</td><td>5.0</td><td>60</td></tr><tr><td>12 paddocks</td><td>65%</td><td>4,875</td><td>2.7</td><td>111</td></tr></tbody></table></div><p class=\"note\">The 4 and 12 paddock rows are Missouri's results. The continuous row is our math with Missouri's 30% figure.</p><p>Same grass, same soil, same cows. Going from one big pasture to 12 paddocks roughly doubles the herd the farm carries, because the cattle eat more of what grows instead of walking it down. That is also why Missouri warns that its common rule of thumb of 3 acres per pair in the fescue belt is only a starting point. On 300 acres grazed continuously, 3 acres a pair would put 100 pairs on ground that grows feed for about 51.</p><p>Now the dry side. Texas A&amp;M AgriLife's <a href=\"https://agrilifeextension.tamu.edu/wp-content/uploads/2026/03/Rangeland-Risk-Management-for-Texans-Using-Forage-Harvest-Efficiency-to-Determine-Stocking-Rate.pdf\" target=\"_blank\" rel=\"noopener\">harvest efficiency paper</a> works an example for rangeland growing 1,900 lb of forage an acre a year. At 26 lb a day, one animal unit eats 9,490 lb a year. At a moderate 25% harvest efficiency, cattle eat 475 lb an acre, and that works out to 20 acres per animal unit. A bigger cow with a calf needs more than that.</p><p>Before you buy cows to fill the place, price them out on the <a href=\"/cattle-prices/\">cattle prices</a> page, and check what a short year costs you in hay on the <a href=\"/hay-prices/\">hay prices</a> page. At {{rvName}} on {{rvDate}}, large round grass hay averaged {{rvGrassRound}} a ton.</p></div>"
+    },
+    {
+      "id": "rotational",
+      "title": "How many cows per acre with rotational grazing",
+      "html": "<div class=\"prose\"><p>Rotational grazing raises how many cows per acre the farm can carry because it raises utilization. <a href=\"https://www.ndsu.edu/agriculture/extension/publications/determining-carrying-capacity-and-stocking-rates-range-and-pasture-north\" target=\"_blank\" rel=\"noopener\">North Dakota State University Extension</a> gives a handy rule: for every 1% gain in harvest efficiency, carrying capacity goes up 4%. Its table turns that into multipliers.</p><div class=\"tbl\"><table><thead><tr><th>Harvest efficiency</th><th>Carrying capacity vs 25%</th></tr></thead><tbody><tr><td>25%</td><td>1.00 x</td></tr><tr><td>30%</td><td>1.20 x</td></tr><tr><td>35%</td><td>1.40 x</td></tr><tr><td>40%</td><td>1.60 x</td></tr><tr><td>50%</td><td>2.00 x</td></tr></tbody></table></div><p>North Dakota uses 25% for native range grazed season-long and 30% for tame grass and legume pasture as starting points. Missouri's numbers show how far paddocks move it on fescue: about 30% continuous, 35% with 4 paddocks, about 50% with 8, 65% with 12, and often over 70% with 24 or more.</p><p>So how many acres per cow for rotational grazing? Take your continuous-grazing answer and divide it by the multiplier. If a pair needs 10 acres on season-long range at 25%, a rotation that gets to 35% brings it to about 10 ÷ 1.4 = 7.1 acres. A cow on 5.8 acres of continuously grazed fescue needs about 2.7 acres on a 12 paddock rotation, which is 0.37 cows per acre instead of 0.17.</p><p>The gain is not free. More paddocks mean more fence, more water points and more moves. And the extra cows only work if you keep resting the paddocks. Stocking for 65% utilization and then grazing continuously is overgrazing.</p></div>"
+    },
+    {
+      "id": "intensive",
+      "title": "How many cows per acre on intensive grazing: stocking rate vs density",
+      "html": "<div class=\"prose\"><p>On intensive or rotational grazing you will hear two numbers that sound alike. <a href=\"https://fieldreport.caes.uga.edu/publications/B1568/understanding-stocking-rate-in-pasture-systems/\" target=\"_blank\" rel=\"noopener\">University of Georgia Extension</a> separates them:</p><ul><li><b>Stocking rate</b> is acres for the whole grazing system divided by the number of animals. It is the number that has to match what the land grows.</li><li><b>Stocking density</b> is the acres in the paddock the cattle are in right now, divided by the number of animals.</li></ul><p>UGA's example: 15 cows on 60 acres is 4 acres per cow. Split the 60 acres into four 15 acre paddocks and put all 15 cows in one at a time, and the stocking rate is still 4 acres per cow, but the stocking density is 1 acre per cow. When someone says they run 10 cows per acre on intensive grazing, they almost always mean density in the paddock the herd is in that day, not how many the farm carries.</p><p>To size a paddock, <a href=\"https://extension.psu.edu/four-steps-to-rotational-grazing\" target=\"_blank\" rel=\"noopener\">Penn State Extension</a> multiplies acres per animal unit by the animal units in the herd. Its example herd is thirty 1,300 lb cows with calves plus a 2,000 lb bull, about 50 AU. With roughly 1,000 lb of dry matter an acre to graze (7 inches down to 4) and a 3 day grazing period, it allows 0.1 acre per AU, so each paddock is 5 acres. That is 10 animal units per acre of density for three days.</p><p>Penn State counts paddocks this way: <b>(longest rest period ÷ days per grazing) + 1</b>. With 35 days of summer rest and 3 day grazings, that is 35 ÷ 3 + 1, or 13 paddocks. Its suggested rest runs from 10 to 14 days in a cool, moist spring to 40 to 60 days in a hot, dry summer. Penn State figures about 300 lb of forage per acre-inch on its pastures, so a ruler in the paddock tells you roughly what is there to graze.</p></div>"
+    },
+    {
+      "id": "by-state",
+      "title": "Typical acres per cow by state",
+      "html": "<div class=\"prose\"><p>These are published examples, not limits. Each comes from a different method and a different cow, so read the notes before you compare them.</p><div class=\"tbl\"><table><thead><tr><th>State or region</th><th>Published figure</th><th>Basis</th></tr></thead><tbody><tr><td>Alabama</td><td>1.5 to 2.5 acres per cow-calf pair</td><td>1,300 lb nursing cow with a 350 lb calf, by forage and region</td></tr><tr><td>Missouri (fescue)</td><td>3 acres per pair rule of thumb; 2.7 to 5 acres in the worked example</td><td>1,200 lb nursing cow, 7,500 lb forage an acre</td></tr><tr><td>Oklahoma (tallgrass range)</td><td>About 6 acres per AU, about 8.3 acres per cow with 1.4 AU per cow</td><td>Our math on OSU's 1,000 acre, 6,360 lb an acre, year-round example</td></tr><tr><td>North Dakota (loamy range)</td><td>1.85 acres per month per cow with calf</td><td>1,300 lb cow, 25% harvest efficiency, MLRA 53B example</td></tr><tr><td>Texas (rangeland)</td><td>20 acres per AU</td><td>1,900 lb forage an acre, 25% harvest efficiency example</td></tr></tbody></table></div><p>The <a href=\"https://www.aces.edu/blog/topics/farming/stocking-rates/\" target=\"_blank\" rel=\"noopener\">Alabama Extension table</a> is the most detailed for the humid South. Bermudagrass carries a pair on about 1.5 acres anywhere in the state. Tall fescue and bahiagrass need about 2 acres, dallisgrass in the Black Belt about 2.5, and cool-season annuals like ryegrass, small grains and clovers about 2 to 2.2. Alabama adds that weather and management move the real number from year to year.</p><p>North Dakota's figure is per month because cattle graze there for part of the year. A 1,300 lb cow with calf on that ground for a 5.5 month season needs about 1.85 x 5.5 = 10.2 acres. The same publication gives loamy upland range in MLRA 53 at 0.66 AUM an acre, so ground on poorer shallow or claypan sites takes far more.</p><p>For the West, the answer is usually counted in tens of acres. Texas A&amp;M's 1,900 lb example is a typical middle case. Ground that grows half that needs about twice the acres.</p><p>Cattle markets in these states: <a href=\"/cattle-prices/alabama/\">Alabama cattle prices</a>, <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> and <a href=\"/cattle-prices/texas/\">Texas cattle prices</a>. For sale barns, see <a href=\"/livestock-auctions/missouri/springfield/\">Springfield, MO</a>, <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo, TX</a> and <a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre, SD</a>.</p></div>"
+    },
+    {
+      "id": "adjust",
+      "title": "When to change your number",
+      "html": "<div class=\"prose\"><p>A stocking rate is a starting point you check every season, not a number you set once. A few situations call for a new calculation:</p><ul><li><b>Drought or a short spring.</b> Forage grown per acre drops, so acres per cow goes up by the same share. Half the grass means twice the acres or half the cows. Decide early whether to buy hay, rent ground or sell cows.</li><li><b>Bigger cows.</b> A herd that has grown from 1,100 lb to 1,400 lb cows eats more on the same acres. North Dakota's table puts a 1,400 lb cow with calf at 1.29 AU versus 1.07 for an 1,100 lb cow, about 20% more feed.</li><li><b>Calves getting bigger.</b> UGA lists a cow with calf at 1.20 to 1.60 AU and a weaned calf at 0.50 to 0.70. Late in the season a big calf is eating real grass. See <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a>.</li><li><b>More paddocks.</b> If you add cross fence and water, rework the math with the higher utilization, and give it a season of observation before adding cows.</li></ul><p>Culling is the quickest way to bring a herd back in line with the grass. Open, old or hard-doing cows go first; <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what is a cull cow</a> covers how they sell. For winter, count hay in pounds: <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a> and <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">how many bales of hay per acre</a> help you plan hay ground. More cattle guides are in <a href=\"/learn/cattle-prices/\">Learn: cattle prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many acres does a cow need for grazing?",
+      "It depends on how much forage your land grows and how you graze it. Alabama Extension puts a cow-calf pair at 1.5 to 2.5 acres on improved Southern pasture. Missouri uses 3 acres a pair as a fescue-belt starting point. On Texas rangeland growing 1,900 lb an acre, Texas A&amp;M works out 20 acres per animal unit."
+    ],
+    [
+      "How many cows per acre for grazing on good pasture?",
+      "On strong improved pasture, roughly 0.2 to 0.6 cows per acre. Alabama's bermudagrass figure of 1.5 acres a pair is about 0.6 pairs per acre (Alabama lists 0.60). Missouri's fescue example ranges from 0.17 pairs per acre grazed continuously to 0.37 on 12 paddocks."
+    ],
+    [
+      "How many acres per cow for rotational grazing?",
+      "Divide your continuous-grazing acres by the gain in utilization. North Dakota State says each 1% rise in harvest efficiency adds 4% carrying capacity, so going from 25% to 35% carries 1.4 times as many cows. In Missouri's fescue example, 12 paddocks cut the need to about 2.7 acres per pair."
+    ],
+    [
+      "How many cows per acre on rotational grazing paddocks?",
+      "In a single paddock you may see 10 or more animal units per acre for a few days. That is stocking density. Penn State's example puts 50 AU on a 5 acre paddock for 3 days. The farm-wide stocking rate is still set by what all the paddocks grow."
+    ],
+    [
+      "Does a bigger cow need more acres?",
+      "Yes. North Dakota State counts a 1,000 lb cow with calf as 1.00 AU eating 30 lb a day and a 1,400 lb cow with calf as 1.29 AU eating 39 lb a day. Multiply your acres per AU by your cow's AU value."
+    ]
+  ],
+  "faqTitle": "Acres per cow questions",
+  "sources": [
+    {
+      "name": "University of Missouri Extension, Know your farm's carrying capacity when raising beef (Dec 1, 2026): intake by body weight, forage yield, utilization by paddock number, 300 acre example, 3 acre rule of thumb",
+      "url": "https://extension.missouri.edu/news/know-your-farms-carrying-capacity-when-raising-beef"
+    },
+    {
+      "name": "Oklahoma State University Extension, Bidwell, Elmore and Hickman, Stocking Rate Determination on Native Rangeland, NREM-2886 (Mar 2017): animal unit definitions, 25% harvest efficiency, 1,000 acre example, 1.4 AU per cow",
+      "url": "https://extension.okstate.edu/fact-sheets/stocking-rate-determination-on-native-rangeland.html"
+    },
+    {
+      "name": "North Dakota State University Extension, Meehan, Sedivec, Printz and Brummer, Determining Carrying Capacity and Stocking Rates for Range and Pasture in North Dakota, R1810 (Nov 2018, reviewed Apr 2024): AU by cow weight, harvest efficiency multipliers, acres per month example",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/determining-carrying-capacity-and-stocking-rates-range-and-pasture-north"
+    },
+    {
+      "name": "Alabama Cooperative Extension System, Mullenix, Dillard and Thompson, Stocking Rates for Cow-Calf Operations in Alabama, ANR-2554 (reviewed May 2025): acres per pair by forage and region",
+      "url": "https://www.aces.edu/blog/topics/farming/stocking-rates/"
+    },
+    {
+      "name": "University of Georgia Extension, Bulletin 1568, Understanding Stocking Rate in Pasture Systems (Aug 2024): stocking rate vs density, AU ranges",
+      "url": "https://fieldreport.caes.uga.edu/publications/B1568/understanding-stocking-rate-in-pasture-systems/"
+    },
+    {
+      "name": "Penn State Extension, Williams and Hall, Four Steps to Rotational Grazing (1996): paddock size and number, rest periods, 50 AU example",
+      "url": "https://extension.psu.edu/four-steps-to-rotational-grazing"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife Extension, Hanselka, White and Holechek, Using Forage Harvest Efficiency to Determine Stocking Rate, E-128: 26 lb per AU per day, 25% harvest efficiency, 20 acres per AU example",
+      "url": "https://agrilifeextension.tamu.edu/wp-content/uploads/2026/03/Rangeland-Risk-Management-for-Texans-Using-Forage-Harvest-Efficiency-to-Determine-Stocking-Rate.pdf"
+    }
+  ],
+  "sourcesNote": "Hay prices come from USDA AMS Market News reports and update after each new report. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "beef-heifers-rangeland",
+    "hereford-heifers-pasture",
+    "beef-cows-grazing"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

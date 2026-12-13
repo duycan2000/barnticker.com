@@ -1,0 +1,151 @@
+{
+  "path": "/learn/cattle-prices/what-is-grazing-cattle/",
+  "kind": "article",
+  "kw": "what is grazing cattle",
+  "title": "What Is Grazing Cattle? 5 Systems and Easy Lease Rate Math",
+  "desc": "What is grazing cattle? Cattle that harvest their own forage on pasture. Intake math, rotational, strip and bale grazing, and how much to charge per AUM.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "What is grazing cattle",
+      "/learn/cattle-prices/what-is-grazing-cattle/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "What is grazing cattle?",
+  "h1plain": "What is grazing cattle?",
+  "lede": "What is grazing cattle? It means cattle that gather their own feed, eating grass and legumes standing in a pasture or on range instead of hay or grain brought to them. Grazing can cut feed cost sharply: Missouri Extension found strip-grazed milo cost about $0.45 per cow per day against $1.18 for hay. Below is how much a grazing cow eats, how continuous, rotational, strip and bale grazing compare, when grazing harms land, and how to price a grazing lease.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From extension, USDA and NRCS sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "definition",
+      "title": "What is grazing cattle? A plain definition",
+      "html": "<div class=\"prose\"><p>Grazing cattle are cattle that harvest their own feed. Instead of a tractor cutting, baling and hauling forage to them, the cows walk the pasture or range and eat the grass and legumes standing in the field. Cattle grazing is simply that act, and a grazing system is the plan for where the cattle are, for how long, and how many of them.</p><p>So what does grazing cattle mean on a real farm? It usually means a cow-calf herd on pasture from spring to fall, yearlings put on grass to gain weight before they go to a feedlot, or a herd turned onto crop residue or stockpiled grass after harvest. The opposite is a drylot or feedlot, where every pound of feed is delivered.</p><p>What does cattle grazing mean for the money side? When the animal does the harvesting, feed can cost far less. University of Missouri Extension put numbers on this for winter feed: strip-grazed milo cost about $0.45 per cow per day, while fescue-clover hay for a 1,200 lb cow eating 36 lb a day cost $1.18, more than 2.6 times as much. Each extra day a herd grazes instead of eating hay saves that difference on every cow.</p><p>Grazing also ties into when you sell. If pasture is running short and you are deciding when to pull calves, see <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a>.</p></div>",
+      "src": "Source: University of Missouri Extension G2079 (Apr 2024, reviewed Mar 2026)"
+    },
+    {
+      "id": "how-much-a-cow-eats",
+      "title": "How much forage a grazing cow eats",
+      "html": "<div class=\"prose\"><p>Every grazing decision starts with one number: how much the herd eats in a day. <a href=\"https://extension.umn.edu/agriculture/animals-and-livestock/dairy/grazing-and-pasture-management-for-cattle\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> says cows eat between 2 and 4% of their body weight in dry matter every day. For planning, it uses 4%, because a cow will either eat or trample that much on pasture.</p><p><b>Forage per cow per day (lb dry matter) = body weight x 0.04</b></p><p>A 1,400 lb cow uses 56 lb of dry matter a day. Ten of them use 560 lb. Then divide what the pasture holds by what the herd uses:</p><p><b>Days of grazing = (lb dry matter per acre x acres) ÷ herd lb per day</b></p><p>Minnesota's example: a 5-acre pasture with 2,500 lb of dry matter per acre feeds ten 1,400 lb cows for about 22 days. Here is the same math on a bigger place. Forty 1,200 lb cows use 48 lb each, or 1,920 lb a day. A 30-acre pasture of average density that stands 8 inches tall holds about 2,400 lb per acre (8 x 300), so 72,000 lb in total. That is 37 days of grazing.</p><p>To estimate the pasture, Minnesota has you take about 30 yardstick readings across the field, average the height, and multiply by the pounds per inch for the stand:</p><div class=\"tbl\"><table><thead><tr><th>Stand</th><th>lb dry matter per acre per inch</th><th>8-inch stand</th></tr></thead><tbody><tr><td>Thin</td><td>150</td><td>1,200 lb</td></tr><tr><td>Average</td><td>300</td><td>2,400 lb</td></tr><tr><td>Thick</td><td>450</td><td>3,600 lb</td></tr></tbody></table></div><p>Rangeland people count in animal units instead. <a href=\"https://www.ndsu.edu/agriculture/extension/publications/determining-pasture-rental-rates\" target=\"_blank\" rel=\"noopener\">NDSU Extension</a> defines one animal unit (AU) as a 1,000 lb cow with a calf up to 6 months old, eating 26 lb of oven-dry or 30 lb of air-dry forage a day. One animal unit month (AUM) is what that pair eats in a month. Bigger animals count for more:</p><div class=\"tbl\"><table><thead><tr><th>Animal</th><th>Animal unit equivalent</th><th>Air-dry lb per day</th></tr></thead><tbody><tr><td>1,000 lb cow, dry</td><td>0.92</td><td>28</td></tr><tr><td>1,000 lb cow with calf</td><td>1.00</td><td>30</td></tr><tr><td>1,200 lb cow with calf</td><td>1.15</td><td>35</td></tr><tr><td>1,400 lb cow with calf</td><td>1.29</td><td>39</td></tr><tr><td>Mature bull</td><td>1.40</td><td>42.5</td></tr><tr><td>Weaned calf to yearling</td><td>0.60</td><td>18</td></tr><tr><td>Yearling, 600 to 800 lb</td><td>0.70</td><td>21</td></tr></tbody></table></div><p>Notice how far a modern cow is from the textbook 1,000 lb animal unit. A 1,400 lb cow with a calf eats 29% more than the standard unit, so a pasture rated for 100 AU only carries about 77 of those pairs.</p></div>",
+      "src": "Sources: University of Minnesota Extension; NDSU Extension R1823 (rev. May 2022)"
+    },
+    {
+      "id": "grazing-systems",
+      "title": "Continuous vs rotational cattle grazing",
+      "html": "<div class=\"prose\"><p>When people ask what is cattle grazing in practice, the answer depends on how often the cattle move. Minnesota Extension describes three common systems:</p><ul><li><b>Continuous grazing.</b> One pasture, and the cattle have unrestricted access all season. Least labor and fencing, but lower forage quality and yields.</li><li><b>Simple rotational grazing.</b> More than one pasture. Cattle move so each pasture gets a rest period. Minnesota puts forage production and pasture condition about 20% higher than continuous.</li><li><b>Intensive rotational grazing.</b> Many small pastures, often called paddocks, with moves set by how fast the grass grows. Forage production and use per acre run 30 to 50% higher than continuous.</li></ul><p>What does 30% more forage mean in cattle? Take the 30-acre pasture above that fed 40 cows for 37 days. With 30% more usable forage from the same ground, that becomes about 48 days, or 11 more days before you open the next field or start on hay.</p><p>The trade is labor and fence. Rotational grazing needs more paddocks, water reachable from each one, and someone to move the cattle. A practical first step is a simple rotation: split one big pasture into three or four with electric wire, then add paddocks if the regrowth justifies the extra moves.</p></div>",
+      "src": "Source: University of Minnesota Extension"
+    },
+    {
+      "id": "strip-grazing",
+      "title": "What is strip grazing for cattle?",
+      "html": "<div class=\"prose\"><p>Strip grazing is the tightest form of rotation. A temporary electric fence gives the herd one strip of forage at a time, usually a day or a few days of feed, and the fence moves forward as they finish it. It is most often used on stockpiled fescue, annual forages or standing crops in fall and winter, when little grows back and the goal is to waste as little as possible.</p><p>Restricting the cattle is what makes it pay. In <a href=\"https://extension.missouri.edu/publications/g2079\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension research on strip-grazed milo</a>, utilization reached up to 75% of the total crop when the allotments kept cattle from loafing on the forage. Missouri gives a rough sense of how much feed different fields hold:</p><div class=\"tbl\"><table><thead><tr><th>Forage (Missouri example)</th><th>Cow-days per acre</th></tr></thead><tbody><tr><td>Milo, 105 bu/acre, strip-grazed at 75% use</td><td>about 400</td></tr><tr><td>Hay, about 3 tons per acre</td><td>about 180</td></tr><tr><td>Stockpiled fescue</td><td>often no more than 60</td></tr></tbody></table></div><p>How far do you move the fence? Missouri's method works for any field:</p><ol><li>Find cow-days per acre (usable lb per acre ÷ lb per cow per day).</li><li>Divide by the number of cows to get herd-days per acre.</li><li>Divide 43,560 square feet by herd-days per acre to get the area for one day.</li><li>Divide that area by the width of the field where the wire runs. That is how far to move the fence each day.</li></ol><p>Worked example on stockpiled fescue: 60 cow-days per acre and 40 cows gives 1.5 herd-days per acre. One day's strip is 43,560 ÷ 1.5 = 29,040 square feet. On a field 330 feet wide, move the wire 88 feet a day. On Missouri's milo at about 400 cow-days per acre, the same 40 cows need only about 4,356 square feet a day, so the wire moves about 13 feet.</p><p>Start with a generous strip for the first few days and watch what is left behind. If the cattle clean it up by noon and stand at the wire bawling, give more. If they leave a lot trampled, give less.</p></div>",
+      "src": "Source: University of Missouri Extension G2079"
+    },
+    {
+      "id": "bale-grazing",
+      "title": "What is bale grazing in cattle?",
+      "html": "<div class=\"prose\"><p>Bale grazing is winter feeding done in the pasture instead of the yard. According to <a href=\"https://www.canr.msu.edu/beef/uploads/files/E3497-Bale-Grazing-In-MI_2025-05-08_AA.pdf\" target=\"_blank\" rel=\"noopener\">Michigan State University Extension</a>, round bales are set out in rows or a grid before winter, and a temporary electric fence gives the herd access to a few bales at a time. You move the wire, not the hay, so the tractor stays parked most of the winter.</p><p>MSU suggests spacing bales 15 to 100 feet apart in rows, depending on how much fertility you want to put back on that ground and how well the field drains. Set the bales on their sides, not their ends, and set them all out in one day while the soil is firm enough to carry the equipment.</p><p>Here is MSU's worked example for 25 lactating 1,400 lb cows on a 3-day move:</p><ol><li>The ration works out to about 39 lb of hay per cow per day.</li><li>25 cows x 39 lb x 3 days = 2,925 lb.</li><li>Allow 12% for spoilage between baling and feeding: 3,324 lb.</li><li>At about 750 lb per 4x5 round bale, that is 4.5 bales, so open 5 bales per move.</li></ol><p>Some producers move the wire daily, some weekly. Longer moves mean more waste: MSU puts expected waste at 15% in its planning, and waste without bale rings can reach 40 to 50%. The upside is that the manure, urine and wasted hay stay on the field. Bale-grazed fields typically test higher in phosphorus, potassium, calcium and organic matter, and MSU says worn stands can be rebuilt into more productive ones after a few years. Soil test at least 3 months after feeding ends.</p><p>Bale grazing is not for every place. You need a frost-proof water source the cows can walk to, bales kept out of low spots, waterways and wetlands, and hay matched to the cows: MSU suggests 95 to 130 RFV, because cattle tend to overeat hay above 151 RFV. Young or thin cows should never run out of hay. For bale weights and price per bale, see <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a>.</p></div>",
+      "src": "Source: Michigan State University Extension E3497 (2025)"
+    },
+    {
+      "id": "why-grazing-is-bad",
+      "title": "Why is cattle grazing bad? When it is, and when it isn't",
+      "html": "<div class=\"prose\"><p>Cattle grazing gets a bad name from overgrazing: too many cattle on the same ground for too long, with no rest. The research points at how hard pasture is grazed more than at grazing itself.</p><p>A <a href=\"https://www.nrcs.usda.gov/publications/ceap-GrazingLands-2015-RotationalVsContinuousStockingComparisons-ConservationInsight.pdf\" target=\"_blank\" rel=\"noopener\">USDA NRCS review of rotational and continuous stocking</a> (Dec 2015) summarized the studies. Rotationally stocked pastures generally had more plant cover, better water infiltration and less runoff than continuously stocked ones. In one study it cites, annual soil loss was 15.5 times higher under continuous stocking than rotational, put down to compaction and thinner vegetation. Sediment loss was about 2 times higher and total phosphorus loss about 1.3 times higher under continuous stocking, and exposed streambanks were about 9 times greater.</p><p>The same review makes the bigger point plainly: grazing intensity matters more than whether you rotate. Continuous stocking combined with heavy grazing reduces cover and puts surface water at risk. Heavier grazing was linked to more sediment and nitrate loss, more streambank erosion and lower infiltration. And whatever system you run, controlling cattle access to creeks and rivers protects stream health.</p><p>Turned into rules you can use on your place:</p><ul><li>Set the stocking rate from the forage math above, not from how many cows you want to run.</li><li>Give pastures rest. Even a simple 3 or 4 paddock rotation beats one big pasture.</li><li>Fence or limit cattle access to streams, and move water and mineral away from creek banks.</li><li>Keep winter feeding and bale grazing off low spots and waterways.</li></ul><p>Done that way, grazing builds cover instead of stripping it. Bale grazing is a good example: the same cattle that would pack a feeding yard into mud spread nutrients across a field that needs them.</p></div>",
+      "src": "Source: USDA NRCS CEAP Conservation Insight (Dec 2015)"
+    },
+    {
+      "id": "how-much-to-charge",
+      "title": "How much to charge for cattle grazing",
+      "html": "<div class=\"prose\"><p>There is no single going rate, but there are standard ways to set a fair one. <a href=\"https://www.ndsu.edu/agriculture/extension/publications/determining-pasture-rental-rates\" target=\"_blank\" rel=\"noopener\">NDSU Extension</a> lays out five methods. Most landowners use one of the first three, and checking two against each other keeps both sides honest.</p><p><b>1. Per acre, from land value.</b> Multiply the land value by a rent-to-value ratio. NDSU cites 1.5 to 2% in the Midwest and 3.5 to 6% in the West. Using USDA NASS 2026 average pasture values:</p><div class=\"tbl\"><table><thead><tr><th>State</th><th>Pasture value per acre, 2026</th><th>Ratio</th><th>Rent per acre</th></tr></thead><tbody><tr><td>Iowa</td><td>$3,800</td><td>1.5 to 2%</td><td>$57 to $76</td></tr><tr><td>Montana</td><td>$940</td><td>3.5 to 6%</td><td>$33 to $56</td></tr></tbody></table></div><p>The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt\" target=\"_blank\" rel=\"noopener\">USDA NASS Land Values 2026 Summary</a> puts the US pasture average at $2,000 an acre, up 4.2% from 2025. Use your own county's value if you know it, not the state average.</p><p><b>2. Per AUM.</b> Total rent ÷ total AUMs the pasture can carry. NDSU's North Dakota examples: 1,000 acres renting for $17,300 that carries 625 AUMs comes to $27.68 per AUM. A better 1,000 acres at $31,100 carrying 744 AUMs comes to $41.80.</p><p><b>3. Per head per month.</b> Convert head to AUMs with the animal unit table: head x animal unit equivalent x months. NDSU's example: 100 cows of 1,200 lb (1.15) for 5.5 months is 632.5 AUMs, and 4 bulls (1.40) for 2.5 months add 14, for 646.5 AUMs. At $27.68 per AUM, one 1,200 lb pair costs about $31.83 a month (1.15 x $27.68). That is why a per-pair price should go up with cow size.</p><p><b>4. From hay prices.</b> NDSU's pasture quality factor method: hay price per ton x quality factor x animal unit equivalent = rent per AUM. Quality factors run from 0.22 for lush, high-protein pasture or cover crops to 0.10 for cornstalks with no regrowth; good green grass pasture is 0.18. NDSU's example: very good pasture (0.20) with $100 hay and a 1,400 lb pair (1.29) is $25.80 per AUM. For a current hay price, grass round bales averaged {{rvGrassRound}} a ton at the <a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> on {{rvDate}}; more auctions are on the <a href=\"/hay-prices/\">hay prices</a> page.</p><p><b>5. By gain.</b> Pay per pound of gain, using a break-even cost NDSU puts at $0.30 to $0.60 a pound. NDSU does not recommend this for cow-calf pairs on permanent Northern Plains pasture, so keep it for stockers and yearlings.</p><p>Whatever the number, write down who fixes fence, who supplies water and mineral, the stocking rate, and the dates. Those terms move the fair price as much as the grass does.</p></div>",
+      "src": "Sources: NDSU Extension R1823; USDA NASS Land Values 2026 Summary (Jul 31, 2026)"
+    },
+    {
+      "id": "grazing-and-prices",
+      "title": "Grazing cattle and what they sell for",
+      "html": "<div class=\"prose\"><p>Grazing and selling are linked by the forage budget. When the math above says a pasture has only a few weeks left, the choice is to buy hay, rent more grass or sell cattle. Weaned calves count as 0.60 of an animal unit and dry cows 0.92, so selling calves or culling open cows frees grass right away. If you are sorting the herd, see <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what is a cull cow</a>.</p><p>BarnTicker does not publish a price for grazing cattle as a class, and we do not type prices into guides. The live numbers come from USDA AMS Market News auction reports. We track {{barns}} barns across {{cattleStates}} cattle states, with {{reports}} reports read from {{firstReport}} to {{lastReport}}. Check the <a href=\"/cattle-prices/\">cattle prices</a> page for feeder steer, heifer and cow prices, or go straight to a state such as <a href=\"/cattle-prices/missouri/\">Missouri</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> or <a href=\"/cattle-prices/texas/\">Texas</a>.</p><p>Put the two together before you sell or buy. If a set of yearlings at 0.70 of an animal unit would cost $27.68 per AUM on rented grass, that is about $19.38 a head per month (0.70 x $27.68). Compare that with what the extra weight is worth on the latest report for your state. For more on reading those reports, start with the <a href=\"/learn/cattle-prices/\">cattle prices guides</a>, and for the feed side, <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">how many bales of hay per acre</a> a hayfield makes.</p></div>",
+      "src": "Source: USDA AMS Market News auction reports"
+    }
+  ],
+  "faq": [
+    [
+      "What does grazing cattle mean?",
+      "It means cattle that eat standing forage on pasture, range or crop residue, harvesting it themselves instead of being fed hay or grain. A grazing system is the plan for how many cattle are on which pasture and for how long."
+    ],
+    [
+      "What is strip grazing for cattle?",
+      "Strip grazing gives the herd one strip of forage at a time behind a movable electric wire, usually a day or a few days of feed. University of Missouri Extension found utilization of strip-grazed milo can reach 75% when the allotments are kept tight."
+    ],
+    [
+      "What is bale grazing in cattle?",
+      "Round bales are set out on pasture before winter, 15 to 100 feet apart per Michigan State University Extension, and a temporary electric fence opens a few bales at a time. Manure and leftover hay stay on the field."
+    ],
+    [
+      "Why is cattle grazing bad for land?",
+      "Mostly when it is too heavy. A USDA NRCS review found grazing intensity matters more than the stocking method, and continuous heavy grazing reduces cover, raises soil and sediment loss, and damages streambanks."
+    ],
+    [
+      "How much should I charge for cattle grazing?",
+      "Set it per acre, per AUM or per head per month. NDSU Extension's North Dakota examples came to $27.68 and $41.80 per AUM. A 1,200 lb cow with calf counts as 1.15 AUM per month, so multiply your AUM rate by 1.15 for a per-pair price."
+    ]
+  ],
+  "faqTitle": "Grazing cattle questions",
+  "sources": [
+    {
+      "name": "NDSU Extension, Sedivec, Meehan and Dhuyvetter, Determining Pasture Rental Rates, R1823 (rev. May 2022): animal unit equivalents, AUM, five rental methods and worked examples",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/determining-pasture-rental-rates"
+    },
+    {
+      "name": "University of Minnesota Extension, Armstrong and Heins, Grazing and pasture management for cattle (reviewed 2026): intake per day, grazing days math, forage per inch, grazing systems",
+      "url": "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/grazing-and-pasture-management-for-cattle"
+    },
+    {
+      "name": "UT Beef and Forage Center, Bruno Pedreira, One Fence, Big Payoff: Extending the Grazing Season with Strip Grazing (Sep 24, 2025): strip grazing on stockpiled and annual forage, little regrowth, less trampling",
+      "url": "https://utbeef.tennessee.edu/?p=6304"
+    },
+    {
+      "name": "University of Missouri Extension, Lee, Kientzy and Bailey, Strip-Grazing Milo as a Low-Cost Winter Forage, G2079 (Apr 2024, reviewed Mar 2026): utilization, cow-days per acre, strip size steps, cost per cow per day",
+      "url": "https://extension.missouri.edu/publications/g2079"
+    },
+    {
+      "name": "Michigan State University Extension, Thurlow and Wardynski, Winter Bale Grazing in Michigan and the Great Lakes Region, E3497 (2025): bale spacing, feeding example, waste, soil and water guidance",
+      "url": "https://www.canr.msu.edu/beef/uploads/files/E3497-Bale-Grazing-In-MI_2025-05-08_AA.pdf"
+    },
+    {
+      "name": "USDA NRCS CEAP Conservation Insight, Rotational vs. Continuous Stocking (Dec 2015): soil loss, sediment, phosphorus, streambank and grazing intensity findings",
+      "url": "https://www.nrcs.usda.gov/publications/ceap-GrazingLands-2015-RotationalVsContinuousStockingComparisons-ConservationInsight.pdf"
+    },
+    {
+      "name": "USDA NASS, Land Values 2026 Summary (Jul 31, 2026): pasture value per acre, US and by state",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt"
+    },
+    {
+      "name": "USDA AMS Market News: hay and cattle auction reports",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Live cattle and hay prices are on our auction and state pages and update after USDA publishes a new report. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "beef-cows-grazing",
+    "beef-heifers-rangeland",
+    "hereford-heifers-pasture"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

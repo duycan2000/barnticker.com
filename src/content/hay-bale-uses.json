@@ -1,0 +1,167 @@
+{
+  "path": "/learn/hay-prices/what-are-hay-bales-used-for/",
+  "kind": "article",
+  "kw": "what are hay bales used for",
+  "title": "What Are Hay Bales Used For? 7 Farm Uses | BarnTicker",
+  "desc": "What are hay bales used for? Mostly feed for cattle, horses, sheep and goats, plus bedding, erosion control and gardens. Intake math and live hay prices.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "What are hay bales used for",
+      "/learn/hay-prices/what-are-hay-bales-used-for/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "What are hay bales used for?",
+  "h1plain": "What are hay bales used for?",
+  "lede": "What are hay bales used for? Mostly feed: hay carries beef cows, horses, sheep and goats through winter, drought and any stretch without pasture. Lower-grade bales go to bedding, erosion control, garden beds and mulch. Below are the daily feeding numbers for each animal, the rules for the non-feed uses, and what a bale costs at the hay auctions right now.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "uses",
+      "title": "What are hay bales used for? The short list",
+      "html": "<div class=\"prose\"><p>Hay is dried, baled forage, and its main job is to replace pasture when grass stops growing or snow covers it. The other uses are smaller and usually take hay that is too poor, too old or too weedy to feed.</p><div class=\"tbl\"><table><thead><tr><th>Use</th><th>What the bale needs to be</th><th>Rule of thumb</th></tr></thead><tbody><tr><td>Winter feed for beef cows</td><td>Tested hay, fair to good quality</td><td>About 2% of body weight a day as dry matter</td></tr><tr><td>Horse feed</td><td>Clean, dust-free and mold-free</td><td>About 2% of body weight a day in hay</td></tr><tr><td>Sheep and goat feed</td><td>Good grass or legume hay</td><td>2.5 to 6 lb a day per female, by stage</td></tr><tr><td>Bedding</td><td>Poorer hay, never dusty old hay</td><td>Straw is usually the cheaper bed</td></tr><tr><td>Erosion and sediment control</td><td>Any tight, staked bale</td><td>Replace about every 3 months</td></tr><tr><td>Garden beds and mulch</td><td>Straw beats hay for weed seed</td><td>One growing season per bale</td></tr><tr><td>Trail and backcountry feed</td><td>Certified weed-free, tagged</td><td>Required on many federal lands</td></tr></tbody></table></div><p>The sections below give the numbers behind each line, from extension services and the EPA, plus what a bale costs right now at the hay auctions BarnTicker tracks. If you are unsure whether you need hay or straw for a job, start with <a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">the difference between hay and straw</a>: hay is cut for feed, straw is the stalk left after grain harvest.</p></div>"
+    },
+    {
+      "id": "cattle",
+      "title": "Feeding beef cattle: the biggest use of hay bales",
+      "html": "<div class=\"prose\"><p>Nebraska Extension&#39;s <a href=\"https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day\" target=\"_blank\" rel=\"noopener\">BeefWatch guide to daily forage needs</a> puts a dry, non-lactating cow on average hay (52 to 59% TDN) at 2.0 to 2.3% of her body weight in dry matter a day. A lactating cow on the same hay eats 2.3 to 2.5%. On poor hay, 52% TDN or below, intake drops to about 1.8% for a dry cow, because low-quality forage moves through the rumen slowly.</p><p>Turn that into pounds you can load on a feeder:</p><ol><li>Body weight x intake %. A 1,200 lb cow at 2% eats 24 lb of dry matter a day.</li><li>Divide by the hay&#39;s dry matter. Hay at 88% dry matter: 24 &divide; 0.88 = about 27 lb as fed.</li><li>Add waste. Nebraska uses at least 10% for most feeding systems.</li></ol><p>For lactating 1,200 lb cows on 59% TDN hay, Nebraska works it out to 30 lb of dry matter, about 34 lb as fed, and 37 lb a head a day with 10% waste. A 200-cow herd at that rate goes through about 3.7 tons of hay a day.</p><p>Over a whole winter the totals get big fast. University of Wisconsin Extension&#39;s <a href=\"https://livestock.extension.wisc.edu/articles/hay-analysis-guide-for-beef-cattle-determining-winter-feed-needs\" target=\"_blank\" rel=\"noopener\">winter feed needs guide</a> runs a 1,200 lb cow eating 24 lb of dry matter a day for 150 days. That is about 2.55 tons of hay per cow before losses, or about 3.1 tons with 20% storage and feeding losses. For 20 cows, plan on 51 tons before losses and 62 tons with them. Wisconsin says losses run anywhere from 4 to 50% depending on how hay is stored and fed, so a barn and a good ring feeder pay for themselves in hay you do not have to buy.</p><p>To turn tons into bales, divide by your real bale weight. Our guide on <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a> has the chart and the formula. Wisconsin also recommends testing hay by lot: probe the center of 10 to 12 bales, mix the cores, and send in one sample per lot, so you know whether the hay meets the cow&#39;s protein and energy needs before calving.</p></div>"
+    },
+    {
+      "id": "horses",
+      "title": "Feeding horses: why clean hay matters more",
+      "html": "<div class=\"prose\"><p>Horses are pickier than cows about hay quality. University of Minnesota Extension&#39;s <a href=\"https://extension.umn.edu/horse-nutrition/hay-horse-diets\" target=\"_blank\" rel=\"noopener\">hay in horse diets</a> says most horses should eat 2% of their body weight in hay a day, and horses with free access will eat 2 to 2.5%. The floor is 1% of body weight in roughage. Forage should be at least half of any horse&#39;s daily ration.</p><div class=\"tbl\"><table><thead><tr><th>Horse (Minnesota examples)</th><th>Hay a day</th><th>Concentrate a day</th></tr></thead><tbody><tr><td>1,000 lb adult, idle</td><td>20 lb</td><td>None</td></tr><tr><td>1,000 lb adult, moderate work (3 to 5 hours a week)</td><td>15 lb</td><td>5 lb</td></tr><tr><td>700 lb yearling gaining 1 lb a day</td><td>10.5 lb</td><td>3.5 lb</td></tr></tbody></table></div><p>An idle 1,000 lb horse at 20 lb a day eats 600 lb in a 30-day month, or about 3.65 tons a year. Grass hay or a grass-alfalfa mix suits most horses. Alfalfa carries more energy, protein and calcium, and Minnesota says it may meet the needs of a horse in light or moderate work. For a side-by-side, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p><p>Mold is the reason horse owners pay more for hay. UW Extension&#39;s <a href=\"https://cropsandsoils.extension.wisc.edu/articles/moldy-hay-for-horses\" target=\"_blank\" rel=\"noopener\">article on moldy hay for horses</a> says mold grows on hay without preservative baled above about 14 to 15% moisture, and the spores cause respiratory problems, including the chronic cough called heaves. Its advice is plain: do not feed moldy hay to horses. Dusty hay that is not moldy can be soaked for 5 to 30 minutes before feeding. Cattle will often pick around a moldy spot; a horse should not be given the chance.</p></div>"
+    },
+    {
+      "id": "sheep-goats",
+      "title": "Feeding sheep and goats",
+      "html": "<div class=\"prose\"><p>Sheep and goats eat less hay per head, but they eat more per pound of body weight. The <a href=\"https://u.osu.edu/sheep/?p=2126\" target=\"_blank\" rel=\"noopener\">Ohio State Small Ruminant Team</a>, publishing an Arkansas Extension fact sheet, puts them at 2 to 4% of body weight in dry matter a day. In pounds of hay per female:</p><ul><li><b>Early to mid gestation (first 15 weeks):</b> 2.5 to 4 lb of hay a day, with access to pasture.</li><li><b>Late gestation (last 6 weeks):</b> 4 to 5 lb of hay plus 0.5 to 1 lb of grain.</li><li><b>Early lactation (first 6 to 8 weeks):</b> 4 to 6 lb of hay plus 1 lb of grain per lamb or kid nursed.</li><li><b>Lactating dairy does:</b> free-choice hay, with grain matched to milk production.</li></ul><p>Worked example: 40 ewes in late gestation at 4.5 lb a day eat 180 lb a day, or 7,560 lb over those six weeks. That is 3.8 tons. If you feed small square bales by the flake, our guide on <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes are in a bale of hay</a> helps you portion them, and <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big a bale of hay is</a> covers the common sizes.</p></div>"
+    },
+    {
+      "id": "bedding",
+      "title": "Are hay bales used for bedding?",
+      "html": "<div class=\"prose\"><p>Sometimes, but straw is the usual choice. A <a href=\"https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/bedding-options-for-livestock-equine\" target=\"_blank\" rel=\"noopener\">UMass Amherst fact sheet on bedding</a> lists hay as quite absorbent and says poorer-quality hay may be used for bedding. It also calls hay one of the more expensive beddings, notes that soiled hay starts to decompose quickly and smell, and warns never to bed on old hay because its dust can damage the lungs.</p><p>Straw, by contrast, is easy to handle, available in most areas, absorbs well and makes a good carbon source for compost. UMass says straw has traditionally been the most common bedding for beef cows. Its main drawback is that it burns easily, so keep heaters and lamps away from it. For either material, the bedding should not be something the animals want to eat, so check straw for leftover grain heads.</p><p>The practical rule: bed with hay only when it is hay you could not sell or feed, such as a weathered outside layer or a rained-on lot, and only if it is not moldy or dusty. Good feeding hay is worth more in the bunk than under the animal. UMass puts a 12 by 12 horse stall at two to four bales of clean bedding a week, which adds up when the bales cost feed-hay money.</p></div>"
+    },
+    {
+      "id": "erosion",
+      "title": "Hay and straw bales for erosion and sediment control",
+      "html": "<div class=\"prose\"><p>Construction sites have long lined ditches and slopes with staked bales. The <a href=\"https://www.epa.gov/system/files/documents/2021-11/bmp-straw-or-hay-bales.pdf\" target=\"_blank\" rel=\"noopener\">EPA stormwater fact sheet on straw or hay bales</a> lists their historical uses as check dams, inlet and outlet protection and perimeter control. It also says many of those uses have been ineffective, and that other measures should be considered first.</p><p>If you do use bales, the EPA specs are specific:</p><ul><li><b>Bale size:</b> at least 14 by 18 by 30 inches and 50 lb, all plant material except the binding.</li><li><b>Binding:</b> steel wire of 14 gauge or heavier, or nylon or polypropylene string with an 80 lb breaking strength. Jute and cotton twine are not acceptable.</li><li><b>Setting:</b> bury each bale about 4 to 6 inches into the ground and stake it. Bales float, so they need stakes even in low flow.</li><li><b>Where:</b> keep the flow path above the bale under 100 feet, and keep bales out of ditches, concentrated flow, streets and sidewalks.</li><li><b>Upkeep:</b> clear sediment when it reaches one-third of the bale height, and replace bales about every 3 months, since they rot.</li></ul><p>Cost is the other catch. The EPA puts staked bales at roughly $5 to $10 a linear foot installed, against about $2 to $3 for silt fence, which also lasts longer. So erosion control is a real but small outlet for bales, and it is usually a job for straw or cheap, off-grade hay rather than feed hay.</p></div>"
+    },
+    {
+      "id": "gardens",
+      "title": "Garden beds, mulch and compost",
+      "html": "<div class=\"prose\"><p>Gardeners use whole bales as raised beds and broken bales as mulch. Oklahoma State Extension&#39;s <a href=\"https://extension.okstate.edu/fact-sheets/straw-bale-bed-a-way-to-garden-while-building-soil\" target=\"_blank\" rel=\"noopener\">straw bale bed fact sheet</a> says straw bales are better than hay for this because straw carries less seed. Bales of alfalfa, wheat, oats, rye or other cereals work, as long as they are tight and tied with two or three strands of twine running parallel to the ground.</p><ol><li><b>Condition the bale.</b> Water it and let it start to break down for at least one to two weeks. A nitrogen fertilizer watered in at regular intervals speeds this up. Planting into a fresh bale can starve seedlings of nitrogen and cook them with the heat of decomposition.</li><li><b>Check the temperature.</b> The bale is ready when the temperature 3 to 4 inches deep holds fairly steady.</li><li><b>Plant into pockets.</b> Make pockets 3 to 4 inches deep and fill each with about 1 lb of compost. Oklahoma suggests 2 cucumber, cantaloupe or zucchini plants per bale, or 3 to 5 peppers or tomatoes.</li><li><b>Plan on one season.</b> Bales are usually replaced each year. The spent bale goes into the soil, the compost pile or under other plants as mulch.</li></ol><p>Oklahoma State put bales at $2 to $5 each in that state in 2017, and noted that old, intact bales are generally cheaper than new ones. That is the niche where an old or weathered hay bale has value: as mulch or compost, once you accept it may bring weed seed with it.</p></div>"
+    },
+    {
+      "id": "weed-free",
+      "title": "Certified weed-free hay for trail riding and public land",
+      "html": "<div class=\"prose\"><p>One use for hay bales has more to do with paperwork than feed value. Many US Forest Service and Bureau of Land Management lands, national parks, military sites, tribal lands and National Wildlife Refuges require certified weed-free forage, according to the <a href=\"https://www.agriculture.ks.gov/divisions-programs/plant-protection-weed-control/certified-weed-free-forage-mulch-program\" target=\"_blank\" rel=\"noopener\">Kansas Department of Agriculture</a>. That means riders packing hay for horses on federal land may need certified bales, and agencies may require weed-free mulch for right-of-way work and reseeding after forest fires.</p><p>In Kansas the program is voluntary and follows the North American Weed Free Forage Program standards from NAISMA. Straw, alfalfa hay, grass hay, grain hay, pellets and cubes can all be certified. The field is inspected before harvest and generally has to be cut within 10 days of inspection (20 days in winter). Each certified bale carries an official tag from its field, at $0.25 a tag. Rules differ by state, so check your own state agriculture department before you haul hay onto public land.</p></div>"
+    },
+    {
+      "id": "damaged",
+      "title": "What to do with wet or moldy hay bales",
+      "html": "<div class=\"prose\"><p>Every hay maker ends up with some bales that should not go to the best stock. Nebraska Extension&#39;s <a href=\"https://beef.unl.edu/beefwatch/2023/what-are-your-options-wet-hay/\" target=\"_blank\" rel=\"noopener\">guide to wet hay</a> says hay should be baled at 20% moisture or less. Above that, microbes and mold break the hay down and make heat. Bales at 170&deg;F or higher are high risk and need close watching, and combustion can start around 190&deg;F. Store hot bales outside and away from the rest of the hay, and be careful moving them, since added air can feed a fire.</p><p>Nebraska&#39;s options for moldy bales that are not hot:</p><ul><li>Unroll or spread them so cattle can sort out the good parts, and give them a second source of clean hay.</li><li>If moldy hay goes into a ground ration, dilute it, because animals cannot sort a mixed ration.</li><li>Limit it for pregnant animals, which are more sensitive to mycotoxins.</li><li>Keep it away from horses entirely.</li><li>Wear a dust mask when handling it, to avoid respiratory problems such as farmer&#39;s lung.</li></ul><p>Hay that cannot go to livestock at all becomes a candidate for the lower-value uses above, such as mulch or compost. Price it that way. Good feed hay belongs in the feed market, where auction buyers pay for quality.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "What a bale costs for each use",
+      "sub": "Live USDA Market News averages for large round bales",
+      "src": "Source: USDA AMS Market News hay auction reports",
+      "html": "<div class=\"prose\"><p>Because feeding is the main use of hay bales, feed buyers set the price. The hay auctions we track sell large round bales by the ton. Here is the latest average from each, with the price of a 1,100 lb bale:</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Alfalfa $/ton</th><th>Alfalfa, 1,100 lb bale</th><th>Grass $/ton</th><th>Grass, 1,100 lb bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> ({{rvDate}})</td><td>{{rvAlfRound}}</td><td>{{rvAlfBale1100}}</td><td>{{rvGrassRound}}</td><td>{{rvGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a> ({{dkDate}})</td><td>{{dkAlfRound}}</td><td>{{dkAlfBale1100}}</td><td>{{dkGrassRound}}</td><td>{{dkGrassBale1100}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> ({{psDate}})</td><td>{{psAlfRound}}</td><td>{{psAlfBale1100}}</td><td>{{psGrassRound}}</td><td>{{psGrassBale1100}}</td></tr></tbody></table></div><p>Use the spread inside a sale, not just the average. At {{rvName}}, alfalfa rounds ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton and grass rounds from {{rvGrassRoundLo}} to {{rvGrassRoundHi}}. The top of that range is tested, leafy hay for cows nursing calves or for horses. The bottom is the hay that ends up as filler, bedding or mulch.</p><p>Budget a winter by multiplying your tons by a per-ton price. For the Wisconsin example of 3.1 tons per cow with losses, multiply 3.1 by the grass price at your nearest sale. A 20-cow herd needing 62 tons pays 62 times the per-ton price; at the {{dkName}} grass average of {{dkGrassRound}} a ton, that is the number to multiply. For state averages, see <a href=\"/hay-prices/\">hay prices</a>, <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> or a state page such as <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a>.</p><p class=\"note\">Prices are the simple average of the large round bale lots in each auction&#39;s latest USDA AMS report. Per-bale figures assume a 1,100 lb bale. Quality, test results and lot size move a single lot well away from the average.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What are hay bales used for most?",
+      "Feeding livestock. Beef cows are the largest users, eating about 2 to 2.5% of their body weight in hay dry matter a day in winter, according to Nebraska Extension. Horses, sheep and goats come next. Bedding, erosion control and garden use take a small share, mostly off-grade hay or straw."
+    ],
+    [
+      "Can you use hay bales instead of straw for bedding?",
+      "You can use poorer-quality hay, but it costs more than straw, starts to break down and smell once soiled, and old dusty hay can harm the lungs, according to UMass Amherst. Straw is the more common and cheaper bedding."
+    ],
+    [
+      "How much hay does a cow eat per day?",
+      "A 1,200 lb dry cow eats about 24 lb of dry matter a day, which is about 27 lb of hay as fed at 88% dry matter. Add at least 10% for waste. Lactating cows eat more."
+    ],
+    [
+      "Are hay bales good for erosion control?",
+      "They work for small areas with gentle slopes if they are buried 4 to 6 inches and staked, but the EPA says they often fail in big storms, rot in about 3 months, and cost more per foot than silt fence."
+    ],
+    [
+      "Can you plant a garden in a hay bale?",
+      "Yes, but Oklahoma State Extension prefers straw bales because hay carries more seed. Condition the bale with water and nitrogen for one to two weeks before planting, and expect it to last one season."
+    ]
+  ],
+  "faqTitle": "Hay bale use questions",
+  "sources": [
+    {
+      "name": "Nebraska Extension BeefWatch, Rick Rasby, Determining how much forage a beef cow needs per day (Jan 31, 2024): intake by forage quality, 1,200 lb cow examples, 10% waste",
+      "url": "https://beef.unl.edu/beefwatch/2024/determining-how-much-forage-beef-cow-needs-day"
+    },
+    {
+      "name": "University of Wisconsin Extension, Schriefer and Radunz, Hay analysis guide for beef cattle: determining winter feed needs: 150-day example, tons per cow, 4 to 50% losses, sampling",
+      "url": "https://livestock.extension.wisc.edu/articles/hay-analysis-guide-for-beef-cattle-determining-winter-feed-needs"
+    },
+    {
+      "name": "University of Minnesota Extension, Martinson and McIntosh, Using hay in horse diets (reviewed 2023): hay as % of body weight, ration examples",
+      "url": "https://extension.umn.edu/horse-nutrition/hay-horse-diets"
+    },
+    {
+      "name": "UW Extension, Dan Undersander, Moldy hay for horses: moisture threshold for mold, heaves, soaking dusty hay",
+      "url": "https://cropsandsoils.extension.wisc.edu/articles/moldy-hay-for-horses"
+    },
+    {
+      "name": "Ohio State Small Ruminant Team, Chelsey Ahrens, Winter feeding of small ruminants (Jan 1, 2019): sheep and goat intake and hay per day by stage",
+      "url": "https://u.osu.edu/sheep/?p=2126"
+    },
+    {
+      "name": "UMass Amherst, Bedding options for livestock and equine (updated June 23, 2026): hay and straw as bedding",
+      "url": "https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/bedding-options-for-livestock-equine"
+    },
+    {
+      "name": "US EPA, Stormwater best management practice: straw or hay bales (2021): specs, limits, cost",
+      "url": "https://www.epa.gov/system/files/documents/2021-11/bmp-straw-or-hay-bales.pdf"
+    },
+    {
+      "name": "Oklahoma State University Extension PSS-2264, Malone and Desta, Straw bale bed: a way to garden while building soil (Feb 2017)",
+      "url": "https://extension.okstate.edu/fact-sheets/straw-bale-bed-a-way-to-garden-while-building-soil"
+    },
+    {
+      "name": "Kansas Department of Agriculture, Certified weed free forage and mulch program: where it is required, tags, inspection timing",
+      "url": "https://www.agriculture.ks.gov/divisions-programs/plant-protection-weed-control/certified-weed-free-forage-mulch-program"
+    },
+    {
+      "name": "Nebraska Extension BeefWatch, Smith, Beckman and Biehler, What are your options with wet hay? (Aug 1, 2023): baling moisture, heating, moldy hay options",
+      "url": "https://beef.unl.edu/beefwatch/2023/what-are-your-options-wet-hay/"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-bales-bermuda-hay",
+    "round-hay-bales-for-sale",
+    "small-square-hay-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

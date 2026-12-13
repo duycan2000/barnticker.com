@@ -1,0 +1,157 @@
+{
+  "path": "/learn/cattle-prices/do-dairy-cows-produce-milk-without-having-a-calf/",
+  "kind": "article",
+  "kw": "do dairy cows produce milk without having a calf",
+  "title": "Do Dairy Cows Produce Milk Without Having a Calf? The Facts",
+  "desc": "Do dairy cows produce milk without having a calf? No. Calving starts milk, which lasts about 305 days. Cycle table, induced lactation data, buyer checklist.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Milk without a calf",
+      "/learn/cattle-prices/do-dairy-cows-produce-milk-without-having-a-calf/"
+    ]
+  ],
+  "kick": "CATTLE GUIDE · DAIRY",
+  "h1": "Do dairy cows produce milk without having a calf?",
+  "h1plain": "Do dairy cows produce milk without having a calf?",
+  "lede": "Do dairy cows produce milk without having a calf? No. A cow starts making milk only after she gives birth, and a dairy keeps her milking by breeding her back so she calves about once every 12 to 13 months. Below is why, how long one lactation lasts, the one hormone-based exception, and a checklist for buying a milk cow.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From extension and USDA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "Do dairy cows produce milk without having a calf?",
+      "html": "<div class=\"prose\"><p>No. A dairy cow does not start milking until she has carried a calf and given birth to it. The udder is built during pregnancy, and the switch that turns on full milk production is flipped by the hormone changes around calving. A heifer that has never been bred has a small, undeveloped udder and gives no milk.</p>\n<p>Once a cow has calved, she does not need the calf at her side to keep milking. On a dairy the calf is raised apart from the cow (see <a href=\"/learn/cattle-prices/what-happens-to-dairy-cows-calves/\">what happens to dairy cows' calves</a>), and the cow is milked by machine instead. What keeps the milk coming is regular milking, not the calf. What she does need is a new calf about once a year, because milk yield falls month by month after each calving and only a fresh calving starts a new high-yield lactation.</p>\n<p>So the honest answer to \"can a cow produce milk without having a calf\" has two parts:</p>\n<ul><li><b>Without ever calving:</b> no, except for a hormone treatment used in research and on some farms for valuable cows that will not get pregnant (covered below).</li><li><b>Without the calf present:</b> yes. Every commercial dairy cow milks without her calf nursing.</li></ul>\n<p>That is why a milk cow is bred back a few months after each calving, and why a cow that won't settle usually ends up leaving the herd.</p></div>"
+    },
+    {
+      "id": "why-a-calf",
+      "title": "Why do cows need to have a calf to produce milk?",
+      "html": "<div class=\"prose\"><p>Milk comes from tissue that only grows in a pregnant cow. University of New Hampshire Extension dairy specialist Peter Erickson explains the sequence in a <a href=\"https://extension.unh.edu/resource/factors-influence-colostrum-yield-hormones\" target=\"_blank\" rel=\"noopener\">UNH Extension article on colostrum and hormones</a>:</p>\n<ol><li><b>Mid-pregnancy:</b> estrogen and progesterone build mammary tissue. Around day 150 of gestation, estrogen starts to rise, and a few days later the alveoli, the small sacs that make and hold milk, begin to form.</li><li><b>Late pregnancy:</b> the gland fills with colostrum, the first thick milk the calf needs.</li><li><b>Around calving:</b> progesterone drops while prolactin and corticoids rise. The prolactin spike is what moves the udder from making colostrum to making milk. Lactose production climbs, it pulls water into the udder, and the secretion turns into normal milk.</li></ol>\n<p>Without a pregnancy, steps 1 and 2 never happen, so there is nothing for prolactin to switch on. That is the plain biology behind the question \"do cows only produce milk when they have a calf\". Cows are mammals, and like every mammal they make milk to feed their young.</p>\n<p>One practical note from the same article: prolactin stays low in cold weather, below about 41°F. A cow calving in the cold can have a full udder of colostrum that is too thick to milk out. UNH says this does not hurt her milk yield later in the lactation.</p></div>",
+      "src": "Source: UNH Extension, Nov 19, 2024"
+    },
+    {
+      "id": "dairy-cow-year",
+      "title": "The dairy cow's cycle: calving, milking, dry, calving again",
+      "sub": "Typical targets from extension dairy programs",
+      "html": "<div class=\"prose\"><p>Because milk depends on calving, a dairy runs on a fixed rhythm. Here are the standard targets, each from the extension source named in the last column.</p>\n<div class=\"tbl\"><table><thead><tr><th>Stage</th><th>Typical target</th><th>Source</th></tr></thead><tbody>\n<tr><td>Heifer first bred</td><td>13 to 15 months old, at about 55% of mature weight (750 to 800 lb)</td><td>UW-Madison Extension</td></tr>\n<tr><td>Gestation</td><td>About 280 days (9.2 months)</td><td>UGA Extension</td></tr>\n<tr><td>First calving, first milk</td><td>22 to 24 months old</td><td>Penn State Extension</td></tr>\n<tr><td>Wait before rebreeding</td><td>45 to 60 days after calving; 60 days is the industry standard</td><td>UGA, Penn State</td></tr>\n<tr><td>Rebred</td><td>First breeding before 80 days in milk, bred by 120 days</td><td>Penn State Extension</td></tr>\n<tr><td>Peak milk</td><td>40 to 70 days after calving (70 to 100 days for first-calf heifers)</td><td>UNH Extension</td></tr>\n<tr><td>Lactation length</td><td>About 305 days</td><td>UNH Extension</td></tr>\n<tr><td>Dry period</td><td>45 to 60 days before the next calving</td><td>UNH Extension</td></tr>\n<tr><td>Calving interval</td><td>12 to 13 months</td><td>Penn State Extension</td></tr>\n</tbody></table></div>\n<p>Put together, a heifer gives no milk at all for her first two years. Penn State found Pennsylvania Holstein heifers in the 2017 crop calved at 23.9 months on average, and 66% calved by 24 months. From then on she milks about ten months of every twelve or thirteen, with a dry rest before each new calf.</p>\n<p>You can check a cow's own calving interval with the UGA formula: <b>calving interval (months) = (days open + 280) ÷ 30.4</b>. Days open is the time from calving to the day she settles. A cow open 115 days: (115 + 280) ÷ 30.4 = 13.0 months. Open 200 days: (200 + 280) ÷ 30.4 = 15.8 months. Every extra month open is another month of the low-yield tail end of her lactation.</p></div>",
+      "src": "Sources: UW-Madison, UGA, Penn State and UNH Extension"
+    },
+    {
+      "id": "how-long-milk",
+      "title": "How long does a cow give milk after one calf?",
+      "html": "<div class=\"prose\"><p>About ten months under normal management. The <a href=\"https://extension.unh.edu/node/22539\" target=\"_blank\" rel=\"noopener\">UNH Extension lactation curve guide</a> splits the lactation into stages:</p>\n<ul><li><b>Early lactation, to about day 100:</b> milk climbs fast and peaks at 40 to 70 days in mature cows. Cows lose some body condition here; UNH says no more than half a body condition score, about 60 lb.</li><li><b>Mid lactation, days 100 to 200:</b> the goal is to hold production up while feed intake peaks and the cow starts gaining weight back.</li><li><b>Late lactation, days 200 to 305:</b> milk and feed intake both fall.</li><li><b>Dry period:</b> starts after about day 305 and lasts 45 to 60 days.</li></ul>\n<p>The peak sets the whole lactation. UNH gives a rule of thumb: <b>lactation milk ≈ peak daily milk x 200</b>. A Holstein peaking at 123 lb a day would make about 24,600 lb in that lactation. Each extra pound at peak adds roughly 200 to 250 lb over the lactation, and mature cows usually peak about 25% higher than young ones.</p>\n<p>Can a cow just keep milking for years off one calf? Some farms do stretch it. A 2024 review in <i>Animal Production Science</i> by Stelwagen and co-authors looked at <a href=\"https://connectsci.au/an/article-split/64/16/AN24167/68/A-review-of-extended-lactation-in-dairy-cows\" target=\"_blank\" rel=\"noopener\">extended lactation studies</a>, meaning a calving interval longer than 12 months. In pasture trials that stretched lactation to 22 months, average daily yield fell from 21.5 kg (about 47 lb) to 18.0 kg (about 40 lb), and yield per year went down. In high-input herds the drop in daily yield was small. The review found the money side mostly neutral or positive but hard to pin down. Either way, the milk still traces back to one calving.</p></div>",
+      "src": "Sources: UNH Extension, Sep 8, 2025; Stelwagen et al., 2024"
+    },
+    {
+      "id": "dry-period",
+      "title": "Why a dairy cow stops milking before her next calf",
+      "html": "<div class=\"prose\"><p>A pregnant cow that is still milking is dried off, which means milking stops, about two months before she calves. It seems backward to throw away milk on purpose, but the next lactation pays for it. Penn State Extension educator Emily Fread sums up the research in <a href=\"https://extension.psu.edu/how-long-should-the-dry-period-be\" target=\"_blank\" rel=\"noopener\">How long should the dry period be?</a>:</p>\n<ul><li><b>No dry period at all:</b> 20 to 25% less milk in the next lactation.</li><li><b>35 days dry instead of 60:</b> 7% less milk in the first 100 days.</li><li><b>Shortened dry period:</b> cows were twice as likely to retain the placenta as cows dry 60 to 69 days.</li><li><b>90 days dry or more:</b> about 8,800 lb less milk over the cow's life.</li></ul>\n<p>Older guidance aimed for 60 days. Newer work cited by Penn State suggests 40 to 50 days for first-lactation cows and 30 to 40 days for older cows can be enough. The UGA benchmarks call for most cows to be dry 40 to 70 days. There is no single right number, but skipping the rest entirely costs milk.</p>\n<p>That gives the full answer to \"do cows have to have a calf to produce milk\" on a working dairy: yes, and on a schedule. A cow calves, milks about 305 days, rests 45 to 60 days, and calves again.</p></div>",
+      "src": "Source: Penn State Extension, Apr 22, 2025"
+    },
+    {
+      "id": "induced-lactation",
+      "title": "Can a cow produce milk without having a calf? Induced lactation",
+      "html": "<div class=\"prose\"><p>There is one exception: hormone-induced lactation. It is used on cows that stopped getting pregnant but are still worth milking. A veterinarian gives a series of hormone treatments that copy the signals of pregnancy and calving, and the cow starts milking without carrying a calf to term.</p>\n<p>A Virginia Tech study by Tracy Jewell, <a href=\"https://vtechworks.lib.vt.edu/items/65e469c3-70af-42b7-8d12-e79822b0e53d\" target=\"_blank\" rel=\"noopener\">Artificial induction of lactation in nonbreeder dairy cows</a> (2002), tried it on 34 cows that would not breed: 26 Holsteins and 8 Jerseys.</p>\n<div class=\"tbl\"><table><thead><tr><th>Result</th><th>Holsteins (26)</th><th>Jerseys (8)</th></tr></thead><tbody>\n<tr><td>Counted as a success</td><td>92%, over 9 kg (about 20 lb) a day</td><td>88%, over 5 kg (about 11 lb) a day</td></tr>\n<tr><td>Average peak milk</td><td>32 kg (about 71 lb) a day</td><td>20 kg (about 44 lb) a day</td></tr>\n<tr><td>Milk by day 150 vs untreated cows</td><td colspan=\"2\">65%</td></tr>\n</tbody></table></div>\n<p>So the treatment worked on most cows, but they milked about a third less than cows that calved normally. Induced lactation is a vet-run salvage tool for a valuable open cow. It is not how a dairy gets its milk, and it is not something to try on a family cow without a veterinarian. For the everyday question, can a cow give milk without having a calf, the answer stays no.</p></div>",
+      "src": "Source: Jewell, Virginia Tech, 2002"
+    },
+    {
+      "id": "buyer-checklist",
+      "title": "Checklist: buying a milk cow or a bred dairy cow",
+      "html": "<div class=\"prose\"><p>Since milk depends on calving, the questions that matter when you buy a dairy cow, at a sale barn or from a neighbor, are about her calving record. Use this list:</p>\n<ol><li><b>When did she last calve?</b> Days in milk tells you where she sits on the lactation curve. A cow 60 days fresh is near peak. A cow 280 days fresh is near the end.</li><li><b>Is she bred, and to what date?</b> A confirmed pregnancy means another lactation is coming. Count about 280 days from the breeding date to the due date.</li><li><b>When will she be dried off?</b> Plan on 45 to 60 days with no milk before she calves.</li><li><b>Has she settled on time before?</b> Ask about her calving interval. Over 13 months, use the formula above to see how many days she was open.</li><li><b>Is she a heifer?</b> A heifer gives no milk until her first calf. If she was bred at 13 to 15 months she should calve at 22 to 24 months.</li><li><b>Is she open and late in lactation?</b> She will dry up with no new calf coming. That is often a cull cow, priced by the pound rather than as a milk cow.</li></ol>\n<p>Dairy herds replace a lot of cows every year. USDA's <a href=\"https://www.aphis.usda.gov/animal_health/nahms/dairy/downloads/dairy14/Dairy14_dr_PartI_1.pdf\" target=\"_blank\" rel=\"noopener\">NAHMS Dairy 2014 study</a> found 28.4% of U.S. dairy cows were permanently removed from their operations in 2013, and 4.8% died. Penn State notes that older cows whose wait before rebreeding was stretched from 60 to 88 days were more likely to leave the herd. Many of those removed cows go through a sale barn. See <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> and check current slaughter cow and feeder prices on the <a href=\"/cattle-prices/\">cattle prices</a> page instead of guessing at a value. Compare rings such as <a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland, PA</a>; the full list is on <a href=\"/livestock-auctions/\">livestock auctions</a>.</p></div>"
+    },
+    {
+      "id": "calves-and-beef-cows",
+      "title": "What happens to the calf, and do beef cows work the same way?",
+      "html": "<div class=\"prose\"><p>The calf that starts the lactation is the other half of the dairy. Heifer calves, bull calves and beef-cross calves each take a different path, from replacement heifer to feeder calf at the sale barn. Our guide to <a href=\"/learn/cattle-prices/what-happens-to-dairy-cows-calves/\">what happens to dairy cows' calves</a> covers each one.</p>\n<p>Beef cows follow the same biology. A beef cow makes milk only after calving, and nobody milks her: her calf takes the milk by nursing until it is weaned. See <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> for the timing, and <a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">how many calves a cow can have</a> for how many lactations a cow gets in her working life.</p>\n<p>For either kind of cow, the rule is the same: no calf, no milk. Plan breeding around it and you plan milk, feed and sale dates around it too.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Can a cow give milk without having a calf?",
+      "Not naturally. A cow's udder develops during pregnancy and milk production starts with the hormone changes at calving. The only exception is hormone-induced lactation, a veterinary treatment used on some open cows. In a Virginia Tech trial, induced cows gave 65% as much milk by day 150 as cows that calved."
+    ],
+    [
+      "Does a cow need a calf to produce milk after she starts milking?",
+      "She needs to have calved, but she does not need the calf with her. Dairy cows are milked by machine and the calf is raised separately. Regular milking keeps the milk flowing through a lactation of about 305 days."
+    ],
+    [
+      "Do cows have to calve every year to keep producing milk?",
+      "Close to it. Dairies aim for a 12 to 13 month calving interval. Milk falls after the peak at 40 to 70 days, so a cow that is not bred back eventually gives too little to keep, and a dry period of 45 to 60 days before each calving protects the next lactation."
+    ],
+    [
+      "How old is a dairy cow when she first gives milk?",
+      "At her first calving, which extension programs target at 22 to 24 months. Heifers are bred at 13 to 15 months and carry the calf about 280 days. Penn State found the 2017 Pennsylvania Holstein heifer crop calved at 23.9 months on average."
+    ],
+    [
+      "Do cows produce milk without having a calf if they are bred but not yet calved?",
+      "Not in the usual sense. The udder grows through pregnancy and fills with colostrum near the end, but full milk production starts at calving. A bred heifer has nothing to milk until she freshens."
+    ]
+  ],
+  "faqTitle": "Milk and calving questions",
+  "sources": [
+    {
+      "name": "UNH Extension, Peter Erickson, Factors that influence colostrum yield: hormones (Nov 19, 2024): estrogen, progesterone, prolactin and the start of milk production",
+      "url": "https://extension.unh.edu/resource/factors-influence-colostrum-yield-hormones"
+    },
+    {
+      "name": "UNH Extension, Arshad and Erickson, Understanding the lactation curve in dairy cows (Sep 8, 2025): lactation stages, peak timing, 305 days, dry period, 200 rule",
+      "url": "https://extension.unh.edu/node/22539"
+    },
+    {
+      "name": "Penn State Extension, Emily Fread, How long should the dry period be? (updated Apr 22, 2025): milk lost with no or short dry period",
+      "url": "https://extension.psu.edu/how-long-should-the-dry-period-be"
+    },
+    {
+      "name": "Penn State Extension, Emily Fread, How long should the voluntary waiting period be? (updated Feb 5, 2024): 60-day standard, breeding by 80 and 120 days, 12 to 13 month calving interval",
+      "url": "https://extension.psu.edu/how-long-should-the-voluntary-waiting-period-be"
+    },
+    {
+      "name": "Penn State Extension, Heinrichs and Jones, Trends in age at calving of heifers in Pennsylvania (updated Aug 18, 2025): 22 to 24 month target, 2017 heifer crop",
+      "url": "https://extension.psu.edu/trends-in-age-at-calving-of-heifers-in-pennsylvania"
+    },
+    {
+      "name": "UW-Madison Extension, Kohlman, Schlesser and Sterry, Heifer reproduction: breeding age and weight",
+      "url": "https://dairy.extension.wisc.edu/files/2023/07/Heifer-Reproduction.pdf"
+    },
+    {
+      "name": "UGA Extension Bulletin 1210, Smith, Gilson, Ely and Graves, Dairy reproduction benchmarks (Mar 28, 2017): 280-day gestation, calving interval formula, 45 to 60 day wait, 40 to 70 days dry",
+      "url": "https://fieldreport.caes.uga.edu/publications/B1210/dairy-reproduction-benchmarks"
+    },
+    {
+      "name": "Virginia Tech, Tracy Jewell, Artificial induction of lactation in nonbreeder dairy cows (2002): 34-cow induced lactation trial",
+      "url": "https://vtechworks.lib.vt.edu/items/65e469c3-70af-42b7-8d12-e79822b0e53d"
+    },
+    {
+      "name": "Stelwagen, Pinxterhuis, Lacy-Hulbert and Phyn, A review of extended lactation in dairy cows, Animal Production Science 64(16) (Oct 2024)",
+      "url": "https://connectsci.au/an/article-split/64/16/AN24167/68/A-review-of-extended-lactation-in-dairy-cows"
+    },
+    {
+      "name": "USDA APHIS NAHMS, Dairy 2014 Report 1 (Feb 2016): share of cows permanently removed and died in 2013",
+      "url": "https://www.aphis.usda.gov/animal_health/nahms/dairy/downloads/dairy14/Dairy14_dr_PartI_1.pdf"
+    }
+  ],
+  "sourcesNote": "For live cattle auction prices see <a href=\"/cattle-prices/\">cattle prices</a>. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "cows-sold-at-livestock-auction",
+    "cow-in-sale-barn-pen",
+    "feeder-calves-at-auction"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

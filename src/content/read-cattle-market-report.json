@@ -1,0 +1,159 @@
+{
+  "path": "/learn/cattle-prices/how-to-read-cattle-market-report/",
+  "kind": "article",
+  "kw": "how to read cattle market report",
+  "title": "How to Read Cattle Market Report Data: 6 Easy Steps",
+  "desc": "How to read cattle market report pages from USDA: receipts, trend words, M&L grades, $/cwt to $/head math, seasonal timing and the mistakes that cost sellers.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Read a cattle market report",
+      "/learn/cattle-prices/how-to-read-cattle-market-report/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "How to read a cattle market report",
+  "h1plain": "How to read a cattle market report",
+  "lede": "Here is how to read cattle market report pages from USDA: check the receipts and trend, find your class and weight row, then multiply the average price per cwt by the average weight and divide by 100 for dollars per head. Below, we go through how to read the cattle market report line by line on a real USDA auction report, with the grade codes, trend words, seasonal timing by state and the common mistakes.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "steps",
+      "title": "How to read cattle market report pages in 6 steps",
+      "html": "<div class=\"prose\"><p>Every USDA auction report follows the same order, top to bottom. Read it in that order and you will not miss the part that changes the meaning of the prices.</p><ol><li><b>Check the header.</b> Barn name, sale date, and the type of cattle covered (feeder cattle, slaughter cattle, replacement cows).</li><li><b>Read the receipts.</b> How many head sold this week, the last sale, and the same sale a year ago. A thin run makes every price less reliable.</li><li><b>Read the trend line.</b> Words like steady, firm or lower compare this sale to the last one. They describe the bulk of the trade, not the top or bottom sale.</li><li><b>Find your class.</b> Steers, heifers, bulls or cows, then the frame and muscle grade, such as Medium and Large 1.</li><li><b>Find your weight.</b> Each row is a group of cattle in a weight range, with the head count, the weight range, the average weight, the price range and the average price.</li><li><b>Do the math.</b> Prices are per hundredweight (cwt), or 100 lb. Multiply the average price by the average weight and divide by 100 to get dollars per head.</li></ol><p>That is the whole method. The sections below walk through each step on a real USDA report, then cover the grade codes, the trend words, the cull cow lines, and the mistakes that cost sellers money. For this week's numbers, open the <a href=\"/cattle-prices/\">cattle prices</a> page, which pulls the latest USDA reports for each state we track.</p></div>"
+    },
+    {
+      "id": "real-report",
+      "title": "How to read the cattle market report header, receipts and trend",
+      "html": "<div class=\"prose\"><p>Here is the top of an actual USDA report: the <a href=\"https://www.ams.usda.gov/mnreports/AMS_1280.pdf\" target=\"_blank\" rel=\"noopener\">Oklahoma National Stockyards feeder cattle report</a> for the sale published Tuesday, Dec 8, 2026, from AMS Livestock, Poultry and Grain Market News and the Oklahoma Department of Agriculture.</p><div class=\"tbl\"><table><thead><tr><th>Line on the report</th><th>What it said</th><th>How to read it</th></tr></thead><tbody><tr><td>Total receipts</td><td>8,691 / 6,295 / 7,419</td><td>This sale, the last reported sale (Nov 30), and a year ago. The run was about 38% bigger than the week before and 17% bigger than last year.</td></tr><tr><td>Trend</td><td>Feeder steers unevenly steady</td><td>Most steer prices were close to last week, with some classes up and some down.</td></tr><tr><td>Demand / quality</td><td>Moderate; average to attractive</td><td>Buyer interest was middle of the road and the cattle offered were decent.</td></tr><tr><td>Composition</td><td>64% steers, 35% heifers, 1% bulls; 58% over 600 lb</td><td>The mix of cattle. A sale heavy with yearlings will show a different average than one full of calves.</td></tr><tr><td>Basis</td><td>Prices reported FOB unless noted</td><td>Free on board at the barn: the buyer pays the freight from there.</td></tr></tbody></table></div><p>Receipts mean the number of head available for sale that day, whether they came in that day or not. USDA's <a href=\"https://www.ams.usda.gov/node/5450\" target=\"_blank\" rel=\"noopener\">market news terms</a> say receipts generally include holdovers. Supply is described as heavy, moderate or light against what is normal for that market, so a light run in Oklahoma City is a big run at a small barn.</p><p>Do the receipts math before you look at a price. Big jumps in the run often come with a shift in the mix, like more fall calves, and that alone moves the averages. A report that says 8,691 head is a solid sample. One that says 140 head is a few lots, and one buyer leaving early can change it.</p></div>",
+      "src": "Source: USDA AMS / Oklahoma Dept. of Agriculture, Oklahoma National Stockyards Feeder Cattle report, Dec 8, 2026"
+    },
+    {
+      "id": "read-prices",
+      "title": "How to read cattle prices: cwt, average weight and price per head",
+      "html": "<div class=\"prose\"><p>Under each class the report prints five columns. The same columns appear on the Oklahoma City report and in Cornell's guide to <a href=\"https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf\" target=\"_blank\" rel=\"noopener\">interpreting a USDA Market News report</a>:</p><div class=\"tbl\"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody><tr><td>Head</td><td>Number of cattle in that row</td></tr><tr><td>Wt Range</td><td>Lightest to heaviest animal in the row, in lb</td></tr><tr><td>Avg Wt</td><td>Weighted average weight: total pounds divided by total head</td></tr><tr><td>Price Range</td><td>Lowest to highest price paid, $ per cwt</td></tr><tr><td>Avg Price</td><td>Weighted average price, $ per cwt</td></tr></tbody></table></div><p>The Oklahoma report heads its tables \"Per Cwt / Actual Wt.\" That means the price is dollars per 100 lb of live weight, on the weight the cattle actually weighed in the sale.</p><p><b>Price per head = average price ($/cwt) x average weight (lb) ÷ 100</b></p><p>A worked example with round numbers (not this week's market): a row of 20 steers averaging 570 lb at an average of $400 per cwt is worth 400 x 570 ÷ 100 = $2,280 a head, and $45,600 for the row. Turn it around when a buyer offers per head: $2,280 x 100 ÷ 570 = $400 per cwt.</p><p>Why \"weighted\"? Because bigger lots count more. Ten head at 500 lb and twenty head at 600 lb do not average 550 lb. The total is 5,000 + 12,000 = 17,000 lb across 30 head, or 567 lb. The average price works the same way: total dollars paid divided by total pounds sold. That is how to read cattle market prices correctly: the average price is what most of the pounds brought, and the price range shows the spread around it.</p><p>Some rows carry a note at the end. On the Oklahoma report you will see words like Unweaned, Replacement or Thin Fleshed. Those cattle sold under different terms than the plain rows, so compare your calves to the row that matches them.</p></div>"
+    },
+    {
+      "id": "grades",
+      "title": "Frame and muscle grades: what M&amp;L 1 means",
+      "html": "<div class=\"prose\"><p>Feeder cattle are sorted by frame size and muscle thickness before they are priced. Cornell beef specialist Michael Baker notes that classing is based on physical traits only. Breed, preconditioning and the farm they came from do not change the grade, and the standards apply to cattle under 36 months.</p><p>Frame size is the weight a steer or heifer is expected to reach at low Choice grade with 0.5 inch of backfat:</p><div class=\"tbl\"><table><thead><tr><th>Frame</th><th>Steers</th><th>Heifers</th></tr></thead><tbody><tr><td>Small</td><td>Under 1,100 lb</td><td>Under 1,000 lb</td></tr><tr><td>Medium</td><td>1,100 to 1,250 lb</td><td>1,000 to 1,150 lb</td></tr><tr><td>Large</td><td>Over 1,250 lb</td><td>Over 1,150 lb</td></tr></tbody></table></div><p>Muscle score runs 1 to 3. Noble Research Institute describes 1 as heavy-muscled and premium, 2 as average, and 3 as light-muscled and discounted. Half grades such as 1-2 sit between the two. So \"Medium and Large 1,\" often printed M&amp;L 1, means medium and large frame cattle with heavy muscle. Cornell notes that small frame and muscle score 3 cattle are usually not reported, except Holsteins, and unthrifty cattle are left out.</p><p>Condition words fill in the rest. Noble lists them this way:</p><ul><li><b>Fancy:</b> very desirable, low risk, usually brings more.</li><li><b>Plain:</b> average to below average, may have off colors, scurs or tipped horns.</li><li><b>Fleshy:</b> carrying too much fat, usually a small discount.</li><li><b>Thin-fleshed:</b> lean but healthy, often wanted because they gain fast.</li><li><b>Gaunt:</b> very thin or rough, usually a small discount.</li></ul><p>Grade your own calves honestly before you compare. If your calves would sort as M&amp;L 2, the M&amp;L 1 row is the wrong yardstick.</p></div>"
+    },
+    {
+      "id": "trend-words",
+      "title": "How to read cattle price reports: steady, firm, weak and lower",
+      "html": "<div class=\"prose\"><p>The one-line trend at the top of a report has exact meanings. These come from USDA's <a href=\"https://www.ams.usda.gov/node/5450\" target=\"_blank\" rel=\"noopener\">Livestock, Poultry and Grain Market News terms</a>:</p><div class=\"tbl\"><table><thead><tr><th>Word</th><th>What USDA means</th></tr></thead><tbody><tr><td>Higher</td><td>Most sales measurably above the last session; the report should give the amount</td></tr><tr><td>Firm</td><td>Prices leaning higher, but not by a measurable amount</td></tr><tr><td>Steady</td><td>Unchanged from the last session</td></tr><tr><td>Weak</td><td>Prices leaning lower, but not by a measurable amount</td></tr><tr><td>Lower</td><td>Most sales measurably below the last session; the report should give the amount</td></tr></tbody></table></div><p>A few rules sit behind those words. A daily trend is compared with the last market day that had enough volume. A change under 25 cents is generally not reported. Sales outside the normal range have little influence on the trend, and the trend is set mostly on the bulk of the trade, since comparing the top and bottom quotes does not show the true market. Weekly trends compare with the previous week's close.</p><p>Demand is graded very good, good, moderate, light or very light. Trading activity is active, moderate, slow or inactive. USDA notes that activity is often confused with demand: a slow sale can still have good demand if few cattle showed up.</p><p>So \"steady to $5 higher\" on 500 to 600 lb steers means some lots brought about the same as last week and some brought up to $5 per cwt more. On a 550 lb calf, $5 per cwt is $27.50 a head.</p></div>"
+    },
+    {
+      "id": "cull-cows",
+      "title": "How to read slaughter and cull cow lines",
+      "html": "<div class=\"prose\"><p>Slaughter cows are sold by lean content and dressing percentage, not frame and muscle. Dressing percentage is carcass weight divided by live weight, times 100. A report will list classes like Breaker, Boner and Lean, sometimes with a dressing note (high, average or low).</p><p>The Virginia Department of Agriculture and Consumer Services publishes this <a href=\"https://www.VDACS.Virginia.gov/pdf/slaughtercow.pdf\" target=\"_blank\" rel=\"noopener\">slaughter cow class chart</a>:</p><div class=\"tbl\"><table><thead><tr><th>Class</th><th>Percent lean</th><th>Average dressing</th></tr></thead><tbody><tr><td>Fat Breaker</td><td>65 to 75%</td><td>54 to 59%</td></tr><tr><td>Breaker</td><td>75 to 80%</td><td>50 to 55%</td></tr><tr><td>Boner</td><td>80 to 85%</td><td>47 to 51%</td></tr><tr><td>Lean</td><td>85 to 90%</td><td>43 to 47%</td></tr></tbody></table></div><p>Percent lean is the expected lean in the untrimmed boneless meat from the carcass. The dressing figures are estimates, driven mostly by fat, muscle and fill on each cow.</p><p>The math is the same per cwt formula. A 1,300 lb boner cow priced at a given $/cwt is worth that price x 13. What changes is which line she belongs on. A thin cow sold as a lean when a few more weeks of feed would have made her a boner can be a real loss. Our guide to <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> covers when to sell and how condition changes the check.</p></div>"
+    },
+    {
+      "id": "auction-prices",
+      "title": "How are cattle prices at auction set? What moves a lot",
+      "html": "<div class=\"prose\"><p>Cattle prices at auction are set by bidding in the ring, one lot at a time, and the report averages those bids by class and weight. What each lot brings depends on more than the market that day. Oklahoma State economists studied multi-state auction data for USDA AMS in <a href=\"https://www.ams.usda.gov/sites/default/files/media/ValueIndicatorsinFeederCattleAuctionData.pdf\" target=\"_blank\" rel=\"noopener\">Value Indicators in Feeder Cattle</a> (Peel and others, 2023). Their estimates, in dollars per cwt:</p><div class=\"tbl\"><table><thead><tr><th>Factor</th><th>Effect on price ($/cwt)</th></tr></thead><tbody><tr><td>Each extra 100 lb of average weight</td><td>About -$14.62 (the price slide)</td></tr><tr><td>Lot of 10 head vs 1 head</td><td>+$16.57</td></tr><tr><td>Lot of 100 head vs 1 head</td><td>+$33.14</td></tr><tr><td>Heifers vs steers</td><td>-$18.70</td></tr><tr><td>Muscle score 3 vs base</td><td>-$24.31</td></tr><tr><td>Weaned 30+ days</td><td>+$4.48</td></tr><tr><td>Vaccinated</td><td>+$1.97</td></tr><tr><td>Horns</td><td>-$8.47</td></tr><tr><td>Visibly unhealthy</td><td>-$38.25</td></tr></tbody></table></div><p>Read the table as a list of reasons your check may not match the report average. Two of them matter on almost every sale.</p><ul><li><b>The price slide.</b> Heavier cattle bring fewer dollars per cwt but more per head. At a $400 example price for a 500 lb steer, a 600 lb steer at about $14.62 less would bring $385.38 per cwt. That is $2,000 a head versus about $2,312 a head.</li><li><b>Lot size.</b> Premiums rose steeply up to about 10 head, then flattened. On a 550 lb calf, the $16.57 gap between a single and a 10-head lot is about $91 a head. Commingling with a neighbor to make a full lot can pay.</li></ul><p>Location mattered too. Against Oklahoma City, the study found Ogallala, Nebraska about $9.47 per cwt higher and Springfield, Kentucky about $19.09 lower. Compare <a href=\"/livestock-auctions/nebraska/ogallala/\">Ogallala</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> and <a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices</a> to see that gap on current reports. Weaning adds value as well; see <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a>.</p></div>",
+      "src": "Source: Peel, McGill, Raper and DeVuyst, Oklahoma State University, report for USDA AMS, Sept 2023"
+    },
+    {
+      "id": "timing",
+      "title": "When to read the reports: timing by region and state",
+      "html": "<div class=\"prose\"><p>A single report is one day. To judge whether a price is good, you need to know where that week sits in the year. Light calves follow a clear seasonal pattern: high in spring, low in fall when most spring-born calves come off the cow.</p><div class=\"tbl\"><table><thead><tr><th>Region / state</th><th>Cattle</th><th>Seasonal high</th><th>Seasonal low</th><th>Source, years</th></tr></thead><tbody><tr><td>Arkansas</td><td>Steers 400 to 500 lb</td><td>March, 106.0</td><td>September, 95.2</td><td>Univ. of Arkansas, 2011 to 2020</td></tr><tr><td>Arkansas</td><td>Steers 500 to 600 lb</td><td>March, 106.0</td><td>September, 94.6</td><td>Univ. of Arkansas, 2011 to 2020</td></tr><tr><td>Arkansas</td><td>Steers 700 to 800 lb</td><td>March, 101.6</td><td>December, 98.6</td><td>Univ. of Arkansas, 2011 to 2020</td></tr><tr><td>Arkansas</td><td>Heifers 500 to 600 lb</td><td>March, 105.3</td><td>October, 94.7</td><td>Univ. of Arkansas, 2011 to 2020</td></tr><tr><td>Southern Plains</td><td>Feeder cattle</td><td>Spring</td><td>October, 96 (range 86 to 108)</td><td>UF/IFAS, 2014 to 2023</td></tr></tbody></table></div><p>Index 100 is the annual average. An index of 94.6 in September means 500 to 600 lb Arkansas steers averaged about 5% under their yearly average that month, per <a href=\"https://www.uaex.uada.edu/publications/pdf/FSA3159.pdf\" target=\"_blank\" rel=\"noopener\">University of Arkansas FSA3159</a>. Heavier feeders swing much less. The Arkansas paper also warns that fall index values vary more from year to year, so the fall low is the least dependable part of the pattern.</p><p>The <a href=\"https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices\" target=\"_blank\" rel=\"noopener\">UF/IFAS seasonality review</a> adds a reminder that the pattern can break. In Florida, 500 to 550 lb feeders fell about 9% from March to October on average over 2018 to 2022, but rose 18% over the same months in 2023.</p><p>For the national picture, USDA publishes the <a href=\"https://esmis.nal.usda.gov/publication/weekly-national-feeder-stocker-cattle-summary\" target=\"_blank\" rel=\"noopener\">Weekly National Feeder and Stocker Cattle Summary</a>, which groups prices by region and weight class. Recent issues have come out on Mondays. Barn reports come out on or right after sale day. On BarnTicker, open <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a>, <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> or the <a href=\"/livestock-auctions/\">livestock auctions</a> list to see the latest report for each barn.</p></div>"
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes when reading cattle auction prices",
+      "html": "<div class=\"prose\"><ol><li><b>Quoting the top of the range.</b> The high end of the price range may be one small lot. The average price is the better guide to what your cattle will bring.</li><li><b>Comparing the wrong weight.</b> With a slide near $14.62 per cwt for each 100 lb, a 450 lb calf and a 650 lb calf should not bring the same $/cwt. Match your average weight to the row.</li><li><b>Comparing the wrong grade.</b> M&amp;L 1 and M&amp;L 2 are different rows. In Cornell's example, M&amp;L 1 steers outsold M&amp;L 2 steers across the weight ranges.</li><li><b>Trusting thin rows.</b> Cornell advises caution with rows of only a few head. A row of 2 head tells you little.</li><li><b>Mixing up $/cwt and $/head.</b> A $400 per cwt price on a 550 lb calf is $2,200 a head, not $400.</li><li><b>Forgetting the costs.</b> The report shows gross prices. Noble Research Institute reminds sellers to check commission, charged per head or as a percent of the sale, and yardage for holding cattle before the sale.</li><li><b>Reading one week.</b> Steady this week can follow three lower weeks. Read the last four to six reports for your barn, and check the year-ago receipts.</li><li><b>Ignoring the notes.</b> Unweaned, Replacement, Fleshy or Thin rows sold under different terms. Leave them out unless your cattle fit.</li></ol><p>Noble's advice for picking a barn is to compare three or four barns near you using their reports, and visit a sale before you sell there. The report shows the price; the visit shows the buyers and the pens.</p></div>"
+    },
+    {
+      "id": "where",
+      "title": "Where to find the reports",
+      "html": "<div class=\"prose\"><p>USDA AMS Market News reporters attend the sales and publish the reports, free, on <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA My Market News</a>. BarnTicker reads those same reports and lays them out by state and barn, so you can compare without opening a PDF:</p><ul><li><a href=\"/cattle-prices/\">Cattle prices</a> by state, from the latest USDA auction reports</li><li><a href=\"/livestock-auctions/\">Livestock auctions</a>, with a page for each barn we track</li><li><a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">How cattle auctions work</a>, if you have not sold at a sale barn before</li><li>More guides in <a href=\"/learn/cattle-prices/\">Cattle prices</a></li></ul><p>Pick one barn, read its report every week for a month using the six steps above, and you will know what a normal run, a normal trend and a normal price look like there. That is when a report starts to tell you when to sell.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How do you read cattle prices on a market report?",
+      "Prices are in dollars per hundredweight (cwt), or per 100 lb of live weight. Multiply the average price by the average weight and divide by 100 to get the price per head. At $400 per cwt, a 570 lb steer is worth $2,280."
+    ],
+    [
+      "How are cattle prices at auction determined?",
+      "Buyers bid on each lot in the ring. USDA reporters then group the sales by class, grade and weight and print the range and weighted average. Weight, lot size, sex, muscling, weaning and health all move the price of a single lot."
+    ],
+    [
+      "What does M&amp;L 1 mean on a cattle market report?",
+      "Medium and Large frame cattle with a number 1 muscle score, the heavy-muscled grade. M&amp;L 2 means the same frame with average muscling, which usually sells for less."
+    ],
+    [
+      "What does steady mean in a cattle market report?",
+      "USDA uses steady when prices are unchanged from the last session. Firm means leaning higher and weak means leaning lower, but by less than a measurable amount. A change under 25 cents is generally not reported."
+    ],
+    [
+      "How do I read cattle auction prices for cull cows?",
+      "Find the class (Breaker, Boner or Lean) and the dressing note. Breakers are fatter and dress higher; leans are thinner and dress lower. Then use the same per cwt math with the cow's weight."
+    ]
+  ],
+  "faqTitle": "Cattle market report questions",
+  "sources": [
+    {
+      "name": "USDA AMS / Oklahoma Dept. of Agriculture, Oklahoma National Stockyards Feeder Cattle report (Dec 8, 2026): report layout, receipts, trend, composition, FOB basis",
+      "url": "https://www.ams.usda.gov/mnreports/AMS_1280.pdf"
+    },
+    {
+      "name": "Cornell University, Michael J. Baker, Interpreting a USDA Market News Report: report columns, frame size, muscle score, small lot caution",
+      "url": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf"
+    },
+    {
+      "name": "USDA AMS, Livestock, Poultry and Grain General Market News Terms: receipts, trend words, demand and activity terms",
+      "url": "https://www.ams.usda.gov/node/5450"
+    },
+    {
+      "name": "Oklahoma State University, Peel, McGill, Raper and DeVuyst, Value Indicators in Feeder Cattle, report for USDA AMS (Sept 2023): price slide, lot size, sex, health and location effects",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/ValueIndicatorsinFeederCattleAuctionData.pdf"
+    },
+    {
+      "name": "Virginia Department of Agriculture and Consumer Services, slaughter cow classes: percent lean and dressing",
+      "url": "https://www.VDACS.Virginia.gov/pdf/slaughtercow.pdf"
+    },
+    {
+      "name": "University of Arkansas Division of Agriculture, James L. Mitchell, FSA3159, Feeder Cattle Price Seasonality 2011-2020",
+      "url": "https://www.uaex.uada.edu/publications/pdf/FSA3159.pdf"
+    },
+    {
+      "name": "UF/IFAS Extension, Hannah Baker, Seasonality in Feeder Cattle Prices (Oct 2024): Southern Plains October index, Florida price changes",
+      "url": "https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices"
+    },
+    {
+      "name": "Noble Research Institute, Amie Stearns, How to Read a Livestock Market Report (Mar 30, 2026): muscle score, condition terms, commission and yardage",
+      "url": "https://www.noble.org/legacy/2026-spring/how-to-read-a-livestock-market-report/"
+    },
+    {
+      "name": "USDA AMS, Weekly National Feeder and Stocker Cattle Summary",
+      "url": "https://esmis.nal.usda.gov/publication/weekly-national-feeder-stocker-cattle-summary"
+    }
+  ],
+  "sourcesNote": "Live cattle prices update after USDA publishes a new auction report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "usda-market-news-reporter",
+    "cattle-auction-bidding",
+    "cattle-in-auction-ring"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

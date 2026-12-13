@@ -1,0 +1,156 @@
+{
+  "path": "/learn/livestock-auctions/how-do-cattle-auctions-work/",
+  "kind": "article",
+  "kw": "how do cattle auctions work",
+  "title": "How Do Cattle Auctions Work? Steps, Fees & Timing",
+  "desc": "How do cattle auctions work? Step-by-step from haul-in to payment, how prices per cwt turn into a check, fees, shrink and the best months to sell calves.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Livestock auctions",
+      "/livestock-auctions/"
+    ],
+    [
+      "How cattle auctions work",
+      "/learn/livestock-auctions/how-do-cattle-auctions-work/"
+    ]
+  ],
+  "kick": "LIVESTOCK AUCTIONS GUIDE",
+  "h1": "How do cattle auctions work?",
+  "h1plain": "How do cattle auctions work?",
+  "lede": "How do cattle auctions work? You haul cattle to a sale barn, it weighs them and sells each lot through the ring to the highest bidder, usually in dollars per hundredweight, then pays you by the next business day minus commission and other fees. Below are the steps, the price math, what fees and shrink cost, and which months tend to pay most for calves.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "From extension and USDA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "what-is",
+      "title": "What is a livestock auction?",
+      "html": "<div class=\"prose\"><p>A livestock auction, or sale barn, is a public market where cattle, sheep, goats and hogs sell to the highest bidder. The barn does not own the animals. It acts as a market agency selling on commission: it takes your cattle in, sells them for you, collects from the buyer and pays you, minus its fees. USDA's Packers and Stockyards Division regulates that business under rules you can read on the <a href=\"https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency\" target=\"_blank\" rel=\"noopener\">USDA AMS market agency page</a>.</p><p><a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> sums up why so many cattle still go through the ring. A sale barn is open to every seller and buyer, the bidding is public, and you need no market knowledge and no minimum number of head to sell. You get prompt payment. The trade-off is that you have very little control over the price, and you don't know what the cattle will bring until they sell.</p><p>So how do livestock auctions work for the person hauling in? You deliver, the barn weighs and sells, and you get a check and a written report for each lot. The rest of this guide walks through each step, how the price per hundredweight turns into dollars per head, what comes out in fees, and which months tend to pay more.</p></div>"
+    },
+    {
+      "id": "steps",
+      "title": "How do cattle auctions work, step by step?",
+      "html": "<div class=\"prose\"><p>Every barn runs its own schedule, but a weekly cattle sale follows the same basic order. Here is how a cattle auction works from your side of the rail:</p><ol><li><b>Call the barn first.</b> Ask for the sale day, the delivery cutoff, and the fee sheet. Ask whether a special feeder or weaned calf sale is coming up for the kind of cattle you have.</li><li><b>Haul in.</b> Loading starts the shrink clock. Mississippi State notes calves can lose up to 10% of their weight overnight and as much as 6% over six hours.</li><li><b>Check in and pen.</b> The yard crew records who owns which cattle. In states with brand laws, an inspector checks brands, and Wyoming's example fee sheet lists $1.50 a head for it.</li><li><b>Weigh.</b> Under USDA rules only trained weighmasters may weigh livestock, the scale must sit at zero and be checked every 15 minutes or 15 drafts, and a weight ticket prints for each draft once the scale settles. You may watch, and you can ask for a reweigh.</li><li><b>Sell through the ring.</b> Each lot comes in and sells to the high bid. Feeder and slaughter cattle are bid in dollars per hundredweight (cwt), meaning per 100 lb.</li><li><b>Get paid.</b> A market selling on commission must send your money and a sales report by the next business day. The report shows the number, weight and price of the animals sold, the sale date and any charges such as commission or yardage.</li></ol><p>On sale day a USDA Market News reporter may be at the ring. <a href=\"https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf\" target=\"_blank\" rel=\"noopener\">Cornell Extension</a> explains that reporters record class, weight, frame and muscle score for each lot. Very poor cattle and the few that bring an unusually high price are left out, so the report describes the bulk of the market. Those reports are where the numbers on <a href=\"/livestock-auctions/\">BarnTicker's livestock auction pages</a> come from.</p></div>"
+    },
+    {
+      "id": "prices",
+      "title": "How do cattle auction prices work?",
+      "html": "<div class=\"prose\"><p>Most cattle auction prices are quoted per hundredweight. To turn a bid into dollars per head, multiply the price by the weight and divide by 100:</p><p><b>Price per head = $/cwt x weight (lb) ÷ 100</b></p><p>Cornell's sample report has 10 medium and large frame, number 1 muscle steers averaging 428 lb at a weighted average of $139.89 per cwt. That is 139.89 x 4.28 = about $598.73 a head. The weighted average is total dollars divided by total pounds, so a few heavy or light cattle in the group pull it less than you might expect.</p><p>Price depends on sex, weight, frame and muscle score. Cornell lists breed, management such as preconditioning, and farm of origin as things that do not change the USDA class, though buyers still pay for them. Number 2 muscled steers sold under number 1s at every weight in the Cornell example.</p><p>Weight moves the price per cwt in the opposite direction from the price per head. University of Wyoming Extension calls this <a href=\"https://wyoextension.org/publications/html/B1319\" target=\"_blank\" rel=\"noopener\">price slide</a>: heavier calves bring fewer dollars per pound. In October Wyoming sales from 1999 to 2017, in 2017 dollars, a 675 lb steer averaged $145.48 per cwt and was worth $163.23 more than a 475 lb steer. That works out to $0.82 for each added pound, not the $1.45 a naive guess gives. The first 475 lb lost value, dropping from $1.72 a pound to $1.45.</p><p>The rule to take home: compare bids in dollars per head and dollars per pound of added gain, not just the per-cwt number on the board. A lower per-cwt price on a heavier calf can still be the bigger check.</p></div>"
+    },
+    {
+      "id": "how-much",
+      "title": "How much do cattle go for at auction?",
+      "html": "<div class=\"prose\"><p>It changes every week, by class, weight and barn, so we don't type a price here. The live numbers are on our data pages, pulled from USDA reports:</p><ul><li><a href=\"/cattle-prices/\">Feeder cattle prices by state</a>, with pages for states such as <a href=\"/cattle-prices/texas/\">Texas</a>, <a href=\"/cattle-prices/missouri/\">Missouri</a> and <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a>.</li><li>Single barns, for example <a href=\"/livestock-auctions/missouri/springfield/\">Springfield, Missouri</a>, <a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre, South Dakota</a>, <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo, Texas</a> and <a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland, Pennsylvania</a>.</li><li>Cows sold for slaughter, which are priced on different grades. Our guide <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what is a cull cow</a> explains them.</li></ul><p>What you can control is how your cattle compare with the rest of the run. <a href=\"https://extension.okstate.edu/fact-sheets/economic-value-of-preconditioning-feeder-calves\" target=\"_blank\" rel=\"noopener\">Oklahoma State University (AGEC-583, 2017)</a> cites December 2000 sales at Joplin Regional Stockyards in Missouri. Here is what those premiums and discounts mean on a 550 lb calf:</p></div><div class=\"tbl\"><table><thead><tr><th>Lot trait (Joplin, Dec 2000)</th><th>$/cwt</th><th>On a 550 lb calf</th></tr></thead><tbody><tr><td>Sick-appearing calves</td><td>-$13.88</td><td>-$76.34</td></tr><tr><td>Mixed horned and dehorned or polled lot</td><td>-$6.14</td><td>-$33.77</td></tr><tr><td>Bull calves vs steers</td><td>-$4.52</td><td>-$24.86</td></tr><tr><td>Fleshy calves</td><td>-$0.60</td><td>-$3.30</td></tr><tr><td>Uniform lot vs non-uniform</td><td>+$0.87</td><td>+$4.79</td></tr><tr><td>Lot of about 65 head vs single head</td><td>+$4.79</td><td>+$26.35</td></tr></tbody></table></div><div class=\"prose\"><p>The same fact sheet reports preconditioned calves at Joplin averaged $2.59 per cwt more from December 1997 to March 2001, against a program cost of about $60 a head. On a 550 lb calf that premium is about $14, so preconditioning pays only if it also cuts sickness, death loss or discounts. Run it against your own costs, and see <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> for the weaning side.</p></div>"
+    },
+    {
+      "id": "fees",
+      "title": "What comes out of the check: fees and shrink",
+      "html": "<div class=\"prose\"><p>The hammer price is gross. <a href=\"https://www.wyoextension.org/publications/html/B1303\" target=\"_blank\" rel=\"noopener\">University of Wyoming Extension bulletin B-1303</a> works through an October sale of 550 lb calves at an auction 200 miles away, offered at $174.69 per cwt. The charges per head were:</p><ul><li>Commission: $13.50 (calves under 999 lb)</li><li>Yardage: $2.50</li><li>Feed: $2.56</li><li>Brand inspection: $1.50</li><li>Beef checkoff: $1.00</li><li>Predator board: $1.00</li><li>Insurance: $0.76</li><li>Health: $0.30</li><li>Trucking: $3.50 per loaded mile, about 85 head per truck</li></ul><p>Shrink was the other big cost: about 5.5% on the trip, with roughly 2% regained from feed and water at the barn, for a net 3.5%. After all of it the calves netted $162.87 per cwt. On a 550 lb calf that is about $895.79 against $960.80 at the offer price, a gap of about $65 a head. The bulletin says the same calves sold within 50 miles with a few hours of handling would have netted $168.38.</p><p>B-1303 puts trucking, shrink and commission at up to 80 or 90% of total marketing costs, and says marketing costs can cut 5 to 15% off the offer price. Ask whether a barn charges a flat fee per head or a percentage of gross, since the gap grows with the value of the animal.</p><p>The $1 checkoff is due every time cattle sell. The <a href=\"https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff\" target=\"_blank\" rel=\"noopener\">Cattlemen’s Beef Board</a> says the buyer generally collects it from the seller, unless the seller provides a non-producer status form.</p></div>"
+    },
+    {
+      "id": "timing",
+      "title": "When to sell: seasonal timing by region",
+      "html": "<div class=\"prose\"><p>Most calves are spring-born and fall-weaned, so fall brings a flood of calves and lower prices. The <a href=\"https://www.uaex.uada.edu/publications/pdf/FSA3159.pdf\" target=\"_blank\" rel=\"noopener\">University of Arkansas (FSA3159)</a> and University of Florida seasonal indexes show it. An index of 106 means that month averages 6% above the year's average price; 95 means 5% below.</p></div><div class=\"tbl\"><table><thead><tr><th>Region and cattle (years)</th><th>Strong month</th><th>Weak month</th></tr></thead><tbody><tr><td>Arkansas, 400-500 lb steers (2011-2020)</td><td>March, 106.0</td><td>September, 95.2</td></tr><tr><td>Arkansas, 400-500 lb heifers (2011-2020)</td><td>March, 106.2</td><td>October, 93.9</td></tr><tr><td>Arkansas, 500-600 lb steers (2011-2020)</td><td>March, 106.0</td><td>September, 94.6</td></tr><tr><td>Arkansas, 700-800 lb steers (2011-2020)</td><td>March 101.6, August 101.2</td><td>December, 98.6</td></tr><tr><td>Florida, 450-500 lb steers (2018-2022)</td><td>March, about 106</td><td>October, 96</td></tr><tr><td>Southern Plains feeders (2014-2023)</td><td>Spring</td><td>October, 96 (range 86-108)</td></tr></tbody></table></div><div class=\"prose\"><p>Two things stand out. Light calves swing the most; 700-800 lb feeders stay close to the yearly average. And fall indexes are the least reliable. Arkansas found the December index for 400-500 lb steers had a standard deviation of 13.3, against 4.9 in August.</p><p>Calves also gain weight while you wait. In Wyoming's October-sale data, a calf sold in August at 430 lb was worth about $118 less than the same calf sold in October at 550 lb, and holding to November at 610 lb added about $64.49. Weigh that against feed. Check winter hay on the <a href=\"/hay-prices/\">hay prices</a> page before deciding to hold.</p><p>Seasonal patterns break. Florida 500-550 lb feeders rose 18% from March to October 2023, while the same stretch averaged a 9% decline from 2018 to 2022, according to a UF/IFAS piece in the <a href=\"https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices\" target=\"_blank\" rel=\"noopener\">Ohio BEEF Cattle Letter</a>. Use the index as a guide, then check this week's numbers on <a href=\"/livestock-auctions/\">BarnTicker</a>.</p></div>"
+    },
+    {
+      "id": "protections",
+      "title": "Rules that protect sellers at the sale barn",
+      "html": "<div class=\"prose\"><p>A sale barn selling on commission holds your money for a short time, so USDA sets rules on how it handles it. From the <a href=\"https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency\" target=\"_blank\" rel=\"noopener\">Packers and Stockyards market agency rules</a>:</p><ul><li><b>Custodial account.</b> Sale proceeds go into a separate Custodial Account for Shippers' Proceeds, reconciled monthly, with any shortage covered by new deposits.</li><li><b>Bond.</b> The market carries a bond or bond equivalent sized to its volume, at least $10,000.</li><li><b>Scales.</b> A qualified agency tests the scales twice a year, at least 120 days apart, to NIST Handbook 44 standards.</li><li><b>Posted fees.</b> At posted stockyards, a new tariff must be posted at least 10 days before it takes effect, and the stockyard notice hangs near the ring.</li><li><b>Records.</b> The market keeps records at least two years.</li></ul><p>If the weight on your report looks wrong, ask the barn for the weight ticket for that draft. Every draft gets a printed or digital ticket.</p></div>"
+    },
+    {
+      "id": "other-sales",
+      "title": "How livestock auctions work beyond the weekly sale",
+      "html": "<div class=\"prose\"><p>Not every auction is a weekly ring sale. Mississippi State describes two other kinds that sale barns often run:</p><ul><li><b>Board sales or tele-auctions.</b> Cattle are shown as still photos or video and bids come in by phone. Buyer and seller agree on a pencil shrink before the sale, and price slides adjust the price if the cattle come in heavier. In the Mississippi State example, a load sold at $90 per cwt for a 700 lb average would be $89.95 at 701 lb and $89 at 720 lb.</li><li><b>Video, satellite and internet auctions.</b> These reach many buyers but usually cost more to market through than tele-auctions. They need uniform truckloads, accurate descriptions and good video.</li></ul><p>Cattle sold off the ranch skip the hauling and commingling of a sale barn. In B-1303's example, video sales were weighed on certified scales and sold FOB the ranch, with 2 to 3% pencil shrink. Fees still apply: one sale charged a $3 taping fee even if the cattle didn't sell, plus 2% commission on gross. The best video option netted $166.32 per cwt against $162.87 at the 200-mile auction.</p><p>Here is a contract slide worked out, from Wyoming's B-1319. Calves contracted at 500 lb and $135 per cwt with a $5 slide ship at 515 lb. The price drops by 15/100 x $5 to $134.25, but the calf is worth $691.39 instead of $675. That extra $16.39 over 15 lb is $1.09 a pound, your break-even cost for that gain.</p></div>"
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes when selling at a cattle auction",
+      "html": "<div class=\"prose\"><ul><li><b>Hauling far for a few cents more per cwt.</b> Wyoming's bulletin shows shrink, trucking and fees eating about $65 a head on a 200-mile haul. Compare net prices, not top bids.</li><li><b>Mixing cattle in one lot.</b> At Joplin, a mixed horned and polled lot lost $6.14 per cwt, while a uniform lot gained $0.87. Sort before you load.</li><li><b>Selling bulls that could be steers.</b> Bull calves sold $4.52 per cwt under steers in that data.</li><li><b>Bringing sick-looking calves.</b> The largest discount in the Joplin study was $13.88 per cwt.</li><li><b>Judging bids only by $/cwt.</b> Price slide means a heavier calf can bring less per pound and more per head. Do the math on the check.</li><li><b>Selling all calves in the fall by habit.</b> Light calves have the widest seasonal swing. If you have grass or cheap feed, run the numbers on holding.</li><li><b>Backing out of a board sale.</b> Mississippi State warns it hurts other consignors and can cost you nomination fees or future spots.</li><li><b>Not reading the sales report.</b> Check head count, weights, price and every charge against the fee sheet you got before the sale.</li></ul><p>Before your next sale, read up on <a href=\"/learn/cattle-prices/\">cattle prices</a>, and if you are keeping heifers, see <a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">how many calves a cow can have</a>. Sheep and goat sellers can follow the same steps; their prices are on the <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> page.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How does a livestock auction work for buyers?",
+      "Buyers sit around the sale ring and bid on each lot as it comes through, usually in dollars per hundredweight for feeder and slaughter cattle. The high bid takes the lot, and the buyer pays the barn, which pays the seller. Bidding is open to the public."
+    ],
+    [
+      "How do cattle auction prices work?",
+      "Feeder and slaughter cattle sell by the hundredweight (cwt), or 100 lb. Multiply the price by the weight and divide by 100 to get dollars per head: 428 lb at $139.89 per cwt is about $598.73. Heavier calves usually bring less per cwt but more per head."
+    ],
+    [
+      "How does a cattle auction work on payday?",
+      "Under USDA Packers and Stockyards rules, a market selling on commission must send your money and a sales report by the next business day. The report lists number, weight, price and charges such as commission and yardage."
+    ],
+    [
+      "What fees come out at a cattle auction?",
+      "Expect commission, yardage, the $1 beef checkoff, and in some states brand inspection, insurance and feed. A University of Wyoming example totaled $23.12 a head before trucking. Marketing costs can take 5 to 15% off the offer price."
+    ],
+    [
+      "What month do calves sell highest at auction?",
+      "In Arkansas data from 2011 to 2020, 400-600 lb steers and heifers averaged highest in March, about 6% over the yearly average, and lowest in September or October. Heavy feeders vary much less by month."
+    ]
+  ],
+  "faqTitle": "Cattle auction questions",
+  "sources": [
+    {
+      "name": "USDA AMS Packers and Stockyards Division, Market Agency Selling on Commission: payment, sales report, scales, weighing, custodial account, bond",
+      "url": "https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency"
+    },
+    {
+      "name": "Mississippi State University Extension, Marketing Feeder Calves (P2552): auction pros and cons, shrink, tele-auctions, video auctions, price slide example",
+      "url": "https://extension.msstate.edu/publications/marketing-feeder-calves"
+    },
+    {
+      "name": "University of Wyoming Extension, Which Market Gives Me the Best Price for My Cattle? (B-1303, 2017): fees, shrink and net price example",
+      "url": "https://www.wyoextension.org/publications/html/B1303"
+    },
+    {
+      "name": "University of Wyoming Extension, Ritten, Paisley, Feuz and Hill, What is price slide? (B-1319, May 2018): value of added weight, contract slide example",
+      "url": "https://wyoextension.org/publications/html/B1319"
+    },
+    {
+      "name": "Cornell University, Michael J. Baker, Interpreting a USDA Market News Report: price per cwt, frame and muscle score, weighted averages",
+      "url": "https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/3/3955/files/2020/06/Interpreting-a-USDA-Market-News-Report.pdf"
+    },
+    {
+      "name": "Oklahoma State University Extension, Ward, Lalman and Avent, Economic Value of Preconditioning Feeder Calves (AGEC-583, March 2017): Joplin premiums and discounts",
+      "url": "https://extension.okstate.edu/fact-sheets/economic-value-of-preconditioning-feeder-calves"
+    },
+    {
+      "name": "University of Arkansas Division of Agriculture, James L. Mitchell, Feeder Cattle Price Seasonality, 2011-2020 (FSA3159): seasonal indexes",
+      "url": "https://www.uaex.uada.edu/publications/pdf/FSA3159.pdf"
+    },
+    {
+      "name": "UF/IFAS Range Cattle REC, Hannah Baker, The Fall Season of Cattle Prices (Oct 1, 2024): Florida seasonal index",
+      "url": "https://blogs.ifas.ufl.edu/rcrec/2024/10/01/the-fall-season-of-cattle-prices/"
+    },
+    {
+      "name": "Ohio BEEF Cattle Letter, Hannah Baker (UF/IFAS), Seasonality in Feeder Cattle Prices (Oct 2024): Southern Plains October index, 2023 Florida prices",
+      "url": "https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices"
+    },
+    {
+      "name": "Cattlemen's Beef Board, Who pays into the Beef Checkoff?: $1 per head, collection, non-producer status form",
+      "url": "https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff"
+    }
+  ],
+  "sourcesNote": "Live auction prices are on the <a href=\"/livestock-auctions/\">livestock auctions</a> and <a href=\"/cattle-prices/\">cattle prices</a> pages. More guides are in <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "cattle-auction-sale-ring",
+    "livestock-auction-buyers",
+    "sale-barn-cattle-pens"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

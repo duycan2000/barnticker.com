@@ -86,11 +86,12 @@ function wavg(rows, price = "p", w = "hc") {
 }
 
 // Normalised livestock row.
+const na = (v) => (v && !/^(n\/a|none)$/i.test(String(v).trim()) ? v : "");
 function lsRow(r) {
   return {
-    com: r.commodity || "", cls: r.class || "", fr: r.frame || "", mg: r.muscle_grade || "",
+    com: r.commodity || "", cls: r.class || "", fr: na(r.frame), mg: na(r.muscle_grade),
     qg: r.quality_grade_name && r.quality_grade_name !== "N/A" ? r.quality_grade_name : "", lot: r.lot_desc && r.lot_desc !== "None" ? r.lot_desc : "",
-    dr: r.dressing || "", yg: r.yield_grade || "", age: r.age || "", preg: r.pregnancy_stage || "",
+    dr: na(r.dressing), yg: na(r.yield_grade), age: na(r.age), preg: na(r.pregnancy_stage),
     hc: num(r.head_count) || 0, wmin: num(r.avg_weight_min), wmax: num(r.avg_weight_max), w: num(r.avg_weight),
     pmin: num(r.avg_price_min), pmax: num(r.avg_price_max), p: num(r.avg_price),
     wbl: num(r.weight_break_low), wbh: num(r.weight_break_high), pu: r.price_unit || "",
@@ -310,7 +311,7 @@ function reportTable(rows, { compare = null } = {}) {
       ...(cwt ? [perCwt(r) && r.p != null && r.w != null ? "$" + n0((r.p * r.w) / 100) : "–"] : []),
     ];
   });
-  return tbl(head, body, cwt ? { foot: "≈ $/head = average weight × average price ÷ 100, before commission and shrink." } : {});
+  return tbl(head, body, { cls: "minw rpt", ...(cwt ? { foot: "≈ $/head = average weight × average price ÷ 100, before commission and shrink." } : {}) });
 }
 
 function groupClasses(rows) {

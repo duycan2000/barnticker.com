@@ -1,0 +1,159 @@
+{
+  "path": "/learn/cattle-prices/cattle-price-calculator/",
+  "kind": "article",
+  "kw": "cattle price calculator",
+  "title": "Cattle Price Calculator: $/cwt to $/Head in 5 Easy Steps",
+  "desc": "Cattle price calculator by hand: what cwt means, $/cwt to price per head, price slides, shrink, commission and the $1 checkoff, with worked examples.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Cattle price calculator",
+      "/learn/cattle-prices/cattle-price-calculator/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "Cattle price calculator",
+  "em": "cwt, price per head, slides and shrink",
+  "h1plain": "Cattle price calculator: cwt, price per head, slides and shrink",
+  "lede": "A cattle price calculator comes down to one formula: price per cwt times weight in pounds, divided by 100, gives the price per head. Cwt means 100 lb. Below are the steps to work it by hand, plus the parts that change your check: price slides in video and contract sales, shrink, commission and the $1 beef checkoff, with worked examples.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Formulas from extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "steps",
+      "title": "How to calculate cattle prices: the cattle price calculator in 5 steps",
+      "html": "<div class=\"prose\"><p>Every cattle price calculator runs the same five steps. You can do them on paper or a phone in a couple of minutes, and the answer will match what the barn or the buyer writes on your check.</p><ol><li><b>Find the price per cwt</b> for cattle like yours: same class, sex, frame and weight range. The live averages are on the <a href=\"/cattle-prices/\">cattle prices</a> page.</li><li><b>Turn weight into cwt:</b> divide the pounds by 100. A 550 lb steer is 5.5 cwt.</li><li><b>Price per head = $/cwt x cwt.</b> At $320 per cwt, 5.5 x 320 = $1,760.</li><li><b>Adjust the weight and price</b> for shrink and any price slide in the contract.</li><li><b>Subtract the per-head charges:</b> commission, yardage, checkoff, inspection and trucking. What is left is your net.</li></ol><p class=\"note\">All prices on this page are round example numbers chosen to make the math easy. They are not current market prices. For this week's numbers, use the live USDA averages on <a href=\"/cattle-prices/\">BarnTicker's cattle prices page</a>.</p><p>The sections below take each step in turn, with the formulas extension economists use and examples you can copy with your own numbers.</p></div>"
+    },
+    {
+      "id": "cwt",
+      "title": "What does cwt mean in cattle prices?",
+      "html": "<div class=\"prose\"><p>Cwt stands for hundredweight, and in US cattle prices a hundredweight is 100 pounds. The federal weights and measures tables in <a href=\"https://www.nist.gov/document/2026-nist-handbook-44-appendix-c\" target=\"_blank\" rel=\"noopener\">NIST Handbook 44, Appendix C</a> define it plainly: 100 pounds = 1 hundredweight (cwt). When the word is used alone it means this 100 lb \"short\" or \"net\" hundredweight. The British \"long\" hundredweight of 112 lb exists, but it is not what a US sale barn or USDA report means.</p><p>So \"$300 per cwt\" means $300 for every 100 lb the animal weighs. Three quick conversions cover almost everything:</p><div class=\"tbl\"><table><thead><tr><th>You have</th><th>You want</th><th>Do this</th><th>Example</th></tr></thead><tbody><tr><td>$/cwt</td><td>$/lb</td><td>Divide by 100</td><td>$300/cwt = $3.00/lb</td></tr><tr><td>$/lb</td><td>$/cwt</td><td>Multiply by 100</td><td>$2.45/lb = $245/cwt</td></tr><tr><td>Weight in lb</td><td>Weight in cwt</td><td>Divide by 100</td><td>640 lb = 6.4 cwt</td></tr></tbody></table></div><p>Why quote per cwt at all? Because cattle in one pen never weigh the same. A price per 100 lb lets a buyer bid once for a whole lot and lets every animal be paid on its own weight. It also makes lots of different sizes easy to compare, which a price per head does not.</p></div>"
+    },
+    {
+      "id": "price-per-cwt",
+      "title": "Price per cwt calculator for cattle: $/cwt to $/head and back",
+      "html": "<div class=\"prose\"><p>Two formulas do the work. Learn them once and you can check any sale sheet, video contract or private offer.</p><p><b>Price per head = price per cwt x weight (lb) ÷ 100</b></p><p><b>Price per cwt = price per head x 100 ÷ weight (lb)</b></p><p>The Auburn worksheet in Alabama Extension's <a href=\"https://www.aces.edu/wp-content/uploads/2021/04/ANR-2733-Cattle-Price-Slides_042121.pdf\" target=\"_blank\" rel=\"noopener\">Cattle Price Slides (ANR-2733)</a> uses the first one for expected contract value: 700 lb x $110 ÷ 100 = $770 a head. Run it with your own numbers. An example 550 lb steer at $320 per cwt: 550 x 320 ÷ 100 = $1,760.</p><p>Now the other direction. A neighbor offers $1,960 a head for 700 lb steers. That is 1,960 x 100 ÷ 700 = $280 per cwt. Put that next to the 700 lb row on your state's report, for example <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> or <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a>, and you know at once whether the offer is fair.</p><p>Two cautions. First, use the weight the price is paid on. A per-head offer at the farm and a per-cwt price at the barn are on different weights, because cattle lose weight on the way (see shrink below). Second, for a whole lot, multiply the average price by the total pounds, not the head count by a rounded average weight. The guide on <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> shows why report averages are weighted by pounds.</p></div>"
+    },
+    {
+      "id": "auction",
+      "title": "How are cattle prices calculated at the auction barn?",
+      "html": "<div class=\"prose\"><p>At a sale barn the auctioneer takes bids in dollars per cwt. The lot is weighed, and the price per cwt times the weight gives the gross dollars. Federal rules set how that weight is taken and reported. Under the Packers and Stockyards Act, <a href=\"https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency\" target=\"_blank\" rel=\"noopener\">USDA's market agency rules</a> require:</p><ul><li>Scales built to NIST Handbook 44 and tested twice a year, at least 120 days apart.</li><li>A printed or digital weight ticket for each draft, weighed only by a trained weighmaster who checks the zero balance every 15 minutes or 15 drafts, and reweighs at once on request.</li><li>Your money and a detailed sales report by the next business day. The report must show the number, weight and price of the animals, the sale date, and every charge, such as commission or yardage.</li><li>A posted tariff that lists the barn's rates and charges. Changes need at least 10 days' notice.</li></ul><p>That sales report is the place to check your own math. Multiply each line's weight by its price per cwt, divide by 100, add the lines, and subtract the charges. The total should equal your check. If it does not, ask the barn office before you cash it. You can find barns near you in the <a href=\"/livestock-auctions/\">livestock auctions</a> directory, and the step-by-step guide to <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a> covers the sale day itself.</p></div>"
+    },
+    {
+      "id": "lighter-calves",
+      "title": "Why lighter calves bring more per cwt",
+      "html": "<div class=\"prose\"><p>Look down any feeder report and the price per cwt falls as weight climbs. Economists call this the price slide. University of Wyoming Extension's <a href=\"https://wyoextension.org/publications/html/B1319\" target=\"_blank\" rel=\"noopener\">What is price slide? (B-1319)</a> measured it with USDA-reported October prices for Wyoming steer calves from 1999 to 2017, in 2017 dollars:</p><div class=\"tbl\"><table><thead><tr><th>Steer weight</th><th>Average value per head</th><th>Versus a 550 lb steer</th></tr></thead><tbody><tr><td>475 lb</td><td>$818.76</td><td>−$49.89</td></tr><tr><td>525 lb</td><td>$851.76</td><td>−$16.89</td></tr><tr><td>575 lb</td><td>$885.54</td><td>+$16.89</td></tr><tr><td>625 lb</td><td>$930.49</td><td>+$61.84</td></tr><tr><td>675 lb</td><td>$981.99</td><td>+$113.34</td></tr></tbody></table></div><p>The 675 lb steers averaged $145.48 per cwt and were worth $163.23 more per head than the 475 lb steers. That is only $0.82 for each extra pound, even though the heavy steers sold for about $1.45 a pound. The light steers had brought $1.72 a pound, so the first 475 lb on the heavy steer were worth $0.27 a pound less than on the light one.</p><p>The point for your own calculator: the value of added weight is the change in price per head divided by the change in pounds, not the sale price per pound. Using the example rows in the table further down, going from 550 lb ($1,760) to 700 lb ($1,960) adds $200 for 150 lb, or about $1.33 a pound. If it costs you more than that to put the weight on, selling lighter pays.</p><p>Wyoming also notes the slide gets steeper when beef demand is strong and corn is cheap, and flatter when corn is expensive.</p></div>"
+    },
+    {
+      "id": "price-slide",
+      "title": "Cattle price slide calculator: video and contract sales",
+      "html": "<div class=\"prose\"><p>In a video auction or forward contract the price is set months before the calves are weighed, on an estimated base weight. A contract price slide adjusts that price if the calves come in heavier or lighter. Wyoming puts typical slides at $5 to $10 per cwt. Nebraska Extension's <a href=\"https://extensionpubs.unl.edu/publication/g2088/html/view\" target=\"_blank\" rel=\"noopener\">Feeder Cattle Price Slides (G2088)</a> explains why: neither the buyer nor the seller can estimate calf weight exactly.</p><p>Read four terms in the contract before you do any math:</p><ul><li><b>Base weight and price:</b> for example 550 lb at $300 per cwt.</li><li><b>Slide:</b> the dollars per cwt the price moves for each cwt (100 lb) of difference. A $5 slide over 12 lb moves the price 0.12 x $5 = $0.60.</li><li><b>Window or allowance:</b> Nebraska says a window of 10 lb on either side is common. Inside it, no slide applies. Auburn's example: a 600 lb contract with a 10 lb allowance pays full price from 590 to 610 lb.</li><li><b>One-way or two-way:</b> a one-way slide only cuts the price for heavy cattle. A two-way slide also raises it for light cattle, which protects the seller. Wyoming notes slides are often one-way.</li></ul><p><b>Adjusted price = contract price − (pay weight − top of window) ÷ 100 x slide</b> when heavy, and <b>+ (bottom of window − pay weight) ÷ 100 x slide</b> when light, on a two-way slide.</p></div>"
+    },
+    {
+      "id": "slide-examples",
+      "title": "Price slide worked examples",
+      "html": "<div class=\"prose\"><p><b>Heavy calves.</b> Example contract: 550 lb base, $300 per cwt, $5 slide, 10 lb window, 3% pencil shrink. The calves weigh 590 lb on the scale.</p><ol><li>Pay weight: 590 x 0.97 = 572.3 lb.</li><li>Over the window: 572.3 − 560 = 12.3 lb, or 0.123 cwt.</li><li>Slide: 0.123 x $5 = $0.615. Price: $300 − $0.615 = $299.385 per cwt.</li><li>Per head: 5.723 cwt x $299.385 = $1,713.38.</li></ol><p><b>Light calves, two-way slide.</b> Same contract, but the calves weigh 510 lb. Pay weight is 494.7 lb, which is 45.3 lb under the 540 lb bottom of the window. The price rises 0.453 x $5 = $2.265 to $302.265 per cwt, or $1,495.30 a head. On a one-way slide there is no raise: 4.947 x $300 = $1,484.10. The two-way slide is worth $11.20 a head here.</p><p>Nebraska's own examples run the same way. A 550 lb base with a $5 slide past a 10 lb window, 2% shrink and a $145 bid, delivered at 600 lb, pays $143.60 per cwt and $844.37 a head. A 500 lb base with a $10 slide, 3% shrink and a $155 bid, delivered at 435 lb, pays $161.80 per cwt and $682.80 a head, against $654.10 with no slide for light cattle.</p><p><b>Should you accept the slide?</b> Wyoming's test: in its example, 500 lb at $135 with a $5 slide, delivered at 515 lb, the price drops to $134.25 but the calves are worth $16.39 more. That is $1.09 for each extra pound. If your cost of gain is below that, the slide still leaves you ahead.</p></div>"
+    },
+    {
+      "id": "shrink",
+      "title": "Shrink: why the scale weight is not the farm weight",
+      "html": "<div class=\"prose\"><p>Cattle lose weight from gut fill and water once they are gathered, hauled and penned. Mississippi State Extension's <a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Marketing Feeder Calves (P2552)</a> says calves can lose up to 10% of their weight overnight and up to 6% over six hours before the sale. At a barn, you are paid on the shrunk weight on the barn scale.</p><p>In video and board sales the calves are weighed at or near the ranch, full, so the contract sets a <b>pencil shrink</b>: an agreed percentage taken off the scale weight. Nebraska says 2 to 4% is common.</p><p><b>Pay weight = scale weight x (1 − shrink %)</b></p><div class=\"tbl\"><table><thead><tr><th>Scale weight</th><th>Shrink</th><th>Pay weight</th><th>Value at example $300/cwt</th></tr></thead><tbody><tr><td>600 lb</td><td>2%</td><td>588 lb</td><td>$1,764</td></tr><tr><td>600 lb</td><td>3%</td><td>582 lb</td><td>$1,746</td></tr><tr><td>600 lb</td><td>4%</td><td>576 lb</td><td>$1,728</td></tr><tr><td>600 lb</td><td>6%</td><td>564 lb</td><td>$1,692</td></tr></tbody></table></div><p>Each point of shrink on a 600 lb calf at that example price is $18 a head. That is why farm weights and barn weights must never be mixed in one calculation. When you compare a private offer at home with a barn price, take the expected shrink off your farm weight first.</p></div>"
+    },
+    {
+      "id": "charges",
+      "title": "Commission, beef checkoff and other charges",
+      "html": "<div class=\"prose\"><p>Wyoming's <a href=\"https://www.wyoextension.org/publications/html/B1303\" target=\"_blank\" rel=\"noopener\">Which Market Gives Me the Best Price for My Cattle? (B-1303)</a> finds that transport, shrink and commission make up 80 to 90% of marketing costs, and that marketing costs can cut the price per head 5 to 15% below the offer. Its auction example lists every per-head charge on a 550 lb steer calf hauled 200 miles:</p><div class=\"tbl\"><table><thead><tr><th>Charge (Wyoming example)</th><th>Per head</th></tr></thead><tbody><tr><td>Commission (calves under 999 lb)</td><td>$13.50</td></tr><tr><td>Yardage</td><td>$2.50</td></tr><tr><td>Feed</td><td>$2.56</td></tr><tr><td>Brand inspection</td><td>$1.50</td></tr><tr><td>Predator board</td><td>$1.00</td></tr><tr><td>Beef checkoff</td><td>$1.00</td></tr><tr><td>Insurance</td><td>$0.76</td></tr><tr><td>Health</td><td>$0.30</td></tr><tr><td>Trucking</td><td>$3.50 per loaded mile, about 85 head a truck</td></tr></tbody></table></div><p>Those are one Wyoming example, not a national rate card. Brand inspection and predator fees are state charges, and each barn sets its own commission in its tariff. Video sales charge differently: the same paper's video examples use a $3 filming fee plus either $10 a head or 2% of gross sales as commission.</p><p>The beef checkoff is the one charge everyone pays. The <a href=\"https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff\" target=\"_blank\" rel=\"noopener\">Cattlemen's Beef Board</a> sets it at $1 per head on every sale of cattle, at any age and for any reason. The buyer usually collects it from the seller, and it goes to the state beef council. Mississippi State notes that on a private treaty sale, the seller still has to make sure the $1 is remitted.</p></div>"
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples: cattle price per head and per cwt",
+      "html": "<div class=\"prose\"><p>These rows use round example prices only, picked so the math is easy to follow. They show the usual pattern of lighter cattle bringing more per cwt but less per head. They are not this week's market; replace them with the averages from your state's report on the <a href=\"/cattle-prices/\">cattle prices</a> page.</p><div class=\"tbl\"><table><thead><tr><th>Animal (example)</th><th>Weight</th><th>Example $/cwt</th><th>$/lb</th><th>$/head</th></tr></thead><tbody><tr><td>Steer calf</td><td>400 lb</td><td>$350</td><td>$3.50</td><td>$1,400</td></tr><tr><td>Steer calf</td><td>550 lb</td><td>$320</td><td>$3.20</td><td>$1,760</td></tr><tr><td>Feeder steer</td><td>700 lb</td><td>$280</td><td>$2.80</td><td>$1,960</td></tr><tr><td>Feeder steer</td><td>850 lb</td><td>$250</td><td>$2.50</td><td>$2,125</td></tr><tr><td>Cull cow</td><td>1,300 lb</td><td>$150</td><td>$1.50</td><td>$1,950</td></tr></tbody></table></div><p><b>Gross to net at the barn.</b> Twenty example steers average 560 lb on the barn scale and bring $300 per cwt. Gross: 5.6 x $300 = $1,680 a head. Take off the Wyoming example charges above, $23.12 a head without trucking, and the net is $1,656.88. Add trucking at $3.50 a mile for 200 miles split over 85 head, about $8.24 a head, and the net falls to $1,648.64.</p><p><b>Net price per cwt</b> = net per head x 100 ÷ weight. Here that is $1,648.64 x 100 ÷ 560 = about $294.40 per cwt, $5.60 under the sale price. This is the number to compare between markets. Wyoming's example found a video sale at a lower bid beat a distant auction on net price, $166.32 against $162.87 per cwt, because of lower shrink and no trucking.</p></div>"
+    },
+    {
+      "id": "live-data",
+      "title": "Where to get the price per cwt to plug in",
+      "html": "<div class=\"prose\"><p>A cattle price calculator is only as good as the price you feed it. Use a recent USDA Market News average for the same class, sex and weight as your cattle, from a barn in your region.</p><ul><li><a href=\"/cattle-prices/\">Cattle prices</a>: the latest USDA feeder and slaughter cattle averages across the states BarnTicker covers.</li><li>State pages such as <a href=\"/cattle-prices/missouri/\">Missouri</a>, <a href=\"/cattle-prices/kentucky/\">Kentucky</a> and <a href=\"/cattle-prices/tennessee/\">Tennessee</a> cattle prices, for averages closer to home.</li><li>The <a href=\"/livestock-auctions/\">livestock auctions</a> directory for the barn reports themselves.</li></ul><p>Pick the row with the same weight range as your cattle, not the headline number, because of the slide. Then work the five steps: cwt, price per head, shrink and slide, charges, net per cwt. The guide on <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> explains the grade and weight columns so you choose the right row.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What does cwt stand for in cattle prices?",
+      "Hundredweight. In US cattle prices one cwt is 100 lb, as defined in NIST Handbook 44. A price of $300 per cwt means $300 for each 100 lb of live weight, or $3.00 a pound."
+    ],
+    [
+      "How do you calculate the price per head from the price per cwt?",
+      "Multiply the price per cwt by the weight in pounds and divide by 100. An example 600 lb steer at $300 per cwt is 600 x 300 ÷ 100 = $1,800 a head. To go back, multiply the price per head by 100 and divide by the weight."
+    ],
+    [
+      "What is a price slide on cattle?",
+      "An agreed change in the contract price per cwt when delivered cattle weigh more or less than the base weight. Wyoming Extension puts typical slides at $5 to $10 per cwt, applied per cwt of difference, often after a 10 lb window."
+    ],
+    [
+      "How much is the beef checkoff per head?",
+      "$1 per head on every sale of cattle, according to the Cattlemen's Beef Board. The buyer usually collects it from the seller, and it goes through the state beef council."
+    ],
+    [
+      "How much shrink should I expect when selling calves?",
+      "Mississippi State Extension says calves can lose up to 10% overnight and up to 6% over six hours. Pencil shrink in video and contract sales is commonly 2 to 4%, according to Nebraska Extension."
+    ]
+  ],
+  "faqTitle": "Cattle price calculator questions",
+  "sources": [
+    {
+      "name": "NIST Handbook 44 (2026), Appendix C, General Tables of Units of Measurement: hundredweight = 100 lb",
+      "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+    },
+    {
+      "name": "University of Wyoming Extension, Ritten, Paisley, Feuz and Hill, What is price slide? (B-1319, May 2018): auction slide values 1999–2017, contract slide range, break-even example",
+      "url": "https://wyoextension.org/publications/html/B1319"
+    },
+    {
+      "name": "University of Wyoming Extension, Bastian, Ritten and Feuz, Which Market Gives Me the Best Price for My Cattle? (B-1303, July 2017): per-head charges, marketing cost share, net price comparison",
+      "url": "https://www.wyoextension.org/publications/html/B1303"
+    },
+    {
+      "name": "University of Nebraska–Lincoln Extension, Rasby and Mark, Feeder Cattle Price Slides (G2088, June 2011): pencil shrink 2–4%, 10 lb window, worked slide examples",
+      "url": "https://extensionpubs.unl.edu/publication/g2088/html/view"
+    },
+    {
+      "name": "Alabama Cooperative Extension System, Wendiam Sawadgo, Cattle Price Slides (ANR-2733, April 2021): up, down and two-way slides, weight allowance, contract value formula",
+      "url": "https://www.aces.edu/wp-content/uploads/2021/04/ANR-2733-Cattle-Price-Slides_042121.pdf"
+    },
+    {
+      "name": "Mississippi State University Extension, Parish, Rhinehart and Anderson, Marketing Feeder Calves (P2552): shrink rates, pencil shrink, checkoff on private sales",
+      "url": "https://extension.msstate.edu/publications/marketing-feeder-calves"
+    },
+    {
+      "name": "Cattlemen's Beef Board, Who pays into the Beef Checkoff?: $1 per head, collection",
+      "url": "https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff"
+    },
+    {
+      "name": "USDA AMS Packers and Stockyards Division, Market Agency Selling on Commission: scales, weighing, sales report, tariff",
+      "url": "https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency"
+    }
+  ],
+  "sourcesNote": "Example prices on this page are illustrations for the math, not market quotes. Live USDA averages are on the <a href=\"/cattle-prices/\">cattle prices</a> page. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "feeder-calves-at-auction",
+    "cattle-auction-bidding",
+    "usda-market-news-reporter"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

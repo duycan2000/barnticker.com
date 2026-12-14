@@ -1,0 +1,174 @@
+{
+  "path": "/learn/hay-prices/where-buy-hay-bales/",
+  "kind": "article",
+  "kw": "where buy hay bales",
+  "title": "Where to Buy Hay Bales: 4 Best Places and What to Check",
+  "desc": "Searching where buy hay bales? Compare hay auctions, growers, state hay directories and feed stores, with live USDA prices and the checks to run first.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Where to buy hay bales",
+      "/learn/hay-prices/where-buy-hay-bales/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "Where to buy hay bales",
+  "em": "and how to check them first",
+  "h1plain": "Where to buy hay bales and how to check them first",
+  "lede": "If you searched where buy hay bales, there are four places to look: hay auctions, growers selling direct, state hay directories and hotlines, and feed stores. Auctions give you a public price per ton, growers let you see the stack, directories help you find growers, and stores sell a few bales at a time. Below is who sells hay bales, what each costs at the latest USDA-reported hay auctions, and the checks to run before you pay.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "who-sells",
+      "title": "Who sells bales of hay?",
+      "html": "<div class=\"prose\"><p>Four kinds of sellers move most of the hay a small or mid-size buyer will see: hay auctions, growers selling direct, listings in state hay directories and hotlines, and feed or farm supply stores. They differ in how the price is quoted, how much you can check before you pay, and whether delivery is part of the deal.</p><div class=\"tbl\"><table><thead><tr><th>Who sells hay bales</th><th>How it is usually priced</th><th>What you can check first</th><th>Best fit</th></tr></thead><tbody><tr><td>Hay auction</td><td>Per ton, by lot (USDA reports list $/ton)</td><td>Look at the lots on sale day</td><td>Buyers who can haul a load and want a market price</td></tr><tr><td>Grower, direct</td><td>Per bale or per ton, by agreement</td><td>Visit the stack, ask for a forage test, weigh bales</td><td>A winter supply from one field and cutting</td></tr><tr><td>State directory or hotline listing</td><td>Set by the seller; the Missouri form allows per bale or per ton</td><td>Listings may show bale type, weight and lab results</td><td>Finding growers you do not know yet</td></tr><tr><td>Feed or farm supply store</td><td>Usually per bale</td><td>Ask where it was grown and what a bale weighs</td><td>A few bales at a time, no trailer needed</td></tr></tbody></table></div><p>Whoever you buy from, the extension advice is the same: get the price per ton, not per bale. K-State Research and Extension says to buy by the ton because livestock eat weight, not volume, and Oklahoma State Extension says hay should be tested before purchase and priced per ton instead of by the bale. The sections below take each seller in turn, then the checks that apply to all of them.</p></div>"
+    },
+    {
+      "id": "hay-auctions",
+      "title": "Hay auctions: where to buy hay bales at a market price",
+      "sub": "Latest USDA AMS reports, large round bales, $/ton",
+      "src": "Source: USDA AMS Market News hay auction reports",
+      "html": "<div class=\"prose\"><p>An auction gives you something no private seller can: a price set in the open by many buyers, published afterward by USDA Market News. BarnTicker follows {{hayAuctions}} hay auctions that USDA reports on. Here is what large round bales brought at each one in its latest report:</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Tons reported</th><th>Alfalfa avg (range)</th><th>Grass avg (range)</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a>, Rock Valley IA ({{rvDate}})</td><td>{{rvTons}}</td><td>{{rvAlfRound}} ({{rvAlfRoundLo}} to {{rvAlfRoundHi}})</td><td>{{rvGrassRound}} ({{rvGrassRoundLo}} to {{rvGrassRoundHi}})</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">{{dkName}}</a>, Corsica SD ({{dkDate}})</td><td>{{dkTons}}</td><td>{{dkAlfRound}} ({{dkAlfRoundLo}} to {{dkAlfRoundHi}})</td><td>{{dkGrassRound}} ({{dkGrassRoundLo}} to {{dkGrassRoundHi}})</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a>, Pipestone MN ({{psDate}})</td><td>{{psTons}}</td><td>{{psAlfRound}} ({{psAlfRoundLo}} to {{psAlfRoundHi}})</td><td>{{psGrassRound}} ({{psGrassRoundLo}} to {{psGrassRoundHi}})</td></tr></tbody></table></div><p class=\"note\">Averages are the simple average of the large round bale lots in each report. One lot can sell far from the average, because quality, test results and lot size move the price.</p><p>Look at the range, not only the average. At Rock Valley, the gap between the cheapest and dearest alfalfa lot was {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton on the same day. That spread is quality: leaf, maturity, moisture, weed content and whether the lot had a test. If you buy at auction, walk the lots before the sale and decide your top bid per ton for each one.</p><p>To turn an auction price into a per-bale price, multiply by the bale weight and divide by 2,000. A 1,100 lb grass bale at {{rvGrassRound}} a ton is about {{rvGrassBale1100}}; at Dakota it is about {{dkGrassBale1100}} and at Pipestone about {{psGrassBale1100}}. Our <a href=\"/hay-prices/\">hay prices</a> page updates these numbers after each new USDA report, and the <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> shows how to estimate what your bales weigh.</p><p>Auctions suit buyers who can haul. Line up a truck and trailer before sale day, and count the trip into the price per ton. Even without buying, an auction report is the yardstick for every private offer you get.</p></div>"
+    },
+    {
+      "id": "hay-directories",
+      "title": "State hay directories: a better search than where buy hay bales",
+      "html": "<div class=\"prose\"><p>Typing where buy hay bales into a search box gets you a mix of stores and ads. Several state agriculture departments and extension services keep their own free lists of growers with hay for sale, and these get you to the farm faster. We opened each one below to confirm it exists and what it does.</p><div class=\"tbl\"><table><thead><tr><th>Directory</th><th>Run by</th><th>What a listing shows or how it works</th></tr></thead><tbody><tr><td><a href=\"https://apps.mda.mo.gov/HayDirectory/ListHay/Index\" target=\"_blank\" rel=\"noopener\">Missouri Hay Directory</a></td><td>Missouri Department of Agriculture, with MU Extension</td><td>Hay type, bale type (small square, large round, large square, baleage), bale weight, number of bales, price per bale or per ton, county, and optional lab results: crude protein, TDN, RFV, ADF, NDF. Buyers sort by county, hay type and bale type.</td></tr><tr><td><a href=\"https://feedstufffinder.org\" target=\"_blank\" rel=\"noopener\">Feedstuff Finder</a></td><td>MU Extension, with USDA-NIFA support</td><td>A free, map-based list of hay, baleage, silage and co-products. Sellers post price, location and photos; buyers need no account and can estimate delivery costs.</td></tr><tr><td><a href=\"https://nda.nebraska.gov/node/307\" target=\"_blank\" rel=\"noopener\">Nebraska Hay and Forage Hotline</a></td><td>Nebraska Department of Agriculture</td><td>A free sellers list published as a PDF. New listings take 2 to 3 business days to appear and are removed after one year. Buyers contact sellers directly; the department does not handle the sale.</td></tr><tr><td><a href=\"https://ag.colorado.gov/press-release/find-hay-piness-with-the-2025-colorado-hay-directory\" target=\"_blank\" rel=\"noopener\">Colorado Hay Directory</a></td><td>Colorado Department of Agriculture with CSU Extension</td><td>Producers and brokers by hay type and quantity, bale type and size, whether lab analysis is available, certified weed-free status and organic status.</td></tr><tr><td><a href=\"https://agr.illinois.gov/animals/haystrawdirectory.html\" target=\"_blank\" rel=\"noopener\">Illinois Hay and Straw Directory</a></td><td>Illinois Department of Agriculture</td><td>Seller ads for hay and straw. Buyers can answer an ad or post their own wanted listing.</td></tr><tr><td><a href=\"https://extension.msstate.edu/mississippi-hay-directory\" target=\"_blank\" rel=\"noopener\">Mississippi Hay Directory</a></td><td>Mississippi State University Extension</td><td>Hay-for-sale listings that expire after 60 days, plus a forage quality standards sheet and links to other states' directories.</td></tr></tbody></table></div><p>Read the fine print before you treat a listing as a promise. The Nebraska department says it passes on seller information as provided and does not endorse any seller or product. Illinois says it assumes no responsibility for problems with buying or selling through its site. A directory is a phone book, not a guarantee of quality or weight.</p><p>Two habits make these lists more useful. First, sort by county and start close to home, since hauling is part of the price. Second, favor listings that include lab results and a bale weight; those two facts let you price the hay per ton before you drive out. If your state is not in the table, ask your county extension office whether the state keeps a hay list. Mississippi's page, for one, links to directories in other states.</p></div>"
+    },
+    {
+      "id": "direct-from-growers",
+      "title": "Buying hay bales direct from growers",
+      "html": "<div class=\"prose\"><p>Buying straight from the person who made the hay is the usual way to fill a barn for winter without hauling from a sale. You can see the field, the stack and the storage, and you can often buy one cutting from one field, which makes feeding more even.</p><p>K-State beef cattle nutritionist Phillip Lancaster advises buyers to get eyes on the forage rather than buy over the phone, and to check the leaf-to-stem ratio: better hay has more leaves and fewer stems and seed heads. Oklahoma State Extension goes further and says never to pay for bales before you have seen them in person, to buy only from a trusted or verified source, and to take extra care buying out of state, since hay posted online is not guaranteed.</p><p>Questions to ask a grower, drawn from K-State, Oklahoma State and UGA:</p><ol><li><b>Which cutting is it, and when was it baled?</b> Older hay may have more spoilage.</li><li><b>Is there a forage test?</b> Ask who pulled the sample, from where in the stack, and whether a bale core was used.</li><li><b>How was it stored?</b> In a barn or outside, on the ground or on pallets, covered or not.</li><li><b>Net wrap or twine?</b> Net-wrapped bales keep better than twine-wrapped ones.</li><li><b>What size, and what do the bales weigh?</b> If they have not been weighed, ask to sell by weight after you weigh a few.</li><li><b>Can you deliver, and at what cost?</b> Get it in writing as a price per ton delivered.</li></ol><p>Buying direct also lets you lock in supply. If a grower's hay feeds well, ask about next year's crop early. For planning how much to book, use the <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/\">bales per cow for winter</a> guide.</p></div>"
+    },
+    {
+      "id": "feed-stores",
+      "title": "Feed stores and farm supply stores",
+      "html": "<div class=\"prose\"><p>A feed store is the easy answer for someone who needs a few bales and has no trailer. Expect to pay for that convenience, and expect a per-bale price, so convert it before you compare.</p><p>The conversion uses the same formula as everywhere else: <b>price per ton = price per bale x 2,000 ÷ bale weight in lb</b>. A 50 lb small square at $12 is $480 a ton (2,000 ÷ 50 = 40 bales, x $12). The same bale at 40 lb is $600 a ton, because it takes 50 bales to make a ton. Ask the store what its bales weigh, or weigh one on a bathroom scale at home.</p><div class=\"tbl\"><table><thead><tr><th>Small square weight</th><th>Bales per ton</th><th>Cost per ton at $10 a bale</th><th>At $15 a bale</th></tr></thead><tbody><tr><td>40 lb</td><td>50</td><td>$500</td><td>$750</td></tr><tr><td>50 lb</td><td>40</td><td>$400</td><td>$600</td></tr><tr><td>60 lb</td><td>33.3</td><td>$333</td><td>$500</td></tr></tbody></table></div><p class=\"note\">The bale prices in this table are round numbers to show the math, not quotes. Plug in your store's price.</p><p>Compare the result with the auction prices above and you will see why larger buyers rarely shop at the store. For a horse owner feeding two flakes a day, though, paying more per ton can still beat buying a load that spoils before it is fed. See <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay in a ton</a> and <a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">how many flakes in a bale</a> for more on small bale math.</p></div>"
+    },
+    {
+      "id": "what-to-check",
+      "title": "What to check before you buy hay bales",
+      "html": "<div class=\"prose\"><p>These checks apply to any seller. They come from extension specialists at Missouri, UGA, Oklahoma State, K-State and Purdue.</p><p><b>1. A forage test.</b> UGA's forage team puts it plainly: the only way to know the quality of hay is a forage test. Ask the seller for results; if there are none, your county extension office can send a sample. MU livestock specialist Eldon Cole recommends coring 10 to 15 bales and sending the sample to a lab for moisture, fiber, energy and protein; in 2020 he put the cost at about $25. Compare results on a dry matter basis. Oklahoma State gives two numbers to hold the report against: a dry, gestating cow needs about 8% crude protein and at least 52% TDN in her diet. Hay at 4% protein supplies only half of that protein.</p><p><b>2. Nitrates.</b> UGA notes that high nitrates can inflate the crude protein figure. Hay over 4,500 ppm nitrate needs to be fed at restricted rates, and 18,000 ppm is considered lethal.</p><p><b>3. Weight.</b> Cole says most big round bales weigh less than 1,000 lb, so buyers paying by the bale often overpay. MU beef nutritionist Eric Bailey, citing K-State's Keith Martin, suggests assuming a bale weighs 10% less than its label. Weigh a few bales on a truck scale and price the lot per ton.</p><p><b>4. Bale type.</b> Match the bale to your equipment and feeding. Large rounds need a tractor and spike; small squares can be moved by hand. The <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">bale size guide</a> lists common dimensions.</p><p><b>5. Storage.</b> UGA puts storage losses at 20% to 45%. Round bales should be cured to about 15% moisture and square bales to 18% before storage. Cole's order of preference: hay stored in a barn first, wrapped hay second. Bales left outside should sit off the ground in north-south rows. Plan where the hay will go once it is yours; the <a href=\"/learn/hay-prices/how-to-stack-bales-of-hay/\">hay stacking guide</a> covers that.</p><p><b>6. Look, feel and smell.</b> Purdue's guide for first-time buyers lists what to check by hand: white, grey or black mold patches; dust when a flake is shaken; weeds such as poison hemlock or thistle; blister beetles, which can kill horses; and foreign objects. A musty smell means mold. A burnt smell points to heating, and hay that feels warm or damp can mold or overheat.</p><p><b>7. Delivery and hauling.</b> Water is expensive to haul, as Oklahoma State points out, so wet hay costs more per ton of feed delivered. Both Missouri and Oklahoma also flag fire ant quarantine rules: hay cannot leave a fire ant area unless steps are taken so no ants travel with it. Ask the seller about it if you are buying from the Southeast.</p></div>"
+    },
+    {
+      "id": "compare-offers",
+      "title": "How to compare hay offers on price per ton of feed",
+      "html": "<div class=\"prose\"><p>Once you have two or three offers, put them on the same footing. K-State's Lancaster suggests comparing cost per unit of the nutrient you care about. For beef cows that is energy, so compare cost per pound of TDN.</p><p><b>Cost per lb of TDN = price per ton ÷ (2,000 x dry matter % x TDN %)</b></p><p>Here is a worked example with made-up offers, so you can see how the ranking can flip:</p><div class=\"tbl\"><table><thead><tr><th>Offer</th><th>Price</th><th>Dry matter</th><th>TDN (DM basis)</th><th>lb TDN per ton</th><th>Cost per lb TDN</th></tr></thead><tbody><tr><td>A: grower, per ton</td><td>$160/ton</td><td>88%</td><td>52%</td><td>915</td><td>$0.175</td></tr><tr><td>B: grower, per bale</td><td>$70 for a \"1,000 lb\" bale that weighs 900 lb</td><td>88%</td><td>58%</td><td>1,021</td><td>$0.152</td></tr><tr><td>C: feed store</td><td>$12 per 50 lb bale ($480/ton)</td><td>90%</td><td>60%</td><td>1,080</td><td>$0.444</td></tr></tbody></table></div><p>Offer B looks dearest on the sticker. At 900 lb, $70 a bale is $156 a ton, and it has more energy than A, so it is the cheapest feed. Without a scale and a test you would have picked A. Without the per-ton math you might have paid store prices for a whole winter.</p><p>Then check the result against the market. If your best private offer is well above the grass round bale average of {{rvGrassRound}} a ton at <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a> or {{dkGrassRound}} at <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota</a>, ask what you are getting for the difference: delivery, a test, barn storage, or simply a seller you trust.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Who sells hay bales near me?",
+      "Start with your state's hay directory or hotline if it has one, such as the Missouri Hay Directory or Nebraska's Hay and Forage Hotline, and your county extension office. Hay auctions, local growers and feed stores are the other options. Auction prices are published by USDA Market News."
+    ],
+    [
+      "Is it better to buy hay by the bale or by the ton?",
+      "By the ton. K-State and Oklahoma State Extension both advise pricing hay per ton because bale weights vary widely. MU Extension says most big round bales weigh under 1,000 lb, so a per-bale price often hides a higher cost per ton."
+    ],
+    [
+      "How much does a hay test cost?",
+      "MU Extension put a forage test at about $25 in 2020. Core 10 to 15 bales from the lot for one sample. Prices vary by lab and by what you test for, so ask the lab first."
+    ],
+    [
+      "Is it safe to buy hay listed online?",
+      "Be careful. Oklahoma State Extension warns that hay posted online is not guaranteed, advises buying only from a trusted or verified source, and says never to pay for bales before seeing them in person. State directories do not vouch for sellers either."
+    ],
+    [
+      "Where to buy hay bales for horses?",
+      "The same places, with stricter checks. Purdue Extension says horses should generally not eat musty hay, and blister beetles in hay can be fatal to them. Look at, shake and smell the hay before you buy, and ask for a forage test."
+    ]
+  ],
+  "faqTitle": "Buying hay bales: questions",
+  "sources": [
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "Auction prices per ton and tons sold"
+    },
+    {
+      "name": "University of Missouri Extension, Hay market listings",
+      "url": "https://extension.missouri.edu/programs/forages/hay-market-listings",
+      "note": "Missouri Hay Directory and Feedstuff Finder"
+    },
+    {
+      "name": "Missouri Department of Agriculture, Missouri Hay Directory listing form",
+      "url": "https://apps.mda.mo.gov/HayDirectory/ListHay/Index",
+      "note": "Listing fields: bale type, weight, price unit, lab results"
+    },
+    {
+      "name": "Feedstuff Finder (University of Missouri Extension)",
+      "url": "https://feedstufffinder.org",
+      "note": "Free buyer-seller platform"
+    },
+    {
+      "name": "Nebraska Department of Agriculture, Hay and Forage Hotline",
+      "url": "https://nda.nebraska.gov/node/307",
+      "note": "Free sellers list, listing timing, disclaimer"
+    },
+    {
+      "name": "Colorado Department of Agriculture, 2025 Colorado Hay Directory",
+      "url": "https://ag.colorado.gov/press-release/find-hay-piness-with-the-2025-colorado-hay-directory",
+      "note": "What listings show"
+    },
+    {
+      "name": "Illinois Department of Agriculture, Hay and Straw Directory",
+      "url": "https://agr.illinois.gov/animals/haystrawdirectory.html",
+      "note": "How the directory works, disclaimer"
+    },
+    {
+      "name": "Mississippi State University Extension, Mississippi Hay Directory",
+      "url": "https://extension.msstate.edu/mississippi-hay-directory",
+      "note": "60-day listings, links to other states"
+    },
+    {
+      "name": "University of Missouri Extension, Hay: Weigh, test and sample before you buy (Aug 28, 2020)",
+      "url": "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy",
+      "note": "Weighing, sampling, test cost, storage, bale weight"
+    },
+    {
+      "name": "K-State Research and Extension, Got Hay? A guide to purchasing forage (Aug 5, 2024)",
+      "url": "https://extension.k-state.edu/news-and-publications/news/stories/2024/08/agriculture-purchasing-forages.html",
+      "note": "Inspecting hay, test questions, buy by the ton, cost per unit TDN"
+    },
+    {
+      "name": "UGA Forage Extension Team, Be a good hay shopper (Dec 19, 2018)",
+      "url": "https://site.extension.uga.edu/forageteam/2018/12/be-a-good-hay-shopper",
+      "note": "Testing, nitrates, storage losses, curing moisture"
+    },
+    {
+      "name": "Oklahoma State University Extension, Buyer beware: scams, drought and other factors affecting hay sales (Nov 7, 2022)",
+      "url": "https://extension.okstate.edu/articles/2022/hay-sales.html",
+      "note": "Buying online and out of state, price per ton, cow protein and TDN needs, fire ants"
+    },
+    {
+      "name": "Purdue Extension AY-374-W, Sensory analysis of hay quality for the first-time buyer (Nov 2019)",
+      "url": "https://www.extension.purdue.edu/extmedia/AY/AY-374-W.pdf",
+      "note": "Mold, blister beetles, smell and feel checks"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. Directory details were checked on the agencies' own pages on Dec 14, 2026; listings change often, so confirm with the seller. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-hay-bales-for-sale",
+    "loading-small-square-bales",
+    "hay-field-round-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

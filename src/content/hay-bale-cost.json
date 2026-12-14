@@ -1,0 +1,158 @@
+{
+  "path": "/learn/hay-prices/how-much-hay-bales-cost/",
+  "kind": "article",
+  "kw": "how much hay bales cost",
+  "title": "How Much Hay Bales Cost: Round, Square and Per Ton Prices",
+  "desc": "How much hay bales cost now: live USDA auction prices per ton turned into per-bale prices for 880, 1,100 and 1,584 lb rounds, plus small square bale math.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Hay bale cost",
+      "/learn/hay-prices/how-much-hay-bales-cost/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "How much do hay bales cost?",
+  "h1plain": "How much do hay bales cost?",
+  "lede": "How much hay bales cost depends on the weight and the price per ton. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton, so a 1,100 lb bale came to about {{rvAlfBale1100}} and a grass bale to about {{rvGrassBale1100}}. Below are live per-bale prices from three USDA-reported hay auctions, the per-ton conversion, small square math, and what pushes a bale's price up or down.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "prices-now",
+      "title": "How much hay bales cost at auction right now",
+      "sub": "Large round bales, latest USDA AMS Market News reports",
+      "src": "Source: USDA AMS Market News hay auction reports",
+      "html": "<div class=\"prose\"><p>The three hay auctions BarnTicker tracks sell large round bales by the ton. To get a price per bale, multiply the per-ton price by the bale weight and divide by 2,000. The table does that for three common round bale weights: 880 lb (a typical 4x5), 1,100 lb (5x5) and 1,584 lb (5x6), the weights Texas A&amp;M AgriLife uses in its <a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">FORAGEFAX bale weight paper</a>.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Hay</th><th>Avg $/ton (range)</th><th>880 lb bale</th><th>1,100 lb bale</th><th>1,584 lb bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>Alfalfa</td><td>{{rvAlfRound}} ({{rvAlfRoundLo}} to {{rvAlfRoundHi}})</td><td>{{rvAlfBale880}}</td><td>{{rvAlfBale1100}}</td><td>{{rvAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>Grass</td><td>{{rvGrassRound}} ({{rvGrassRoundLo}} to {{rvGrassRoundHi}})</td><td>{{rvGrassBale880}}</td><td>{{rvGrassBale1100}}</td><td>{{rvGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>Alfalfa</td><td>{{dkAlfRound}} ({{dkAlfRoundLo}} to {{dkAlfRoundHi}})</td><td>{{dkAlfBale880}}</td><td>{{dkAlfBale1100}}</td><td>{{dkAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>Grass</td><td>{{dkGrassRound}} ({{dkGrassRoundLo}} to {{dkGrassRoundHi}})</td><td>{{dkGrassBale880}}</td><td>{{dkGrassBale1100}}</td><td>{{dkGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>Alfalfa</td><td>{{psAlfRound}} ({{psAlfRoundLo}} to {{psAlfRoundHi}})</td><td>{{psAlfBale880}}</td><td>{{psAlfBale1100}}</td><td>{{psAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>Grass</td><td>{{psGrassRound}} ({{psGrassRoundLo}} to {{psGrassRoundHi}})</td><td>{{psGrassBale880}}</td><td>{{psGrassBale1100}}</td><td>{{psGrassBale1584}}</td></tr></tbody></table></div><p class=\"note\">Averages are the simple average of the large round bale lots on each auction's latest report. The range is the lowest and highest lot. Per-bale figures use the average price, so a single lot can land well above or below them.</p><p>Read the range column before the average. At {{rvName}} alfalfa lots ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton on one sale day. On a 1,100 lb bale, that spread is the difference between the cheapest and dearest lot, and on the latest reports it is wider than the gap between the three auctions' averages. For every report and state, see the live <a href=\"/hay-prices/\">hay prices</a> page and the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> page.</p><p>These are F.O.B. sale-barn prices: no trucking, no loading, no delivery. A bale delivered to your yard costs the auction price plus freight, which is covered further down.</p></div>"
+    },
+    {
+      "id": "per-ton-vs-per-bale",
+      "title": "What does a bale of hay cost per ton? Converting the two",
+      "html": "<div class=\"prose\"><p>A per-bale price means nothing until you know what the bale weighs. Two formulas cover every case:</p><ul><li><b>Price per bale = price per ton x bale weight (lb) ÷ 2,000</b></li><li><b>Price per ton = price per bale x 2,000 ÷ bale weight (lb)</b></li></ul><p>Texas A&amp;M ran the second formula on a flat $50 a bale. The cost per ton nearly triples from the biggest bale to the smallest:</p><div class=\"tbl\"><table><thead><tr><th>Round bale (width x diameter)</th><th>Est. weight</th><th>Cost per ton at $50 a bale</th></tr></thead><tbody><tr><td>4x4</td><td>563 lb</td><td>$177.56</td></tr><tr><td>4x5</td><td>880 lb</td><td>$113.64</td></tr><tr><td>4x6</td><td>1,267 lb</td><td>$78.91</td></tr><tr><td>5x5</td><td>1,100 lb</td><td>$90.91</td></tr><tr><td>5x6</td><td>1,584 lb</td><td>$63.13</td></tr></tbody></table></div><p>The weights assume a density of 11.21 lb per cubic foot. Density changes the answer as much as size does. In the same paper a 5x5 bale weighed 935 lb at 9.53 lb/ft³ and 1,210 lb at 12.33 lb/ft³. That 275 lb gap is 13.75% of a ton. At {{rvAlfRound}} a ton, the tight bale is worth 13.75% of a ton's price more than the loose one, though both look the same on the trailer.</p><p>Guessing is costly. <a href=\"https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension</a> says buyers often overestimate bale weight by a couple hundred pounds, an error of 15 to 20%. If you are working out how much a bale of hay cost you per ton last winter, use a scale weight, not the seller's guess. Our <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight guide</a> has the density press test and the volume formula, and <a href=\"/learn/hay-prices/how-many-bales-of-hay-in-a-ton/\">how many bales of hay in a ton</a> has bales-per-ton charts.</p></div>"
+    },
+    {
+      "id": "round-bale-cost",
+      "title": "What does a round bale of hay cost by size?",
+      "html": "<div class=\"prose\"><p>A round bale costs its weight in tons times the going price per ton. Using the {{rvName}} averages from {{rvDate}}:</p><div class=\"tbl\"><table><thead><tr><th>Round bale</th><th>Weight used</th><th>Share of a ton</th><th>Alfalfa at {{rvAlfRound}}/ton</th><th>Grass at {{rvGrassRound}}/ton</th></tr></thead><tbody><tr><td>4x5</td><td>880 lb</td><td>0.44</td><td>{{rvAlfBale880}}</td><td>{{rvGrassBale880}}</td></tr><tr><td>5x5</td><td>1,100 lb</td><td>0.55</td><td>{{rvAlfBale1100}}</td><td>{{rvGrassBale1100}}</td></tr><tr><td>5x6</td><td>1,584 lb</td><td>0.79</td><td>{{rvAlfBale1584}}</td><td>{{rvGrassBale1584}}</td></tr></tbody></table></div><p>A 5x6 holds 1.8 times the hay of a 4x5 (1,584 ÷ 880), so at the same price per ton it should cost 1.8 times as much. When a seller asks one flat price for both sizes, the small bales are the expensive ones.</p><p>Missouri's dry matter table shows how wide the real weights run. A 4x5 holds about 710 lb of dry matter when loose (9 lb/ft³) and about 940 lb when tight (12 lb/ft³). A 5x6 runs from about 1,270 to 1,700 lb. Before you agree to a price per round bale, ask the seller for a weight and how they got it. Weighing a few bales on a truck scale usually costs less than $10 for both the empty and loaded weights, according to Texas A&amp;M.</p></div>"
+    },
+    {
+      "id": "bale-types",
+      "title": "Small square vs round vs big square bale prices",
+      "html": "<div class=\"prose\"><p>Small squares are the bale most people picture, and the most expensive way to buy hay by the ton. Montana State University's Hayes Goosey notes in <a href=\"https://montana.edu/extension/lila_extn/lila_fall_23/HowaDynamicHayMarketAffectsLivestockHayPrices.html\" target=\"_blank\" rel=\"noopener\">a 2023 MSU Extension article</a> that small squares are less efficient and more labor-intensive to make than large squares or rounds, so they usually carry a higher price per ton.</p><p>A 2018 survey of 125 growers by University of Georgia forage specialist Dennis Hancock, published in <a href=\"https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf\" target=\"_blank\" rel=\"noopener\">Progressive Forage</a>, found two-string small squares were mostly 14 x 18 inches and 30 to 40 inches long, averaging 55.5 lb. Over 70% of growers made bales of 40 to 60 lb. At 55.5 lb, a ton is about 36 bales, so multiply a small-square price by 36 to compare it with an auction price per ton:</p><div class=\"tbl\"><table><thead><tr><th>Small square price</th><th>Per ton at 55.5 lb a bale</th><th>Per ton if the bale is really 45 lb</th></tr></thead><tbody><tr><td>$8</td><td>$288</td><td>$356</td></tr><tr><td>$10</td><td>$360</td><td>$444</td></tr><tr><td>$12</td><td>$432</td><td>$533</td></tr><tr><td>$15</td><td>$541</td><td>$667</td></tr></tbody></table></div><p>The right-hand column is why light small squares cost more than they look. The same survey found over 75% of growers sell mostly by the bale, about 12% mostly by the ton, and growers west of Interstates 29 and 35 sell exclusively by the ton.</p><p>Big square bales go by the ton too. Texas A&amp;M estimates a 3x3x8 at 807 lb, a 3x4x8 at 1,076 lb and a 4x4x8 at 1,435 lb. To price one per bale, use the same formula as a round bale. Sizes and load counts for every bale type are in <a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">how big is a bale of hay</a>.</p></div>"
+    },
+    {
+      "id": "alfalfa-vs-grass",
+      "title": "Alfalfa vs grass hay: quality grades set the price",
+      "html": "<div class=\"prose\"><p>USDA Market News reports alfalfa and grass hay on separate lines, and inside each line it sorts lots by quality grade. The grades come from the <a href=\"https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf\" target=\"_blank\" rel=\"noopener\">USDA AMS hay quality designation guidelines</a>. For alfalfa (no more than 10% grass) they rest on a lab test:</p><div class=\"tbl\"><table><thead><tr><th>Alfalfa grade</th><th>RFV</th><th>Crude protein</th><th>ADF</th></tr></thead><tbody><tr><td>Supreme</td><td>over 185</td><td>over 22%</td><td>under 27%</td></tr><tr><td>Premium</td><td>170 to 185</td><td>20 to 22%</td><td>27 to 29%</td></tr><tr><td>Good</td><td>150 to 170</td><td>18 to 20%</td><td>29 to 32%</td></tr><tr><td>Fair</td><td>130 to 150</td><td>16 to 18%</td><td>32 to 35%</td></tr><tr><td>Utility</td><td>under 130</td><td>under 16%</td><td>over 35%</td></tr></tbody></table></div><p>Grass hay is graded on crude protein alone: Premium over 13%, Good 9 to 13%, Fair 5 to 9%, Utility under 5%.</p><p>Relative feed value (RFV) combines fiber digestibility and intake into one number. Higher RFV and protein bring more money, which is why one auction's alfalfa lots can span {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton on the same day. Goosey's MSU article points out that Supreme and Premium hay cost more but can lower total feed cost, because lower grades may need supplement.</p><p>Don't assume a fixed alfalfa premium. On the latest reports, alfalfa averaged {{rvAlfRound}} against {{rvGrassRound}} for grass at Rock Valley, and {{dkAlfRound}} against {{dkGrassRound}} at Dakota. Compare the line for the hay you actually need. The <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a> guide compares the two on protein and cost per pound of protein.</p></div>"
+    },
+    {
+      "id": "price-drivers",
+      "title": "What drives the cost of a hay bale",
+      "html": "<div class=\"prose\"><p><b>Moisture.</b> You pay for water too. Dry matter = bale weight x (1 − moisture). A 1,100 lb bale at 20% moisture holds 880 lb of dry matter. The same weight at 12% holds 968 lb, 10% more feed for the same money. Hancock's survey found over 80% of growers aim to bale at 15% moisture or less. Ask for a moisture figure or a forage test.</p><p><b>Region and supply.</b> The same grade sells for different money a few hundred miles apart. Large round alfalfa averaged {{rvAlfRound}} at Rock Valley, Iowa, {{dkAlfRound}} at Corsica, South Dakota, and {{psAlfRound}} at Pipestone, Minnesota on their latest reports. State pages such as <a href=\"/hay-prices/iowa/\">Iowa hay prices</a> and <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a> track this over time.</p><p><b>Drought.</b> A short crop moves price fast. In <a href=\"https://www.montana.edu/extension/lila_extn/lila_fall_21/DroughtDilemmaFindingHayandPayingaFairPrice.html\" target=\"_blank\" rel=\"noopener\">a 2021 MSU Extension article</a>, George Haynes and Joel Schumacher reported Montana hay production forecast 38% below 2020. All-hay prices, which ran from under $100 to over $165 a ton from 1995 to 2020, had been $200 or more since June 2021. Premium alfalfa small squares rose from $225 to $400 a ton and large squares from $170 to over $300.</p><p><b>Freight.</b> Texas A&amp;M priced a 53-foot semi at $3.00 per loaded mile. Per 100 miles that adds:</p><div class=\"tbl\"><table><thead><tr><th>Load</th><th>Bales</th><th>Freight per ton per 100 miles</th></tr></thead><tbody><tr><td>4x5 rounds, 880 lb</td><td>34</td><td>$20.05</td></tr><tr><td>4x5 rounds, 880 lb</td><td>38</td><td>$17.94</td></tr><tr><td>3x3x8 squares, 807 lb</td><td>54</td><td>$13.77</td></tr><tr><td>3x4x8 squares, 1,076 lb</td><td>39</td><td>$14.30</td></tr><tr><td>4x4x8 squares, 1,435 lb</td><td>26</td><td>$16.08</td></tr></tbody></table></div><p>A 300-mile haul of 4x5 rounds adds about $60 a ton, or about $26 on each 880 lb bale. Dense square loads move cheaper per ton than round bales.</p></div>"
+    },
+    {
+      "id": "cost-to-produce",
+      "title": "What a hay bale costs to produce",
+      "html": "<div class=\"prose\"><p>Production cost is the seller's floor, and a useful check on whether a cheap offer is too good to be true. <a href=\"https://extension.okstate.edu/fact-sheets/what-is-the-economic-cost-of-a-bale-of-hay.html\" target=\"_blank\" rel=\"noopener\">Oklahoma State University Extension fact sheet AGEC-337</a> (September 2024) priced 1,400 lb round bales, counting nutrients removed, land rent, custom harvest and hauling:</p><div class=\"tbl\"><table><thead><tr><th>Hay</th><th>Yield</th><th>Cost per bale</th><th>Cost per ton</th></tr></thead><tbody><tr><td>Prairie (native) hay</td><td>1.1 tons/acre</td><td>$50.89</td><td>$72.70</td></tr><tr><td>Bermudagrass hay</td><td>3.0 tons/acre</td><td>$60.13</td><td>$85.90</td></tr></tbody></table></div><p>Custom harvest alone was $28 a bale ($40 a ton) in those tables. For comparison, the fact sheet puts Oklahoma hay prices at $107 a ton in 2023 and $112 in 2022.</p><p>Fertilizer prices swing the floor hard. <a href=\"https://www.aces.edu/blog/topics/farm-management/pricing-hay-for-profit/\" target=\"_blank\" rel=\"noopener\">Alabama Cooperative Extension</a> figured the variable cost of a 1,000 lb bermudagrass round bale at $43.87 in 2021 and $71.88 in 2022, up 64%, mostly from fertilizer. That 2022 figure is about $144 a ton before land taxes, depreciation, insurance or any profit.</p><p>If you are curious about <a href=\"/learn/hay-prices/how-to-make-hay/\">how hay is made</a>, that guide covers cutting and baling moisture.</p></div>"
+    },
+    {
+      "id": "compare-offers",
+      "title": "How to compare a per-bale offer with a per-ton price",
+      "html": "<div class=\"prose\"><p>Use these steps whenever a private seller quotes by the bale:</p><ol><li><b>Get a real weight.</b> Weigh a few bales on a truck scale and average them, or at least do the Missouri press test and use its table.</li><li><b>Convert to dollars per ton.</b> Bale price x 2,000 ÷ bale weight.</li><li><b>Match the hay.</b> Pick the alfalfa or grass line, and the grade, on the report you compare against.</li><li><b>Add freight</b> to the auction price, or to the private price if you haul it yourself.</li><li><b>Adjust for moisture</b> if one hay is wetter. Compare dollars per ton of dry matter.</li></ol><p>A worked example: a neighbor offers 5x5 grass rounds at $90 a bale and calls them 1,100 lb bales. Three of them average 980 lb on the elevator scale. That is $90 x 2,000 ÷ 980 = $183.67 a ton, not the $163.64 the seller's weight implies. Now compare it with the {{dkName}} grass average of {{dkGrassRound}} a ton plus your own freight from Corsica. Hauling 4x5-size loads 80 miles adds about $16 a ton at the Texas A&amp;M rate.</p><p>Then work out how many tons you need. The <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/\">bales per cow for winter</a> guide does that math by herd size.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What does a bale of hay cost?",
+      "It depends on the bale. A large round bale is priced by weight: at {{rvName}} on {{rvDate}}, an 880 lb grass bale worked out to about {{rvGrassBale880}} and a 1,584 lb alfalfa bale to about {{rvAlfBale1584}}. Small squares sell by the bale; at 55.5 lb each, a $10 bale is about $360 a ton."
+    ],
+    [
+      "What does a round bale of hay cost?",
+      "Multiply the price per ton by the bale weight and divide by 2,000. On the latest {{dkName}} report, grass rounds averaged {{dkGrassRound}} a ton, about {{dkGrassBale1100}} for a 1,100 lb bale. Add freight if it is delivered."
+    ],
+    [
+      "Is it cheaper to buy hay by the bale or by the ton?",
+      "By the ton is easier to compare, because the weight is in the price. At a flat $50 a bale, Texas A&amp;M found the cost ran from $63.13 a ton for a 5x6 to $177.56 for a 4x4."
+    ],
+    [
+      "Why are small square bales more expensive per ton?",
+      "They take more labor and handling per ton to make, as MSU Extension notes. At about 36 bales to the ton, even a modest per-bale price adds up to a high price per ton."
+    ],
+    [
+      "Why do hay prices go up in a drought?",
+      "Less hay gets made. In Montana's 2021 drought, MSU Extension reported production forecast 38% below 2020 and all-hay prices at $200 a ton or more, against an under-$100 to over-$165 range from 1995 to 2020."
+    ]
+  ],
+  "faqTitle": "Hay bale cost questions",
+  "sources": [
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "live per-ton averages and ranges"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife FORAGEFAX, Bale weight: how important is it? (June 2022)",
+      "url": "https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/",
+      "note": "bale weights, $50 a bale cost per ton, density, freight per loaded mile, truck scale cost"
+    },
+    {
+      "name": "USDA AMS, Hay quality designation guidelines",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf",
+      "note": "alfalfa and grass hay grades"
+    },
+    {
+      "name": "Oklahoma State University Extension, AGEC-337, What is the economic cost of a bale of hay? (Sept 2024)",
+      "url": "https://extension.okstate.edu/fact-sheets/what-is-the-economic-cost-of-a-bale-of-hay.html",
+      "note": "production cost per bale and per ton"
+    },
+    {
+      "name": "Alabama Cooperative Extension System, Pricing hay for profit (May 2022)",
+      "url": "https://www.aces.edu/blog/topics/farm-management/pricing-hay-for-profit/",
+      "note": "variable cost per 1,000 lb bale, 2021 and 2022"
+    },
+    {
+      "name": "UGA, Dennis Hancock, Progressive Forage small square bale survey (May 2018)",
+      "url": "https://georgiaforages.caes.uga.edu/content/dam/caes-subsite/forages/docs/georgia-cattlemens/2018/PF1805.pdf",
+      "note": "small square weights, selling by bale or ton, baling moisture"
+    },
+    {
+      "name": "University of Missouri Extension, The skinny on what your hay bales really weigh (Feb 19, 2025)",
+      "url": "https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh",
+      "note": "weight overestimates, dry matter table"
+    },
+    {
+      "name": "Montana State University Extension, Goosey, How a dynamic hay market affects livestock hay prices (Fall 2023)",
+      "url": "https://montana.edu/extension/lila_extn/lila_fall_23/HowaDynamicHayMarketAffectsLivestockHayPrices.html",
+      "note": "price drivers, small square premium, grades"
+    },
+    {
+      "name": "Montana State University Extension, Haynes and Schumacher, Drought dilemma: finding hay and paying a fair price (Fall 2021)",
+      "url": "https://www.montana.edu/extension/lila_extn/lila_fall_21/DroughtDilemmaFindingHayandPayingaFairPrice.html",
+      "note": "drought price figures"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "round-hay-bales-for-sale",
+    "small-square-hay-bales",
+    "round-bales-bermuda-hay"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

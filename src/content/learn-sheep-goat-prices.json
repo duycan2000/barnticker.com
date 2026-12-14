@@ -58,7 +58,7 @@
     {
       "id": "guides",
       "title": "Sheep and goat guides and prices",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\"><p class=\"kick\">HAY PRICES</p><h3>Can goats eat alfalfa hay?</h3><p>Yes, and milking does and kids do well on it. Protein and calcium, urinary stone risk and how much to feed.</p><p class=\"meta\"><span>Goats</span><span>Feeding</span></p></a></li><li><a class=\"card\" href=\"/sheep-goat-prices/\"><p class=\"kick\">LIVE PRICES</p><h3>Sheep and goat prices</h3><p>Goat kid and slaughter lamb prices by sale barn, from the newest USDA auction reports.</p><p class=\"meta\"><span>Weekly</span><span>$/cwt</span></p></a></li></ul><div class=\"prose\"><p>See also the <a href=\"/learn/livestock-auctions/\">livestock auction guides</a>, or go back to <a href=\"/learn/\">all guides</a>.</p></div>"
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\"><p class=\"kick\">HAY PRICES</p><h3>Can goats eat alfalfa hay?</h3><p>Yes, and milking does and kids do well on it. Protein and calcium, urinary stone risk and how much to feed.</p><p class=\"meta\"><span>Goats</span><span>Feeding</span></p></a></li><li><a class=\"card\" href=\"/sheep-goat-prices/\"><p class=\"kick\">LIVE PRICES</p><h3>Sheep and goat prices</h3><p>Goat kid and slaughter lamb prices by sale barn, from the newest USDA auction reports.</p><p class=\"meta\"><span>Weekly</span><span>$/cwt</span></p></a></li><li><a class=\"card\" href=\"/learn/sheep-goat-prices/what-is-sheep-grazing/\"><p class=\"kick\">SHEEP AND GOATS</p><h3>What is sheep grazing? Sheep and goats per acre, rotation and costs</h3><p>What is sheep grazing? How sheep and goats graze vs cattle, sheep and goats per acre, rotational and winter grazing, weed control and contract grazing costs.</p></a></li></ul><div class=\"prose\"><p>See also the <a href=\"/learn/livestock-auctions/\">livestock auction guides</a>, or go back to <a href=\"/learn/\">all guides</a>.</p></div>"
     }
   ],
   "faq": [
@@ -117,6 +117,7 @@
   "modified": "2026-12-14",
   "list": [
     "/learn/hay-prices/can-goats-eat-alfalfa-hay/",
-    "/sheep-goat-prices/"
+    "/sheep-goat-prices/",
+    "/learn/sheep-goat-prices/what-is-sheep-grazing/"
   ]
 }

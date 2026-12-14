@@ -1,0 +1,159 @@
+{
+  "path": "/learn/hay-prices/what-does-alfalfa-hay-look-like/",
+  "kind": "article",
+  "kw": "what does alfalfa hay look like",
+  "title": "What Does Alfalfa Hay Look Like? Good Bales + 5 USDA Grades",
+  "desc": "What does alfalfa hay look like when it is good? Bright green, 50–60% leaves, fine stems, fresh smell. Plus protein, sugar, calcium and the 5 USDA grades.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "Alfalfa hay quality",
+      "/learn/hay-prices/what-does-alfalfa-hay-look-like/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "What does alfalfa hay look like?",
+  "em": "Color, leaves, protein and USDA grades",
+  "h1plain": "What does alfalfa hay look like? Color, leaves, protein and USDA grades",
+  "lede": "What does alfalfa hay look like when it is good? It is bright green inside the bale, about half leaves, with fine, soft stems and a fresh-cut smell. Below is how to judge a bale by eye, what the lab numbers mean (protein, ADF, NDF, RFV, sugar and calcium), the five USDA hay grades, and why the grade moves the price per ton.",
+  "upd": [
+    "Updated <b>Dec 14, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "good-alfalfa-hay",
+      "title": "What does alfalfa hay look like when it is good?",
+      "html": "<div class=\"prose\"><p>What does good alfalfa hay look like? It is bright green, soft enough to bend without snapping, and about half leaves. The stems are fine, the leaves stay attached when you open a flake, and it smells like fresh-cut hay. That is the short version from Oregon State's <a href=\"https://extension.oregonstate.edu/catalog/ec-1249-horse-owners-guide-buying-hay\" target=\"_blank\" rel=\"noopener\">Horse Owner's Guide to Buying Hay</a>, which grades the same traits a buyer can check at the stack.</p><p>Here is what to look for in each trait, and what poor alfalfa looks like next to it:</p><div class=\"tbl\"><table><thead><tr><th>Trait</th><th>Good alfalfa hay</th><th>Poor alfalfa hay</th></tr></thead><tbody><tr><td>Color</td><td>Bright green inside the bale; a golden-yellow sun-bleached outer edge is fine</td><td>Yellow all the way through (overmature), or brown to black</td></tr><tr><td>Leaves</td><td>About 50 to 60% leaves; leaves stay on the stem</td><td>About 10 to 15% leaves; leaves shattered off and lying in the bottom of the bale</td></tr><tr><td>Stems</td><td>Fine and pliable, like bud-stage alfalfa</td><td>Large, coarse and woody</td></tr><tr><td>Smell</td><td>Like new-mown hay</td><td>Musty, mildewed, rotten, or tobacco-like</td></tr><tr><td>Feel</td><td>Soft; bends in your hand</td><td>Brittle and stemmy, or caked together</td></tr><tr><td>Purity</td><td>Pure alfalfa, no weeds, dirt or trash</td><td>Weeds, dirt, foreign objects</td></tr></tbody></table></div><p>The leaf and stem figures come from Oregon State. Oklahoma State's <a href=\"https://extension.okstate.edu/fact-sheets/evaluating-hay-quality-based-on-sight-smell-and-feel-hay-judging.html\" target=\"_blank\" rel=\"noopener\">hay judging fact sheet</a> adds the rule that matters most: about two-thirds of the protein in hay is in the leaves. So when you size up a load, the first question is not the color. It is how many leaves are still on the stems.</p><p>If you are looking at mixed hay and wondering what the alfalfa looks like in it, look for the purple blossoms Oklahoma State uses to stage alfalfa, and for the small, fine leaves clinging to thin stems. Grass in the same bale shows seedheads once it has headed out.</p></div>"
+    },
+    {
+      "id": "leaves-and-stems",
+      "title": "Leaves vs stems: where the protein is",
+      "html": "<div class=\"prose\"><p>University of California's <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8302ForageQuality-reg.pdf\" target=\"_blank\" rel=\"noopener\">alfalfa forage quality chapter</a> (Putnam, Robinson and DePeters) puts numbers on the leaf rule. Alfalfa leaves run 22 to 30% crude protein and 12 to 16% ADF. Stems run 12 to 18% crude protein and 28 to 45% ADF. A leaf can carry two to three times the protein of a stem.</p><p>Leaf share is what separates the top grades from the bottom. UC Davis gives about 55 to 65% leaves in very high-quality alfalfa and 35 to 45% in lower-quality alfalfa. Oregon State's range for good hay, 50 to 60%, sits in the same place.</p><p>Leaves fall off at baling and handling. Oklahoma State notes that legume leaves shatter more easily than grass leaves, and that shattering gets bad when hay is baled drier than about 15% moisture. That is why a bale that was cut at the right stage can still test poorly: the leaves ended up in the field.</p><p>A quick check at the stack:</p><ol><li>Pull a flake from the middle of a bale, not the weathered outside.</li><li>Hold it over a tarp or truck bed and shake it gently.</li><li>Look at what falls. A few leaves is normal. A pile of leaves and fines means the protein is leaving with them.</li><li>Look at what is left. You want leaves still attached along the stems, not bare sticks.</li><li>Bend a stem. Fine stems bend; mature stems snap or feel woody.</li></ol></div>"
+    },
+    {
+      "id": "bloom-stage",
+      "title": "Bloom stage: reading maturity in the bale",
+      "html": "<div class=\"prose\"><p>The biggest driver of alfalfa quality is how mature the plant was when it was cut. As alfalfa grows, it puts on stem faster than leaf. UC Davis says stems form mostly after about 12 to 15 days of growth, and stem digestibility then drops about half a percentage point per day while leaves barely change.</p><p>This table, from a harvest-interval study reported by UC Davis (Marble, 1974), shows the trade-off a grower makes:</p><div class=\"tbl\"><table><thead><tr><th>Stage at cutting</th><th>Days between cuts</th><th>Yield (ton/acre)</th><th>Crude protein</th><th>ADF</th><th>Leaves</th></tr></thead><tbody><tr><td>Pre-bud</td><td>21</td><td>7.5</td><td>29.1%</td><td>26.3%</td><td>58%</td></tr><tr><td>Mid-bud</td><td>25</td><td>8.8</td><td>25.2%</td><td>29.5%</td><td>56%</td></tr><tr><td>10% bloom</td><td>29</td><td>9.9</td><td>21.3%</td><td>32.2%</td><td>53%</td></tr><tr><td>50% bloom</td><td>33</td><td>11.4</td><td>18.0%</td><td>32.7%</td><td>50%</td></tr><tr><td>100% bloom</td><td>37</td><td>11.6</td><td>16.9%</td><td>35.5%</td><td>47%</td></tr></tbody></table></div><p>Waiting from pre-bud to full bloom added 4.1 tons per acre of yield but cut protein from 29.1% to 16.9%. The grower sells more tons of lower-grade hay. The buyer gets more fiber and less protein per ton.</p><p>In the bale, Oklahoma State reads maturity from the purple blossoms. Buds with no blossoms mean the highest quality. Early bloom, with about 1 in 10 stems blossoming, is still very good hay. Late bloom, with most stems in flower, is low quality, and the bottom leaves have usually shattered by then.</p><p>Oregon State warns that blossom count is not a reliable maturity indicator on its own. Check it against the stems: fine, pliable stems point to bud stage; thick, woody stems with few leaves point to hay cut after blossoming.</p></div>",
+      "src": "Source: UC ANR Publication 8302, Forage Quality and Testing"
+    },
+    {
+      "id": "color-smell-mold",
+      "title": "Color, smell, mold and dust: the warning signs",
+      "html": "<div class=\"prose\"><p>Color is the trait buyers judge first and the one that misleads most. Oklahoma State says green color suggests good curing, but sun-bleached hay may be as good as green hay. The sun only bleaches the outside of the bale. Open it before you judge it.</p><ul><li><b>Golden or yellow outside, green inside:</b> sun bleaching. Fine, per Oregon State.</li><li><b>Yellow all the way through:</b> overmature hay.</li><li><b>Rained on in the windrow:</b> Oklahoma State notes rain-leached hay may have lost nutrients, whatever its color.</li><li><b>Dark green, brown or black:</b> baled too wet. Oregon State rates brown to black hay unacceptable.</li></ul><p>Smell is the best quick test of how the hay was cured and stored. Compare it with fresh-cut hay; the further it is from that, the lower the quality. A musty, mildewed or rotten smell means mold. Oklahoma State says hay baled above roughly 20% moisture may smell tobacco-like and look brown.</p><p>Mold usually means the hay was baled too wet or got wet in storage. Animals may not eat it readily, and Oklahoma State notes horses may refuse hay that smells off. Caked, brown hay with a musty odor from damp storage is on Oregon State's unacceptable list. Moisture targets from <a href=\"https://extension.umn.edu/horse-nutrition/understanding-your-hay-analysis\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a>:</p><div class=\"tbl\"><table><thead><tr><th>Moisture at testing</th><th>What it means</th></tr></thead><tbody><tr><td>Under 10%</td><td>May be too dry and brittle; leaves shatter</td></tr><tr><td>10 to 15%</td><td>Optimum</td></tr><tr><td>Over 16%</td><td>Risk of mold without a preservative</td></tr><tr><td>Over 25%</td><td>Risk of severe heating and fire</td></tr></tbody></table></div><p>Wet hay that heats is also a fire risk. See <a href=\"/learn/hay-prices/why-do-hay-bales-catch-fire-when-wet/\">why hay bales catch fire when wet</a> for what happens inside the stack.</p></div>"
+    },
+    {
+      "id": "protein",
+      "title": "How much protein is in alfalfa hay?",
+      "html": "<div class=\"prose\"><p>Most alfalfa hay tests 15 to over 20% crude protein on a dry matter basis. That is the legume range from University of Minnesota Extension, against 8 to 14% for grass hay and 14 to 17% for legume-grass mixes. So yes, alfalfa hay is high in protein, often close to double a mature grass hay.</p><p>How much protein your alfalfa has depends on maturity and cutting:</p><div class=\"tbl\"><table><thead><tr><th>Source</th><th>Alfalfa sample</th><th>Crude protein</th></tr></thead><tbody><tr><td>Oregon State</td><td>Immature, pre-bloom</td><td>21%</td></tr><tr><td>Oregon State</td><td>Early bloom</td><td>20%</td></tr><tr><td>Oregon State</td><td>Full bloom</td><td>18%</td></tr><tr><td>Manitoba feed averages</td><td>1st cut (283 samples)</td><td>19.3%</td></tr><tr><td>Manitoba feed averages</td><td>2nd cut (381 samples)</td><td>21.6%</td></tr><tr><td>Manitoba feed averages</td><td>3rd cut (36 samples)</td><td>23.5%</td></tr><tr><td>Manitoba feed averages</td><td>All cuts (1,169 samples)</td><td>20.3%</td></tr></tbody></table></div><p>The Manitoba figures are lab averages published by <a href=\"https://gov.mb.ca/agriculture/livestock/beef/pubs/average-feed-values.pdf\" target=\"_blank\" rel=\"noopener\">Manitoba Agriculture</a>. For comparison, timothy hay in the same tables averaged 8.2% crude protein. Oregon State's grass column runs from 18% for immature grass down to 11% for headed-out grass, so early-cut grass can come close to mature alfalfa.</p><p>Watch the basis on a test report. Lab results come as dry matter (DM) and as fed. As-fed numbers include the water. To convert: <b>as-fed % = DM % x dry matter fraction</b>. Alfalfa at 20% crude protein on a DM basis and 88% dry matter is 20 x 0.88 = 17.6% crude protein as fed. Compare two hays on the same basis, and use DM when you compare against the USDA grades below.</p><p>Is that much protein useful? It depends on the animal. Minnesota puts an adult horse at maintenance at about 10% crude protein, so pure alfalfa gives an idle horse far more than it needs. For horses, see <a href=\"/learn/hay-prices/is-alfalfa-hay-good-for-horses/\">is alfalfa hay good for horses</a>; for a straight comparison with grass, see <a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">alfalfa vs timothy hay</a>.</p></div>"
+    },
+    {
+      "id": "adf-ndf-rfv",
+      "title": "ADF, NDF and RFV: the lab numbers behind the grade",
+      "html": "<div class=\"prose\"><p>You can see leaves, stems and color. You cannot see fiber, protein or minerals. UC Davis rates visual inspection excellent for leaf attachment, mold, texture, weeds and odor, and poor for fiber, protein and minerals. That is what a hay test is for.</p><ul><li><b>ADF (acid detergent fiber):</b> cellulose, lignin and silica. Higher ADF means lower digestibility.</li><li><b>NDF (neutral detergent fiber):</b> all the cell wall. Higher NDF means the animal eats less of it.</li><li><b>RFV (relative feed value):</b> one index built from ADF and NDF. 100 is the standard, set at full-bloom alfalfa.</li></ul><p>The RFV formula, as UC Davis gives it:</p><p><b>RFV = [88.9 − (0.779 x ADF)] x [(120 ÷ NDF) ÷ 1.29]</b></p><p>Worked example with ADF 29% and NDF 36%:</p><ol><li>Digestible dry matter: 88.9 − (0.779 x 29) = 66.3</li><li>Intake: 120 ÷ 36 = 3.33</li><li>RFV: 66.3 x 3.33 ÷ 1.29 = 171</li></ol><p>That puts the hay just inside Premium on the USDA scale below. Here is the same math on Manitoba's average alfalfa by cutting:</p><div class=\"tbl\"><table><thead><tr><th>Manitoba alfalfa average</th><th>ADF</th><th>NDF</th><th>RFV (calculated)</th></tr></thead><tbody><tr><td>1st cut</td><td>36.6%</td><td>48.6%</td><td>116</td></tr><tr><td>2nd cut</td><td>32.1%</td><td>42.6%</td><td>140</td></tr><tr><td>3rd cut</td><td>26.7%</td><td>37.2%</td><td>170</td></tr><tr><td>All cuts</td><td>34.2%</td><td>45.5%</td><td>127</td></tr></tbody></table></div><p>The average first cutting lands in Utility and the average third cutting at the edge of Premium. That gap is why buyers ask which cutting a load came from, and why a test beats a guess.</p><p>Minnesota notes that an RFV of 100 is about average and that nutritionists don't use RFV to balance a horse's ration; it is a quick way to compare hays, not a diet plan. Minnesota also says a basic hay analysis costs about $20, and each field and cutting needs its own test.</p></div>"
+    },
+    {
+      "id": "usda-hay-grades",
+      "title": "USDA hay quality grades: Supreme, Premium, Good, Fair, Utility",
+      "html": "<div class=\"prose\"><p>USDA AMS Market News publishes <a href=\"https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf\" target=\"_blank\" rel=\"noopener\">hay quality guidelines</a> that sort alfalfa into five grades by lab results. They apply to alfalfa for domestic livestock with no more than 10% grass. All values are on a dry matter basis except the 90% TDN column.</p><div class=\"tbl\"><table><thead><tr><th>Grade</th><th>ADF %</th><th>NDF %</th><th>RFV</th><th>TDN (100% DM)</th><th>Crude protein %</th></tr></thead><tbody><tr><td>Supreme</td><td>under 27</td><td>under 34</td><td>over 185</td><td>over 62</td><td>over 22</td></tr><tr><td>Premium</td><td>27–29</td><td>34–36</td><td>170–185</td><td>60.5–62</td><td>20–22</td></tr><tr><td>Good</td><td>29–32</td><td>36–40</td><td>150–170</td><td>58–60</td><td>18–20</td></tr><tr><td>Fair</td><td>32–35</td><td>40–44</td><td>130–150</td><td>56–58</td><td>16–18</td></tr><tr><td>Utility</td><td>over 35</td><td>over 44</td><td>under 130</td><td>under 56</td><td>under 16</td></tr></tbody></table></div><p>So what does alfalfa hay look like at each grade? UC Davis matches each one with what you would see in the bale:</p><div class=\"tbl\"><table><thead><tr><th>Grade</th><th>What it looks like</th></tr></thead><tbody><tr><td>Supreme</td><td>Very early, pre-bloom; soft, fine-stemmed, extra leafy, excellent color, no damage</td></tr><tr><td>Premium</td><td>Early, extra leafy, fine-stemmed, green, no damage</td></tr><tr><td>Good</td><td>Early to mid-bloom, leafy, fine to medium stems, slight discoloration at most</td></tr><tr><td>Fair</td><td>Mid to late bloom, moderate or fewer leaves, coarse stems, light damage possible</td></tr><tr><td>Utility</td><td>Very late with seed pods, coarse stems, possible heavy weeds or mold</td></tr></tbody></table></div><p>For grass hay, AMS grades on crude protein alone: Premium over 13%, Good 9 to 13%, Fair 5 to 9%, Utility under 5%. A Good grass hay and a Good alfalfa are not the same feed.</p><p>The grade says how much protein and digestible fiber you are buying, not which animal should eat it. Compare the test with what your animals need before you pay for the top grade. For goats, see <a href=\"/learn/hay-prices/can-goats-eat-alfalfa-hay/\">can goats eat alfalfa hay</a>; for horses, the protein and calcium sections above matter most.</p></div>",
+      "src": "Source: USDA AMS Market News, Hay Quality Guidelines"
+    },
+    {
+      "id": "sugar",
+      "title": "Is alfalfa hay high in sugar?",
+      "html": "<div class=\"prose\"><p>No. Alfalfa is generally lower in sugar and starch than grass hay. University of Minnesota Extension's page on <a href=\"https://extension.umn.edu/horse-nutrition/managing-forage-carbohydrate-content\" target=\"_blank\" rel=\"noopener\">managing forage carbohydrate content</a> lists alfalfa as lower in carbohydrates than grass and adds that no grass is consistently low.</p><p>Lower than grass does not mean low enough for every horse. The number to look for on a test is NSC (nonstructural carbohydrates), which Minnesota estimates as water-soluble carbohydrates (WSC) plus starch. Some labs report ESC, the simple sugars, and call it sugar. Minnesota says hay over 10 to 12% NSC should not go to horses sensitive to starch and sugar, such as those with PSSM, EMS or laminitis, unless it is soaked first.</p><p>What moves sugar in alfalfa:</p><ul><li><b>Time of cutting.</b> UC Davis says sugars build up in the plant during the day and are used up overnight, so afternoon cutting may add up to 1 to 1.5 percent more energy (TDN or DE).</li><li><b>Soaking.</b> Minnesota says soaking hay for 15 to 60 minutes lowers its carbohydrate content.</li><li><b>The lab, not the eye.</b> Sugar does not show in color or leaf. The USDA grades above do not include it either, so a Supreme bale tells you nothing about NSC.</li></ul><p>If sugar matters for your animals, ask the seller for an NSC or WSC result, or pay for one. Do not buy on the grade alone.</p></div>"
+    },
+    {
+      "id": "calcium",
+      "title": "Is alfalfa hay high in calcium?",
+      "html": "<div class=\"prose\"><p>Yes. Calcium is where alfalfa differs most from grass. Manitoba's lab averages put alfalfa hay at 1.59% calcium across 391 samples, against 0.33% for timothy. Oregon State calls alfalfa very high in calcium and notes most grass hays are low in both calcium and phosphorus.</p><div class=\"tbl\"><table><thead><tr><th>Hay (Manitoba averages, DM)</th><th>Calcium</th><th>Phosphorus</th><th>Ca:P ratio</th></tr></thead><tbody><tr><td>Alfalfa, 1st cut</td><td>1.57%</td><td>0.24%</td><td>6.5 : 1</td></tr><tr><td>Alfalfa, 2nd cut</td><td>1.63%</td><td>0.23%</td><td>7.1 : 1</td></tr><tr><td>Alfalfa, all cuts</td><td>1.59%</td><td>0.23%</td><td>6.9 : 1</td></tr><tr><td>Alfalfa/grass, all cuts</td><td>1.19%</td><td>0.20%</td><td>6.0 : 1</td></tr><tr><td>Timothy, all cuts</td><td>0.33%</td><td>0.16%</td><td>2.1 : 1</td></tr></tbody></table></div><p>The ratio matters more than the calcium on its own. Minnesota wants a calcium to phosphorus ratio between 3:1 and 1:1 for adult horses at maintenance. Oregon State uses 1.2:1 as its target. Straight alfalfa at roughly 7:1 sits well outside both. Mixing in a lower-calcium hay pulls the ratio down: half alfalfa and half timothy by weight averages (1.59 + 0.33) ÷ 2 = 0.96% calcium and (0.23 + 0.16) ÷ 2 = 0.195% phosphorus, about 4.9:1. Still high, which is why the ration needs balancing as a whole.</p><p>To see what 1.59% means in the feed bunk: 10 lb of alfalfa dry matter x 453.6 g per lb x 0.0159 = about 72 g of calcium. Check the ration with your nutritionist or vet before you change it, since the right level depends on the species, age and what else is in the diet.</p></div>",
+      "src": "Source: Manitoba Agriculture, Average Feed Values"
+    },
+    {
+      "id": "grade-and-price",
+      "title": "Why the grade changes the price of alfalfa hay",
+      "html": "<div class=\"prose\"><p>Buyers pay for protein and digestibility, so price follows the grade. UC Davis averaged California alfalfa prices by grade from 1996 to 2006:</p><div class=\"tbl\"><table><thead><tr><th>Grade</th><th>Average price, California 1996–2006</th></tr></thead><tbody><tr><td>Supreme</td><td>$146/ton</td></tr><tr><td>Premium</td><td>$134/ton</td></tr><tr><td>Good</td><td>$116/ton</td></tr><tr><td>Fair</td><td>$97/ton</td></tr></tbody></table></div><p>Those prices are old, but the spread still teaches. Supreme averaged about 50% more than Fair, and UC Davis found price fell about $7 a ton for each point of ADF. Quality gaps were also wider in years when hay was cheap.</p><p>The same spread shows up at today's auctions. At the <a href=\"/hay-auctions/rock-valley-ia/\">{{rvName}}</a> on {{rvDate}}, large round alfalfa lots sold from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton, for an average of {{rvAlfRound}}. At the <a href=\"/hay-auctions/pipestone-mn/\">{{psName}}</a> on {{psDate}}, alfalfa rounds ran {{psAlfRoundLo}} to {{psAlfRoundHi}}. Much of that range inside one sale is quality: leaf, cutting, weather damage and test results.</p><p>Current averages by auction and state are on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> page. Before you pay a top price, run this check:</p><ol><li>Ask for a hay test by lot (same field, same cutting) and read it on a dry matter basis.</li><li>Match the RFV and protein to the USDA grade table.</li><li>Open a bale from the middle of the stack: color, leaf, stem, smell.</li><li>Shake a flake to see how many leaves fall.</li><li>Convert any per-bale price to per ton with <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">round bale weight</a> math.</li></ol></div>",
+      "sub": "Live USDA Market News averages for large round alfalfa bales",
+      "src": "Sources: UC ANR Publication 8302; USDA AMS Market News hay auction reports"
+    }
+  ],
+  "faq": [
+    [
+      "What percent protein is alfalfa hay?",
+      "Usually 15 to over 20% crude protein on a dry matter basis, according to University of Minnesota Extension. Manitoba lab averages ran 19.3% for first cut and 23.5% for third cut. Alfalfa cut at pre-bud tested 29.1% in a UC Davis harvest study."
+    ],
+    [
+      "Is alfalfa hay low in sugar?",
+      "It is generally lower in sugar and starch than grass hay, per University of Minnesota Extension. It is not always below the 10 to 12% NSC limit for horses with EMS, PSSM or laminitis, so test it before feeding those horses."
+    ],
+    [
+      "Is alfalfa hay high in calcium?",
+      "Yes. Manitoba lab averages put alfalfa at 1.59% calcium, almost five times timothy's 0.33%. Its calcium to phosphorus ratio is about 7:1, so check the whole ration's balance before feeding it alone."
+    ],
+    [
+      "Is sun-bleached alfalfa hay bad?",
+      "Not by itself. Oklahoma State says sun-bleached hay may be as good as green hay, and Oregon State accepts a golden outer edge. Open the bale: green inside is fine; yellow all the way through means overmature hay."
+    ],
+    [
+      "What does a Premium grade alfalfa hay test look like?",
+      "On the USDA AMS guidelines, Premium alfalfa tests 27 to 29% ADF, 34 to 36% NDF, an RFV of 170 to 185 and 20 to 22% crude protein on a dry matter basis. In the bale it is early-cut, extra leafy, fine-stemmed and green."
+    ]
+  ],
+  "faqTitle": "Alfalfa hay quality questions",
+  "sources": [
+    {
+      "name": "USDA AMS Market News, Hay Quality Guidelines: alfalfa and grass hay grades (ADF, NDF, RFV, TDN, crude protein)",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+    },
+    {
+      "name": "UC ANR Publication 8302, Putnam, Robinson and DePeters, Forage Quality and Testing (2008): leaf and stem values, harvest stage table, RFV formula, visual grade descriptions, California prices by grade",
+      "url": "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8302ForageQuality-reg.pdf"
+    },
+    {
+      "name": "Oregon State University Extension, EC 1249, Horse Owner's Guide to Buying Hay (revised March 2024): visual traits, leaf percentage, protein by maturity, calcium",
+      "url": "https://extension.oregonstate.edu/catalog/ec-1249-horse-owners-guide-buying-hay"
+    },
+    {
+      "name": "Oklahoma State University Extension, Evaluating Hay Quality Based on Sight, Smell and Feel: leaf protein, bloom stage, color, smell, mold",
+      "url": "https://extension.okstate.edu/fact-sheets/evaluating-hay-quality-based-on-sight-smell-and-feel-hay-judging.html"
+    },
+    {
+      "name": "University of Minnesota Extension, Krishona Martinson, Understanding your hay analysis (reviewed 2021): protein ranges, NSC limit, moisture, Ca:P ratio, test cost",
+      "url": "https://extension.umn.edu/horse-nutrition/understanding-your-hay-analysis"
+    },
+    {
+      "name": "University of Minnesota Extension, Managing forage carbohydrate content (reviewed 2023): alfalfa vs grass carbohydrates, soaking",
+      "url": "https://extension.umn.edu/horse-nutrition/managing-forage-carbohydrate-content"
+    },
+    {
+      "name": "Manitoba Agriculture, Average Feed Values for the Beef/Bison/Sheep Producer: alfalfa and timothy lab averages (protein, ADF, NDF, calcium, phosphorus)",
+      "url": "https://gov.mb.ca/agriculture/livestock/beef/pubs/average-feed-values.pdf"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up, usually the same evening or the next morning. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "alfalfa-hay-windrows",
+    "alfalfa-field-cutting",
+    "swathing-alfalfa-hay"
+  ],
+  "schema": "Article",
+  "published": "2026-12-14",
+  "modified": "2026-12-14"
+}

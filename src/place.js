@@ -6,9 +6,10 @@ import SH from "./content/places/state-hay.json";
 import HA from "./content/places/hay-auctions.json";
 import BA from "./content/places/barns-a.json";
 import BB from "./content/places/barns-b.json";
+import BC from "./content/places/barns-c.json";
 import { faq, faqLd, esc } from "./html.js";
 
-const ALL = Object.assign({}, HUBS, SC, SH, HA, BA, BB);
+const ALL = Object.assign({}, HUBS, SC, SH, HA, BA, BB, BC);
 const BEFORE = ["nearby", "value", "slides", "qual", "read", "faq", "sources"];
 const ext = (h) => h.replace(/<a href="(https?:\/\/[^"]+)"(?![^>]*rel=)/g, '<a href="$1" target="_blank" rel="noopener"');
 

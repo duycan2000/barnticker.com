@@ -1,0 +1,572 @@
+{
+ "/livestock-auctions/colorado/centennial/": {
+  "sections": [
+   {
+    "id": "northern-colorado-lambs",
+    "h": "Centennial livestock auction and the northern Colorado lamb trade",
+    "html": "<p>Fort Collins is the Larimer County seat, on the Cache la Poudre River along the Front Range, about 60 miles north of Denver. USDA reports the Centennial Livestock sheep and goat sale each week with Colorado Department of Agriculture Market News in Greeley, so this page tracks sheep and goats only, not cattle.</p><p>The barn sits close to one of the biggest lamb feeding areas in the country. USDA NASS counted 410,000 sheep and lambs in Colorado on January 1, 2026, third among states behind Texas and California. Market lambs made up 213,000 of them, and 159,000 already weighed over 105 lb. That is a feeding state, not just a range state.</p><p>Most of that feeding happens east of town in Weld County. The 2022 Census of Agriculture counted 129,426 sheep and lambs there, first in Colorado for sheep and goat sales. Larimer County had only 1,660 sheep and 2,522 goats. So many consignments here likely come from small flocks and herds, selling into a market shaped by the big feeders nearby.</p>"
+   },
+   {
+    "id": "holiday-goats",
+    "h": "Timing Fort Collins goat and lamb sales for holiday buyers",
+    "html": "<p>USDA's Fort Collins report splits lambs into wooled, shorn and hair breeds, and goats into kids, nannies, billies and wethers by selection grade. A small seller can use that detail by aiming a pen at a holiday buyer. Penn State Extension's 2024 holiday guide lists what buyers want:</p><ul><li><b>Easter:</b> milk-fed kids of 20 to 40 lb, with about 30 lb ideal for Western Easter. Orthodox Easter buyers take kids up to 50 lb.</li><li><b>Eid al-Adha:</b> sheep and goats over 60 lb, ideally intact, with no docked tails, broken horns, torn ears or limps.</li><li><b>Christmas:</b> milk-fed lambs of 40 to 60 lb and kids under 50 lb.</li></ul><p>Islamic and Orthodox holiday dates shift every year, so look them up before you plan kidding. Colorado had just 23,000 meat and other goats on January 1, 2026, per NASS. With supply that thin, a pen of kids that fits a holiday weight window stands out. Check the national picture on our <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> page.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What sells at the Centennial livestock auction in Fort Collins?",
+    "USDA's weekly report covers slaughter lambs (wooled, shorn and hair breeds), ewes, bucks, and slaughter goats including kids, nannies, billies and wethers. Feeder lambs show up in the receipts table."
+   ],
+   [
+    "How many sheep are in Colorado?",
+    "USDA NASS counted 410,000 sheep and lambs on January 1, 2026, third among states behind Texas and California."
+   ],
+   [
+    "Why does northern Colorado matter so much for lambs?",
+    "A 2020 Greeley Tribune report said Weld County feedlots handle as many as 300,000 lambs a year, and that 70 to 80% of US lambs are fed within 100 miles of Greeley."
+   ]
+  ],
+  "sources": [
+   [
+    "Sheep and Goats, January 2026, USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.txt"
+   ],
+   [
+    "Centennial Livestock Sheep and Goat Auction, Fort Collins, CO (AMS 1899), USDA AMS",
+    "https://ams.prod.usda.gov/mnreports/AMS_1899.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Weld County, CO, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08123.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Larimer County, CO, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08069.pdf"
+   ],
+   [
+    "Marketing Lamb and Goat for Holidays, Penn State Extension, 2024",
+    "https://extension.psu.edu/marketing-lamb-and-goat-for-holidays"
+   ],
+   [
+    "Weld County lamb producers to feel impact of Mountain States Rosen closure, Greeley Tribune (via OCM), 2020",
+    "https://competitivemarkets.com/an-industry-gone-bankrupt-weld-county-lamb-producers-to-feel-impact-of-mountain-states-rosen-closure/"
+   ]
+  ]
+ },
+ "/livestock-auctions/indiana/topeka/": {
+  "sections": [
+   {
+    "id": "topeka-indiana",
+    "h": "Topeka livestock auction in LaGrange County, Indiana",
+    "html": "<p>This is Topeka, Indiana, not the Kansas capital. The town of 1,206 people (2020 census) sits in Clearspring and Eden townships of LaGrange County, about eleven miles south of Shipshewana in northern Indiana.</p><p>USDA's Topeka report, issued with Indiana Department of Agriculture Market News, reads like a dairy-country report. It quotes slaughter steers and heifers, dairy steers, beef cows and dairy cows by grade, plus feeder dairy bull and heifer calves, with beef-cross calves listed among the bulls. Feeder and replacement cattle have a line in the receipts table but often show zero head.</p><p>That mix fits the county. LaGrange's 2,474 farms averaged just 78 acres in the 2022 Census of Agriculture, and the county ranked 8th in Indiana for milk sales. Statewide, Indiana held 820,000 cattle and calves on January 1, 2026, per USDA NASS. For the other USDA-reported sale in the county, see <a href=\"/livestock-auctions/indiana/shipshewana/\">Shipshewana</a>, and compare the two in the same week before you haul.</p>"
+   },
+   {
+    "id": "dairy-culls-calves",
+    "h": "Selling cull dairy cows and calves at Topeka",
+    "html": "<p>Two parts of the Topeka report matter most to a dairy farmer: the cull cow grades and the calf rows.</p><ul><li><b>Know the cow grades.</b> Nebraska Extension (2020) describes breakers as the fleshiest cows, body condition 7 and up, boners as moderate at 5 to 7, and leans as thin at 1 to 4. A lean cow that is healthy may bring more after she gains some condition, if feed cost makes sense.</li><li><b>Sell calves with a record.</b> UW-Madison Extension advises marketing calves with dry navels, a documented colostrum check (total protein or Brix), and weight gained since birth.</li><li><b>Watch the colostrum source.</b> The same guide warns against feeding colostrum with dry-cow antibiotic residues, since buyers may assume any calf could end up in the bob veal market.</li><li><b>Read the right row.</b> USDA lists beef-cross bull calves apart from straight dairy calves, so compare your check against the matching line.</li></ul><p>Some weeks run light. USDA's reporter says so when thin receipts limit week-to-week comparisons.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is the Topeka livestock auction in Kansas or Indiana?",
+    "The USDA-reported Topeka Livestock Auction is in Topeka, Indiana, in LaGrange County about eleven miles south of Shipshewana. It is not in Topeka, Kansas."
+   ],
+   [
+    "What cattle sell at Topeka, Indiana?",
+    "USDA reports slaughter steers, heifers, dairy steers, beef and dairy cows, plus feeder dairy bull and heifer calves, including beef-cross calves."
+   ],
+   [
+    "What do breaker, boner and lean mean on the cow report?",
+    "They are cull cow grades based on fleshing. Nebraska Extension puts breakers at body condition 7 and up, boners at 5 to 7, and leans at 1 to 4."
+   ]
+  ],
+  "sources": [
+   [
+    "Topeka Livestock Auction, Topeka, IN (AMS 3415), USDA AMS",
+    "https://www.ams.usda.gov/mnreports/AMS_3415.pdf"
+   ],
+   [
+    "Topeka, Indiana, Wikipedia",
+    "https://en.wikipedia.org/wiki/Topeka,_Indiana"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: LaGrange County, IN, USDA NASS, 2024",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Indiana/cp18087.pdf"
+   ],
+   [
+    "Cattle, January 2026, USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Know the Cull Cow Grades Before You Sell, Nebraska Extension (UNL Beef), 2020",
+    "https://beef.unl.edu/cattleproduction/cullcowgrades2008"
+   ],
+   [
+    "Adding Value to Dairy x Beef Calves, UW-Madison Extension Dairy",
+    "https://dairy.extension.wisc.edu/articles/adding-value-to-dairy-x-beef-calves/"
+   ]
+  ]
+ },
+ "/livestock-auctions/kentucky/paris/": {
+  "sections": [
+   {
+    "id": "bourbon-county",
+    "h": "Paris livestock auction in Bourbon County, Kentucky",
+    "html": "<p>Paris Stockyards is in Paris, Kentucky, the Bourbon County seat, about 18 miles northeast of Lexington. It is not the sale barn in Paris, Texas. USDA and the Kentucky Department of Agriculture report two Paris sales a week, one on Monday and one on Thursday.</p><p>Bourbon County is horse country first, with cattle close behind. The 2022 Census of Agriculture put horse sales at $145.1 million, third in Kentucky, and cattle and calf sales at $41.1 million, fourth in the state. The county carried 43,023 cattle and calves, and hay and haylage covered 35,728 acres, more than soybeans and corn for grain put together. That is grass and hay ground built for cow-calf herds, in a state with 862,000 beef cows on January 1, 2026, per USDA NASS.</p><p>Both USDA reports cover feeder steers, heifers and bulls, slaughter cows and bulls, and replacement cattle such as bred cows and cow-calf pairs. The Monday report has also quoted slaughter heifers by grade.</p>"
+   },
+   {
+    "id": "group-calves",
+    "h": "Grouping calves for buyers at Paris Stockyards",
+    "html": "<p>Paris has a long track record with pooled calf sales. A University of Kentucky news release from December 2000 described a Central Kentucky Feeders sale at Paris Stockyards where producers combined similar calves from several farms. More than 1,000 head sold in just over an hour, and they averaged about $6 to $7 per cwt more than the same type of calves in regular sales.</p><p>The rules were strict. Calves had to be owned 90 days and weaned 45 days, dehorned and healed, vaccinated and tagged. Heifers were guaranteed open and steers guaranteed castrated.</p><p>A small herd can borrow the idea on a regular sale day:</p><ul><li>Sort calves by sex and weight at home so they can sell in even drafts.</li><li>Wean and vaccinate ahead of time, and keep the records with the calves.</li><li>Ask the barn about preconditioned or special calf sales on its calendar.</li></ul><p>For the statewide picture, see <a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is the Paris livestock auction in Kentucky or Texas?",
+    "The USDA reports on this page are for Paris Stockyards in Paris, Kentucky, the Bourbon County seat about 18 miles northeast of Lexington. Paris, Texas has its own separate sale barn."
+   ],
+   [
+    "What days does Paris Stockyards sell cattle?",
+    "USDA publishes reports for a Monday sale and a Thursday sale at Paris Stockyards. Check with the barn for current times and holiday closings."
+   ],
+   [
+    "What cattle sell at Paris Stockyards?",
+    "USDA reports cover feeder steers, heifers and bulls, slaughter cows and bulls, and replacement cattle such as stock cows, bred cows and cow-calf pairs."
+   ]
+  ],
+  "sources": [
+   [
+    "Paris Stockyards Thursday sale, Paris, KY (AMS 2204), USDA AMS",
+    "https://www.ams.usda.gov/mnreports/AMS_2204.pdf"
+   ],
+   [
+    "Paris Stockyards Monday sale, Paris, KY (AMS 3919), USDA AMS",
+    "https://www.ams.usda.gov/mnreports/AMS_3919.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Bourbon County, KY, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Kentucky/cp21017.pdf"
+   ],
+   [
+    "KY beef producers combine calves for non-traditional sale, University of Kentucky College of Agriculture, 2000",
+    "https://news.mgcafe.uky.edu/article/ky-beef-producers-combine-calves-non-traditional-sale"
+   ],
+   [
+    "Paris, Kentucky, Wikipedia",
+    "https://en.wikipedia.org/wiki/Paris,_Kentucky"
+   ],
+   [
+    "Cattle, January 2026, USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ]
+  ]
+ },
+ "/livestock-auctions/oklahoma/woodward/": {
+  "sections": [
+   {
+    "id": "northwest-ok",
+    "h": "Woodward livestock auction and the northwest Oklahoma cattle trade",
+    "html": "<p>Woodward is the county seat of Woodward County, a town of about 12,100 people on the North Canadian River where western Oklahoma meets the Panhandle. The Oklahoma Historical Society says the Woodward livestock auction opened on February 23, 1933, as the state's first commercial-grade cattle auction. The town was a major cattle shipping point well before that, back in territorial days.</p><p>Roads still bring cattle in from several directions. U.S. 412, 270 and 183 all pass through town, and Woodward sits about 85 miles west of Enid and 100 miles east-southeast of Guymon.</p><p>Cattle still pay the bills here. In the 2022 Census of Agriculture, Woodward County farms sold $74.1 million of products, and 89% of that came from livestock. Cattle and calf sales were $49.6 million, 22nd among Oklahoma counties. Farms reported 28,635 acres of wheat for grain and 27,302 acres of hay, so the same ground often feeds cattle and grows a crop.</p>"
+   },
+   {
+    "id": "stockers",
+    "h": "Stocker cattle on wheat and sandsage range",
+    "html": "<p>Grass research has deep roots in Woodward. USDA set up a field station southwest of town in 1913, now the Southern Plains Range Research Station. A 2005 USDA ARS article described its 4,300-acre experimental range as mostly sand sage, with more than 400 yearling steers on it. That is the kind of country that grows calves into heavier feeders.</p><p>USDA's Woodward feeder report lists steers, heifers and bulls by grade and weight, often from light calves near 330 lb up to feeders near 900 lb. A separate USDA report covers slaughter and replacement cattle.</p><p>Tips for this market:</p><ul><li><b>Know your buyer.</b> Light calves in fall tend to suit wheat pasture buyers. Heavier cattle coming off wheat or grass suit feedyard orders.</li><li><b>Do the per-head math.</b> Price is quoted per cwt. A 600 lb steer at $300 per cwt (an example, not a quote) brings 6 x $300 = $1,800.</li></ul><p>For the statewide picture, see <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When did the Woodward livestock auction open?",
+    "The Oklahoma Historical Society says the Woodward Livestock Auction opened on February 23, 1933, as Oklahoma's first commercial-grade cattle auction."
+   ],
+   [
+    "What cattle sell at Woodward?",
+    "USDA publishes a feeder cattle report with steers, heifers and bulls by weight, plus a separate slaughter and replacement cattle report from the same barn."
+   ],
+   [
+    "Why do stocker buyers come to Woodward?",
+    "Northwest Oklahoma has wheat and native range that can carry calves through winter and spring. Woodward County had 28,635 acres of wheat for grain in 2022."
+   ]
+  ],
+  "sources": [
+   [
+    "Woodward, Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society, 2010 (updated 2026)",
+    "https://www.okhistory.org/publications/enc/entry?entry=WO016"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Woodward County, Oklahoma, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40153.pdf"
+   ],
+   [
+    "A Home on the Range for Forage Research, Agricultural Research magazine, USDA ARS, 2005",
+    "https://agresearchmag.ars.usda.gov/2005/jun/range/"
+   ],
+   [
+    "Woodward Livestock Auction Feeder Cattle report, USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_1828.pdf"
+   ],
+   [
+    "Woodward, Oklahoma, Wikipedia",
+    "https://en.wikipedia.org/wiki/Woodward,_Oklahoma"
+   ]
+  ]
+ },
+ "/livestock-auctions/oklahoma/apache/": {
+  "sections": [
+   {
+    "id": "caddo-county",
+    "h": "Apache livestock auction in southern Caddo County",
+    "html": "<p>Apache is a town of about 1,000 people in southern Caddo County, 23 miles north of Lawton where U.S. 62/281 meets State Highway 19. Lots in the townsite went in a land run on August 6, 1901, the last land run in Oklahoma. The Oklahoma Historical Society says wheat and cattle have always been the town's main economic base, and the Apache livestock auction fits that pattern.</p><p>Caddo County is mixed farm and cow country. The 2022 Census of Agriculture counted 1,304 farms and 105,368 cattle and calves. Cattle sales were $61.3 million, 17th in Oklahoma. Hay was the top crop by area at 58,663 acres, just ahead of 57,572 acres of wheat, with cotton and peanuts behind. Hog sales ranked 5th in the state.</p><p>Total farm sales in the county were $176.8 million that year, and livestock made up 65% of it. With that much hay on hand, a lot of cows here can winter on home-raised bales.</p>"
+   },
+   {
+    "id": "selling-at-apache",
+    "h": "Selling calves and cows at the Apache sale barn",
+    "html": "<p>USDA's Apache report is a full-run report. It lists feeder steers, heifers and bulls, slaughter cows and bulls, and replacement stock and bred cows. USDA also publishes an occasional Apache replacement cattle special; the most recent one listed was in May 2025.</p><p>Two tips from OSU Extension:</p><ul><li><b>Cut and dehorn early.</b> OSU's 2022 VAC-45 fact sheet says bull calves can be discounted $6 to $12 per cwt, or $30 to $60 a head, compared with steers. Horned cattle can lose $3 to $7.25 per cwt. On a load of 20 bull calves, that could be $600 to $1,200.</li><li><b>Sort your culls.</b> A 2017 OSU study found heavy cull cows should be sold soon after culling, while thin cows were often worth putting on grass first. Cull cow prices can rise 10% to nearly 25% from the seasonal low to the next spring.</li></ul><p>Compare with <a href=\"/livestock-auctions/oklahoma/woodward/\">Woodward</a> or the <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> page.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Apache livestock auction?",
+    "In Apache, a southern Caddo County town about 23 miles north of Lawton in southwest Oklahoma."
+   ],
+   [
+    "What cattle sell at Apache, Oklahoma?",
+    "USDA reports feeder steers, heifers and bulls, slaughter cows and bulls, and replacement stock and bred cows from this barn, plus occasional replacement cattle specials."
+   ],
+   [
+    "Do bull calves sell for less at Apache?",
+    "Usually. OSU Extension says bull calves can be discounted $6 to $12 per cwt compared with steers of the same weight, so castrating early tends to pay."
+   ]
+  ],
+  "sources": [
+   [
+    "Apache, Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society, 2010",
+    "https://www.okhistory.org/publications/enc/entry?entry=AP001"
+   ],
+   [
+    "Apache, Oklahoma, Wikipedia",
+    "https://en.wikipedia.org/wiki/Apache,_Oklahoma"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Caddo County, Oklahoma, USDA NASS, 2024",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40015.pdf"
+   ],
+   [
+    "Oklahoma Quality Beef Network VAC-45 Program Requirements, AFS-3305, OSU Extension, 2022",
+    "https://extension.okstate.edu/fact-sheets/oklahoma-quality-beef-network-vac-45-program-requirements"
+   ],
+   [
+    "Marketing Cull Beef Cows: Does Body Condition Score Matter?, AGEC-627, OSU Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/marketing-cull-beef-cows-does-body-condition-score-matter.html"
+   ],
+   [
+    "Apache Livestock Auction Replacement Cattle Special, USDA AMS (ESMIS)",
+    "https://esmis.nal.usda.gov/publication/apache-livestock-auction-replacement-cattle-special-apache-ok?page=0"
+   ]
+  ]
+ },
+ "/livestock-auctions/texas/tulia/": {
+  "sections": [
+   {
+    "id": "swisher-county",
+    "h": "Tulia livestock auction in Swisher County feedyard country",
+    "html": "<p>Tulia is the county seat of Swisher County, 46 miles south of Amarillo and just east of Interstate 27. About 4,500 people lived there in 2020. The townsite started on land of the Tule Ranch division of the old JA Ranch, so cattle were here before the town.</p><p>Today the county's cattle money comes mostly from feeding. In the 2022 Census of Agriculture, Swisher County farms sold $749.5 million of products, 93% of it livestock. Cattle and calf sales hit $691.6 million, 7th in Texas and 16th in the nation. That is a big number for a county with only 441 farms. The crop side is cotton, wheat, hay and grain sorghum, much of it feed for cattle.</p><p>The county also held 196,293 cattle and calves at the end of 2022. Spread over 441 farms, that is about 445 head per farm, far more than a typical cow-calf place carries. Four large cattle-feeding operations were already near Tulia by the mid-1980s, and feeding explains most of that count.</p>"
+   },
+   {
+    "id": "high-plains",
+    "h": "What sells at the Tulia sale barn and where it goes",
+    "html": "<p>The Tulia livestock auction sits in the middle of the country's biggest feeding belt. A 2021 Texas A&amp;M AgriLife study found feedlots from southwest Kansas through the Texas High Plains turn out more than 36% of the nation's fed beef. Feeder calves sold in Tulia do not have far to ride, and a short haul means less shrink for the buyer to price in.</p><p>USDA's Tulia report, compiled with the Texas Department of Agriculture, lists feeder steers, heifers and bulls, slaughter cows and bulls by dressing, and cow-calf pairs.</p><p>Tips for sellers:</p><ul><li><b>Sell fat culls promptly.</b> A 2017 OSU Extension study found heavy cull cows should go to town soon after culling. Thin ones may pay to feed first.</li><li><b>Compare pairs with care.</b> USDA prices pairs per unit, not per cwt, so compare cow age and calf weight before you match a neighbor's number.</li></ul><p>Check <a href=\"/livestock-auctions/new-mexico/clovis/\">Clovis</a> across the state line and <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> before you load.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Tulia livestock auction?",
+    "In Tulia, the Swisher County seat in the Texas Panhandle, about 46 miles south of Amarillo off Interstate 27."
+   ],
+   [
+    "What cattle sell at Tulia?",
+    "USDA reports feeder steers, heifers and bulls, slaughter cows and bulls, and cow-calf pairs from the Tulia barn."
+   ],
+   [
+    "Why is Swisher County a big cattle county?",
+    "Cattle feeding. Swisher County sold $691.6 million of cattle and calves in 2022, 7th in Texas, on just 441 farms."
+   ]
+  ],
+  "sources": [
+   [
+    "Tulia, Texas, Wikipedia",
+    "https://en.wikipedia.org/wiki/Tulia,_Texas"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Swisher County, Texas, USDA NASS, 2024",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Texas/cp48437.pdf"
+   ],
+   [
+    "The Impact of the Beef Industry in the Southern Ogallala Region, Texas A&M AgriLife Extension, 2021",
+    "https://agrilifeextension.tamu.edu/asset-external/the-impact-of-the-beef-industry-in-the-southern-ogallala-region/"
+   ],
+   [
+    "Marketing Cull Beef Cows: Does Body Condition Score Matter?, AGEC-627, OSU Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/marketing-cull-beef-cows-does-body-condition-score-matter.html"
+   ],
+   [
+    "Tulia Livestock Auction report, USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1954.pdf"
+   ]
+  ]
+ },
+ "/livestock-auctions/iowa/bloomfield/": {
+  "sections": [
+   {
+    "id": "davis-county",
+    "h": "Bloomfield livestock auction and Davis County grass country",
+    "html": "<p>Bloomfield is the county seat of Davis County in southeast Iowa, a town of 2,682 people at the 2020 census. It sits where U.S. Route 63 meets Iowa Highway 2, a short drive north of the Missouri line. The Iowa Department of Agriculture lists Bloomfield Livestock Market on Highway 63 North in its directory of state sale barns.</p><p>Davis County is rolling ground with more grass and timber than the flat corn counties up north. The 2022 Census of Agriculture counted 941 farms on 213,870 acres, with 45,513 acres of pasture and 27,679 acres of woods. Cattle and calf sales came to $20.0 million, 65th of Iowa's 99 counties. Grain sales ranked just 94th, while hay and other crops ranked 16th. That mix is cow-calf country, where calves and hay matter more than bushels. Steep pasture and timber are hard to farm with a planter, but a beef cow can make a living on them.</p>"
+   },
+   {
+    "id": "selling-at-bloomfield",
+    "h": "Selling feeder cattle at Bloomfield",
+    "html": "<p>USDA's Bloomfield reports are feeder cattle reports, sorted into steers, heifers and bulls by frame, muscle grade and weight. Most calves here come off cool-season pasture. Iowa State University research on southern Iowa herds puts the grazing season at about six months, from mid-April to mid-October, so a lot of calves are ready to move once the grass quits.</p><p>A few tips for sellers:</p><ul><li><b>Know the fall dip.</b> Ohio State extension work shows feeder prices tend to fall below the yearly average in the fall, when most spring calves sell. If you have hay, a short backgrounding period can let you sell into a better month.</li><li><b>Sell bulls as steers.</b> Bull calves usually land in their own row on the report. Cutting early lets them sell with the steers.</li><li><b>Check the neighbors.</b> Compare this page with <a href=\"/livestock-auctions/iowa/kalona/\">Kalona</a> to the north and the statewide <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a> page before you haul.</li></ul>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Bloomfield livestock auction?",
+    "Bloomfield Livestock Market is on U.S. Highway 63 North in Bloomfield, the Davis County seat in southeast Iowa near the Missouri border, per the Iowa Department of Agriculture's auction list."
+   ],
+   [
+    "What does USDA report from Bloomfield?",
+    "USDA Market News publishes Bloomfield Livestock Feeder Cattle reports, with steer, heifer and bull prices by weight and grade."
+   ],
+   [
+    "Why is Davis County cow-calf country?",
+    "In the 2022 Census of Agriculture it ranked 65th in Iowa for cattle sales but only 94th for grain, and 16th for hay and other crops."
+   ]
+  ],
+  "sources": [
+   [
+    "Bloomfield, Iowa, Wikipedia",
+    "https://en.wikipedia.org/wiki/Bloomfield,_Iowa"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Davis County, Iowa, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19051.pdf"
+   ],
+   [
+    "Iowa Livestock Auctions, Iowa Department of Agriculture and Land Stewardship",
+    "https://iowaagriculture.gov/agricultural-diversification-market-development-bureau/iowa-livestock-auctions"
+   ],
+   [
+    "Southern Iowa Grazing and Forage Budgets for Beef Cows, Iowa State University, 2018",
+    "https://dr.lib.iastate.edu/entities/publication/f4cb2254-19e2-4988-b4b3-f2280057e03d"
+   ],
+   [
+    "Seasonality in Feeder Cattle Prices, Ohio BEEF Cattle Letter (OSU Extension), 2024",
+    "https://u.osu.edu/beef/2024/10/02/seasonality-in-feeder-cattle-prices"
+   ]
+  ]
+ },
+ "/livestock-auctions/iowa/creston/": {
+  "sections": [
+   {
+    "id": "union-county",
+    "h": "Creston livestock auction in southwest Iowa",
+    "html": "<p>Creston is the Union County seat in southwest Iowa, with 7,536 people at the 2020 census. U.S. Route 34 crosses town, and the BNSF main line runs through it, which is why Amtrak's California Zephyr still stops here. The state's auction directory lists Creston Livestock Auction on North Cherry Street.</p><p>Union County farms a mix of row crops and grass. The 2022 Census of Agriculture counted 587 farms on 214,527 acres, including 152,957 acres of cropland and 37,589 acres of pasture. Grain brought in $87.4 million, but livestock still made up 58% of farm sales. Cattle and calves alone sold for $20.8 million, 62nd in the state. That puts cow herds on the hills and creek bottoms, with corn and stalks close by for winter feed. Ground too steep to row-crop often stays in grass, and grass is what keeps cow herds around.</p>"
+   },
+   {
+    "id": "creston-feeders",
+    "h": "Creston feeder cattle: what sells and when",
+    "html": "<p>USDA's Creston Livestock Feeder Cattle reports list steers and heifers by weight and grade. Southern Iowa pastures are mostly cool-season grass. Iowa State University's southern Iowa forage budgets put the grazing season at about six months, mid-April to mid-October, so fall is when the big calf runs show up.</p><p>Tips for sellers:</p><ul><li><b>Sell in even groups.</b> A string of calves that match in weight, sex and color can go out as a load. Buyers filling a truck pay for that convenience.</li><li><b>Watch the weight break.</b> Each 50-pound class carries its own price. If 560-pound steers are close to the next class, a week or two of extra feed may or may not pay. Check the current report before deciding.</li><li><b>Use corn stalks.</b> Grazing stalks after harvest can stretch hay if you hold calves into winter.</li></ul><p>Compare Creston with <a href=\"/livestock-auctions/iowa/lamoni/\">Lamoni</a> and <a href=\"/livestock-auctions/iowa/clarinda/\">Clarinda</a>, or see all <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Creston livestock auction?",
+    "Creston Livestock Auction is on North Cherry Street in Creston, the Union County seat in southwest Iowa, according to the Iowa Department of Agriculture's auction list."
+   ],
+   [
+    "What cattle does USDA report from Creston?",
+    "USDA's Creston Livestock Feeder Cattle reports cover feeder steers and heifers, priced by weight class and grade."
+   ],
+   [
+    "How big is the cattle business around Creston?",
+    "Union County farms sold $20.8 million of cattle and calves in 2022, 62nd of Iowa's 99 counties, per the Census of Agriculture."
+   ]
+  ],
+  "sources": [
+   [
+    "Creston, Iowa, Wikipedia",
+    "https://en.wikipedia.org/wiki/Creston,_Iowa"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Union County, Iowa, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19175.pdf"
+   ],
+   [
+    "Iowa Livestock Auctions, Iowa Department of Agriculture and Land Stewardship",
+    "https://iowaagriculture.gov/agricultural-diversification-market-development-bureau/iowa-livestock-auctions"
+   ],
+   [
+    "Southern Iowa Grazing and Forage Budgets for Beef Cows, Iowa State University, 2018",
+    "https://dr.lib.iastate.edu/entities/publication/f4cb2254-19e2-4988-b4b3-f2280057e03d"
+   ]
+  ]
+ },
+ "/livestock-auctions/new-mexico/roswell/": {
+  "sections": [
+   {
+    "id": "chaves-county",
+    "h": "Roswell livestock auction and Pecos Valley cattle",
+    "html": "<p>Roswell is the Chaves County seat, a city of 48,422 at the 2020 census, sitting at 3,615 feet about 7 miles west of the Pecos River. U.S. Routes 70, 285 and 380 meet here. Rain is scarce, averaging 11.63 inches a year, so the valley runs on irrigation and big pastures. In country this dry it takes a lot of acres to carry one cow, so beef herds spread out over wide range.</p><p>The 2022 Census of Agriculture shows how much ground that takes. Chaves County had 485 farms on 2.3 million acres, and 2.0 million of those acres were pasture. Livestock made up 81% of farm sales. Cattle and calves brought $61.8 million, third in New Mexico, and milk brought $295.9 million, second. NMSU's Chaves County extension office counted 140,000 cattle in 2024, down from 170,000 in 2022, including 30,000 beef cows and 53,000 milk cows.</p>"
+   },
+   {
+    "id": "roswell-sale",
+    "h": "What sells at Roswell and tips for sellers",
+    "html": "<p>USDA's Roswell Livestock Auction report covers more than calves. It lists feeder steers, heifers and bulls, dairy steers, slaughter cows and bulls, and replacement cattle such as bred cows and cow-calf pairs. With range herds and dairies side by side, that mix makes sense.</p><p>Tips for Pecos Valley sellers:</p><ul><li><b>Match the right row.</b> Dairy steers and beef steers are priced in separate rows. Compare your cattle with the matching class.</li><li><b>Document your shots.</b> NMSU's 2025 guide on value-added calf programs says records of vaccines and weaning are what let a seller capture added value. Programs like VAC 45 require calves weaned 45 days before delivery.</li><li><b>Plan around drought.</b> NMSU's 2025 beef outlook flagged short stock water and hay as reasons herd rebuilding will be slow. Chaves County is New Mexico's top alfalfa county, so check <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> before holding cattle over.</li></ul><p>For the eastern plains market, compare <a href=\"/livestock-auctions/new-mexico/clovis/\">Clovis</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Roswell livestock auction?",
+    "Roswell Livestock Auction is in Roswell, the Chaves County seat in the Pecos Valley of southeast New Mexico, where U.S. 70, 285 and 380 meet."
+   ],
+   [
+    "What classes of cattle sell at Roswell?",
+    "USDA reports feeder cattle (including dairy steers), slaughter cows and bulls, and replacement cattle such as bred cows and pairs from Roswell."
+   ],
+   [
+    "How many cattle are in Chaves County?",
+    "NMSU's Chaves County extension office counted 140,000 cattle in 2024, including 30,000 beef cows and 53,000 milk cows."
+   ]
+  ],
+  "sources": [
+   [
+    "Roswell, New Mexico, Wikipedia",
+    "https://en.wikipedia.org/wiki/Roswell,_New_Mexico"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Chaves County, New Mexico, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35005.pdf"
+   ],
+   [
+    "Chaves County Agricultural Statistics, NMSU Cooperative Extension, 2025",
+    "https://chaves-extension.nmsu.edu/farm/CoAgStats-publish-2025.pdf"
+   ],
+   [
+    "Value Added Programs for New Mexico Beef Calves, NMSU Guide B-236, 2025",
+    "https://pubs.nmsu.edu/_b/B236/index.html"
+   ],
+   [
+    "New Mexico Beef Cattle Trends and 2025 Outlook, NMSU Guide Z-132, 2025",
+    "https://pubs.nmsu.edu/_z/Z132/index.html"
+   ]
+  ]
+ },
+ "/livestock-auctions/nebraska/valentine/": {
+  "sections": [
+   {
+    "id": "cherry-county",
+    "h": "Valentine livestock auction in Nebraska's biggest cow county",
+    "html": "<p>Valentine is the county seat of Cherry County. The town sits just north of the Niobrara River on the northern edge of the Nebraska Sandhills, and the county runs up to the South Dakota line. At about 6,000 square miles, Cherry is by far the largest county in Nebraska.</p><p>It is also the state's top beef cow county. NASS county estimates for 2024 put Cherry at 175,000 beef cows, about twice as many as Holt County in second place. The 2022 Census of Agriculture counted 610 farms and ranches averaging 6,223 acres, with about 87% of farmland in pasture. Cattle and calf sales came to $204.4 million that year, roughly 75 cents of every farm dollar the county took in.</p><p>Hay is the county's biggest crop, at about 310,600 acres of forage in 2022. That is the feed that carries cows through a Sandhills winter, so check <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> before you decide how many cows to keep.</p>"
+   },
+   {
+    "id": "weaned-calves",
+    "h": "Selling calves at Valentine: weaned or straight off the cow",
+    "html": "<p>USDA's Valentine report is a feeder cattle report. It lists steers and heifers by weight, and some heifer lots are marked as replacement quality. In fall the barn's calf sales carry both weaned and non-weaned calves, according to USDA reporter notes, so a seller has a real choice to make.</p><p>A Kansas State analysis of video auction data, reported in 2018, found calves weaned at least 45 days brought $4 to $7 per cwt more, or about $20 to $40 a head on 574-pound calves. Run your own numbers:</p><ul><li><b>The gain:</b> a 550-pound steer at $5 per cwt extra earns about $27.50 more per head.</li><li><b>The costs:</b> Nebraska Extension lists feed, shots, trucking, death loss and interest, plus the price slide on heavier calves.</li></ul><p>If the premium beats those costs on your place, weaning pays. If not, sell off the cow. Compare this barn with <a href=\"/livestock-auctions/nebraska/bassett/\">Bassett</a>, the Rock County sale to the east.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Valentine livestock auction?",
+    "In Valentine, the Cherry County seat in north-central Nebraska, just north of the Niobrara River near the South Dakota line."
+   ],
+   [
+    "What cattle sell at Valentine?",
+    "USDA reports cover feeder cattle: steer and heifer calves and yearlings, plus replacement heifers."
+   ],
+   [
+    "Why does Cherry County have so many cattle?",
+    "About 87% of its farmland is pasture. NASS estimated 175,000 beef cows there in 2024, the most in Nebraska."
+   ]
+  ],
+  "sources": [
+   [
+    "Cherry County, Nebraska, Wikipedia",
+    "https://en.wikipedia.org/wiki/Cherry_County,_Nebraska"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Cherry County, Nebraska, USDA NASS, 2024",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Nebraska/cp31031.pdf"
+   ],
+   [
+    "Nebraska Cattle County Estimates, USDA NASS, 2024",
+    "https://nass.usda.gov/Statistics_by_State/Nebraska/Publications/County_Estimates/24NEcattle.pdf"
+   ],
+   [
+    "Valentine Livestock Auction Weighted Average Report, USDA AMS Market News, 2026",
+    "https://s3.amazonaws.com/barchart-news-store-prod/external_links/USDA/20261112-AMS_1856.pdf"
+   ],
+   [
+    "The numbers are clear: Weaned calves bring a premium, Beef Magazine, 2018",
+    "https://www.beefmagazine.com/stocker-backgrounding/the-numbers-are-clear-weaned-calves-bring-a-premium"
+   ],
+   [
+    "Weighing the Costs and Benefits of Preconditioning, Nebraska Extension BeefWatch, 2018",
+    "https://beef.unl.edu/beefwatch/weighing-costs-and-benefits-preconditioning"
+   ]
+  ]
+ },
+ "/livestock-auctions/wyoming/torrington/": {
+  "sections": [
+   {
+    "id": "goshen-county",
+    "h": "Torrington livestock auction in Wyoming's top cattle county",
+    "html": "<p>Torrington is the Goshen County seat, on the North Platte River in eastern Wyoming, where the county meets the Nebraska line. It is dry country, with about 13.8 inches of rain and snow a year. Water from the river changed that for farming. Under the 1902 Reclamation Act, about 250 miles of the Interstate and Fort Laramie canals were built, and valley farmers now grow corn, dry beans, wheat, sugar beets and hay.</p><p>Cattle are the main business. WyoHistory.org says Goshen produces more cattle each year than any other Wyoming county. NASS counted 115,000 head there on January 1, 2023, the most in the state, with Carbon County next at 91,000. In the 2022 Census of Agriculture, Goshen's cattle and calf sales were $149.6 million, first in Wyoming and about 73% of the county's farm sales. The county also had about 60,400 acres of hay and 19,000 acres of grain corn, so feed is grown close to the cattle.</p>"
+   },
+   {
+    "id": "cows-and-feeders",
+    "h": "Feeder cattle and cull cows at the Torrington sale barn",
+    "html": "<p>USDA and the Wyoming Department of Agriculture publish two Torrington reports. The feeder cattle report covers steers, heifers, yearlings, bawling calves and replacement heifers by weight. The livestock auction report covers slaughter cows by grade, bulls and stock cows, so both ends of a cow-calf herd sell here.</p><p>If you sell cows here, timing matters. Oklahoma State University Extension (2017) found cull cow prices usually hit their low in October and November, when many herds cull right after weaning. March and April ran about 15 index points higher, and culls make up roughly 15% to 30% of cow-calf income.</p><p>Worked example: a cow worth $1,800 in November might bring about $270 more in spring at that seasonal gap. Hay, yardage and any death loss over winter have to cost less than that, or the cow should go in the fall. Price feed on <a href=\"/hay-prices/nebraska/\">Nebraska hay</a> or <a href=\"/hay-prices/colorado/\">Colorado hay</a> first, and compare feeder prices east at <a href=\"/livestock-auctions/nebraska/ogallala/\">Ogallala</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What sells at the Torrington livestock auction?",
+    "USDA reports feeder cattle from one Torrington sale and slaughter cows, bulls and stock cows from the other."
+   ],
+   [
+    "Is Goshen County the biggest cattle county in Wyoming?",
+    "Yes. NASS counted 115,000 head there on January 1, 2023, the most in Wyoming."
+   ],
+   [
+    "When are cull cow prices lowest?",
+    "Oklahoma State Extension found they usually bottom in October and November, right after weaning, and run higher in March and April."
+   ]
+  ],
+  "sources": [
+   [
+    "Goshen County, Wyoming, WyoHistory.org",
+    "https://wyohistory.org/node/1833"
+   ],
+   [
+    "Torrington, Wyoming, Wikipedia",
+    "https://en.wikipedia.org/wiki/Torrington,_Wyoming"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Goshen County, Wyoming, USDA NASS, 2024",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Wyoming/cp56015.pdf"
+   ],
+   [
+    "Wyoming Cattle Facts (January 1, 2023 inventory), USDA NASS, 2023",
+    "https://www.nass.usda.gov/Statistics_by_State/Wyoming/Publications/Brochures/Wyoming%20Cattle%20Facts%202022.pdf"
+   ],
+   [
+    "Torrington Livestock Auction and Feeder Cattle Auction reports, USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_2103.pdf"
+   ],
+   [
+    "Beef Cull Cow Management and Marketing Alternatives, Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/beef-cull-cow-management-and-marketing-alternatives.html"
+   ]
+  ]
+ }
+}

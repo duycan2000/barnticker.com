@@ -43,6 +43,7 @@ const FIXED = {
 };
 const TOPICS = {
   barn: ["auction", "auction", "cattle"],
+  barn_sg: ["goat", "auction", "goat"],
   state_cattle: ["cattle", "auction", "cattle"],
   state_hay: ["hay", "alfalfa", "hay"],
   hay_auction: ["hay", "hay", "alfalfa"],

@@ -486,6 +486,9 @@ async function renderBarn(env, path, sources, strip) {
   const stateName = STATES[st] || st;
   const lastDate = series.map((s) => s.ss.at(-1).date).sort().at(-1);
   const kw = kwFor(path, `${town} livestock auction`.toLowerCase());
+  // Sheep and goat sales (e.g. Centennial, Fort Collins CO) need their own wording.
+  const sg = series.every((s) => /sheep|goat/i.test(s.title));
+  const stock = sg ? "sheep and goats" : "cattle";
 
   // Latest report panels: every class from each source's latest report.
   const panels = [];
@@ -537,7 +540,7 @@ async function renderBarn(env, path, sources, strip) {
 
   const qs = [];
   if (sd) qs.push([`When is the ${esc(name)} sale?`, `USDA reports for this barn have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports${sd.next ? `, so the next sale is likely ${dow(sd.next)}, ${fmtD(sd.next)}` : ""}. Start times, special sales and holiday breaks are set by the barn, so check its own website before you haul.`]);
-  if (latest.receipts) qs.push([`How many cattle sold at the last ${esc(name)} sale?`, `The ${fmtDY(latest.date)} report counted ${n0(latest.receipts)} head${latest.wk ? `, against ${n0(latest.wk)} at the sale before` : ""}${latest.yr ? ` and ${n0(latest.yr)} a year ago` : ""}.`]);
+  if (latest.receipts) qs.push([`How many ${stock} sold at the last ${esc(name)} sale?`, `The ${fmtDY(latest.date)} report counted ${n0(latest.receipts)} head${latest.wk ? `, against ${n0(latest.wk)} at the sale before` : ""}${latest.yr ? ` and ${n0(latest.yr)} a year ago` : ""}.`]);
   if (bench && bNow) qs.push([`What did ${lc(bench.label)} bring at the last sale?`, `At the ${fmtD(bNow.d)} sale, ${lc(bench.label)} averaged $${n2(bNow.v)} per hundredweight${bPrev ? `, ${chg(bNow.v - bPrev.v)[0].replace("▲", "up").replace("▼", "down")} from the sale before` : ""}. This is a head-weighted average of the USDA report rows.`]);
   qs.push([`Where do the ${esc(kmid(kw))} prices come from?`, "From the USDA AMS Market News report for this barn. We publish each report after USDA releases it and never fill in a missing sale."]);
 
@@ -551,7 +554,7 @@ async function renderBarn(env, path, sources, strip) {
   });
   const srcList = series.map((s) => esc(s.title)).join("; ");
   const blocks = [
-    ["report", `Latest ${esc(kmid(kw))} report`, tabs("Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
+    ["report", `Latest ${esc(kmid(kw))} report`, tabs(sg ? "Class" : "Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
     ["says", "What the report says", (narrBlock(latest.narrative, `USDA AMS reporter's comments, ${fmtD(latest.date)} sale`) + mixBar(groupClasses(latest.rows))), null, "The reporter's comments are copied from the USDA report. Head counts by class are added up from the report rows."],
     ["trend", "Price trend", trend, "Head-weighted average for the headline class, sale by sale."],
     ["receipts", "Head count by sale", receiptsHtml],
@@ -559,17 +562,17 @@ async function renderBarn(env, path, sources, strip) {
     ["archive", "Past sales", archHtml, "One line per USDA-reported sale, newest first."],
     ["schedule", "Sale days", salesBlock(sd, "reports"), "Worked out from the dates of USDA reports for this barn.", "Sale days can change; the barn's own site has the final word."],
     ["nearby", `Other ${esc(stateName)} sale barns`, nearHtml, `Other barns we track in ${esc(stateName)}, from their latest USDA report.`],
-    ["value", "What your cattle would bring", calcBlock(calcOpts), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your cattle.`],
-    ["read", "How to read this report", HOW_CATTLE],
+    ["value", `What your ${stock} would bring`, calcBlock(calcOpts), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your ${stock}.`],
+    ["read", "How to read this report", sg ? HOW_GOAT : HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${reportLinks(series.map((s) => [s.src.slug_id, s.title]))}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
   ];
   applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, url: DOM + path }, faqLd(qs)];
-  const barnImgs = imageSet("barn", path, st, kmid(kw));
+  const barnImgs = imageSet(sg ? "barn_sg" : "barn", path, st, kmid(kw));
   const html = page({
-    title: `${kcap(kw)} Report & Cattle Prices | BarnTicker`,
-    desc: `${ksent(kw)} report from USDA: latest cattle prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`,
+    title: `${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`,
+    desc: `${ksent(kw)} report from USDA: latest ${stock} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`,
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
   });
   return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), sg: sgPrice(latest.rows, prevSale && prevSale.rows), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };

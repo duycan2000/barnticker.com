@@ -28,7 +28,7 @@
   "h1plain": "Cattle price forecast 2026: USDA's numbers for 2026 and 2027",
   "lede": "The cattle price forecast 2026 from USDA puts fed steers at $236.31 per cwt for the year, up from $224.37 in 2025, with 2027 a touch lower at $235. Prices peaked in the spring and have slid about 14% since, but the beef cow herd is not growing yet, so USDA does not forecast a deep drop. Below are USDA's quarterly numbers, how far prices have fallen, and what would change the outlook.",
   "upd": [
-    "Updated <b>Dec 14, 2026</b>",
+    "Updated <b>Dec 15, 2026</b>",
     "From USDA WASDE and ERS Outlook reports",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -47,13 +47,19 @@
       "src": "Source: USDA WASDE 678, U.S. Quarterly Animal Product Production and Prices"
     },
     {
+      "id": "go-back-up",
+      "title": "Will cattle prices go back up? The cattle price outlook for 2027",
+      "html": "<div class=\"prose\"><p>Yes, on USDA's numbers, but not all the way to the spring 2026 peak. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf\" target=\"_blank\" rel=\"noopener\">December 2026 WASDE</a> has fed steers at $220.00 per cwt in the fourth quarter of 2026, then $230.00, $233.00 and $238.00 in the first three quarters of 2027. That is an $18 rise from the low point, still below the $255.76 reported for the second quarter of 2026.</p><div class=\"tbl\"><table><thead><tr><th>Question</th><th>Short answer from USDA's forecast</th></tr></thead><tbody><tr><td>Are cattle prices going up or down right now?</td><td>Down. Fed steers went from $255.76 in Q2 2026 to $230.82 in Q3, with $220.00 forecast for Q4.</td></tr><tr><td>When will cattle prices go up again?</td><td>From early 2027. Each quarter USDA forecasts for 2027 is higher than the one before.</td></tr><tr><td>Will feeder cattle prices go back up?</td><td>Roughly flat. The November Outlook has feeders at $345 in Q4 2026, $340 in Q1 and Q2 2027 and $345 in Q3 2027.</td></tr><tr><td>Are cattle prices expected to go up for the full year 2027?</td><td>No. The 2027 averages are slightly lower: $235.00 for fed steers against $236.31 in 2026, and $342.50 for feeders against $360.09.</td></tr></tbody></table></div><p>So the cattle market outlook has two parts. Prices are falling into the end of 2026 for the reasons in the next section, and USDA expects a partial recovery through 2027. Over the longer run, the cattle price outlook still rests on the small cow herd, which is why prices stay well above 2025 in every quarter USDA forecasts. If you want the downside view in more detail, read our guide on <a href=\"/learn/cattle-prices/when-will-cattle-prices-go-down/\">when cattle prices will go down</a>.</p><p>Why are cattle prices going up again in 2027 in USDA's forecast? The same short supply that drove the 2026 peak is still there, and Peel describes the cow slaughter and weak ground beef demand behind the drop as seasonal, fall patterns. A forecast is not a promise, so check this week's sale results on our <a href=\"/cattle-prices/\">cattle prices page</a> before you sell.</p></div>",
+      "src": "Sources: USDA WASDE 678 (Dec 10, 2026); USDA ERS LDP-M-389 (Nov 17, 2026)"
+    },
+    {
       "id": "how-much-dropped",
       "title": "How much have cattle prices dropped?",
       "html": "<div class=\"prose\"><p>Measured on USDA's fed steer series, prices have dropped about $36 per cwt from the top. The second quarter of 2026 averaged $255.76. USDA expects the fourth quarter to average $220.00. That is a fall of $35.76, or 14%.</p>\n<p>On a finished steer the math adds up fast. A 1,400 lb fed steer is 14 cwt:</p>\n<ul><li>At the Q2 2026 average: 14 x $255.76 = $3,580.64</li>\n<li>At the Q4 2026 forecast: 14 x $220.00 = $3,080.00</li>\n<li>Difference: $500.64 a head</li></ul>\n<p>Two things keep that in proportion. First, the fourth-quarter forecast is still about $4 under the 2025 annual average of $224.37, so prices have given back the 2026 gain but no more. Second, feeder steers have fallen far less on USDA's numbers: the Q4 2026 forecast of $345 is only $15.09 under the 2026 average of $360.09, and early-November Oklahoma City sales averaged $339.30, according to the November Outlook.</p>\n<p>Cull cows move on their own calendar. USDA's national cutter cow price was $164.27 in Q2 2026 and is forecast at $126.00 in Q4. Part of that is the normal fall run of culls. A 1,300 lb cow at those two averages is worth $2,135.51 in spring and $1,638.00 in fall, a $497.51 gap. Our guide to <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> covers when to sell them.</p></div>"
     },
     {
       "id": "why-dropping",
-      "title": "Why are cattle prices dropping this fall?",
+      "title": "Why are cattle prices dropping and falling this fall?",
       "html": "<div class=\"prose\"><p>USDA and Oklahoma State University Extension point to the same handful of causes. None of them is a herd that has started growing again.</p>\n<ul><li><b>Softer wholesale beef.</b> USDA cut its fourth-quarter fed steer forecast by $5 in November because of recent price data and \"softer-than-expected wholesale beef prices.\" OSU livestock marketing specialist Derrell Peel wrote on <a href=\"https://extension.okstate.edu/programs/beef-extension/cow-calf-corner-the-newsletter-archives/2026/december-7-2026\" target=\"_blank\" rel=\"noopener\">December 7, 2026</a> that wholesale ground beef prices fell in the second half of 2026 and recently dropped below year-earlier levels.</li>\n<li><b>More imported beef.</b> The December WASDE has 2026 beef imports at 6.441 billion lb. A year earlier, the <a href=\"https://ers.usda.gov/sites/default/files/_laserfiche/outlooks/113594/LDP-M-378.pdf\" target=\"_blank\" rel=\"noopener\">December 2025 Outlook</a> expected 5.450 billion lb. That is close to a billion extra pounds, and Peel lists imports among the reasons ground beef prices fell.</li>\n<li><b>Packer demand.</b> The December WASDE lowered 2027 prices on reduced packer demand. Peel reports the feedlot marketing rate hit a record low of 13.9% in October, so fewer finished cattle are moving to packers each month.</li>\n<li><b>Seasonal cow slaughter.</b> Fall is when cull cows come to town. Peel lists seasonally strong cow slaughter and weak seasonal ground beef demand among the reasons for the fall decline, which he calls \"the broad-based correction in cattle markets this fall.\"</li>\n<li><b>Mexican feeder cattle coming back.</b> The November Outlook notes the reopening of ports along the New Mexico and Arizona border and forecasts cattle imports of 790,000 head in 2026 and 1.35 million head in 2027.</li></ul>\n<p>For the longer explanation of how the cattle cycle turns prices down, see our guide on <a href=\"/learn/cattle-prices/when-will-cattle-prices-go-down/\">when cattle prices will go down</a>. This page sticks to the dated forecast numbers.</p></div>",
       "src": "Sources: USDA ERS LDP-M-389; USDA WASDE 678; OSU Cow-Calf Corner, Dec 7, 2026"
     },
@@ -92,6 +98,10 @@
   ],
   "faq": [
     [
+      "Will cattle prices go back up?",
+      "USDA expects a partial recovery. Its December 2026 forecast has fed steers rising from $220 per cwt in the fourth quarter of 2026 to $238 in the third quarter of 2027, still below the $255.76 spring 2026 peak."
+    ],
+    [
       "Will cattle prices drop in 2027?",
       "Slightly, on USDA's December 2026 forecast. Fed steers average $235 per cwt in 2027 against $236.31 in 2026, and the November Outlook has feeder steers at $342.50 against $360.09. USDA does not forecast a steep drop because the beef cow herd is not yet growing."
     ],
@@ -110,6 +120,14 @@
     [
       "Why are cattle prices dropping?",
       "USDA and Oklahoma State University Extension cite softer wholesale beef prices, beef imports about a billion pounds above last year's forecast, lower packer demand, seasonal cull cow slaughter and the gradual return of Mexican feeder cattle."
+    ],
+    [
+      "Are cattle prices going up or down?",
+      "Down at the end of 2026, then up through 2027 on USDA's forecast. For the full year, USDA puts 2027 slightly below 2026: $235 for fed steers against $236.31."
+    ],
+    [
+      "Why are cattle prices falling?",
+      "USDA and Oklahoma State point to softer wholesale beef, more imported beef, weaker packer demand, seasonal cull cow slaughter and Mexican feeder cattle coming back. The cow herd itself is still small."
     ]
   ],
   "faqTitle": "Cattle price forecast questions",
@@ -151,5 +169,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-14",
-  "modified": "2026-12-14"
+  "modified": "2026-12-15"
 }

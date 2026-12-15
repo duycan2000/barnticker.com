@@ -97,5 +97,21 @@
   "/cattle-prices/illinois/": "illinois cattle prices",
   "/cattle-prices/indiana/": "indiana cattle prices",
   "/cattle-prices/new-york/": "new york cattle prices",
-  "/cattle-prices/pennsylvania/": "pennsylvania cattle prices"
+  "/cattle-prices/pennsylvania/": "pennsylvania cattle prices",
+  "/livestock-auctions/missouri/joplin/": "joplin regional stockyards",
+  "/livestock-auctions/missouri/west-plains/": "west plains livestock auction",
+  "/livestock-auctions/missouri/macon/": "lolli brothers livestock market",
+  "/livestock-auctions/missouri/phillipsburg/": "mid missouri stockyards",
+  "/livestock-auctions/oklahoma/oklahoma-city/": "oklahoma national stockyards",
+  "/livestock-auctions/kansas/dodge-city/": "dodge city livestock auction",
+  "/livestock-auctions/kansas/pratt/": "pratt livestock auction",
+  "/livestock-auctions/kansas/salina/": "salina livestock auction",
+  "/livestock-auctions/nebraska/kearney/": "kearney livestock auction",
+  "/livestock-auctions/nebraska/lexington/": "lexington livestock market",
+  "/livestock-auctions/nebraska/burwell/": "burwell livestock auction",
+  "/livestock-auctions/arkansas/ozark/": "i-40 livestock auction",
+  "/livestock-auctions/montana/billings/": "billings livestock commission",
+  "/livestock-auctions/kentucky/lexington/": "blue grass stockyards",
+  "/livestock-auctions/utah/salina/": "salina utah livestock auction",
+  "/livestock-auctions/wyoming/riverton/": "riverton livestock auction"
 }

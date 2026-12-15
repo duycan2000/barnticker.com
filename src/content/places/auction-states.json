@@ -1,0 +1,365 @@
+{
+ "/livestock-auctions/near-me/": {
+  "sections": [
+   {
+    "id": "find",
+    "h": "How to find a livestock auction near you",
+    "html": "<p>Typing livestock auction near me into a search bar usually turns up a mix of barns, some closed and some miles off. Start with the list on this page instead. Filter it by your state and the day you can haul. Every barn here files a USDA Market News report, and the ones BarnTicker tracks link to a full price page with past sales.</p><p>Sale day tells you what sells. Many barns run feeder calves and yearlings on one day and slaughter cows and bulls on another, and some hold a separate sheep and goat sale. In Billings, for example, USDA reports cattle at two barns plus a sheep and goat sale at one of them. Watch for special sales too: weaned and vaccinated calf sales, replacement heifer and bred cow sales, and bull sales.</p><p>Video auctions are the other option. Northern Livestock Video Auction in Billings and Superior Livestock sell cattle on film, often months ahead, and the cattle stay home until delivery day. They suit sellers with uniform truckload lots. If you have a few head, a local ring is usually the better fit.</p>"
+   },
+   {
+    "id": "check",
+    "h": "What to check before you haul to a sale barn",
+    "html": "<p>Call first. The Montana Department of Livestock tells sellers to contact the market to confirm a sale is on and what will sell that day, and that advice holds in every state. Ask when cattle must be in, whether the barn wants them sorted, and how it handles cows that may be bred.</p><p>Paperwork depends on where you live. California's agriculture department lists 14 western states that require brand inspection, including Montana, Nebraska, Colorado and the Dakotas. Where it applies, an inspector checks brands before the cattle change hands, so ask the barn what the seller needs to bring. For interstate moves, USDA's traceability rule covers sexually intact cattle 18 months or older, all dairy cattle, and rodeo or exhibition cattle; most feeder cattle are left out.</p><p>Then ask for the fee sheet. Barns charge commission, either a flat rate per head or a share of the sale, plus yardage, and some add insurance. The $1 a head Beef Checkoff is due each time cattle sell. Our <a href=\"/livestock-auctions/\">livestock auction guide</a> walks through a full fee example.</p>"
+   },
+   {
+    "id": "report",
+    "h": "What a USDA market report is and why only some barns have one",
+    "html": "<p>A USDA market report is a sale summary written by a Market News reporter. Per the AMS reporter handbook, the reporter records sale type, class, quality, quantity, weight and price for the lots that sell. Odd sales that do not reflect the market get checked and may be dropped.</p><p>Auction reporting is voluntary. Some states pay their own reporters under federal-state cooperative agreements, where the state provides staff and market coverage, which is why reports from Alabama or South Carolina list the state agriculture department as a co-source. Reporters also need enough head in a class to call a price.</p><p>USDA counted 1,221 markets selling livestock on commission in fiscal 2022, far more than have a report. A barn missing from this list still holds sales; you just will not see its prices here. See <a href=\"/about/data/\">how BarnTicker uses USDA data</a>.</p>"
+   },
+   {
+    "id": "buysell",
+    "h": "Tips for buying and selling at a local livestock auction",
+    "html": "<p><b>Selling:</b> compare the same class and weight at two or three barns on BarnTicker for a few weeks before you pick one. Bring cattle sorted by sex and size if the barn allows it, and keep vaccination records handy, since buyers on many special sales ask for them.</p><p><b>Buying:</b> get there early to walk the pens, and register for a buyer number before the sale starts. Ask how the barn wants to be paid and when cattle must leave the yard. Keep new animals apart from your herd for a while after you get them home, and talk with your vet about what to watch for.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How do I find a livestock auction near me?",
+    "Filter the list on this page by your state and sale day, then call the barn to confirm the sale and what sells that day. Barns with a BarnTicker page link to past USDA price reports."
+   ],
+   [
+    "Why is my local sale barn not on this list?",
+    "The list shows only barns with a USDA Market News report. Reporting is voluntary and depends on staff and volume, so many active barns have no USDA report."
+   ],
+   [
+    "Do I need a brand inspection to sell cattle?",
+    "In brand inspection states such as Montana, Colorado, Nebraska and the Dakotas, yes. California's agriculture department lists 14 western states that require brand inspection; ask the barn what it needs from you."
+   ],
+   [
+    "What is the $1 checkoff taken out at the sale barn?",
+    "It is the Beef Checkoff, $1 a head due each time cattle sell. The buyer usually collects it from the seller."
+   ],
+   [
+    "Can I sell cattle without hauling them to a barn?",
+    "Yes. Video auctions such as Northern Livestock and Superior Livestock sell cattle on film, and they stay on the ranch until the delivery date."
+   ]
+  ],
+  "sources": [
+   [
+    "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
+   ],
+   [
+    "Packers and Stockyards Division 2021-2022 Report to Congress, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf"
+   ],
+   [
+    "Livestock Markets, Montana Department of Livestock",
+    "https://liv.mt.gov/Brands-Enforcement/Livestock-Markets"
+   ],
+   [
+    "Documents Required Before Leaving a State and Prior to Entering a State, California Department of Food and Agriculture",
+    "https://www.cdfa.ca.gov/ahfss/livestock_id/Required_Documents.html"
+   ],
+   [
+    "Animal Disease Traceability FAQ, USDA APHIS",
+    "https://www.aphis.usda.gov/sites/default/files/traceability-faq.pdf"
+   ],
+   [
+    "Who pays into the Beef Checkoff?, Cattlemen's Beef Board",
+    "https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff"
+   ]
+  ]
+ },
+ "/livestock-auctions/montana/": {
+  "sections": [
+   {
+    "id": "mt-brand",
+    "h": "Montana livestock auction rules: brand papers come first",
+    "html": "<p>Every Montana livestock auction sale starts with a brand check. The Montana Department of Livestock requires a brand inspection before cattle or horses sell at an auction, before a change of ownership, and before they cross a county line or leave the state. The cattle fee is $1 a head, and the department says inspections must be done in daylight.</p><p>You do not need to stop at a brand office on the way to a sale in the next county. A market consignment permit lets cattle cross county lines when they go straight to an auction, with the inspection done at the market. Each owner needs a separate permit, $1 from an inspector or free through the online system.</p><p>The department lists 12 brand offices and livestock markets in the state, and brand inspectors work at every licensed market. It also tells sellers to call the market first to confirm a sale is on and what is selling that day.</p>"
+   },
+   {
+    "id": "mt-herd",
+    "h": "A cow-calf state that ships its calves out",
+    "html": "<p>Montana is cow country with few feedlots. NASS counted 1.232 million beef cows on January 1, 2026, sixth among states by our count, and 2.14 million cattle and calves in all. The 2025 calf crop came to 1.21 million head. NASS does not break out Montana in its cattle on feed table, so the state's feeding numbers are folded into other states.</p><p>The Montana Stockgrowers Association describes the path: calves are weaned at six to ten months, some graze until they are about a year old, and then they move on to stocker operators or feeders, many of them in the Midwest.</p><p>That shapes what Montana barns sell. The heavy run of calves comes at weaning in the fall, when many loads sold earlier on video also ship. Sale barns take the cattle that do not fit a video load: smaller groups, odd sizes and cull cows. Watch the <a href=\"/cattle-prices/montana/\">Montana cattle prices</a> page through October and November to see that run in the weekly totals.</p>"
+   },
+   {
+    "id": "mt-video",
+    "h": "Selling Montana calves on video out of Billings",
+    "html": "<p>Billings is home to two USDA-reported barns and to Northern Livestock Video Auction, which holds five major video sales a year. A DTN profile from October 2026 shows how one ranch near Baker uses it. The family sold its steer calves on a Northern video sale at the end of June: two loads averaging 640 lb and one averaging 550 lb, for delivery on November 4.</p><p>The consignment had to be set several weeks ahead so a representative could film the calves. The listing covered breed, sex, color, weight and delivery date, and the ranch said a vaccination record can earn a premium. On delivery day the rep weighed and sorted the calves onto trucks for the buyer. The same family still takes some cattle to the sale barn each year, and it sells alongside relatives because a bigger offering usually draws better bids.</p><p>Compare video results with ring sales on the <a href=\"/livestock-auctions/montana/billings/\">Billings livestock auction</a> page, and check <a href=\"/hay-prices/montana/\">Montana hay prices</a> if you plan to winter calves.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Do I need a brand inspection to sell at a Montana livestock auction?",
+    "Yes. The Montana Department of Livestock requires a brand inspection before cattle sell at an auction, and inspectors work at every licensed market. The cattle fee is $1 a head."
+   ],
+   [
+    "How many livestock markets are in Montana?",
+    "The Montana Department of Livestock lists 12 brand offices and livestock markets. Only some of them file USDA Market News reports."
+   ],
+   [
+    "When do Montana ranchers sell calves?",
+    "Most calves ship at weaning in the fall. Many are sold months earlier on video auctions for fall delivery, while sale barns handle smaller groups, yearlings and cull cows."
+   ],
+   [
+    "Where do Montana calves go after the sale?",
+    "The Montana Stockgrowers Association says they go to stocker operators or feeders, many of them in the Midwest, because Montana has few feedlots of its own."
+   ]
+  ],
+  "sources": [
+   [
+    "Brand Inspection Requirements, Montana Department of Livestock",
+    "https://liv.mt.gov/Brands-Enforcement/Inspection-Requirements"
+   ],
+   [
+    "Livestock Markets, Montana Department of Livestock",
+    "https://liv.mt.gov/Brands-Enforcement/Livestock-Markets"
+   ],
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Raising Cattle in Montana, Montana Stockgrowers Association",
+    "https://mtbeef.org/dev/outreach/raising-cattle-in-mt/"
+   ],
+   [
+    "About, Northern Livestock Video Auction",
+    "https://www.northernlivestockvideo.com/about"
+   ],
+   [
+    "View From the Range: Montana ranch improves cattle, Jennifer Carrico, DTN Progressive Farmer, October 2026",
+    "https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/10/09/montana-ranch-improves-cattle-boost"
+   ]
+  ]
+ },
+ "/livestock-auctions/texas/": {
+  "sections": [
+   {
+    "id": "tx-count",
+    "h": "Texas livestock auctions: fewer barns for the biggest herd",
+    "html": "<p>Texas livestock auctions serve the largest cattle herd in the country. The USDA NASS January 2026 Cattle report counted 12.1 million cattle and calves in Texas, including 4.045 million beef cows, the most of any state by our count of that report.</p><p>The number of barns has fallen a long way. A Texas A&amp;M AgriLife study, summarized by the Texas and Southwestern Cattle Raisers in 2015, counted 167 auction markets in 1969, the first year the state kept the data, and 92 in 2013. The authors pointed to fewer cattle, drought selloffs, and more cattle moving through video, internet and direct sales.</p><p>Even at 92, that is many more barns than USDA reports. The list on this page shows only those with a Market News report, so a local barn near you may still hold a weekly sale. Video sales fill part of the gap: CMS out of Amarillo and Superior Livestock and LiveAg out of Fort Worth all have USDA reports.</p>"
+   },
+   {
+    "id": "tx-regions",
+    "h": "From Panhandle yards to Hill Country goats",
+    "html": "<p>Where a barn sits tells you a lot about its buyers. Tulia, Dalhart and Wildorado are in the Panhandle, close to the feedyards. Texas feedlots held 2.54 million head on January 1, 2026, per NASS, so yearlings and heavy feeders find feeder buyers near home. See the <a href=\"/livestock-auctions/texas/tulia/\">Tulia livestock auction</a> page for that trade.</p><p>San Angelo is sheep and goat country. Texas had 700,000 sheep and lambs on January 1, 2026, the most of any state, and 760,000 meat and other goats, more than a third of the US total, per NASS. AgriLife sheep and goat specialist Jake Thorne told Texas Standard in 2024 that the Edwards Plateau around San Angelo has long run goats as part of its ranching model. The <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo livestock auction</a> reports both cattle and sheep and goats.</p><p>Giddings, between Austin and Houston, gives Central and East Texas sellers a reported ring closer to home. Each region sells a different mix, so a price at one barn is not a quote for the others. Compare all three regions on <a href=\"/cattle-prices/texas/\">Texas cattle prices</a>.</p>"
+   },
+   {
+    "id": "tx-trich",
+    "h": "Selling bulls at a Texas sale barn: trich rules",
+    "html": "<p>Bulls are where Texas paperwork gets strict. The Texas Animal Health Commission requires breeding bulls that change hands in Texas to be certified virgin or tested for trichomoniasis, and they must carry official ID.</p><ul><li><b>Virgin bulls:</b> registered bulls no older than 18 months, or up to 30 months with a breeder certificate and a vet's statement on the facility.</li><li><b>Tested bulls:</b> three negative cultures at least seven days apart, or one negative PCR test within 60 days of sale.</li><li><b>Untested bulls at a market:</b> sold only for slaughter, for an approved feedlot and then slaughter, or under a hold order for testing.</li><li><b>Special bull sales:</b> a negative test within 30 days before arrival; tests run at the sale do not count.</li></ul><p>A breeder's virgin certificate is good for 60 days as long as the bull stays away from females. Bring the test record or virgin certificate with the bull. Without it, he sells as a slaughter bull, and the price shows it.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many Texas livestock auctions are there?",
+    "A Texas A&amp;M AgriLife study counted 92 auction markets in 2013, down from 167 in 1969. Only some of them file USDA Market News reports."
+   ],
+   [
+    "Do bulls need a trich test to sell at Texas livestock auctions?",
+    "Breeding bulls must be certified virgin or test negative under Texas Animal Health Commission rules. Untested bulls can sell only for slaughter, to an approved feedlot, or under a hold order for testing."
+   ],
+   [
+    "Where can I sell sheep and goats in Texas?",
+    "San Angelo is the best known sheep and goat market area, in the Edwards Plateau. Texas led all states in sheep and lambs on January 1, 2026, per NASS."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Sheep and Goats, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.txt"
+   ],
+   [
+    "Study examines decline of Texas livestock auction markets, Texas and Southwestern Cattle Raisers Association, 2015",
+    "https://tscra.org/study-examines-decline-of-texas-livestock-auction-markets"
+   ],
+   [
+    "Trichomoniasis Program Reference, Texas Animal Health Commission",
+    "https://www.tahc.texas.gov/news/brochures/TAHCProgramReference_Trichomoniasis.pdf"
+   ],
+   [
+    "As properties in Texas shrink, the goat population grows, Texas Standard, 2024",
+    "https://texasstandard.org/?p=168075"
+   ]
+  ]
+ },
+ "/livestock-auctions/arkansas/": {
+  "sections": [
+   {
+    "id": "ar-herds",
+    "h": "Why the Arkansas cattle auction suits small herds",
+    "html": "<p>The Arkansas cattle auction is built for farms that sell a few calves at a time. Arkansas Farm Bureau counts 20,294 cattle farms, more than half of the state's 37,756 farms, with an average of 43 head per operation. NASS counted 848,000 beef cows on January 1, 2026.</p><p>A farm that size rarely fills a truck. So calves from dozens of farms come through the ring, and order buyers sort them into groups that can ship together. That is the job a local barn does well, and it is why so many Arkansas calves sell through a ring rather than off the farm.</p><p>Grass carries the system. Farm Bureau says about 6 million of the state's 13.7 million farm acres go to hay and grazing. The beef cow herd peaked at 1.29 million in 1975 and has run well below that since, so sale barns today handle fewer calves than a generation ago.</p><p>Much of that grass is tall fescue. The Division of Agriculture warns that common Ky-31 fescue carries toxic alkaloids that lower livestock performance, which buyers keep in mind when calves come off fescue pasture.</p>"
+   },
+   {
+    "id": "ar-reports",
+    "h": "Arkansas livestock auction reports and the weekly summary",
+    "html": "<p>The Arkansas Department of Agriculture posts the state's auction reports on one page, most of them USDA AMS files. The Arkansas Weekly Cattle Auction Summary comes out on Mondays and rolls the week's barns into one table. Each reported barn also has its own sale report. The reported rings stretch from Siloam Springs and Green Forest in the northwest to Hope in the southwest, so read the summary for the statewide trend and your own barn's report for local bids.</p><p>Two extras are worth a look. I-40 Livestock in Ozark has a monthly feeder cattle special, where calves sell in groups big enough for a pot load. It runs once a month, so check the date before you plan weaning around it; follow it on the <a href=\"/livestock-auctions/arkansas/ozark/\">Ozark livestock auction</a> page. And the state page lists sheep and goat sales: a weekly sale at Salem and monthly sales at Beebe, Romance and Hope.</p><p>For a single weekly barn, see the <a href=\"/livestock-auctions/arkansas/searcy/\">Searcy cattle auction</a>. The statewide picture is on <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a>.</p>"
+   },
+   {
+    "id": "ar-gogreen",
+    "h": "Green tags, preconditioned calves and western buyers",
+    "html": "<p>The University of Arkansas Division of Agriculture runs the GoGREEN Natural State Preconditioned Calf Program to help small herds stand out in the ring. Calves must be kept at least 45 days after weaning, vaccinated and castrated, and they wear green ear tags at the sale, so buyers can spot them in the ring without reading paperwork. Producers can earn Beef Quality Assurance certification online or at a county Extension office.</p><p>The Division reported that GoGREEN calves at sales in the first week of 2019 brought an average of $34 a head more than calves without the program. At the time, the program was working to draw buyers from the stockyards at Oklahoma City and Joplin, Missouri. Compare those markets on the <a href=\"/livestock-auctions/oklahoma/oklahoma-city/\">Oklahoma City</a> and <a href=\"/livestock-auctions/missouri/joplin/\">Joplin</a> barn pages.</p><p>If you sell a handful of calves, weaning and tagging them is one of the few ways to get paid like a bigger seller. Ask your county agent about enrollment before you wean.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where can I find the weekly Arkansas cattle auction summary?",
+    "The Arkansas Department of Agriculture market reports page links the Arkansas Weekly Cattle Auction Summary each Monday, along with individual barn reports from USDA AMS."
+   ],
+   [
+    "What is a GoGREEN calf at an Arkansas sale barn?",
+    "It is a calf enrolled in the University of Arkansas preconditioned calf program: weaned at least 45 days, vaccinated, castrated and marked with a green ear tag."
+   ],
+   [
+    "How many cattle farms are in Arkansas?",
+    "Arkansas Farm Bureau counts 20,294 farms with cattle, more than half of all farms in the state, averaging 43 head per operation."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Cattle, Commodity Corner, Arkansas Farm Bureau",
+    "https://arfb.com/pages/arkansas-agriculture/commodity-corner/cattle/"
+   ],
+   [
+    "Market Reports, Arkansas Department of Agriculture",
+    "https://agriculture.arkansas.gov/market-reports"
+   ],
+   [
+    "GoGreen preconditioned calf program helps cattle producers earn top dollar at sale barns, University of Arkansas Division of Agriculture, 2019",
+    "https://uaex.uada.edu/media-resources/news/2019/march2019/03-15-2019-Ark-Go-green-calf-preconditioning.aspx"
+   ],
+   [
+    "Tall Fescue, Forages ID Database, University of Arkansas Division of Agriculture",
+    "https://uaex.uada.edu/farm-ranch/resource-library/forages-id-database/tall-fescue.aspx"
+   ]
+  ]
+ },
+ "/livestock-auctions/alabama/": {
+  "sections": [
+   {
+    "id": "al-network",
+    "h": "Alabama livestock auctions from the Tennessee Valley to the Wiregrass",
+    "html": "<p>Alabama livestock auctions are spread across the whole state, because cattle are. The Alabama Cattlemen's Association says cattle are raised in every county and that a network of 22 livestock auctions gives producers a place to sell. NASS counted 648,000 beef cows on January 1, 2026. The association's list of top cattle counties, from 2024 USDA numbers, runs through north Alabama: DeKalb, Cullman and Marshall all make the top five.</p><p>Most of those cows are on cow-calf farms. The association says calves leave the state for Midwest stocker programs or go straight to feedlots, so the buyers at an Alabama ring are often filling trucks headed north and west.</p><p>The barns on this page run from Florence and Russellville in the north to Dothan and Opp in the south. Several Alabama reports are produced by USDA Market News together with the Alabama Department of Agriculture's market news staff, and USDA's weekly Alabama At a Glance summary adds up barn receipts and Southeastern direct cattle sales. Statewide price trends are on <a href=\"/cattle-prices/alabama/\">Alabama cattle prices</a>.</p>"
+   },
+   {
+    "id": "al-board",
+    "h": "Board sales: how Alabama calves sell by the load",
+    "html": "<p>A board sale sells calves that are still at home. Producers pool cattle into truckload lots, buyers look them over ahead of time, and lot numbers go up on a board as the auctioneer takes bids, sometimes over the phone. Buyers pick the cattle up at the farm. USDA reports a seasonal Alabama Association Board Sales summary, plus board sale reports for barns such as Sand Mountain at Kilpatrick and Uniontown.</p><p>A 2001 Alabama Farmers Federation story on these sales said they used a pencil shrink of about 2% to 3%, against the 5% to 6% common at the barn, and one group paid 2% commission rather than 4%. The oldest organized board sale in the state, the Producers Feeder Calf Sale at Autaugaville, was then in its 21st year.</p><p>Alabama Extension's 2021 preconditioning guide says the best lots are one sex, similar size and about 48,000 to 50,000 lb, after 45 to 60 days of weaning and vaccinations. It adds that groups of five head or more sold together at a local stockyard can still bring a premium.</p>"
+   },
+   {
+    "id": "al-goats",
+    "h": "Goat sales at Alabama livestock auctions",
+    "html": "<p>Goats move through Alabama barns every week. USDA and the Alabama Department of Agriculture publish an Alabama Weekly Goat Auction Summary. It splits slaughter goats into kids and bucks or billies, and replacement goats into nannies or does, families, and bucks.</p><p>Those classes matter when you sell. A buyer of slaughter kids and a buyer looking for breeding does want different animals, and the summary prices them separately. The summary covers the state as a whole and does not name barns. A November 2026 issue, for example, covered sales from November 8 to 14. Sort your goats the same way before you haul, and ask the barn whether goats sell by the head or by weight.</p><p>Russellville has its own sheep and goat report in the list above, which helps north Alabama sellers check recent prices before a sale. Pair it with the statewide summary for a fuller read. For national goat and lamb trends, see <a href=\"/sheep-goat-prices/\">sheep and goat prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many livestock auctions are in Alabama?",
+    "The Alabama Cattlemen's Association counts a network of 22 livestock auctions. Most of them file USDA Market News reports, shown in the list on this page."
+   ],
+   [
+    "What is a board sale at an Alabama sale barn?",
+    "It is a sale of pooled truckload lots that stay on the farm until the buyer picks them up. Buyers bid on lot numbers posted on a board, sometimes by phone."
+   ],
+   [
+    "Do Alabama livestock auctions sell goats?",
+    "Yes. USDA and the Alabama Department of Agriculture publish a weekly goat auction summary covering slaughter kids, bucks, and replacement does."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Alabama Beef Cattle Facts, Alabama Cattlemen's Association",
+    "https://www.bamabeef.org/p/about/alabama-beef-cattle-facts"
+   ],
+   [
+    "Alabama Association Board Sales report (AMS 1990), USDA AMS and Alabama Department of Agriculture Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_1990.pdf"
+   ],
+   [
+    "Alabama Weekly Goat Auction Summary (AMS 2005), USDA AMS and Alabama Department of Agriculture Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_2005.pdf"
+   ],
+   [
+    "Preconditioning Systems and Management Practices for Beef Calves, Alabama Cooperative Extension System, 2021",
+    "https://www.aces.edu/blog/topics/beef/preconditioning-systems-and-management-practices-for-beef-calves/"
+   ],
+   [
+    "Going Once, Going Twice: Alabama Producers Discover New Ways To Market Cattle, Alabama Farmers Federation, 2001",
+    "https://alfafarmers.org/?p=5018"
+   ]
+  ]
+ },
+ "/livestock-auctions/south-carolina/": {
+  "sections": [
+   {
+    "id": "sc-size",
+    "h": "SC livestock auctions in a small cattle state",
+    "html": "<p>SC livestock auctions are few, and they serve a herd that keeps shrinking. The USDA NASS January 2026 Cattle report counted 280,000 cattle and calves in South Carolina on January 1, 2026, down 15,000 from a year earlier, and a 2025 calf crop of 125,000 head. Clemson Extension economists wrote in early 2026 that marketing volume has stayed depressed as the herd contracts, which leaves fewer lots at each sale.</p><p>A 2024 South Carolina Department of Agriculture brochure lists six markets: four reported cattle auctions and two commodity markets. That is a short list for a whole state, so some sellers face a long haul to reach a sale.</p><p>Small farms send small lots. A seller with eight calves of mixed sex and weight will see them sold in ones and twos, and buyers have to stitch loads together across farms and even across barns. The <a href=\"/cattle-prices/south-carolina/\">South Carolina cattle prices</a> page shows how wide the price spread inside one weight class can get because of that.</p>"
+   },
+   {
+    "id": "sc-reports",
+    "h": "How South Carolina livestock auctions are reported",
+    "html": "<p>The South Carolina Department of Agriculture's Market News Division reports every sale on the list here. Its brochure gives the Federal-State Livestock Market News Service mission as accurate and unbiased marketing information.</p><p>Each week USDA and the state publish the South Carolina Weekly Livestock Auction Summary. It is broader than a cattle report: it covers feeder, slaughter and replacement cattle, slaughter and replacement goats, feeder pigs and slaughter hogs. The department also puts out a weekly Livestock Review newsletter, skipping only Thanksgiving and Christmas weeks, and a recorded phone report. Prices in the summary are FOB, and sales that do not fit USDA reporting guidelines can be left out.</p><p>Video sales get monthly reports. One covers the Southeast Livestock Exchange, with loads from Georgia, North Carolina, South Carolina and Tennessee, and another the Mid-Atlantic Cattle video sale for North and South Carolina. Two barns also run video sales of their own. For a neighbor's market, see <a href=\"/cattle-prices/north-carolina/\">North Carolina cattle prices</a>.</p>"
+   },
+   {
+    "id": "sc-goats",
+    "h": "Goats, hogs and help from Clemson Extension",
+    "html": "<p>Goats are a regular part of the trade at South Carolina barns, which is why the weekly summary reports both slaughter goats and replacement goats. Hogs show up in the report as well, both feeder pigs and slaughter hogs. Check <a href=\"/sheep-goat-prices/\">sheep and goat prices</a> for wider trends before you haul kids to town.</p><p>Clemson Extension backs both sides. Its small ruminant program runs statewide workshops on herd health, reproduction, forage, business planning and marketing for goat and sheep producers. The beef program helps with records, parasite control and marketing.</p><p>Clemson agents have also shown what pooling can do. In 2021, 33 farmers in three group efforts sold 1,691 weaned, vaccinated calves in 26 loads off the farm. Calves were preconditioned for 45 to 60 days, and each group set rules on bull breed, birth dates and minimum weight. If your herd is small, ask your county agent whether a group sale runs near you before fall weaning. Pooling is how a small herd gets sold like a big one.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many SC livestock auctions are there?",
+    "A 2024 South Carolina Department of Agriculture brochure lists six livestock markets: four reported cattle auctions and two commodity markets."
+   ],
+   [
+    "Where can I find South Carolina auction results?",
+    "The South Carolina Department of Agriculture Market News Division posts each barn's report, and USDA publishes a weekly South Carolina livestock auction summary with the state."
+   ],
+   [
+    "Do SC livestock auctions sell goats and hogs?",
+    "Yes. The weekly state summary reports slaughter and replacement goats, feeder pigs and slaughter hogs along with cattle."
+   ]
+  ],
+  "sources": [
+   [
+    "Livestock Reports, South Carolina Department of Agriculture Market News",
+    "https://agriculture.sc.gov/divisions/consumer-protection/market-news/livestock-reports"
+   ],
+   [
+    "Buy and Sell Your Livestock in South Carolina, South Carolina Department of Agriculture, 2024",
+    "https://agriculture.sc.gov/wp-content/uploads/2024/06/SCLivestockMarkets2024.pdf"
+   ],
+   [
+    "South Carolina Weekly Livestock Auction Summary (AMS 1963), USDA AMS and SC Department of Agriculture Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1963.pdf"
+   ],
+   [
+    "Insights from the 2026 January Cattle Inventory Report, Clemson Extension Livestock and Forages, February 2026",
+    "https://blogs.clemson.edu/livestock/insights-from-the-2026-january-cattle-inventory-report/"
+   ],
+   [
+    "Off-Farm Load Lots: What Are They Worth to the Farmer?, Clemson Extension, 2021",
+    "https://blogs.clemson.edu/livestock/off-farm-load-lots-what-are-they-worth-to-the-farmer/"
+   ],
+   [
+    "Livestock Programs, Clemson Cooperative Extension",
+    "https://www.clemson.edu/extension/livestock/programs/index.html"
+   ]
+  ]
+ }
+}

@@ -40,6 +40,7 @@ const FIXED = {
   hub_alfalfa: ["alfalfa-hay-windrows", "swathing-alfalfa-hay", "alfalfa-field-cutting"],
   hub_goat: ["boer-goats-pasture", "meat-goats-grazing", "sheep-grazing-montana"],
   hub_states: ["beef-heifers-rangeland", "feeder-calves-at-auction", "loading-small-square-bales"],
+  hub_near: ["livestock-auction-buyers", "cattle-in-auction-ring", "feeder-calves-at-auction"],
 };
 const TOPICS = {
   barn: ["auction", "auction", "cattle"],
@@ -47,6 +48,7 @@ const TOPICS = {
   state_cattle: ["cattle", "auction", "cattle"],
   state_hay: ["hay", "alfalfa", "hay"],
   hay_auction: ["hay", "hay", "alfalfa"],
+  hub_astate: ["auction", "cattle", "auction"],
 };
 
 // Three photo slugs for a page, stable across renders.

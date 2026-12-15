@@ -134,5 +134,11 @@
   "/hay-auctions/leola-pa/": "leola hay auction",
   "/hay-auctions/new-holland-pa/": "new holland hay auction",
   "/hay-auctions/golden-city-mo/": "golden city hay auction",
-  "/hay-auctions/rushville-va/": "rushville hay auction"
+  "/hay-auctions/rushville-va/": "rushville hay auction",
+  "/livestock-auctions/near-me/": "livestock auction near me",
+  "/livestock-auctions/montana/": "montana livestock auction",
+  "/livestock-auctions/texas/": "texas livestock auctions",
+  "/livestock-auctions/arkansas/": "arkansas cattle auction",
+  "/livestock-auctions/alabama/": "alabama livestock auctions",
+  "/livestock-auctions/south-carolina/": "sc livestock auctions"
 }

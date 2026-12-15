@@ -539,5 +539,131 @@
     "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.txt"
    ]
   ]
+ },
+ "/states/": {
+  "sections": [
+   {
+    "id": "southern-plains",
+    "h": "Southern Plains cattle and hay prices: Texas, Oklahoma and New Mexico",
+    "html": "<p><b>Texas</b> had 12.1 million cattle and calves on January 1, 2026, the most of any state by our count of the USDA NASS report, and its feedyards held 2.54 million head. East Texas runs cow-calf herds on bermudagrass and bahiagrass, while the Panhandle finishes cattle. Texas also grows more hay than any other state, almost all of it grass: 9.25 million tons of other hay in 2025. See <a href=\"/cattle-prices/texas/\">Texas cattle prices</a>, <a href=\"/hay-prices/texas/\">Texas hay prices</a> and the <a href=\"/livestock-auctions/texas/san-angelo/\">San Angelo livestock auction</a>, where cattle and sheep and goats sell on separate days.</p><p><b>Oklahoma</b> is a stocker state. It ranks second to Texas in beef cows with 1.966 million, but its feedlots held only 330,000 head in January 2026, because many calves are grown on winter wheat pasture first. Its other hay crop was a distant second to Texas at about 6 million tons. Follow <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a>.</p><p><b>New Mexico</b> had 1.19 million cattle and calves in 2026. Curry County, home of the <a href=\"/livestock-auctions/new-mexico/clovis/\">Clovis livestock auction</a>, led the state in both milk and cattle sales in the 2022 Census of Agriculture. The Texas Cattle Feeders Association says Texas, Oklahoma and New Mexico together market over 25% of US fed cattle.</p>"
+   },
+   {
+    "id": "northern-plains",
+    "h": "Northern Plains and mountain states: South Dakota, Nebraska, Montana and Colorado",
+    "html": "<p><b>Nebraska</b> had 6.15 million cattle and calves in 2026, second only to Texas, with 2.8 million on feed and 1.56 million beef cows. Cuming County, around the <a href=\"/livestock-auctions/nebraska/west-point/\">West Point sale barn</a>, sold $1.16 billion of cattle and calves in 2022, fifth among all US counties. Sandhills ranches sell calves at <a href=\"/livestock-auctions/nebraska/bassett/\">Bassett</a> and <a href=\"/livestock-auctions/nebraska/ogallala/\">Ogallala</a>. Nebraska hay is irrigated alfalfa plus Sandhills meadow hay; see <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a>.</p><p><b>South Dakota</b> had 3.55 million cattle and calves and 1.45 million beef cows in 2026. West River ranch calves sell at <a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre</a> and <a href=\"/livestock-auctions/south-dakota/philip/\">Philip</a>, and East River cattle at <a href=\"/livestock-auctions/south-dakota/mitchell/\">Mitchell</a> and <a href=\"/livestock-auctions/south-dakota/hub-city/\">Hub City</a> in Aberdeen. By our count of NASS figures it grew the most alfalfa of any state in 2025, 3.58 million tons. Check <a href=\"/hay-prices/south-dakota/\">South Dakota hay prices</a> and the <a href=\"/hay-auctions/dakota-corsica-sd/\">Corsica hay auction</a>.</p><p><b>Montana</b> had 2.14 million cattle and calves and 1.23 million beef cows in 2026. Its 2025 alfalfa crop was 3.08 million tons, but yields average about half of Iowa's, so dry years hit supply hard. See <a href=\"/hay-prices/montana/\">Montana hay prices</a>.</p><p><b>Colorado</b> had 2.55 million cattle and calves in 2026. Its hay splits into irrigated valley alfalfa at about 3.8 tons an acre and mountain meadow grass near 1.3 tons, so read <a href=\"/hay-prices/colorado/\">Colorado hay prices</a> by type.</p>"
+   },
+   {
+    "id": "corn-belt",
+    "h": "Corn Belt cattle prices and sale barns: Iowa, Illinois, Indiana, Minnesota and Missouri",
+    "html": "<p><b>Iowa</b> both buys and sells feeder cattle. It had 3.45 million cattle and calves in 2026 and 1.18 million on feed, fourth in the nation. Feeder barns at <a href=\"/livestock-auctions/iowa/denison/\">Denison</a> and <a href=\"/livestock-auctions/iowa/dunlap/\">Dunlap</a> sit in corn country, while southern Iowa cow herds sell at <a href=\"/livestock-auctions/iowa/lamoni/\">Lamoni</a>, <a href=\"/livestock-auctions/iowa/russell/\">Russell</a>, <a href=\"/livestock-auctions/iowa/knoxville/\">Knoxville</a> and <a href=\"/livestock-auctions/iowa/clarinda/\">Clarinda</a>. <a href=\"/livestock-auctions/iowa/kalona/\">Kalona</a> reports fed cattle. Iowa hay is mostly alfalfa, 3.02 million tons in 2025, and dairies around the <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley hay auction</a> set the top of the market. See <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a> and <a href=\"/hay-prices/iowa/\">Iowa hay prices</a>.</p><p><b>Illinois</b> had 980,000 cattle and calves in 2026, mostly on farms that also grow grain. <a href=\"/livestock-auctions/illinois/fairview/\">Fairview</a> in Fulton County and <a href=\"/livestock-auctions/illinois/greenville/\">Greenville</a> in Bond County report mainly slaughter cattle, with feeders at special sales.</p><p><b>Indiana</b> had 820,000 cattle and calves. LaGrange County, home of the <a href=\"/livestock-auctions/indiana/shipshewana/\">Shipshewana auction</a>, ranked first in the state for cattle sales in 2022 on farms averaging only 78 acres, so dairy culls and calves are a big part of the sale.</p><p><b>Minnesota</b> had 2.1 million cattle and calves in 2026 and made 2.85 million tons of alfalfa in 2025. Southwest Minnesota hay sells at the <a href=\"/hay-auctions/pipestone-mn/\">Pipestone hay auction</a>, by the ton for big rounds and by the bale for small squares.</p><p><b>Missouri</b> is third in beef cows with 1.806 million, mostly on fescue pasture. The <a href=\"/livestock-auctions/missouri/springfield/\">Springfield</a> and <a href=\"/livestock-auctions/missouri/kingsville/\">Kingsville</a> sales are on our list; see <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>.</p>"
+   },
+   {
+    "id": "upper-south",
+    "h": "Upper South and Southeast cattle prices: cow-calf country far from the feedyards",
+    "html": "<p>These seven states raise calves and ship most of them west to be grown and finished, so freight and herd size shape their prices.</p><p><b>Kentucky</b> had 862,000 beef cows in 2026, tenth in the nation, and its CPH-45 preconditioned sales pool weaned, vaccinated calves. See <a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices</a>. <b>Tennessee</b> raises cattle in all 95 counties, with 818,000 beef cows, and uses graded and video sales to build load lots; see <a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices</a>.</p><p><b>Virginia</b> sells through state graded feeder sales and truckload Tel-O-Auctions, with 575,000 beef cows; see <a href=\"/cattle-prices/virginia/\">Virginia cattle prices</a>. <b>North Carolina</b> had 690,000 cattle and calves, mostly in the Piedmont and foothills, more than 1,000 miles by truck from western Kansas; see <a href=\"/cattle-prices/north-carolina/\">North Carolina cattle prices</a>.</p><p><b>Arkansas</b> had 848,000 beef cows, but the average herd is just 35 head, so barns like the <a href=\"/livestock-auctions/arkansas/searcy/\">Arkansas Cattle Auction in Searcy</a> sell many small lots. See <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a>.</p><p><b>Alabama</b> had 648,000 beef cows and grazes nearly year round on more than 55 inches of rain; see <a href=\"/cattle-prices/alabama/\">Alabama cattle prices</a>. <b>Mississippi</b> had 800,000 cattle and calves and grows more than 400,000 stocker cattle a year on winter ryegrass; see <a href=\"/cattle-prices/mississippi/\">Mississippi cattle prices</a>.</p>"
+   },
+   {
+    "id": "pennsylvania",
+    "h": "Pennsylvania livestock auctions in dairy country",
+    "html": "<p><b>Pennsylvania</b> had 1.4 million cattle and calves in 2026, and its sale barns move a lot of dairy cattle. Lancaster County, home of <a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland Sale Stables</a>, held 182,218 cattle and calves in 2022, including 76,021 milk cows. Franklin County, around <a href=\"/livestock-auctions/pennsylvania/greencastle/\">Greencastle</a>, was second in the state for milk sales, and <a href=\"/livestock-auctions/pennsylvania/middleburg/\">Middleburg</a> serves small mixed farms in Snyder County.</p><p>That means cull dairy cows, Holstein and beef-on-dairy calves make up much of what sells. Penn State Extension suggests a body condition score near 3.5 out of 5 for a market dairy cow, so compare cull cow prices by condition, not just by weight.</p>"
+   },
+   {
+    "id": "compare",
+    "h": "How to compare cattle prices by state",
+    "html": "<p>Most cattle are finished in the Plains, so buyers subtract the trip from a calf's price. A 2023 University of Nebraska analysis put hauling bids at $2 to $4.50 per loaded mile for a pot-belly load of about 50,000 lb. At $3 a mile, a 500-mile haul costs $1,500, or about $3 per cwt on a full load of calves. Double the distance and the cost per cwt doubles.</p><p>Freight is not the whole gap. Clemson Extension (2025) notes that sickness costs rise with distance to the buyer, and that quality and local supply also move basis. Lot size matters too: a buyer pays more for a uniform load than for single head that must be sorted. So compare the same class and weight, and check whether a sale was a graded or load-lot sale before calling one state's price higher.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Which state has the most cattle?",
+    "Texas has the biggest herd, with 12.1 million cattle and calves on January 1, 2026, per USDA NASS. Nebraska is second at 6.15 million. See <a href=\"/cattle-prices/texas/\">Texas cattle prices</a> for that state's weekly summary."
+   ],
+   [
+    "Why are cattle prices by state so different for the same weight of calf?",
+    "Distance to Plains feedyards is a main reason, since buyers take freight, shrink and sickness risk out of the bid. Lot size, preconditioning and the local mix of stocker and feeder buyers also shift prices between states."
+   ],
+   [
+    "Which states have the highest hay production?",
+    "By our count of USDA NASS figures for 2025, Texas made the most hay overall, mostly grass, and South Dakota made the most alfalfa, followed by Idaho. Nebraska, Montana and Iowa were also top alfalfa states."
+   ],
+   [
+    "Why do hay prices by state vary so much?",
+    "Hay type and quality drive most of it: dairy-quality alfalfa sells well above beef cow grass hay. Drought, fertilizer cost and how far the hay has to be trucked move prices from one state to the next."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "About TCFA, Texas Cattle Feeders Association",
+    "https://www.tcfa.org/about-us.html"
+   ],
+   [
+    "Forage Species for Texas, Texas A&M AgriLife Extension, SCS-2015-01",
+    "https://forages.tamu.edu/wp-content/uploads/sites/26/legacy-files/PDF/Forage%20Species%20for%20Texas_Final[2].pdf"
+   ],
+   [
+    "Nebraska Agriculture Fact Card 2026, Nebraska Department of Agriculture",
+    "https://nda.nebraska.gov/sites/default/files/ag_week/2026%20facts%20for%20website.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Cuming County, Nebraska, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Nebraska/cp31039.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Curry County, New Mexico, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35009.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: LaGrange County, IN, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Indiana/cp18087.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Lancaster County, PA, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Pennsylvania/cp42071.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Franklin County, PA, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Pennsylvania/cp42055.pdf"
+   ],
+   [
+    "Fertilizing Mountain Meadows, CSU Extension, reviewed 2023",
+    "https://extension.colostate.edu/resource/fertilizing-mountain-meadows"
+   ],
+   [
+    "Beef Production in Arkansas, University of Arkansas Division of Agriculture",
+    "https://uaex.uada.edu/farm-ranch/animals-forages/beef-cattle"
+   ],
+   [
+    "Tennessee Cattle Fact Sheet, University of Tennessee, 2025",
+    "https://arec.tennessee.edu/wp-content/uploads/sites/17/2023/10/FINAL_CattleFactSheet.pdf"
+   ],
+   [
+    "Alabama Beef Cattle Facts, Alabama Cattlemen's Association",
+    "https://www.bamabeef.org/p/about/alabama-beef-cattle-facts"
+   ],
+   [
+    "State's beef cattle industry faces high production costs, MSU Extension, 2023",
+    "https://extension.msstate.edu/news/feature-story/2023/states-beef-cattle-industry-faces-high-production-costs"
+   ],
+   [
+    "Evaluating and Conditioning Cull Cattle for Market, Penn State Extension",
+    "https://extension.psu.edu/evaluating-and-conditioning-cull-cattle-for-market"
+   ],
+   [
+    "The Changing Cost of Cattle Transportation, UNL Center for Agricultural Profitability, 2023",
+    "https://cap.unl.edu/news/changing-cost-cattle-transportation/"
+   ],
+   [
+    "Tracking Feeder Cattle Basis in South Carolina: It's More Than Transportation Costs, Clemson Extension, 2025",
+    "https://lgpress.clemson.edu/publication/tracking-feeder-cattle-basis-in-south-carolina-its-more-than-transportation-costs/"
+   ]
+  ]
  }
 }

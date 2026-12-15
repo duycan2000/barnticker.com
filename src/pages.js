@@ -468,6 +468,10 @@ function gradeMatrix(rows, caption) {
 
 // ---------- barn ----------
 
+// Pick the first title or description that fits Rank Math length limits.
+const fit60 = (a) => a.find((t) => t.length <= 60) || a.at(-1);
+const fit160 = (a) => a.find((t) => t.length <= 160) || a.at(-1).slice(0, 157) + "...";
+
 async function renderBarn(env, path, sources, strip) {
   const series = [];
   for (const s of sources) {
@@ -485,6 +489,8 @@ async function renderBarn(env, path, sources, strip) {
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;
   const lastDate = series.map((s) => s.ss.at(-1).date).sort().at(-1);
+  // Head count for the newest sale comes from the report that holds that sale (barns with 2 reports).
+  const lastSale = series.map((s) => s.ss.at(-1)).find((x) => x.date === lastDate) || latest;
   const kw = kwFor(path, `${town} livestock auction`.toLowerCase());
   // Sheep and goat sales (e.g. Centennial, Fort Collins CO) need their own wording.
   const sg = series.every((s) => /sheep|goat/i.test(s.title));
@@ -507,7 +513,7 @@ async function renderBarn(env, path, sources, strip) {
   const yrPct = pct(latest.receipts, latest.yr);
 
   const factsHtml = facts([
-    ["LAST SALE", fmtD(lastDate), `${dow(lastDate)}${latest.receipts ? " · " + n0(latest.receipts) + " head" : ""}`, false],
+    ["LAST SALE", fmtD(lastDate), `${dow(lastDate)}${lastSale.receipts ? " · " + n0(lastSale.receipts) + " head" : ""}`, false],
     bench && bNow ? [bench.short, "$" + n2(bNow.v), bPrev ? `${chg(bNow.v - bPrev.v)[0]} on the last sale` : "per cwt", true] : null,
     latest.wk ? ["VS LAST SALE", (latest.receipts - latest.wk >= 0 ? "+" : "−") + n0(Math.abs(latest.receipts - latest.wk)), `head, ${n0(latest.wk)} last time`, false] : null,
     yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", `head sold, ${n0(latest.yr)} a year ago`, false] : sd && sd.next ? ["NEXT SALE", fmtD(sd.next), `${sd.day.slice(0, 3)} · expected`, false] : null,
@@ -554,7 +560,7 @@ async function renderBarn(env, path, sources, strip) {
   });
   const srcList = series.map((s) => esc(s.title)).join("; ");
   const blocks = [
-    ["report", `Latest ${esc(kmid(kw))} report`, tabs(sg ? "Class" : "Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${latest.receipts ? ` · ${n0(latest.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
+    ["report", `Latest ${esc(kmid(kw))} report`, tabs(sg ? "Class" : "Cattle class", panels), `${dow(lastDate)}, ${fmtDY(lastDate)}${lastSale.receipts ? ` · ${n0(lastSale.receipts)} head` : ""}. Prices in dollars per hundredweight (cwt) of live weight unless marked per head.`, `Source: USDA AMS Market News, ${srcList}.`],
     ["says", "What the report says", (narrBlock(latest.narrative, `USDA AMS reporter's comments, ${fmtD(latest.date)} sale`) + mixBar(groupClasses(latest.rows))), null, "The reporter's comments are copied from the USDA report. Head counts by class are added up from the report rows."],
     ["trend", "Price trend", trend, "Head-weighted average for the headline class, sale by sale."],
     ["receipts", "Head count by sale", receiptsHtml],
@@ -571,8 +577,8 @@ async function renderBarn(env, path, sources, strip) {
   const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, url: DOM + path }, faqLd(qs)];
   const barnImgs = imageSet(sg ? "barn_sg" : "barn", path, st, kmid(kw));
   const html = page({
-    title: `${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`,
-    desc: `${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`,
+    title: fit60([`${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} ${sg ? "Sheep & Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} Prices | BarnTicker`, `${kcap(kw)} Prices`]),
+    desc: fit160([`${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`, `${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts and sale days.`, `${ksent(kw)} report from USDA: ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts.`]),
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
   });
   return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), sg: sgPrice(latest.rows, prevSale && prevSale.rows), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };

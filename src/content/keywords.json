@@ -81,5 +81,21 @@
   "/livestock-auctions/new-mexico/roswell/": "roswell livestock auction",
   "/livestock-auctions/oklahoma/apache/": "apache livestock auction",
   "/livestock-auctions/nebraska/valentine/": "valentine livestock auction",
-  "/livestock-auctions/wyoming/torrington/": "torrington livestock auction"
+  "/livestock-auctions/wyoming/torrington/": "torrington livestock auction",
+  "/cattle-prices/kansas/": "kansas cattle prices",
+  "/cattle-prices/nebraska/": "nebraska cattle prices",
+  "/cattle-prices/south-dakota/": "south dakota cattle prices",
+  "/cattle-prices/north-dakota/": "north dakota cattle prices",
+  "/cattle-prices/colorado/": "colorado cattle prices",
+  "/cattle-prices/montana/": "montana cattle prices",
+  "/cattle-prices/wyoming/": "wyoming cattle prices",
+  "/cattle-prices/new-mexico/": "new mexico cattle prices",
+  "/cattle-prices/florida/": "florida cattle prices",
+  "/cattle-prices/georgia/": "georgia cattle prices",
+  "/cattle-prices/south-carolina/": "south carolina cattle prices",
+  "/cattle-prices/utah/": "utah cattle prices",
+  "/cattle-prices/illinois/": "illinois cattle prices",
+  "/cattle-prices/indiana/": "indiana cattle prices",
+  "/cattle-prices/new-york/": "new york cattle prices",
+  "/cattle-prices/pennsylvania/": "pennsylvania cattle prices"
 }

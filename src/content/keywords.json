@@ -127,5 +127,12 @@
   "/hay-prices/tennessee/": "tennessee hay prices",
   "/hay-prices/new-mexico/": "new mexico hay prices",
   "/hay-prices/arizona/": "arizona hay prices",
-  "/hay-prices/nevada/": "nevada hay prices"
+  "/hay-prices/nevada/": "nevada hay prices",
+  "/hay-auctions/topeka-in/": "topeka hay auction",
+  "/hay-auctions/shipshewana-in/": "shipshewana hay auction",
+  "/hay-auctions/arthur-il/": "arthur hay auction",
+  "/hay-auctions/leola-pa/": "leola hay auction",
+  "/hay-auctions/new-holland-pa/": "new holland hay auction",
+  "/hay-auctions/golden-city-mo/": "golden city hay auction",
+  "/hay-auctions/rushville-va/": "rushville hay auction"
 }

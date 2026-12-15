@@ -179,5 +179,418 @@
     "https://en.wikipedia.org/wiki/Pipestone,_Minnesota"
    ]
   ]
+ },
+ "/hay-auctions/topeka-in/": {
+  "sections": [
+   {
+    "id": "top-area",
+    "h": "Topeka hay auction and the LaGrange County horse and dairy trade",
+    "html": "<p>The Topeka hay auction is in Topeka, Indiana, not Topeka, Kansas. This Topeka is a town of 1,206 (2020 census) in LaGrange County, in the far northeast corner of Indiana, about eleven miles south of Shipshewana.</p><p>LaGrange County is livestock country. The 2022 Census of Agriculture counted 2,474 farms and 49,325 cattle and calves, and it ranked the county eighth in Indiana for milk sales. It also counted 19,550 horses and ponies, and the county ranked first in the state for horse, pony and mule sales. That is a lot of mouths that eat grass and mixed hay year round.</p><p>Much of that demand ties to the Amish. Elizabethtown College's Young Center lists the Elkhart/LaGrange area as the third-largest Amish settlement in the country in 2026, at about 30,795 people. For cattle sales in the same town, see the <a href=\"/livestock-auctions/indiana/topeka/\">Topeka livestock auction</a>.</p>"
+   },
+   {
+    "id": "top-report",
+    "h": "How USDA reports Topeka hay prices",
+    "html": "<p>USDA Market News and the Indiana Department of Agriculture publish Topeka as a weighted average report. Every line is priced per ton, and volume is counted in tons, split into hay and straw. Each sale is compared with the last reported sale and the same week a year earlier, so you can see at a glance whether the offering was light or heavy.</p><p>Recent reports list alfalfa/grass mix and mixed grass hay in 3x4 large squares, large rounds and a few small squares. Straw shows up too: wheat straw in squares and rounds, and corn stalk rounds. Grades run all the way from Premium down to Utility, with split grades like Good/Premium or Fair/Good for hay that falls between two classes.</p><p>Prices are F.O.B. the sale barn, and USDA leaves out sales that don't fit its reporting rules. Lines are often small, a few tons each, so one load can set the average for a whole grade. The December 2026 report was for a Tuesday sale; confirm the current schedule with the auction before you haul.</p>"
+   },
+   {
+    "id": "top-grades",
+    "h": "What the grades on Topeka hay mean, and the 2026 Indiana hay crop",
+    "html": "<p>USDA's hay quality guidelines put numbers behind the grade words. For alfalfa and legume hay, Premium means an RFV of 170 to 185 and 20 to 22% crude protein, while Good is RFV 150 to 170 and 18 to 20% protein. Grass hay is graded on protein alone: Premium is over 13%, Good is 9 to 13%, and Fair is 5 to 9%.</p><p>A mix line can mean anything from mostly alfalfa to mostly grass, so ask for a test before you pay a Premium price. Horses and dry beef cows rarely need dairy-grade hay.</p><p>Supply matters too. USDA NASS put Indiana's 2025 grass and other hay crop at 672,000 tons and its August 2026 forecast at 546,000 tons, with yields down from 2.4 to 2.1 tons an acre. Alfalfa went the other way, from 891,000 to a forecast 980,000 tons. Grass hay is the tighter crop this season. Compare Topeka with <a href=\"/hay-auctions/shipshewana-in/\">Shipshewana</a> from the same week.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is the topeka hay auction in Indiana or Kansas?",
+    "It is in Topeka, Indiana, in LaGrange County. USDA reports it as the Topeka Hay Auction, Topeka, IN, with the Indiana Department of Agriculture."
+   ],
+   [
+    "Is Topeka hay priced by the ton or by the bale?",
+    "By the ton. USDA reports every hay and straw line at Topeka in dollars per ton and counts volume in tons."
+   ],
+   [
+    "What does Good/Premium mean on a Topeka report?",
+    "It is a split grade for hay that falls between USDA's Good and Premium ranges. For alfalfa, Good is RFV 150 to 170 and Premium is 170 to 185."
+   ]
+  ],
+  "sources": [
+   [
+    "Topeka Hay Auction, Topeka, IN, USDA AMS Market News report 1650, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_1650.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: LaGrange County, Indiana, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Indiana/cp18087.pdf"
+   ],
+   [
+    "Twelve Largest Amish Settlements, 2026, Young Center for Anabaptist and Pietist Studies, Elizabethtown College",
+    "https://groups.etown.edu/amishstudies/?p=2589"
+   ],
+   [
+    "Hay Quality Designation Guidelines, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Topeka, Indiana, Wikipedia",
+    "https://en.wikipedia.org/wiki/Topeka,_Indiana"
+   ]
+  ]
+ },
+ "/hay-auctions/shipshewana-in/": {
+  "sections": [
+   {
+    "id": "ship-area",
+    "h": "Shipshewana hay auction and the LaGrange County farm economy",
+    "html": "<p>The Shipshewana hay auction sits in a small town with a big draw. Shipshewana had 839 people at the 2020 census and lies in Newbury Township in northern LaGrange County, Indiana. Topeka, with its own hay sale, is about eleven miles south, so buyers in the area can often watch two sales a short drive apart.</p><p>Farming here leans hard on animals. In the 2022 Census of Agriculture, livestock, poultry and their products made up 79% of LaGrange County's farm sales, and the county ranked third in Indiana for livestock sales. Hay and haylage covered 28,775 acres, the county's third-largest crop after corn and soybeans.</p><p>Buyers range from dairy and beef farms to horse owners. The Young Center at Elizabethtown College counts the Elkhart/LaGrange Amish settlement as the nation's third largest in 2026. For cattle and livestock sales in town, see the <a href=\"/livestock-auctions/indiana/shipshewana/\">Shipshewana livestock auction</a>.</p>"
+   },
+   {
+    "id": "ship-report",
+    "h": "What sells at the Shipshewana hay auction, per USDA",
+    "html": "<p>USDA Market News and the Indiana Department of Agriculture report Shipshewana as a weighted average report. Prices are per ton, even for small squares, and volume is in tons. That makes it easy to compare a small-square line with a round-bale line without guessing bale weights.</p><p>Recent reports carry alfalfa/grass mix and mixed grass hay in small squares, 3x4 large squares and large rounds, plus wheat straw in round bales. Grades on a single report can run from Premium to Utility. USDA notes the report reflects the majority of hay classes and quality offered, and it drops sales outside its reporting guidelines. Prices are F.O.B. the sale.</p><p>Shipshewana is a small sale by tonnage. One October 2026 report, for a Wednesday sale, covered 49 tons of hay and 10 tons of straw. With lines of one or two tons, a single load can move an average a long way, so check the price range next to the average and the volume next to both.</p>"
+   },
+   {
+    "id": "ship-horse",
+    "h": "Buying horse hay at Shipshewana: check it by hand first",
+    "html": "<p>LaGrange County had 19,550 horses and ponies in 2022, so a good share of Shipshewana hay ends up in front of horses. Horse buyers should look harder than cattle buyers. <a href=\"https://www.extension.purdue.edu/extmedia/AY/AY-374-W.pdf\">Purdue Extension</a> suggests a simple routine: look for white, gray or black patches, shake a flake to check for dust, and smell for anything musty or burnt. Musty hay should usually not go to horses, and horses with heaves are the most sensitive to mold.</p><p>In alfalfa, watch for blister beetles. Purdue says as little as 0.80 ounces of the beetles can be a toxic dose for a 1,200-pound horse. Once hay passes the hand check, get a lab test for nutrition.</p><p>Timing matters too. Penn State Extension notes that some sellers hold hay for late winter, when supplies are low and markets are higher. Buying well-made hay in fall can beat chasing it in February.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the shipshewana hay auction?",
+    "In Shipshewana, a town in Newbury Township in northern LaGrange County, Indiana. USDA reports it with the Indiana Department of Agriculture."
+   ],
+   [
+    "Are small squares at Shipshewana priced per bale?",
+    "No. USDA reports all Shipshewana hay and straw in dollars per ton, small squares included."
+   ],
+   [
+    "How do I check horse hay before buying?",
+    "Purdue Extension says to look for mold patches, shake for dust, smell for musty odors and watch alfalfa for blister beetles, then send a sample for a lab test."
+   ]
+  ],
+  "sources": [
+   [
+    "Shipshewana Hay Auction, Shipshewana, IN, USDA AMS Market News report 3364, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_3364.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: LaGrange County, Indiana, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Indiana/cp18087.pdf"
+   ],
+   [
+    "Twelve Largest Amish Settlements, 2026, Young Center for Anabaptist and Pietist Studies, Elizabethtown College",
+    "https://groups.etown.edu/amishstudies/?p=2589"
+   ],
+   [
+    "Sensory Analysis of Hay Quality for the First-Time Buyer (AY-374-W), Purdue Extension, 2019",
+    "https://www.extension.purdue.edu/extmedia/AY/AY-374-W.pdf"
+   ],
+   [
+    "Late-Winter Hay Marketing Considerations, Penn State Extension, 2026",
+    "https://extension.psu.edu/late-winter-hay-marketing-considerations"
+   ],
+   [
+    "Shipshewana, Indiana, Wikipedia",
+    "https://en.wikipedia.org/wiki/Shipshewana,_Indiana"
+   ]
+  ]
+ },
+ "/hay-auctions/arthur-il/": {
+  "sections": [
+   {
+    "id": "art-area",
+    "h": "Arthur hay auction in Illinois Amish country",
+    "html": "<p>The Arthur hay auction runs at the Arthur Sale Barn in Arthur, Illinois, a village of 2,231 (2020 census) that straddles Douglas and Moultrie counties. Vine Street, the main street, is the county line.</p><p>Arthur is the center of the largest and oldest Amish community in Illinois. Elizabethtown College's Young Center ranks the Arthur/Arcola settlement eighth in the country in 2026, at about 5,790 people in 33 church districts, and it is the only Illinois settlement in the top twelve.</p><p>The farmland around it grows grain, not hay. On the Douglas County side, the 2022 Census of Agriculture found crops made up 98% of farm sales. Soybeans and corn covered almost 200,000 acres, while hay and haylage took just 2,082. The same census counted 1,407 horses and ponies against 1,994 cattle. A local sale gives horse and small-herd owners a place to buy hay that the corn ground around them doesn't make.</p>"
+   },
+   {
+    "id": "art-report",
+    "h": "How USDA reports Arthur hay prices: per bale, not per ton",
+    "html": "<p>USDA Market News and the Illinois Department of Agriculture report the Monday sale at Arthur as a weighted average report. Unlike most hay reports, Arthur counts volume in bales and prices every line per bale. A typical report mixes small squares, medium rounds and large rounds of alfalfa, alfalfa/grass mix and mixed grass, graded from Premium down.</p><p>That means a small-square price and a round-bale price on the same report are not comparable until you convert them to tons. A $6 square and a $65 round tell you nothing on their own.</p><p>USDA also runs a separate seasonal report for a Saturday hay sale at the Arthur Sale Barn. In 2025, that report was released from May through September. Arthur reports often carry a market comment comparing large packages and small squares with the week before, which is useful for direction. Prices are F.O.B. the barn. Sale days change with the season, so call ahead.</p>"
+   },
+   {
+    "id": "art-math",
+    "h": "Turning Arthur bale prices into dollars per ton",
+    "html": "<p>The math is short: price per ton equals the bale price times 2,000, divided by the bale weight in pounds. Say a small square sells for $6 and weighs 50 pounds. That is $240 a ton. If it really weighs 45 pounds, the same bale costs about $267 a ton.</p><p>Weights are where buyers get burned. <a href=\"https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy\">University of Missouri Extension</a> advises weighing a few bales, and if you can't, assuming they weigh 10% less than the seller says. For rounds, see <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a>.</p><p>Illinois made 967,000 tons of alfalfa in 2025, and USDA's August 2026 forecast held that near 975,000 tons. Other hay dropped from 490,000 to a forecast 403,000 tons, so grass hay is shorter in Illinois this season. Expect horse owners to bid harder for clean grass squares, and run the per-ton math on every line before you decide a round bale is the better deal.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the arthur hay auction?",
+    "USDA's main Arthur report covers a Monday sale, and a separate seasonal report has covered Saturday sales, May through September in 2025. Confirm dates with the sale barn."
+   ],
+   [
+    "Why are Arthur hay prices per bale?",
+    "USDA reports Arthur volume in bales and prices each line per bale. Divide by bale weight and multiply by 2,000 to get dollars per ton."
+   ],
+   [
+    "What county is Arthur, Illinois in?",
+    "Both Douglas and Moultrie counties. The county line runs down Vine Street, the village's main street."
+   ]
+  ],
+  "sources": [
+   [
+    "Arthur Sale Barn Hay Auction, Arthur, IL (Mon), USDA AMS Market News report 3652, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_3652.pdf"
+   ],
+   [
+    "Arthur Sale Barn Hay Auction, Arthur, IL (Sat, Seasonal), USDA AMS via ESMIS, 2025",
+    "https://esmis.nal.usda.gov/publication/arthur-sale-barn-hay-auction-arthur-il-sat-seasonal"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Douglas County, Illinois, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Illinois/cp17041.pdf"
+   ],
+   [
+    "Twelve Largest Amish Settlements, 2026, Young Center for Anabaptist and Pietist Studies, Elizabethtown College",
+    "https://groups.etown.edu/amishstudies/?p=2589"
+   ],
+   [
+    "Hay: Weigh, test and sample before you buy, University of Missouri Extension, 2020",
+    "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Arthur, Illinois, Wikipedia",
+    "https://en.wikipedia.org/wiki/Arthur,_Illinois"
+   ]
+  ]
+ },
+ "/hay-auctions/golden-city-mo/": {
+  "sections": [
+   {
+    "id": "gc-area",
+    "h": "Golden City hay auction and Barton County cattle country",
+    "html": "<p>The Golden City hay auction, reported by USDA as the Southwest Missouri Hay Auction, is held in Golden City, a town of 656 (2020 census) in Barton County, Missouri. Barton County runs cattle on a lot of its ground. The 2022 Census of Agriculture counted 782 farms, 61,329 cattle and calves, and 41,884 acres of hay and haylage, the county's third-largest crop after soybeans and corn. Livestock made up 55% of farm sales.</p><p>The sale is fairly new. Brownfield Ag News reported in November 2023 that it was started as a monthly auction during drought, when hay was tight in southwest Missouri. The Missouri Department of Agriculture's Tony Hancock said then that one sale drew more than 100 active bidders and sold over 900 tons. Brownfield listed alfalfa, prairie, fescue, teff, Bermuda, brome and straw in rounds and squares. For cattle sales nearby, see the <a href=\"/livestock-auctions/missouri/joplin/\">Joplin livestock auction</a>.</p>"
+   },
+   {
+    "id": "gc-report",
+    "h": "What sells at Golden City and how USDA lists it",
+    "html": "<p>The USDA report says the auction is held the first Saturday of every month, so it is a monthly sale, not a weekly one. Each report compares that sale with the previous month and the same month a year earlier.</p><p>Golden City offers more hay types than most sales. A single 2026 report listed alfalfa, alfalfa/orchard mix, Bermuda grass, reed canarygrass, fescue, millet, orchardgrass, prairie/meadow grass, teff and wheat hay. Bales come as small squares, 3x3 medium squares, 3x4 large squares, and medium and large rounds.</p><p>The tables price each lot per bale and count volume in bales. Some lines show the cutting, and some carry a note such as excessive moisture, so read the description column. The narrative can also give tonnage prices on other hay. Prices are F.O.B. the sale. Missouri grows a lot of grass hay: USDA NASS put its 2025 crop of other hay at 5.4 million tons on 2.7 million acres.</p>"
+   },
+   {
+    "id": "gc-buy",
+    "h": "Bale weights and hay tests at the Golden City sale",
+    "html": "<p>Since Golden City prices by the bale, weight decides what you really pay. Multiply the bale price by 2,000 and divide by the weight. A $60 round that weighs 900 pounds is about $133 a ton. If it weighs 810 pounds, it is about $148 a ton.</p><p><a href=\"https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy\">University of Missouri Extension</a> says most large rounds weigh under 1,000 pounds, and it suggests knocking 10% off any weight you are told. A firm round bale holds about 11 to 12 pounds of dry matter per cubic foot; a loose, spongy one, 9 or less.</p><p>Core 10 to 15 bales from a lot for a lab test, which runs about $25, and plan hay for 120 days if you expect to feed 90. Ask whether a lot was stored in a barn or wrapped; MU Extension ranks barn-stored hay first. Compare Golden City with statewide <a href=\"/hay-prices/missouri/\">Missouri hay prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How often is the golden city hay auction held?",
+    "Monthly. USDA's report says the Southwest Missouri Hay Auction in Golden City is held the first Saturday of every month; confirm the date before you haul."
+   ],
+   [
+    "Is Golden City hay sold by the bale or by the ton?",
+    "USDA's tables price Golden City lots per bale and count volume in bales, so weigh bales to work out the price per ton."
+   ],
+   [
+    "What kinds of hay sell at Golden City?",
+    "A wide mix: alfalfa, fescue, Bermuda, orchardgrass, prairie hay, teff, millet, reed canarygrass and wheat hay, in squares and rounds."
+   ]
+  ],
+  "sources": [
+   [
+    "Southwest Missouri Hay Auction, Golden City, MO, USDA AMS Market News report 3723, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_3723.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Barton County, Missouri, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29011.pdf"
+   ],
+   [
+    "Hay auction started in Missouri to meet growing demand, Brownfield Ag News, 2023",
+    "https://www.brownfieldagnews.com/news/hay-auction-started-in-missouri-to-meet-growing-demand/"
+   ],
+   [
+    "Hay: Weigh, test and sample before you buy, University of Missouri Extension, 2020",
+    "https://extension.missouri.edu/news/hay-weigh-test-and-sample-before-you-buy"
+   ],
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Golden City, Missouri, Wikipedia",
+    "https://en.wikipedia.org/wiki/Golden_City,_Missouri"
+   ]
+  ]
+ },
+ "/hay-auctions/new-holland-pa/": {
+  "sections": [
+   {
+    "id": "nh-area",
+    "h": "New Holland hay auction and the Lancaster County farms it serves",
+    "html": "<p>The New Holland hay auction is run by Wolgemuth in New Holland, a borough of about 5,700 people (2020 census) in eastern Lancaster County, Pennsylvania. It sits on Route 23, about 14 miles east of the city of Lancaster, surrounded by Earl Township.</p><p>Lancaster County is the biggest farm county in the state. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Pennsylvania/cp42071.pdf\">2022 Census of Agriculture</a> counted 4,680 farms averaging just 81 acres, with $1.85 billion in sales, first in Pennsylvania and 20th in the nation. Forage was the county's second-largest crop at 65,142 acres, behind corn for grain. Lots of small livestock farms on little ground means many of them buy hay rather than grow all of it.</p><p>The county also holds the largest Amish settlement in the country, about 43,640 people in 2024 by Elizabethtown College's count. Those are horse-and-buggy families, so horse hay buyers are part of the crowd. Cattle sell in town too; see <a href=\"/livestock-auctions/pennsylvania/new-holland/\">New Holland livestock auction</a>.</p>"
+   },
+   {
+    "id": "nh-report",
+    "h": "How USDA reports the Monday New Holland sale",
+    "html": "<p>USDA Market News publishes the Monday sale with the Pennsylvania Department of Agriculture as a weighted average report. It splits hay from straw, then lists each line by hay type, grade and bale size. Hay types run alfalfa, alfalfa/grass mix and grass, in small squares, 3x4 large squares and medium rounds. Wheat straw and corn stalks sit in their own straw section.</p><p>Read the unit on every line. Most lines are per ton, but some, often baleage, are per bale. To compare them, divide the bale price by the bale weight in tons. A $60 bale that weighs 800 pounds (0.4 ton) works out to $150 a ton, before you allow for water in a wet bale.</p><p>The header also gives loads and tons against the last sale and the same week a year ago. Volume swings a lot from week to week, so one thin sale is a weak guide to the market. Prices are F.O.B. the sale.</p>"
+   },
+   {
+    "id": "nh-season",
+    "h": "New Holland hay prices by season, and buying for horses",
+    "html": "<p>Penn State Extension (March 2026) tracked Good grass hay in 3x4 squares at New Holland at $211.12 a ton the week of September 1, 2025, $247.57 the week of December 1, and $237.54 the week of March 2, 2026. Grass hay firmed going into winter, then gave a little back by spring. The same article notes some growers hold hay to sell in late winter when supplies run low, but storage costs money, so holding only pays if the spring price covers it.</p><p>Horse buyers should judge every load up close. <a href=\"https://extension.psu.edu/mold-and-mycotoxins-in-horse-hay\">Penn State Extension</a> says mold and bacteria grow in untreated hay above about 14 to 15 percent moisture. Its advice is simple: if hay is moldy, don't feed it. Labs can run a spore count, and Penn State's table calls more than 5 million spores per gram a reason to stop feeding. Open a bale, smell it and look for dust or white patches before you bid. If you miss Monday, Wolgemuth's <a href=\"/hay-auctions/leola-pa/\">Leola hay auction</a> sells on Wednesday.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the new holland hay auction?",
+    "USDA reports the Wolgemuth sale in New Holland as a Monday sale. Holidays can shift a sale, so check with the auction before you haul."
+   ],
+   [
+    "Does New Holland sell hay by the ton or by the bale?",
+    "Mostly by the ton, but USDA lists some lines, often baleage, per bale. Divide a bale price by the bale weight in tons to compare."
+   ],
+   [
+    "What does Premium grass hay mean on the New Holland report?",
+    "USDA's hay quality guidelines call grass hay Premium when crude protein is over 13 percent and Good at 9 to 13 percent. Grades also weigh looks and intended use."
+   ]
+  ],
+  "sources": [
+   [
+    "Wolgemuth Hay Auction, New Holland, PA (Monday), USDA AMS Market News report 1716, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_1716.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Lancaster County, Pennsylvania, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Pennsylvania/cp42071.pdf"
+   ],
+   [
+    "Late-Winter Hay Marketing Considerations, Penn State Extension, 2026",
+    "https://extension.psu.edu/late-winter-hay-marketing-considerations"
+   ],
+   [
+    "Mold and Mycotoxins in Horse Hay, Penn State Extension, 2026",
+    "https://extension.psu.edu/mold-and-mycotoxins-in-horse-hay"
+   ],
+   [
+    "Twelve Largest Amish Settlements, 2024, Young Center, Elizabethtown College",
+    "https://groups.etown.edu/amishstudies/twelve-largest-settlements-2024/"
+   ],
+   [
+    "New Holland, Pennsylvania, Wikipedia",
+    "https://en.wikipedia.org/wiki/New_Holland,_Pennsylvania"
+   ]
+  ]
+ },
+ "/hay-auctions/leola-pa/": {
+  "sections": [
+   {
+    "id": "le-area",
+    "h": "Leola hay auction, a Wednesday sale on the Route 23 corridor",
+    "html": "<p>The Leola hay auction is Wolgemuth's Wednesday sale. Leola is not a borough but a census-designated place of 7,465 people (2020 census), mostly in Upper Leacock Township with a corner in West Earl Township. New Holland Pike, Route 23, runs about 8 miles west to Lancaster and about 5 miles east to New Holland, where the same company holds a Monday hay sale.</p><p>That gives Lancaster County buyers two sales a week a few miles apart. If loads at one sale don't fit your needs, the other is only days away.</p><p>The farms around Leola are mostly small, and many are Plain. Elizabethtown College's 2025 Amish profile says Lancaster County areas hold more than 250 church districts, each usually 20 to 40 households, and it counts only groups that drive horse and buggy. Every one of those horses needs hay.</p><p>Cattle herds add to demand. The 2022 Census of Agriculture counted 35,988 acres of corn chopped for silage in Lancaster County, and farms feeding silage often buy dry hay to balance it.</p>"
+   },
+   {
+    "id": "le-report",
+    "h": "What the USDA report shows for Leola hay",
+    "html": "<p>USDA Market News and the Pennsylvania Department of Agriculture post the Leola sale as a weighted average report, priced per ton. Recent reports carry a wider spread of hay than New Holland: alfalfa, alfalfa/grass mix, grass, orchardgrass and orchard/timothy. Grades run from Premium down through Good and Fair to Utility. Most lines are 3x4 large squares, with some small squares and large rounds. Wheat straw, oat straw and corn stalks are listed apart from hay.</p><p>The grades follow <a href=\"https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf\">USDA's hay quality guidelines</a>. Premium alfalfa means RFV of 170 to 185 and crude protein of 20 to 22 percent; Good alfalfa runs RFV 150 to 170. For grass, Good means 9 to 13 percent crude protein. A dairy buyer chasing protein and a horse owner wanting clean, leafy grass will bid on very different lines. At the bottom, Fair grass runs 5 to 9 percent crude protein and Utility under 5, so price those lines as filler, not as the main ration.</p>"
+   },
+   {
+    "id": "le-season",
+    "h": "Leola hay prices through the year, and how to sample a load",
+    "html": "<p>Premium hay at Leola doesn't always follow the cheap-at-harvest rule. Penn State Extension (March 2026) listed Premium alfalfa/grass in 3x4 squares at $365.63 a ton the week of June 4, 2025, $371.60 in late August, $310.00 in late November and $326.41 in late February 2026. The low point came in late fall, not summer.</p><p>Sellers who bring a hay test usually make buying easier. <a href=\"https://extension.psu.edu/sampling-bales-for-forage-quality-analysis\">Penn State Extension</a> (2025) says to sample by lot, meaning bales from the same field cut the same day. Core at least 10 large bales or 20 small ones. On square bales, drill from one end through the middle; on rounds, from the curved side toward the center. Two fields baled the same day usually need separate tests, especially if the grasses differ. Mix the cores in a clean bucket and send a composite in a sealed zip-lock bag. Compare results with <a href=\"/hay-auctions/new-holland-pa/\">New Holland hay auction</a> lines.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is the leola hay auction the same as the New Holland sale?",
+    "Both are run by Wolgemuth, but they are separate sales. USDA reports Leola on Wednesday and New Holland on Monday, about 5 miles apart on Route 23."
+   ],
+   [
+    "What hay grades show up at Leola?",
+    "USDA reports list Premium, Good, Fair and Utility hay, across alfalfa, alfalfa/grass mix, grass, orchardgrass and orchard/timothy."
+   ],
+   [
+    "How many bales should I sample for a hay test?",
+    "Penn State Extension says to core at least 10 large bales or 20 small bales from each lot, then mix the cores into one sample."
+   ]
+  ],
+  "sources": [
+   [
+    "Wolgemuth Hay Auction, Leola, PA (Wednesday), USDA AMS Market News report 1725, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_1725.pdf"
+   ],
+   [
+    "Hay Quality Designation Guidelines, USDA AMS Market News",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ],
+   [
+    "Late-Winter Hay Marketing Considerations, Penn State Extension, 2026",
+    "https://extension.psu.edu/late-winter-hay-marketing-considerations"
+   ],
+   [
+    "Sampling Bales for Forage Quality Analysis, Penn State Extension, 2025",
+    "https://extension.psu.edu/sampling-bales-for-forage-quality-analysis"
+   ],
+   [
+    "Amish Population Profile, 2025, Young Center, Elizabethtown College",
+    "https://groups.etown.edu/amishstudies/?p=2522"
+   ],
+   [
+    "Leola, Pennsylvania, Wikipedia",
+    "https://en.wikipedia.org/wiki/Leola,_Pennsylvania"
+   ]
+  ]
+ },
+ "/hay-auctions/rushville-va/": {
+  "sections": [
+   {
+    "id": "ru-area",
+    "h": "Rushville hay auction in Rockingham County, Virginia",
+    "html": "<p>The Rushville hay auction is in Rockingham County, in Virginia's Shenandoah Valley. USDA's older Virginia hay reports placed the sale at Harrisonburg, the county seat. Rushville itself is a small rural community in the county.</p><p>Rockingham is Virginia's top farm county. The <a href=\"https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Virginia/cp51165.pdf\">2022 Census of Agriculture</a> counted 1,722 farms selling $1.2 billion of products, first in the state, and 94 percent of that came from livestock, poultry and their products. The county ranked first in Virginia for poultry and eggs and for milk, and fourth for cattle and calves, with 87,565 cattle and calves on hand. Forage was its largest crop at 43,584 acres.</p><p>There is horse demand too. In 2021 the Rockingham County Farm Bureau president told the Virginia Farm Bureau that the county has a large Old Order community, where buggies are common on the roads. That mix of milk cows, beef cows and buggy horses means buyers want very different hay: high-protein alfalfa for dairy, mid-grade grass for beef cows, and clean, dust-free grass for horses.</p>"
+   },
+   {
+    "id": "ru-report",
+    "h": "How USDA reports Rushville hay prices",
+    "html": "<p>USDA Market News publishes Rushville with the Virginia Department of Agriculture and Consumer Services, and the sale has long been handled by the Richmond, Virginia market news office. A 2019 report called it a semimonthly sale. Recent reports count bales rather than tons. The 2019 report also noted there are no official USDA hay standards, so grades rest on USDA guidelines built on lab tests such as ADF, NDF, RFV and crude protein, plus the hay's look and intended use.</p><p>The big difference from Pennsylvania auctions is the unit. Rushville lines are usually priced per bale, not per ton. Reports list mixed grass, orchardgrass, alfalfa and alfalfa/orchardgrass in small squares, large squares and rounds, plus corn fodder. Grades follow USDA's quality guidelines, mostly Good, with some Premium and Fair.</p><p>The 2019 report also noted that most loads were delivered free within 10 miles of the sale, with delivery beyond that mostly $2.50 a mile. Terms can change, so ask before you buy. Compare with <a href=\"/cattle-prices/virginia/\">Virginia cattle prices</a> if you feed beef cows.</p>"
+   },
+   {
+    "id": "ru-math",
+    "h": "Turning Rushville bale prices into a cost per ton",
+    "html": "<p>Because Rushville sells by the bale, weight decides the real price. The 2019 USDA report gave estimated weights: large square alfalfa at 750 to 850 pounds and other large squares at 650 to 750 pounds. Small squares and rounds vary even more.</p><p>Worked example: a $60 large square of grass at 700 pounds is 0.35 ton, so you pay about $171 a ton. The same $60 for a 600-pound bale is $200 a ton. Rounds work the same way: a 1,000-pound round at $50 is half a ton, or $100 a ton. A cheaper, lighter bale can cost more per ton than a heavy one, so weigh a bale on a scale if you can.</p><p>Watch moisture too. <a href=\"https://www.pubs.ext.vt.edu/442/442-106/442-106.html\">Virginia Cooperative Extension</a> (reviewed 2025) says dry hay is best baled at 15 to 18 percent moisture. Wet-wrapped bales hold far more water, so a heavy wrapped bale carries less dry feed than its weight suggests. More on weights: <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Which state is the rushville hay auction in?",
+    "Virginia. USDA's Rushville report comes from the Virginia market news program, and older reports place the sale at Harrisonburg in Rockingham County."
+   ],
+   [
+    "Why are Rushville hay prices per bale?",
+    "USDA reports most Rushville lines per bale. Divide the bale price by the bale weight in tons to get a per-ton cost you can compare with other auctions."
+   ],
+   [
+    "How much does a large square bale weigh at Rushville?",
+    "A 2019 USDA report estimated 750 to 850 pounds for large square alfalfa and 650 to 750 pounds for other large squares. Weigh bales when you can."
+   ]
+  ],
+  "sources": [
+   [
+    "Rushville Hay Auction, USDA AMS Market News report 3489, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3489.pdf"
+   ],
+   [
+    "Virginia Hay Report, Rushville Semimonthly Hay Auction, Harrisonburg, VA, USDA-VA Market News, 2019",
+    "https://esmis.nal.usda.gov/sites/default/release-files/dj52w472v/xs55mt24c/g445cv572/RH_GR310.TXT"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Rockingham County, Virginia, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Virginia/cp51165.pdf"
+   ],
+   [
+    "Determining Forage Moisture Concentration, Virginia Cooperative Extension, 2020, reviewed 2025",
+    "https://www.pubs.ext.vt.edu/442/442-106/442-106.html"
+   ],
+   [
+    "Motorists urged to slow down around horse-drawn buggies, Virginia Farm Bureau, 2021",
+    "https://articles.vafb.com/motorists-urged-to-slow-down-around-horse-drawn-buggies"
+   ]
+  ]
  }
 }

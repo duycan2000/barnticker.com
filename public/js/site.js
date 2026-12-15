@@ -35,8 +35,8 @@
  /* line charts: readout on hover / arrow keys */
  $$('figure.lc[data-chart]').forEach(f=>{const d=JSON.parse(f.dataset.chart),svg=f.querySelector('svg'),dot=f.querySelector('.dotx'),vl=f.querySelector('.vline'),rd=f.querySelector('.read'),n=d.l.length;
   const H=parseFloat(getComputedStyle(svg).height)||220;
-  const show=i=>{const x=i/(n-1)*100,v=d.s[0].v[i],y=(1-(v-d.min)/(d.max-d.min))*svg.getBoundingClientRect().height;dot.style.left=x+'%';dot.style.top=y+'px';vl.style.left=x+'%';vl.style.display='block';
-   rd.innerHTML=d.l[i]+': '+d.s.map((s,k)=>(k?'<span>':'<b>')+s.n+' '+d.p+s.v[i].toLocaleString('en-US',{minimumFractionDigits:d.dec,maximumFractionDigits:d.dec})+(k?'</span>':'</b>')).join(' · ');};
+  const show=i=>{const fs=d.s.find(s=>s.v[i]!=null);const x=i/(n-1)*100,v=fs?fs.v[i]:d.min,y=(1-(v-d.min)/(d.max-d.min))*svg.getBoundingClientRect().height;dot.style.left=x+'%';dot.style.top=y+'px';vl.style.left=x+'%';vl.style.display='block';
+   rd.innerHTML=d.l[i]+': '+d.s.map((s,k)=>(k?'<span>':'<b>')+s.n+' '+(s.v[i]==null?'–':d.p+s.v[i].toLocaleString('en-US',{minimumFractionDigits:d.dec,maximumFractionDigits:d.dec}))+(k?'</span>':'</b>')).join(' · ');};
   const idx=e=>{const r=svg.getBoundingClientRect();return Math.max(0,Math.min(n-1,Math.round((e.clientX-r.left)/r.width*(n-1))))};
   let cur=n-1;svg.setAttribute('tabindex','0');
   svg.addEventListener('pointermove',e=>{cur=idx(e);show(cur)});svg.addEventListener('pointerdown',e=>{cur=idx(e);show(cur)});

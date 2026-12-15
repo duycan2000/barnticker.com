@@ -1,0 +1,175 @@
+{
+  "path": "/learn/cattle-prices/when-is-calving-season-for-cows/",
+  "kind": "article",
+  "kw": "when is calving season for cows",
+  "title": "When Is Calving Season for Cows? Months, Signs, Weights",
+  "desc": "When is calving season for cows? Spring runs February to May, fall September to October. Breeding math, signs of calving, labor stages and calf weights.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "When is calving season",
+      "/learn/cattle-prices/when-is-calving-season-for-cows/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "When is calving season for cows?",
+  "h1plain": "When is calving season for cows?",
+  "lede": "When is calving season for cows? Spring calving, from February through May, is the usual pattern in extension guides from Missouri and Oklahoma State, and fall calving, usually September and October, is the main alternative. The exact window is set by when the bulls go in, plus about 283 days. Below are the seasons and what each means for feed, labor and calf prices, plus the signs a cow is about to calve, how long labor should take, when to call the vet, and calf birth weights by breed.",
+  "upd": [
+    "Updated <b>Dec 15, 2026</b>",
+    "From extension and university research",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "calving-seasons",
+      "title": "When is calving season for cows in the US?",
+      "html": "<div class=\"prose\"><p>There is no single national date. Each herd picks its calving season by choosing when the bulls go in. In Missouri, <a href=\"https://extension.missouri.edu/publications/g2029\" target=\"_blank\" rel=\"noopener\">MU Extension</a> describes spring calving as April and May and fall calving as September and October, when cool-season grass starts a second spring of regrowth. Oklahoma State's <a href=\"https://extension.okstate.edu/programs/master-cattleman/site-files/docs/beef-cattle-manual/chapter-34.pdf\" target=\"_blank\" rel=\"noopener\">Beef Cattle Manual</a> calls February and March early spring calving, with weaning in mid to late October. Some Nebraska herds calve in June and wean at the usual fall dates with younger, lighter calves.</p><div class=\"tbl\"><table><thead><tr><th>Calving season</th><th>Calves born</th><th>Bulls in</th><th>Usual weaning and sale</th></tr></thead><tbody><tr><td>Early spring (late winter)</td><td>February to March</td><td>April to May</td><td>Mid to late October</td></tr><tr><td>Spring</td><td>April to May</td><td>Summer</td><td>Fall</td></tr><tr><td>Late spring (Nebraska June program)</td><td>June</td><td>August to early September</td><td>Fall, at younger ages</td></tr><tr><td>Fall</td><td>September to October</td><td>November to January</td><td>Following summer, often mid-July for mature cows</td></tr></tbody></table></div><p>The big difference between the two is feed. A spring calver hits peak milk demand when grass is growing. A fall calver nurses through winter on hay and supplement. Oklahoma State notes that calving seasons on Southern Plains ranches run anywhere from 45 to 365 days, so plenty of herds still calve year-round.</p><p>Geography mostly works through heat at breeding time. Oklahoma State pulls together breeding results by state: Illinois cows bred in May and June had 14% higher pregnancy rates than cows bred in July and August, Kansas conception dropped from May to June and again in July, and Louisiana and Texas pregnancy rates were very low from July through September. Montana, South Dakota and New Mexico herds held up through summer. In the Gulf South, a fall or early spring calving season keeps breeding out of the hottest months.</p></div>",
+      "src": "Sources: MU Extension G2029; Oklahoma State University Beef Cattle Manual, ch. 34"
+    },
+    {
+      "id": "breeding-season",
+      "title": "How a 60-day breeding season sets your calving dates",
+      "html": "<div class=\"prose\"><p>Calving season is breeding season plus about 283 days, the average gestation used by MU Extension. Count forward from the day the bulls go in and the day they come out:</p><p><b>First calf due = bull turnout + 283 days. Last calf due = bull removal + 283 days.</b></p><ol><li>Bulls in on June 1. Add 283 days and the first calves are due around March 11.</li><li>Bulls out 60 days later, on July 31. The last calves are due around May 10.</li><li>Want calving to start March 1? Count back 283 days and turn out bulls around May 22.</li></ol><p>Individual cows vary by a few days. Bull calves run 1 to 2 days longer than heifer calves, according to <a href=\"https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/ansci/g02035.pdf\" target=\"_blank\" rel=\"noopener\">MU Extension guide G2035</a>, so treat the math as a window, not a date.</p><p>Why keep the season short? MU recommends a breeding period of 45 to 60 days, and 30 days is getting more common for heifers. <a href=\"https://pubs.ext.vt.edu/APSC/APSC-145/APSC-145.html\" target=\"_blank\" rel=\"noopener\">Virginia Cooperative Extension</a> sets a goal of 95% of the calf crop born within 60 days. The payoff shows up on the scale. Calves gain about 1.7 to 2.2 lb a day from birth to weaning, so a calf born 45 to 60 days late can be about 100 lb lighter on sale day. In MU's example, two herds with the same 90% calving rate weaned 44,430 lb and 40,740 lb of calf; the difference was how early in the season the calves came.</p><p>Oklahoma State cites a study of 394 ranch observations in Texas, Oklahoma and New Mexico: each extra day of breeding season raised the cost of weaned calves by 4.7 cents per cwt and cut weaned calf output by 0.158 lb per cow per year. A year-round bull cost $13.63 more per cwt than a 75-day season and produced 45.82 fewer lb of calf per cow.</p><p>There is one more number to watch. A cow that calves every 365 days has 82 days (365 minus 283) to get bred back. Heifers stay in postpartum anestrus 3 to 4 weeks longer than cows, which is why Virginia Cooperative Extension suggests breeding replacement heifers 20 to 30 days ahead of the cow herd. See <a href=\"/learn/cattle-prices/when-does-a-cow-come-in-heat-after-calving/\">when a cow comes in heat after calving</a> for the rebreeding side.</p></div>",
+      "src": "Sources: MU Extension G2029 and G2035; Virginia Cooperative Extension APSC-145; Oklahoma State ch. 34"
+    },
+    {
+      "id": "feed-labor-price",
+      "title": "Spring vs fall calving: feed, labor and calf price at weaning",
+      "html": "<div class=\"prose\"><p>The calving season you pick decides when your feed bill is highest, when you are up at night, and which month your calves hit the sale barn.</p><div class=\"tbl\"><table><thead><tr><th>Factor</th><th>Spring calving</th><th>Fall calving</th></tr></thead><tbody><tr><td>Annual pasture, hay, protein and mineral cost (Oklahoma estimate)</td><td>About $272 a year</td><td>About $313 a year</td></tr><tr><td>Forage eaten</td><td>Baseline</td><td>About 20% more</td></tr><tr><td>Lactation lines up with</td><td>Spring and summer grass</td><td>Winter hay and supplement</td></tr><tr><td>Typical weaning</td><td>October</td><td>8 to 9 months, about mid-July for mature cows</td></tr><tr><td>Weaning weight</td><td>Baseline</td><td>100 to 200 lb heavier when weaned at 8 to 9 months</td></tr><tr><td>Birth weight and calving trouble</td><td>Higher</td><td>Lower birth weight, less dystocia</td></tr><tr><td>Heat stress risk</td><td>Breeding in summer heat</td><td>Very early fall calves born in heat</td></tr></tbody></table></div><p><b>Feed.</b> Fall calving needs a large stockpile of forage or hay to carry lactating cows through winter, says Virginia Cooperative Extension, and feed can reach 63% of annual cow costs. If you calve in the fall, budget winter hay before you switch. The <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/\">bales per cow for winter</a> guide has the math.</p><p><b>Labor.</b> A short, defined calving season concentrates the work into a few weeks of checking cows and frees up the rest of the year. Calving into mild weather also matters: Virginia's example herd lost two calves in a late-winter blizzard in March. Fescue toxicosis can hurt breeding in spring-calving herds, so herds with a lot of fescue often breed better with fall calving.</p><p><b>Calf price.</b> Oklahoma State reports that 400 to 500 lb steer calves typically bring 3% to 4% above the yearly average in March and April, and 2% to 4% below it in October and November. That is the trap of spring calving: most spring-born calves are weaned and sold in the fall, when the auction is full of calves just like them. Fall-born calves weaned the next summer miss that glut, and spring grass lets you keep them longer or add weight first.</p><p>Before you plan a sale, check the current weekly averages on <a href=\"/cattle-prices/\">cattle prices</a> and find a sale barn near you on the <a href=\"/livestock-auctions/\">livestock auctions</a> page. Oklahoma State also suggests at least 20 steer calves per season to capture lot-size price advantages, so a small herd split into two seasons can lose that edge.</p></div>",
+      "src": "Sources: Oklahoma State ch. 34; Virginia Cooperative Extension APSC-145; MU Extension G2029"
+    },
+    {
+      "id": "signs-of-calving",
+      "title": "How to tell if a cow is about to calf",
+      "html": "<div class=\"prose\"><p>No single sign gives you the hour. Watch several together. The timings below come from Oklahoma State's <a href=\"https://extension.okstate.edu/programs/master-cattleman/site-files/docs/beef-cattle-manual/chapter-35.pdf\" target=\"_blank\" rel=\"noopener\">calving time management chapter</a>.</p><div class=\"tbl\"><table><thead><tr><th>Sign</th><th>What you see</th><th>How close to calving</th></tr></thead><tbody><tr><td>Making bag</td><td>Udder fills</td><td>Days to weeks; first-calf heifers may bag up 2 to 3 months early</td></tr><tr><td>Springing</td><td>Vulva relaxes and swells</td><td>Near, but varies widely between cows</td></tr><tr><td>Mucus plug</td><td>Thick mucus string</td><td>About 2 weeks out, but can show weeks earlier</td></tr><tr><td>Relaxed pelvic ligaments</td><td>Tailhead looks more prominent, sunken on each side</td><td>12 to 24 hours; hard to see in cows at body condition 7 or more</td></tr><tr><td>Teats strut</td><td>Teats full and pointing out</td><td>About 24 hours, but unreliable; some strut 2 to 3 days early, some never</td></tr><tr><td>Behavior</td><td>Stops eating, leaves the herd</td><td>About 12 hours</td></tr><tr><td>Stage 1 labor</td><td>Restless, up and down, tail raised or switching, more mucus</td><td>4 to 24 hours</td></tr></tbody></table></div><p>The most useful pair is relaxed ligaments plus a cow off by herself. Check the tailhead area on both sides at each round. When it goes soft and sunken and she walks away from the group, put her where you can watch her.</p><p>Once labor starts, leave her alone. <a href=\"https://beef.unl.edu/calving-problems-when-intervene\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> lists Stage 1 signs as isolating, uneasiness, tail swishing and kicking at the belly. Disturbing a cow in early labor can make her stop, so watch from a distance.</p></div>",
+      "src": "Sources: Oklahoma State ch. 35; Nebraska Extension"
+    },
+    {
+      "id": "stages-of-labor",
+      "title": "Stages of labor in cows and heifers",
+      "html": "<div class=\"prose\"><p>Calving has three stages. Stage 2 starts the moment you see the water bag or feet at the vulva. That is when you start the clock.</p><div class=\"tbl\"><table><thead><tr><th>Stage</th><th>What happens</th><th>Normal length</th><th>Get help if</th></tr></thead><tbody><tr><td>1. Dilation</td><td>Cervix opens, mild contractions</td><td>4 to 24 hours</td><td>Over 8 hours with no water bag or feet (Nebraska)</td></tr><tr><td>2. Delivery</td><td>Water bag, feet, then calf</td><td>About 30 minutes in cows, about 60 minutes in heifers</td><td>No progress after 30 minutes (cow) or 60 minutes (heifer)</td></tr><tr><td>3. Cleaning</td><td>Placenta passes</td><td>Usually within 8 to 12 hours</td><td>Not passed after 12 to 24 hours; do not pull it</td></tr></tbody></table></div><p>Older texts give Stage 2 as 2 to 4 hours. Oklahoma State cites newer research where heifers took about 54 to 55 minutes and mature cows about 22.5 minutes. <a href=\"https://livestock.extension.wisc.edu/articles/three-stages-of-bovine-parturition/\" target=\"_blank\" rel=\"noopener\">UW-Madison Extension</a> gives the same picture: a healthy heifer in normal position usually calves within 1 hour of Stage 2, and a cow within 22 minutes.</p><p>Progress means you see a little more calf with each set of contractions. If contractions stop, or she rests more than 20 minutes after hard pushing, Nebraska Extension treats that as a stalled Stage 2.</p><p>On the placenta, UW-Madison says it should drop within 8 to 12 hours. Nebraska and Wisconsin call it retained after 12 hours; Oklahoma State uses 24. All three say not to pull it out by hand, because that can damage the uterus and hurt the next pregnancy. Call your vet instead.</p></div>",
+      "src": "Sources: Oklahoma State ch. 35; UW-Madison Extension; Nebraska Extension"
+    },
+    {
+      "id": "water-breaks",
+      "title": "How long after a cow's water breaks should she calve?",
+      "html": "<div class=\"prose\"><p>Count from the moment the water bag shows. A mature cow should be making steady progress within 30 minutes, and a heifer within about 60 minutes. Oklahoma State's rule: if a heifer has made little progress one hour after the water bag or feet appear, examine her; for a cow, examine her after 30 minutes with no progress.</p><p>UW-Madison adds a detail about the bag itself. If it is still intact around the calf, labor can run 40 minutes to 1 hour. Once the bag has broken, the calf should come sooner. UW-Madison puts the outside limit at 2 to 5 hours from the water bag to a delivered calf, but most healthy cows and heifers finish well inside the hour.</p><p>Waiting costs more than the calf. In the research Oklahoma State cites, heifers that labored longer than about two hours after the water bag appeared had a 17% lower rebreeding rate. Earlier help improved survival of both cow and calf.</p><p><b>When to call the vet.</b> Call early, not after an hour of pulling:</p><ul><li>Stage 1 runs past 8 hours with no water bag or feet, or she looks exhausted.</li><li>No progress after 30 minutes in a cow or 60 minutes in a heifer.</li><li>Nothing showing at all, a tail only (breech), one leg, a head with no feet, or any position you are not sure of.</li><li>A backward calf whose hocks are not about a hand's width past the vulva with one person pulling. UW-Madison says to stop pulling and call.</li><li>A big calf in a small heifer, or a twisted uterus.</li><li>You can't fix the problem in 20 to 30 minutes (Oklahoma State; Nebraska Extension says 20).</li></ul><p class=\"note\">A hard pull is a job for a veterinarian. Have your vet's number posted in the barn before the first calf is due, and ask them ahead of time what they want you to check before you call.</p></div>",
+      "src": "Sources: Oklahoma State ch. 35; UW-Madison Extension; Nebraska Extension"
+    },
+    {
+      "id": "abortion",
+      "title": "How to tell if a cow is aborting a calf",
+      "html": "<div class=\"prose\"><p>Most abortions are found after the fact. <a href=\"https://beef.unl.edu/beefwatch/2023/investigating-cause-cattle-abortions-when-involve-your-veterinarian-and-what-happens/\" target=\"_blank\" rel=\"noopener\">Nebraska Extension veterinary pathologists</a> define abortion as losing the calf between 6 weeks of pregnancy and calving. Signs they list:</p><ul><li>A dead fetus or small calf found in the pasture or pen.</li><li>Cows open or late bred at pregnancy check, which is often how early losses show up.</li><li>Cows coming back into heat after they were bred. UW-Madison calls a return to estrus strong evidence the cow did not conceive or lost the pregnancy.</li></ul><p>Not every dead calf is an abortion. Nebraska points out that a dead calf with meconium staining or a swollen face, neck or tongue suggests a hard birth nobody saw. Inflated lungs mean the calf breathed after birth.</p><p>How many is too many? Published thresholds run from about 2% to 8%, and the Nebraska authors expect 2 to 2.5% mid to late term abortions in an average herd. Use your own records to set the line.</p><p><b>What to do.</b> <a href=\"https://pubs.nmsu.edu/_b/B228/\" target=\"_blank\" rel=\"noopener\">New Mexico State University Extension</a> gives these steps:</p><ol><li>Call your veterinarian.</li><li>Pen the cow away from the herd if you can.</li><li>Save the fetus and the placenta in a plastic bag and refrigerate them. Do not wash them. If they are already frozen, keep them frozen.</li><li>Wear gloves and a mask, and wash with disinfectant soap afterward. Several of these diseases can also infect people.</li><li>Write down vaccinations, new animals and bulls, and the cow's breeding history for the lab.</li></ol><p>Common causes include BVD, IBR, leptospirosis, trichomoniasis, vibriosis and brucellosis, plus thin cows, pine needles, and stress from storms or working cows late in pregnancy. Many workups never find a cause, but negative tests still rule out the big diseases.</p></div>",
+      "src": "Sources: Nebraska Extension BeefWatch; New Mexico State University B-228; UW-Madison Extension"
+    },
+    {
+      "id": "which-side",
+      "title": "Which side does a cow carry her calf?",
+      "html": "<div class=\"prose\"><p>The right side. Late in pregnancy you can feel the calf by bumping the cow's right flank with a closed fist; <a href=\"https://livestock.extension.wisc.edu/files/2023/06/Determining-Bovine-Pregnancy-Status-June-2023-1.pdf\" target=\"_blank\" rel=\"noopener\">UW-Madison Extension</a> describes feeling the calf's skeleton that way. That fits the anatomy. The rumen, the big first stomach, sits on the left side of the abdomen according to <a href=\"https://extension.missouri.edu/publications/g7701\" target=\"_blank\" rel=\"noopener\">MU Extension</a>, so the left side is taken up with feed.</p><p>So if you are asking what side of the cow the calf is on, look and feel on the right. A cow that looks lopsided to the right in late gestation is normal. A full left side tells you about her rumen fill, not her calf.</p><p>Bumping is a rough check that only works late in pregnancy. For a firm answer, have your veterinarian pregnancy check the cow.</p></div>",
+      "src": "Sources: UW-Madison Extension; MU Extension G7701"
+    },
+    {
+      "id": "birth-weight",
+      "title": "How much do calves weigh at birth?",
+      "html": "<div class=\"prose\"><p>Most beef calves weigh about 65 to 90 lb at birth, depending on breed, sex and the cow. MU Extension guide G2035 lists these breed standard birth weights:</p><div class=\"tbl\"><table><thead><tr><th>Breed</th><th>Heifer calf</th><th>Bull calf</th></tr></thead><tbody><tr><td>Angus</td><td>65 lb</td><td>75 lb</td></tr><tr><td>Hereford</td><td>70 lb</td><td>75 lb</td></tr><tr><td>Shorthorn</td><td>70 lb</td><td>70 lb</td></tr><tr><td>Limousin</td><td>75 lb</td><td>80 lb</td></tr><tr><td>Chianina</td><td>80 lb</td><td>80 lb</td></tr><tr><td>Simmental</td><td>83 lb</td><td>91 lb</td></tr><tr><td>Maine-Anjou</td><td>84 lb</td><td>90 lb</td></tr><tr><td>Charolais</td><td>85 lb</td><td>85 lb</td></tr></tbody></table></div><p>In the same guide, calves out of Hereford and Angus cows aged 4 and older averaged 83.5 lb across 14 sire breeds, from 68.6 lb for Jersey sires to 90.6 lb for Charolais and Maine-Anjou sires.</p><p>Other things that move birth weight:</p><ul><li><b>Sex.</b> Bull calves weigh 5 to 10 lb more than heifer calves and need help 10 to 40% more often.</li><li><b>Age of the dam.</b> Birth weight records for 2-year-olds are adjusted up 8 lb, 3-year-olds 5 lb and 4-year-olds 2 lb, because young cows have lighter calves.</li><li><b>Season.</b> Oklahoma State reports fall-born calves lighter at birth than similar spring-born calves.</li><li><b>Location.</b> A Montana Hereford herd moved to Florida dropped from 81 to 64 lb over 10 years.</li></ul><p>Birth weight is the trait most tied to calving difficulty in heifers. In 2-year-old cows, each extra pound of birth weight raises dystocia by about 2%, and calves that needed help weighed 5 to 7 lb more than those born unassisted. Cutting feed to the heifer does not fix it: in MU's tables, low-energy rations lowered birth weight only a few pounds and did not lower calving trouble. Use a calving-ease bull on heifers instead. For more on breeds, see <a href=\"/learn/cattle-prices/what-type-of-cattle-is-used-for-beef/\">what type of cattle is used for beef</a>.</p></div>",
+      "src": "Source: MU Extension G2035, Calving Difficulty in Beef Cattle"
+    },
+    {
+      "id": "to-sale-barn",
+      "title": "From calving season to sale barn: a worked timeline",
+      "html": "<div class=\"prose\"><p>Here is how one spring-calving season plays out for a herd that sells calves at weaning:</p><div class=\"tbl\"><table><thead><tr><th>Date</th><th>Step</th><th>Why it matters</th></tr></thead><tbody><tr><td>May 22</td><td>Bulls in</td><td>283 days later is March 1</td></tr><tr><td>July 21</td><td>Bulls out after 60 days</td><td>Last calves due about April 30</td></tr><tr><td>Within 90 days of bull turnout</td><td>Pregnancy check</td><td>MU's suggested timing</td></tr><tr><td>March 1 to April 30</td><td>Calving</td><td>Watch for the signs above, call the vet early</td></tr><tr><td>Mid to late October</td><td>Weaning at about 6 to 7 months</td><td>Calves born first are heaviest</td></tr><tr><td>October to November</td><td>Sale</td><td>Often 2 to 4% below the yearly average for 400 to 500 lb steers</td></tr></tbody></table></div><p>The same herd could hold calves past the fall low, precondition them, or switch some cows to fall calving to sell into the spring market. The <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> guide covers weaning age and preconditioning. <a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">How many calves a cow can have</a> explains how calving interval adds up over a cow's life.</p><p>When the calves are ready, use the <a href=\"/learn/cattle-prices/cattle-price-calculator/\">cattle price calculator</a> to turn a price per cwt into dollars per head, and read <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a> before your first sale.</p></div>",
+      "src": "Sources: MU Extension G2029; Oklahoma State ch. 34"
+    }
+  ],
+  "faq": [
+    [
+      "When is calving season for cows?",
+      "Spring calving, February through May, is the usual pattern in Missouri and Oklahoma State guides, and fall calving, usually September and October, is the main alternative. The date is set by when the bulls go in: add about 283 days to bull turnout."
+    ],
+    [
+      "How long after the water bag should a cow calve?",
+      "A mature cow should show steady progress within about 30 minutes of the water bag appearing, and a heifer within about 60 minutes, according to Oklahoma State. If she has not, check her and call your vet if you can't fix the problem in 20 to 30 minutes."
+    ],
+    [
+      "How can you tell a cow will calve in the next day?",
+      "Relaxed pelvic ligaments around the tailhead point to calving within 12 to 24 hours. A cow that stops eating and leaves the herd is usually within about 12 hours. A full udder and swollen vulva mean it is close but not when."
+    ],
+    [
+      "What side of the cow is the calf on?",
+      "The right side. You can feel the calf late in pregnancy by bumping the right flank. The rumen fills the left side of the abdomen."
+    ],
+    [
+      "How much do calves weigh at birth?",
+      "About 65 to 90 lb for most beef breeds. MU Extension lists Angus heifer calves at 65 lb and Charolais calves at 85 lb. Bull calves weigh 5 to 10 lb more than heifers."
+    ]
+  ],
+  "faqTitle": "Calving season questions",
+  "sources": [
+    {
+      "name": "University of Missouri Extension, Jordan Thomas, Calving season considerations for commercial beef cattle operations, G2029 (Mar 2021, reviewed Jul 2026): spring and fall calving months, 283-day gestation, 45 to 60 day breeding period, daily gain, weaning weight example",
+      "url": "https://extension.missouri.edu/publications/g2029"
+    },
+    {
+      "name": "Oklahoma State University, Lalman, Johnson, Stein and Selk, Beef Cattle Manual ch. 34, Choosing a calving season: calving months, feed costs, seasonal calf prices, breeding season cost study, regional breeding results",
+      "url": "https://extension.okstate.edu/programs/master-cattleman/site-files/docs/beef-cattle-manual/chapter-34.pdf"
+    },
+    {
+      "name": "Oklahoma State University, Stein, Moraes and Selk, Beef Cattle Manual ch. 35, Calving time management for beef cows and heifers: signs of calving, stage lengths, when to help, rebreeding after long labor",
+      "url": "https://extension.okstate.edu/programs/master-cattleman/site-files/docs/beef-cattle-manual/chapter-35.pdf"
+    },
+    {
+      "name": "Virginia Cooperative Extension, Benner, Grosse, Ligon and Siegle, Transitioning beef cattle to a defined breeding and calving season, APSC-145 (rev. Jul 2023): 95% in 60 days, feed share of costs, fall forage, weather losses, heifer breeding",
+      "url": "https://pubs.ext.vt.edu/APSC/APSC-145/APSC-145.html"
+    },
+    {
+      "name": "Nebraska Extension, Lindsay Waechter-Mead, Calving problems: when to intervene (Dec 20, 2024): stage lengths, intervention thresholds, 20 minute rule",
+      "url": "https://beef.unl.edu/calving-problems-when-intervene"
+    },
+    {
+      "name": "UW-Madison Division of Extension, Sandy Stuttgen, Three stages of bovine parturition (rev. Dec 11, 2025): Stage 2 timing in heifers and cows, water bag, backward calves, placenta",
+      "url": "https://livestock.extension.wisc.edu/articles/three-stages-of-bovine-parturition/"
+    },
+    {
+      "name": "UW-Madison Division of Extension, Sandy Stuttgen, Determining bovine pregnancy status (updated Jun 2023): right flank bumping, return to estrus",
+      "url": "https://livestock.extension.wisc.edu/files/2023/06/Determining-Bovine-Pregnancy-Status-June-2023-1.pdf"
+    },
+    {
+      "name": "University of Missouri Extension, Weaver and Moseley, Displaced abomasum, G7701 (reviewed Sep 2017): rumen on the left side of the abdomen",
+      "url": "https://extension.missouri.edu/publications/g7701"
+    },
+    {
+      "name": "University of Missouri Extension, William Herring, Calving difficulty in beef cattle, G2035: breed birth weights, sex and dam age effects, birth weight and dystocia",
+      "url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/ansci/g02035.pdf"
+    },
+    {
+      "name": "Nebraska Extension BeefWatch, Hille and Steffen, Investigating the cause of cattle abortions (Nov 1, 2023): definitions, expected rates, signs, samples",
+      "url": "https://beef.unl.edu/beefwatch/2023/investigating-cause-cattle-abortions-when-involve-your-veterinarian-and-what-happens/"
+    },
+    {
+      "name": "New Mexico State University Extension, John Wenzel, Pregnancy loss in beef cattle, B-228 (rev. Dec 2024): causes and what to do after an abortion",
+      "url": "https://pubs.nmsu.edu/_b/B228/"
+    }
+  ],
+  "sourcesNote": "This guide covers normal calving and when to get help. It is not a substitute for your veterinarian. More guides are in <a href=\"/learn/cattle-prices/\">Cattle prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "beef-cows-grazing",
+    "hereford-heifers-pasture",
+    "beef-heifers-rangeland"
+  ],
+  "schema": "Article",
+  "published": "2026-12-15",
+  "modified": "2026-12-15"
+}

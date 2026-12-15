@@ -1,0 +1,153 @@
+{
+  "path": "/learn/cattle-prices/how-to-start-a-beef-cattle-business/",
+  "kind": "article",
+  "kw": "how to start a beef cattle business",
+  "title": "How to Start a Beef Cattle Business: Real Budget Math",
+  "desc": "How to start a beef cattle business: pick cow-calf, stocker or freezer beef, size your land, read extension cow budgets and run the breakeven math.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Start a beef cattle business",
+      "/learn/cattle-prices/how-to-start-a-beef-cattle-business/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "How to start a beef cattle business",
+  "em": "Land, budgets and breakeven math",
+  "h1plain": "How to start a beef cattle business: land, budgets and breakeven math",
+  "lede": "How to start a beef cattle business comes down to four numbers: how many cattle your land carries, what one cow or calf costs you for a year, what you pay for cattle, and what they bring when sold. The University of Tennessee's 2027 budget puts total cost at $1,254 per cow for a 50-cow herd, before land rent. Below are the enterprise choices, land math, extension budgets, buying tips and the feeding margin formula, with every number sourced.",
+  "upd": [
+    "Updated <b>Dec 15, 2026</b>",
+    "From extension and USDA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "steps",
+      "title": "How to start a beef cattle business: the short version",
+      "html": "<div class=\"prose\"><p>Do the steps in this order. It puts the cheap decisions, on paper, before the expensive ones, at the sale barn.</p><ol><li><b>Pick the enterprise.</b> Cow-calf, stocker or backgrounding, finishing, seedstock or freezer beef. Each one buys and sells a different animal, at a different time of year, with different land and cash needs.</li><li><b>Count your grass.</b> Work out how many animal units your land can carry before you price a single cow. The stocking rate section shows the formula.</li><li><b>Build a budget from an extension template.</b> Put your own hay, pasture, vet and labor numbers into it. The Tennessee and Nebraska budgets below are good starting points.</li><li><b>Run the breakeven.</b> Know the most you can pay for an animal and the least you can sell it for before you go to the sale.</li><li><b>Buy, then isolate.</b> Bring new cattle home to a quarantine pen for 30 days, with a vet plan ready.</li><li><b>Keep records from day one.</b> Weights, dates, costs, sale prices. Without them you cannot tell which year made money.</li><li><b>Plan the sale before the purchase.</b> Sale barn, video sale, or direct to customers as freezer beef.</li></ol><p>None of this guarantees a profit. Cattle margins swing with feed costs and the cattle market, and the budgets below show how thin they can get. What the steps do is show you the numbers before you are committed to them.</p></div>"
+    },
+    {
+      "id": "enterprise",
+      "title": "Choose the enterprise: cow-calf, stocker, finishing, seedstock or freezer beef",
+      "html": "<div class=\"prose\"><p>The <a href=\"https://www.ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance\" target=\"_blank\" rel=\"noopener\">USDA Economic Research Service</a> splits beef production into stages. Calves are born on cow-calf operations and are usually weaned at 3 to 7 months. Many then go to a stocker program and graze for 3 to 4 months, or are backgrounded for 90 to 120 days, before a feedlot finishes them. Time in the feedlot ranges from 90 to 300 days.</p><div class=\"tbl\"><table><thead><tr><th>Enterprise</th><th>What you buy</th><th>What you sell</th><th>Main risk</th></tr></thead><tbody><tr><td>Cow-calf</td><td>Bred cows or heifers and a bull</td><td>Weaned calves once a year, plus cull cows</td><td>Calf crop percentage, winter feed cost</td></tr><tr><td>Stocker</td><td>Weaned calves</td><td>Heavier feeder cattle after 3 to 4 months on grass</td><td>Price change between purchase and sale, sickness</td></tr><tr><td>Backgrounding</td><td>Weaned calves</td><td>Feeders after 90 to 120 days on a growing ration</td><td>Cost of gain against value of gain</td></tr><tr><td>Finishing</td><td>Feeder cattle</td><td>Fed cattle for slaughter</td><td>Very tight margin per head, large capital</td></tr><tr><td>Seedstock</td><td>Registered breeding cattle</td><td>Bulls and replacement females to other herds</td><td>Years to build a reputation and records</td></tr><tr><td>Freezer beef</td><td>Feeder calves, or your own calves</td><td>Halves and quarters, or inspected retail cuts</td><td>Processor slots, finding buyers, rules</td></tr></tbody></table></div><p>Scale matters. ERS puts the average beef cow herd at about 47 head. Operations with 100 or more cows are 10.5% of beef operations but hold 60.5% of the beef cows. On the finishing side, feedlots with 1,000 head or more are 7% of feedlots but market about 88% of fed cattle. A newcomer with a few hundred acres is usually starting in cow-calf, stockers or freezer beef, not in finishing for the packer.</p><p>If you are new to these stages, browse our <a href=\"/learn/cattle-prices/\">cattle guides</a> and read <a href=\"/learn/cattle-prices/what-type-of-cattle-is-used-for-beef/\">what type of cattle is used for beef</a> first.</p></div>",
+      "src": "Source: USDA Economic Research Service, Cattle &amp; Beef sector at a glance"
+    },
+    {
+      "id": "land",
+      "title": "How to start a beef cattle farm: land and stocking rate",
+      "html": "<div class=\"prose\"><p>Land sets the size of a cow-calf or stocker business. Oklahoma State Extension's <a href=\"https://extension.okstate.edu/fact-sheets/stocking-rate-determination-on-native-rangeland\" target=\"_blank\" rel=\"noopener\">stocking rate fact sheet</a> uses the animal unit: a 1,000 lb dry cow eating 26 lb of dry forage a day. That is 780 lb a month (one animal unit month, or AUM).</p><p><b>Animals carried = acres x forage lb per acre x use rate ÷ (26 x animal unit equivalent x grazing days)</b></p><p>The use rate is the share of forage that cattle actually eat. Oklahoma State assumes half the standing crop can be removed and half of that is eaten, a 25% harvest efficiency. The rest is trampled, rots, or feeds wildlife and insects.</p><p>Worked example from the fact sheet: 1,000 acres of native range producing 6,360 lb of forage per acre, grazed all year. (1,000 x 6,360 x 0.25) ÷ (26 x 1.0 x 365) = 168 cows. The fact sheet recommends counting a cow as 1.4 animal units to cover her calf, the bulls and replacement heifers. With that, the same land carries about 120 cows (168 ÷ 1.4, our arithmetic), or 8.3 acres per cow. Stockers averaging 700 lb (0.8 animal units) on the same 1,000 acres for a 150-day season come to 509 head, about 2 acres each.</p><p>Improved pasture in a wetter state carries far more. The University of Tennessee 2027 cow-calf budget assumes 2 acres of pasture per cow-calf pair plus 0.9 acres of hay ground per cow (2.5 tons per acre, 2.25 tons fed per cow a year). That is 2.9 acres per cow, or 145 acres for its 50-cow herd. Measure your own forage. For more on this, see <a href=\"/learn/cattle-prices/how-many-acres-per-cow-for-grazing/\">how many acres per cow for grazing</a> and <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/\">how many bales of hay per cow for winter</a>.</p></div>",
+      "src": "Sources: Oklahoma State University Extension NREM-2886; UT Extension D31"
+    },
+    {
+      "id": "costs",
+      "title": "Startup costs and annual cow cost from extension budgets",
+      "html": "<div class=\"prose\"><p>Two recent extension budgets show what one cow costs to keep for a year. They are templates, not quotes. Prices are the authors' assumptions on the date shown.</p><p><b>University of Tennessee, <a href=\"https://solutions.tennessee.edu/publication/D31\" target=\"_blank\" rel=\"noopener\">2027 Cow-Calf Budget</a> (D31, published Dec 2, 2026).</b> 50 cows, 2 bulls, 90% calf crop, 16% of cows culled each year, replacement heifers raised at home.</p><div class=\"tbl\"><table><thead><tr><th>Item (UT 2027 budget)</th><th>Per cow</th><th>50-cow herd</th></tr></thead><tbody><tr><td>Steer calves, 550 lb at $4.00/lb</td><td>$968.00</td><td>$48,400</td></tr><tr><td>Heifer calves, 520 lb at $3.70/lb</td><td>$500.24</td><td>$25,012</td></tr><tr><td>Cull cows, 1,200 lb at $1.65/lb</td><td>$316.80</td><td>$15,840</td></tr><tr><td><b>Total revenue</b></td><td><b>$1,785.04</b></td><td><b>$89,252</b></td></tr><tr><td>Pasture production</td><td>$322.56</td><td>$16,128</td></tr><tr><td>Hay production</td><td>$219.85</td><td>$10,993</td></tr><tr><td>Labor, 8 hr at $15/hr</td><td>$120.00</td><td>$6,000</td></tr><tr><td>Marketing</td><td>$60.43</td><td>$3,022</td></tr><tr><td><b>Total variable expenses</b></td><td><b>$884.83</b></td><td><b>$44,241</b></td></tr><tr><td>Pasture and hay machinery</td><td>$223.16</td><td>$11,158</td></tr><tr><td><b>Total fixed expenses</b></td><td><b>$369.45</b></td><td><b>$18,473</b></td></tr><tr><td><b>Net return to land and management</b></td><td><b>$530.76</b></td><td><b>$26,538</b></td></tr></tbody></table></div><p>Read that last line carefully. Land rent is set at $0, so the $530.76 still has to pay for the land and for you as manager. Rent 145 acres and part of it goes to the landlord.</p><p><b>Nebraska Extension, <a href=\"https://beef.unl.edu/higher-cow-prices-and-input-expenses-are-impacting-annual-cow-costs\" target=\"_blank\" rel=\"noopener\">annual cow cost</a> (Aaron Berger, Oct 1, 2025).</b> This budget charges rented pasture and interest on the cattle themselves:</p><ul><li>Feed per cow unit: $785.89, including $330 of summer pasture and $120 of hay for a mature cow.</li><li>Total operating costs: $1,134.39. Ownership costs: $334.17, including 6% interest on $3,000 of cattle value ($180) and a $6,500 bull spread over 4 years and 30 cows ($54.17).</li><li>Net cost per cow, including the $5.54 net cost of a replacement heifer: $1,474.10.</li><li>Cost per weaned calf: $1,843 at 80% weaning, $1,734 at 85%, $1,638 at 90%.</li></ul><p>Turn that into a breakeven price. A 550 lb calf at 85% weaning has to bring $1,734 ÷ 5.5 cwt = about $315 per cwt just to cover cost (our arithmetic on the Nebraska figure). Compare that with what calves bring at your sale barn on the live <a href=\"/cattle-prices/\">cattle prices</a> page.</p><p><b>Startup cash.</b> Neither budget prices a start from zero. Using their own values, 30 cows at the $3,000 Nebraska cattle value is $90,000, and one $6,500 bull brings it to $96,500, before land, fence, water, a trailer or hay equipment. UT lists unbred purchased heifers at $3,000 a head. Check current bred cow prices at the barns before you plan the loan.</p></div>",
+      "src": "Sources: UT Extension D31 (Dec 2026); Nebraska Extension (Oct 2025)"
+    },
+    {
+      "id": "buying",
+      "title": "Buying your first cattle at a sale barn",
+      "html": "<div class=\"prose\"><p>A sale barn is where most beginners buy, because the price is set in the open and you can watch several sales before you bid. If you have never been to one, read <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a> and find a sale near you in the <a href=\"/livestock-auctions/\">livestock auction directory</a>. Learn to read the sheet too: <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> shows what weight class, frame and price per cwt mean.</p><p>Before sale day, write down your maximum bid per head. For a calf you plan to grow and resell, that is the breakeven purchase price in the feeding section below. For a bred cow, it is whatever the cow-calf budget can carry over her working life.</p><p>Ohio State's <a href=\"https://cfaes.osu.edu/fact-sheet/you-bought-livestock-local-auction-barn-now-what\" target=\"_blank\" rel=\"noopener\">guide for auction purchases</a> (Jan 8, 2026) lists what to do once they are home:</p><ul><li><b>Quarantine 30 days</b>, or longer if your vet says so, in a pen or pasture apart from your herd and ideally downwind. Do their chores last, then change clothes and clean boots.</li><li><b>Water first.</b> Animals may have gone 48 hours or more without drinking through hauling and the sale barn. If one will not drink, offer electrolytes.</li><li><b>Long-stem hay on arrival</b>, and let them eat before turning them out. Move onto grain over about two weeks. Give a loose mineral.</li><li><b>Vaccinate to match your herd</b>, timed with your vet, and only once the animals are healthy. Work out a parasite plan with the vet.</li><li><b>Watch daily</b> for eating, drinking and behavior. A neck-skin pinch that stays tented 3 to 4 seconds signals dehydration.</li><li><b>Tag within seven days</b> with your own permanent ID, and do not remove official tags such as 840 EID tags.</li><li><b>Clean the trailer</b> before it hauls anything else.</li></ul></div>"
+    },
+    {
+      "id": "feeding-math",
+      "title": "How to make money feeding cattle: margin and breakeven math",
+      "html": "<div class=\"prose\"><p>Stocker and backgrounding profit comes from one equation: <b>margin = sale value − purchase cost − cost of gain</b>. Everything else is detail.</p><p>The University of Missouri <a href=\"https://extension.missouri.edu/publications/g462\" target=\"_blank\" rel=\"noopener\">Beef Feeding Profitability Tracker</a> (G462, Jan 2025) walks through one calf, number 83:</p><div class=\"tbl\"><table><thead><tr><th>Item</th><th>Calf #83</th></tr></thead><tbody><tr><td>Bought</td><td>385 lb for $1,254 ($325.71/cwt)</td></tr><tr><td>Days on feed</td><td>120</td></tr><tr><td>Sold</td><td>568 lb for $1,714 ($301.76/cwt)</td></tr><tr><td>Feed, vet and other expenses</td><td>$272</td></tr><tr><td>Sale costs</td><td>$60</td></tr><tr><td>Average daily gain</td><td>183 lb ÷ 120 days = 1.53 lb/day</td></tr><tr><td>Cost of gain</td><td>($272 + $60) ÷ 183 lb = $1.82/lb</td></tr><tr><td>Value of gain</td><td>($1,714 − $1,254) ÷ 183 lb = $2.52/lb</td></tr><tr><td>Profit</td><td>$1,654 net sale − $1,526 cost = $128 a head, 8.38% return</td></tr></tbody></table></div><p>The quick test is value of gain against cost of gain. Here each pound added was worth $2.52 and cost $1.82, so the calf made $0.70 a pound on 183 lb, which is the same $128.</p><p>Notice the price slide. The calf sold for about $24 less per cwt than it cost, because heavier cattle bring less per pound. It still made money because 183 lb of gain was added for less than it was worth.</p><p><b>Breakevens you should know before you bid:</b></p><ul><li><b>Breakeven purchase price</b> = net sale − expenses = $1,654 − $272 = $1,382. Pay more than that for calf #83 and it loses money.</li><li><b>Breakeven sale price</b> = (purchase + expenses + sale costs) ÷ sale weight in cwt = ($1,254 + $272 + $60) ÷ 5.68 = about $279 per cwt (our arithmetic on the Missouri figures).</li></ul><p>Now stress it. If the market drops $20 per cwt by sale day, a 568 lb calf brings $113.60 less, and the $128 profit shrinks to about $14. If gain falls short and the calf sells at 520 lb with the same costs and the same $301.76/cwt, it brings about $1,569, and after $60 of sale costs and $1,526 of cost the profit is about −$17. Small changes flip the result, which is why the Missouri budget update for 2026 showed backgrounding with possible losses. Try your own numbers in the <a href=\"/learn/cattle-prices/cattle-price-calculator/\">cattle price calculator</a>, and see <a href=\"/learn/cattle-prices/what-is-cattle-feeding/\">what cattle feeding is</a> for daily intake math.</p></div>",
+      "src": "Source: University of Missouri Extension G462 (Jan 2025)"
+    },
+    {
+      "id": "freezer-beef",
+      "title": "Freezer beef: selling direct to customers",
+      "html": "<div class=\"prose\"><p>Direct sales can pay more per head than the sale barn, but the rules decide how you can sell. Oklahoma State's <a href=\"https://extension.okstate.edu/fact-sheets/helping-consumers-understand-custom-exempt-beef\" target=\"_blank\" rel=\"noopener\">custom-exempt fact sheet</a> (AGEC-284) explains the common route. You sell a live animal, or a share of one, and ownership passes to the buyers before harvest. The processor cuts and wraps it for them, the packages carry a \"not for resale\" label, and the meat cannot be sold as individual cuts. Penn State Extension adds that <a href=\"https://extension.psu.edu/starting-a-freezer-beef-business\" target=\"_blank\" rel=\"noopener\">meat sold by the cut</a> must come from an animal harvested under USDA inspection, and that a bill of sale should be written when the customer buys the animal or share.</p><p><b>Yield math to explain to buyers</b> (Oklahoma State figures):</p><ul><li>Hot carcass weight is typically 60 to 64% of live weight.</li><li>Chilling takes off another 2 to 5%, mostly water.</li><li>Example: a 1,000 lb steer at 63% gives 630 lb hot, about 605 lb cold after 4% shrink. A half is about 302 lb of carcass, before bone and fat trim.</li><li>At $2,100 for the animal, the beef costs the buyer about $3.47 per lb of cold carcass before processing fees.</li><li>Processing takes 1 to 3 weeks, and processors have little freezer space, so buyers must pick up on time.</li></ul><p>Book processor dates early and know your full cost: feeder calf value, feed, trucking, marketing and your time. Penn State's advice is to compare the result with selling at the sale barn, which can turn out to be the better deal.</p></div>",
+      "src": "Sources: Oklahoma State University Extension AGEC-284; Penn State Extension"
+    },
+    {
+      "id": "records-marketing",
+      "title": "Records and marketing: how to make money with beef cattle year after year",
+      "html": "<div class=\"prose\"><p>Records are how you find out whether you made money and why. The Missouri tracker needs only a few numbers per animal: purchase date, weight and price; every expense; sale date, weight, price and sale costs. From those you get average daily gain, cost of gain, value of gain and profit per head.</p><div class=\"tbl\"><table><thead><tr><th>Record</th><th>Why it pays</th></tr></thead><tbody><tr><td>ID tag, purchase date, weight, price</td><td>Gives each animal a starting point for gain and profit</td></tr><tr><td>Feed, hay and mineral bought or fed</td><td>Largest cost in both extension cow budgets</td></tr><tr><td>Vet, vaccines, death loss</td><td>Shows which source of cattle costs you more</td></tr><tr><td>Calving and weaning dates and weights</td><td>Calf crop % drives cost per calf ($1,843 vs $1,638 in the Nebraska budget)</td></tr><tr><td>Sale weight, price, commission, trucking</td><td>Turns gross sale into net sale for the breakeven</td></tr></tbody></table></div><p>For marketing, the sale barn is the default for calves, feeders and <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">cull cows</a>. Marketing ran $60.43 a cow in the Tennessee budget. Weaning time also matters: see <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a>. Before you haul, check the latest USDA prices for your weight class on <a href=\"/cattle-prices/\">cattle prices</a> or your state page, such as <a href=\"/cattle-prices/texas/\">Texas</a>, <a href=\"/cattle-prices/oklahoma/\">Oklahoma</a> or <a href=\"/cattle-prices/missouri/\">Missouri</a>.</p><p>How to make money on beef cattle comes back to three levers you control: cost per cow (grass and hay you raise cheaply), pounds sold per cow (calf crop and weaning weight), and when and where you sell. Price you cannot control, so the budget has to work at a lower price than today's.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How much money do you need to start a beef cattle business?",
+      "Using values from the Nebraska and Tennessee extension budgets, 30 cows at $3,000 plus a $6,500 bull is about $96,500 in cattle alone. Land, fence, water, hay equipment and a trailer come on top. Stockers need less land but the full purchase cost up front each season."
+    ],
+    [
+      "How do you make money with beef cattle?",
+      "By selling cattle for more than they cost to buy or raise. In the Tennessee 2027 budget, a 50-cow herd returns $530.76 per cow to land and management with rent set at zero. In the Missouri feeding example, a calf earned $128 because each pound of gain cost $1.82 and was worth $2.52."
+    ],
+    [
+      "How many acres do you need to start beef cattle farming?",
+      "It depends on forage. Tennessee's budget uses 2.9 acres per cow for pasture and hay on improved grass. Oklahoma State's native range example works out to about 8.3 acres per cow once calves and bulls are counted."
+    ],
+    [
+      "What is the most profitable beef cattle business for a beginner?",
+      "No enterprise is reliably the most profitable. Cow-calf ties up land and capital for years; stockers and backgrounders turn over faster but live on the gap between value of gain and cost of gain, which Missouri's 2026 budgets showed could be negative. Run the breakeven for each with your own costs."
+    ],
+    [
+      "Can you sell beef from your own cattle?",
+      "Yes. Under custom-exempt rules you sell the live animal or a share before harvest, and the meat is labeled not for resale. To sell individual cuts, the animal has to be harvested under USDA inspection."
+    ]
+  ],
+  "faqTitle": "Starting a beef cattle business: questions",
+  "sources": [
+    {
+      "name": "University of Tennessee Extension, Griffith and Bowling, 2027 Cow-Calf Budget, D31 (Dec 2, 2026): revenue, costs, acres per cow",
+      "url": "https://solutions.tennessee.edu/publication/D31"
+    },
+    {
+      "name": "Nebraska Extension, Aaron Berger, Higher cow prices and input expenses are impacting annual cow costs (Oct 1, 2025): annual cow cost, cost per weaned calf",
+      "url": "https://beef.unl.edu/higher-cow-prices-and-input-expenses-are-impacting-annual-cow-costs"
+    },
+    {
+      "name": "University of Missouri Extension, Hopkins and Kientzy, Beef Feeding Profitability Tracker, G462 (Jan 2025): cost of gain, value of gain, breakeven",
+      "url": "https://extension.missouri.edu/publications/g462"
+    },
+    {
+      "name": "Oklahoma State University Extension, Bidwell, Elmore and Hickman, Stocking Rate Determination on Native Rangeland, NREM-2886 (Mar 2017): animal unit, stocking rate examples",
+      "url": "https://extension.okstate.edu/fact-sheets/stocking-rate-determination-on-native-rangeland"
+    },
+    {
+      "name": "Oklahoma State University Extension, Helping Consumers Understand Custom-Exempt Meat Sales, AGEC-284: custom-exempt rules, carcass yield",
+      "url": "https://extension.okstate.edu/fact-sheets/helping-consumers-understand-custom-exempt-beef"
+    },
+    {
+      "name": "Penn State Extension, Starting a freezer beef business (updated June 30, 2025): inspected vs custom-exempt sales, steps",
+      "url": "https://extension.psu.edu/starting-a-freezer-beef-business"
+    },
+    {
+      "name": "Ohio State University CFAES, You bought livestock at the local auction barn. Now what? ANR-0215 (Jan 8, 2026): quarantine and arrival care",
+      "url": "https://cfaes.osu.edu/fact-sheet/you-bought-livestock-local-auction-barn-now-what"
+    },
+    {
+      "name": "USDA Economic Research Service, Cattle &amp; Beef sector at a glance: production stages, herd and feedlot size",
+      "url": "https://www.ers.usda.gov/topics/animal-products/cattle-beef/sector-at-a-glance"
+    },
+    {
+      "name": "University of Missouri Extension, Updated budgets show improved cow-calf outlook for 2026 (Dec 22, 2025): 2026 backgrounding outlook",
+      "url": "https://extension.missouri.edu/news/updated-budgets-show-improved-cow-calf-outlook-for-2026"
+    }
+  ],
+  "sourcesNote": "Budget figures are the authors' assumptions on the dates shown, not current prices. For live auction prices see <a href=\"/cattle-prices/\">Cattle prices</a>; more guides are in <a href=\"/learn/cattle-prices/\">Cattle prices guides</a>.",
+  "images": [
+    "cattle-auction-sale-ring",
+    "longhorn-cattle-texas",
+    "feeder-cattle-feedlot-texas"
+  ],
+  "schema": "Article",
+  "published": "2026-12-15",
+  "modified": "2026-12-15"
+}

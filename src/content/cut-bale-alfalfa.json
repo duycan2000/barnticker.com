@@ -1,0 +1,173 @@
+{
+  "path": "/learn/hay-prices/when-to-cut-alfalfa-for-hay/",
+  "kind": "article",
+  "kw": "when to cut alfalfa for hay",
+  "title": "When to Cut Alfalfa for Hay: Bud Stage, Bale at 18%",
+  "desc": "When to cut alfalfa for hay: bud to 10% bloom, 32 to 45 days apart, no cuts in the fall rest period. Then bale at 18 to 20% moisture or less, by bale type.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Hay prices",
+      "/learn/hay-prices/"
+    ],
+    [
+      "When to cut alfalfa",
+      "/learn/hay-prices/when-to-cut-alfalfa-for-hay/"
+    ]
+  ],
+  "kick": "HAY PRICES GUIDE",
+  "h1": "When to cut alfalfa for hay, and when to bale it",
+  "h1plain": "When to cut alfalfa for hay, and when to bale it",
+  "lede": "When to cut alfalfa for hay: between the bud stage and 10% bloom, then every 32 to 45 days, with the last regular cut in early September and no cutting from about mid-September to mid-October. Bale it once it dries to about 18 to 20% moisture for small squares and 18% or less for big bales. Below are the first-cutting PEAQ method, cutting intervals, fall rules, moisture targets by bale type and the field tests that tell you the hay is ready.",
+  "upd": [
+    "Updated <b>Dec 15, 2026</b>",
+    "Prices from USDA AMS reports",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "layout": "doc",
+  "sections": [
+    {
+      "id": "bud-vs-bloom",
+      "title": "When to cut alfalfa for hay: bud vs 10% bloom",
+      "html": "<div class=\"prose\"><p>Cut alfalfa for hay by growth stage, not by the calendar. <a href=\"https://extension.missouri.edu/publications/g4575\" target=\"_blank\" rel=\"noopener\">University of Missouri Extension</a> recommends harvesting alfalfa between the bud stage and one-tenth bloom, when the plants are not under drought or other stress. That window is the trade point between tonnage and feed value.</p><p>Every day past bud adds yield and takes away quality. In UC Davis trials, alfalfa put on 65 to 221 lb of dry matter per acre per day between pre-bud and full bloom, and yield can double over that stretch. Meanwhile leaves, the most digestible part, fall from up to 70% of the plant to 40 to 45% by mid-bloom. Missouri's numbers show what that costs: alfalfa-grass hay cut at late bud to early bloom runs about 65% TDN and 18% protein, but cut at half bloom or later it drops to 48 to 50% TDN and 12% protein. Waiting 10 days past the right stage can cost about 20% of the TDN and 40% of the protein.</p><p>So the right stage depends on who eats the hay:</p><ul><li><b>Dairy-quality hay:</b> cut at late bud at the latest, per <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8299HarvestStrategies-reg.pdf\" target=\"_blank\" rel=\"noopener\">UC Agriculture and Natural Resources</a>.</li><li><b>Beef cows or horses:</b> UC says 10 to 30% bloom is fine and gets you more tons.</li><li><b>Maximum tons:</b> yield often peaks around 50% bloom, but protein and TDN are well down by then.</li></ul><p>Judge the stage from several spots in the field, not just the edge by the gate.</p><p>If you sell hay, the stage is money. UC found the California price spread between top and bottom quality categories ran about $45 a ton. Buyers judge alfalfa by leafiness, color and stem size, which our <a href=\"/learn/hay-prices/what-does-alfalfa-hay-look-like/\">alfalfa hay quality guide</a> walks through, and you can check what each grade is bringing on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> page.</p></div>",
+      "src": "Sources: University of Missouri Extension G4575; UC ANR Publication 8299"
+    },
+    {
+      "id": "first-cutting",
+      "title": "When is the best time to cut alfalfa hay for first cutting?",
+      "html": "<div class=\"prose\"><p>First cutting is the hardest call because the whole field matures at once and the crop is big. <a href=\"https://crops.extension.iastate.edu/cropnews/2025/05/estimating-first-crop-alfalfa-harvest-using-peaq\" target=\"_blank\" rel=\"noopener\">Iowa State University Extension</a> notes the first harvest can be about 40% of the year's total yield. The old rule was to cut around Memorial Day weekend, but Iowa State calls that less reliable as springs warm. The better tool is PEAQ, Predictive Equations for Alfalfa Quality, developed at the University of Wisconsin. It estimates relative feed value (RFV) from the height and stage of the tallest stems.</p><ol><li>Pick a representative 2-square-foot area of the field.</li><li>Find the most mature stem and note its stage: vegetative, bud or flower.</li><li>Straighten the tallest stem and measure from the soil surface to the stem tip, not the leaf tip.</li><li>Read the RFV from the PEAQ chart.</li><li>Repeat in five spots and average.</li><li>Subtract 15 to 25 RFV points for harvest losses, depending on whether you are making haylage or hay.</li><li>Weigh the result against your livestock's needs, drying conditions and the forecast before you pick a day.</li></ol><div class=\"tbl\"><table><thead><tr><th>Tallest stem</th><th>Late vegetative</th><th>Bud</th><th>Flower</th></tr></thead><tbody><tr><td>16 in</td><td>237</td><td>225</td><td>210</td></tr><tr><td>24 in</td><td>190</td><td>181</td><td>170</td></tr><tr><td>30 in</td><td>163</td><td>156</td><td>147</td></tr><tr><td>40 in</td><td>129</td><td>124</td><td>118</td></tr></tbody></table></div><p>Iowa State's targets: lactating dairy cows need RFV of 140 or more, and cow-calf herds about 125. Standing RFV typically drops 3 to 5 points a day.</p><p>Worked example: your tallest stems average 30 inches and are at bud, so the chart reads 156. Take off 15 to 25 points for harvest losses and the hay you store comes out around 131 to 141. That is already at the dairy line. At 3 to 5 points a day, a field at 156 standing RFV passes 140 in roughly three to five days. For a beef herd you have more room; the stored hay stays above 125 for a few more days.</p><p>PEAQ and scissors-clip predictions do not include harvest and storage losses, which <a href=\"https://extension.sdstate.edu/alfalfa-harvest-timing-and-objectives\" target=\"_blank\" rel=\"noopener\">South Dakota State University Extension</a> puts at 10 to 15%. Plan for them before you count on a number.</p></div>",
+      "sub": "Use stem height and stage (PEAQ) instead of a fixed date",
+      "src": "Source: Iowa State University Extension, May 6, 2025"
+    },
+    {
+      "id": "days-between-cuttings",
+      "title": "When do you cut alfalfa hay after first cutting? Days between cuttings",
+      "html": "<div class=\"prose\"><p>After first cutting, the interval between harvests sets both quality and how long the stand lasts. SDSU Extension describes two systems used in the northern Plains:</p><ul><li><b>Quality system:</b> cut at late bud on a 32 to 35 day interval until late August or early September.</li><li><b>Tonnage system:</b> cut first crop near full bloom, then every 40 to 45 days until late August or early September. This usually gives three cuts.</li></ul><p>Frequent cutting gives better feed at reasonable yields but wears the stand down faster. Longer intervals give more tons and longer stand life with lower quality. In irrigated California, where the season is long, UC Davis ran the same trade-off out over three years:</p><div class=\"tbl\"><table><thead><tr><th>Stage at harvest</th><th>Days between cuts</th><th>Cuts per year</th><th>Yield, tons/acre</th><th>Weeds</th></tr></thead><tbody><tr><td>Pre-bud</td><td>21</td><td>9 to 10</td><td>7.5</td><td>48%</td></tr><tr><td>Mid-bud</td><td>25</td><td>8 to 9</td><td>8.8</td><td>54%</td></tr><tr><td>10% bloom</td><td>29</td><td>7</td><td>9.9</td><td>8%</td></tr><tr><td>50% bloom</td><td>33</td><td>6 to 7</td><td>11.4</td><td>0%</td></tr><tr><td>100% bloom</td><td>37</td><td>5 to 6</td><td>11.6</td><td>0%</td></tr></tbody></table></div><p>The weed column is the warning. Cutting at pre-bud or mid-bud every three weeks left about half the stand in weeds, because the alfalfa never rebuilt its root reserves. UC notes regrowth runs on those reserves for about two weeks after cutting, until new shoots reach 6 to 8 inches. Ohio State adds that cutting every 30 days or less keeps plants from fully refilling their reserves.</p><p>Two more details from UC help at the mower. Leave 2 to 4 inches of stubble; Wisconsin data in the same publication showed each extra inch above 2 inches cost about half a ton per acre per year. And if you can, cut in the afternoon, which UC says can add 1 to 1.5 points of TDN.</p></div>",
+      "src": "Sources: SDSU Extension; UC ANR Publication 8299"
+    },
+    {
+      "id": "fall-cutting",
+      "title": "Fall cutting and the rest period",
+      "html": "<div class=\"prose\"><p>The last cutting of the year is where stands get hurt. Alfalfa uses late summer and fall to store carbohydrates in the roots for winter. <a href=\"https://agcrops.osu.edu/newsletter/corn-newsletter/2022-31/autumn-forage-harvest-management\" target=\"_blank\" rel=\"noopener\">Ohio State University Extension</a> advises taking the last regular cut in early September and not cutting from about mid-September to mid-October, the fall rest period, when plants are rebuilding those reserves. Ohio's Agronomy Guide gives last regular harvest dates of September 7 in northern Ohio, September 12 in central Ohio and September 15 in southern Ohio.</p><p>The rule behind those dates uses growing degree days (GDD) between the last cut and a killing freeze, which Ohio State defines as 25°F for several hours:</p><ul><li><b>Safe early:</b> cut with at least 500 GDD (base 5°C) left before a killing freeze, so the plants regrow and refill their roots.</li><li><b>Safe late:</b> cut with fewer than 200 GDD (base 5°C) left, so the plants cannot regrow enough to drain the roots.</li><li><b>Risky:</b> anything in between.</li></ul><p>Watch the units. <a href=\"https://cropsandsoils.extension.wisc.edu/articles/managing-fall-alfalfa-cutting-for-persistence\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> points out that 500 and 200 are Celsius-based numbers that were often misquoted as Fahrenheit. In base 41°F units the same thresholds are more than 900 GDD or fewer than 360 GDD before a killing frost. Wisconsin's free Alfalfa Cutting Tool projects GDD and frost odds for your location.</p><p>The conservative option is to wait for the killing freeze and then take the last cut. Ohio State says cutting in late October, before a true killing frost, usually triggers little regrowth and little root drain, though it still carries some risk of frost heaving. A fourth or fifth cutting inside the rest period is riskier than a third. Further south, UC found one or two late fall or winter harvests in the Imperial Valley did no harm as long as cuts were at least 45 days apart.</p></div>",
+      "src": "Sources: Ohio State University Extension; University of Wisconsin Extension"
+    },
+    {
+      "id": "baling-moisture",
+      "title": "When to bale alfalfa hay: what moisture should hay be baled at?",
+      "html": "<div class=\"prose\"><p>Bale when the hay reaches the moisture its bale type can tolerate. Bigger, denser bales hold heat and lose moisture slowly, so they need drier hay. Here are the targets from Ohio State and Missouri Extension:</p><div class=\"tbl\"><table><thead><tr><th>Package</th><th>Bale at</th><th>Source</th></tr></thead><tbody><tr><td>Small square bales</td><td>18 to 20% moisture (Missouri: under 22%)</td><td>Ohio State; Missouri</td></tr><tr><td>Large round bales</td><td>18% or less</td><td>Ohio State; Missouri</td></tr><tr><td>Large square bales</td><td>under 17%</td><td>Ohio State</td></tr><tr><td>Hay treated with propionic acid</td><td>up to 26% small squares and rounds, up to 23% large squares</td><td>Ohio State</td></tr><tr><td>Wrapped baleage</td><td>45 to 60% moisture</td><td>Ohio State</td></tr><tr><td>Haylage</td><td>50 to 70% moisture, by storage structure</td><td>Ohio State</td></tr></tbody></table></div><p>Missouri says hay baled at 28% moisture can lose up to a third of its feeding value, and hay baled above 22% should sit at least 30 days before it is stacked several layers deep. Forage keeps heating to some extent until it is under 15% moisture. Heating can build to a fire 4 to 10 weeks after baling; our <a href=\"/learn/hay-prices/why-do-hay-bales-catch-fire-when-wet/\">hay bale fire guide</a> covers temperature checks and what to do with a hot stack.</p><p>Too dry has its own cost. Missouri measured dry matter losses of 10 to 25%, about 15% on average, from raking and baling dry hay, and most of it is leaves. Virginia Tech says hay baled under 15% moisture loses more protein and TDN. With alfalfa that leaf loss is the expensive part of the crop.</p><p>To keep leaves on: lay the hay in a wide swath, about 70% of the cut width per <a href=\"https://agcrops.osu.edu/newsletter/corn-newsletter/2022-14/forage-harvest-management-speed-drying-and-store-high-quality\" target=\"_blank\" rel=\"noopener\">Ohio State</a>, and rake or merge it the next morning while it is still 40 to 60% moisture. If the hay is crisp by afternoon, wait for evening humidity to come up, as Virginia Tech suggests, so the leaves soften before the baler picks them up. Under good conditions dry hay takes about three to five days in the field, compared with about 24 hours to cure for wrapped baleage. If the forecast will not give you that, <a href=\"/learn/hay-prices/why-are-hay-bales-wrapped-in-plastic/\">wrapping wetter bales</a> is the fallback.</p></div>",
+      "src": "Sources: Ohio State University Extension; University of Missouri Extension G4575; Virginia Cooperative Extension 442-106"
+    },
+    {
+      "id": "dry-enough",
+      "title": "How to tell if hay is dry enough to bale",
+      "html": "<div class=\"prose\"><p>Use a quick hand test in the field, then confirm with a number. <a href=\"https://pubs.ext.vt.edu/442/442-106.html\" target=\"_blank\" rel=\"noopener\">Virginia Cooperative Extension</a> describes the twist test: twist a handful of hay tightly and let go. If it springs open and fluffs out, it is ready. If it stays wadded or untwists slowly, it is too wet. If it is brittle and falls apart, it is too dry.</p><p><a href=\"https://dairy.osu.edu/newsletter/buckeye-dairy-news/volume-22-issue-2/determining-forage-moisture-content\" target=\"_blank\" rel=\"noopener\">Ohio State dairy specialists</a> reprint a feel guide that adds stem scraping, useful because alfalfa stems dry slower than the leaves:</p><div class=\"tbl\"><table><thead><tr><th>Moisture</th><th>What you see and feel</th></tr></thead><tbody><tr><td>30 to 40%</td><td>Leaves rustle. Juice comes out of stems scraped with a thumbnail or knife, or with effort by twisting.</td></tr><tr><td>25 to 30%</td><td>Hay rustles. A twisted bundle snaps with difficulty, no surface moisture. Thick stems release moisture when scraped with a thumbnail.</td></tr><tr><td>20 to 25%</td><td>Hay rustles readily. A twisted bundle snaps easily, leaves may shatter, a few juicy stems remain.</td></tr><tr><td>15 to 20%</td><td>Hay fractures easily and snaps when twisted. Juice is hard to extrude.</td></tr></tbody></table></div><p>Hand tests take practice. For a real number, use the microwave method, which Ohio State says is accurate within 1 to 2% and takes about 20 minutes:</p><ol><li>Cut a sample into pieces no longer than 1 inch.</li><li>Weigh a microwave-safe plate with a paper towel. That is the plate weight.</li><li>Spread about 100 g of hay on it and weigh again. That is the initial weight.</li><li>Put a 10 to 12 oz mug of water in a corner of the microwave and heat the sample on high for 3 minutes, then weigh.</li><li>Change the water, heat 2 more minutes, weigh. Keep going in shorter bursts until the weight changes by 1 g or less. That is the final weight. Short bursts matter: dry hay can catch fire.</li></ol><p><b>Moisture % = (initial weight − final weight) ÷ (initial weight − plate weight) x 100</b></p><p>Example: plate 200 g, plate plus hay 300 g, final 280 g. (300 − 280) ÷ (300 − 200) x 100 = 20% moisture. That is fine for small squares but too wet for large rounds or large squares without a preservative.</p><p>Electronic probe testers read instantly, but Ohio State puts their accuracy at about ±5%, and they perform poorly in windrows. Packing a grab sample tightly into a PVC tube and probing at several depths helps. <a href=\"https://cropwatch.unl.edu/techniques-using-hay-moisture-testers\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> warns that dense spots, wiggling the probe, probing at an angle and dew on the hay all change the reading, and that it is risky to trust the numbers blindly. Missouri adds that stab-type meters tend to read high in dense bales. Heat-type testers take 25 to 35 minutes and come within 3% of oven-dried samples. Whatever you use, take several samples from the top, middle and bottom of the windrow in different parts of the field and average them.</p></div>",
+      "src": "Sources: Virginia Cooperative Extension 442-106 (reviewed Nov 2025); Ohio State Buckeye Dairy News; Nebraska Extension"
+    },
+    {
+      "id": "preservatives",
+      "title": "Baling alfalfa a little wet: preservative rates",
+      "html": "<div class=\"prose\"><p>When the hay is close but rain is coming, a propionic acid preservative can let you bale a few points wetter. Missouri Extension gives these rates for propionic or propionic-acetic acid:</p><div class=\"tbl\"><table><thead><tr><th>Bale moisture</th><th>Acid per ton of hay</th></tr></thead><tbody><tr><td>20 to 24%</td><td>10 lb</td></tr><tr><td>25 to 29%</td><td>20 lb</td></tr><tr><td>30 to 35%</td><td>30 lb</td></tr></tbody></table></div><p>Missouri also says hay at 20% moisture can be made safely without any preservative, and lactic-acid bacteria products are limited to hay under 25%. Ohio State is more cautious at the wet end: acid products work best below 25%, are less dependable at 25 to 30%, and do not work above 30%. Apply with calibrated equipment so every flake gets treated, use buffered products to cut corrosion, and feed treated hay within a year, since the effect wears off. A preservative does not guarantee a bale will not heat, so still check stacks.</p><p>Example: 40 tons of round bales at 22% moisture need about 10 x 40 = 400 lb of acid. Whether that pays depends on what the hay is worth, which is why Missouri notes preservatives make more sense on alfalfa than on low-value grass hay.</p></div>",
+      "src": "Sources: University of Missouri Extension G4575; Ohio State University Extension"
+    },
+    {
+      "id": "bale-weight-price",
+      "title": "How much does a bale of alfalfa hay weigh, and how much is a roll of alfalfa hay?",
+      "html": "<div class=\"prose\"><p>A round bale's weight depends on size and how tight it was packed. <a href=\"https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh\" target=\"_blank\" rel=\"noopener\">Missouri Extension</a> estimates dry matter weights like these:</p><div class=\"tbl\"><table><thead><tr><th>Round bale (width x height)</th><th>Loose, 9 lb/ft³</th><th>Tight, 12 lb/ft³</th></tr></thead><tbody><tr><td>4x5</td><td>710 lb</td><td>940 lb</td></tr><tr><td>5x5</td><td>880 lb</td><td>1,180 lb</td></tr><tr><td>5x6</td><td>1,270 lb</td><td>1,700 lb</td></tr></tbody></table></div><p>Those are dry matter weights; hay on a scale also carries its 15 to 18% water. <a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">Texas A&amp;M AgriLife</a> uses 880 lb for a 4x5, 1,100 lb for a 5x5 and 1,584 lb for a 5x6. For the full chart and how to weigh your own, see <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale of hay weighs</a>.</p><p>A roll of alfalfa is priced by the ton at auction, so convert: price per bale = $/ton x bale weight ÷ 2,000. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton, so a 1,100 lb roll was worth about {{rvAlfBale1100}}. At {{dkName}} on {{dkDate}} the average was {{dkAlfRound}} a ton, about {{dkAlfBale1100}} a roll, and at {{psName}} on {{psDate}} it was {{psAlfRound}} a ton, about {{psAlfBale1100}}.</p><p>Cutting stage and baling moisture show up in those prices. Within one sale, Rock Valley alfalfa rounds ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton, and much of that spread is leaf, color and test results. Current averages are on the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> page. If you are weighing whether to put up your own, start with <a href=\"/learn/hay-prices/how-to-make-hay/\">how to make hay</a> and <a href=\"/learn/hay-prices/how-to-plant-alfalfa-hay/\">how to plant alfalfa</a>.</p></div>",
+      "sub": "Live USDA Market News averages, large round alfalfa bales",
+      "src": "Sources: Missouri Extension; Texas A&amp;M AgriLife; USDA AMS Market News"
+    }
+  ],
+  "faq": [
+    [
+      "When is the best time to cut alfalfa hay?",
+      "Between bud and 10% bloom for most hay, per University of Missouri Extension. Dairy hay should be cut by late bud; beef cow and horse hay can wait to 10 to 30% bloom for more tons, according to UC Davis. For first cutting, measure stem height and stage with PEAQ rather than going by date."
+    ],
+    [
+      "How many days between alfalfa cuttings?",
+      "SDSU Extension gives 32 to 35 days for a quality system cut at late bud and 40 to 45 days for a high-tonnage system. Cutting every 30 days or less keeps plants from refilling their root reserves, according to Ohio State."
+    ],
+    [
+      "What moisture should hay be baled at?",
+      "About 18 to 20% for small squares, 18% or less for large rounds and under 17% for large squares, per Ohio State. Wrapped baleage goes at 45 to 60% moisture. Missouri says small squares must be under 22%."
+    ],
+    [
+      "How do you tell if hay is dry enough to bale?",
+      "Twist a handful tightly. If it snaps and springs open, it is close to ready; if it stays wadded or juice comes from scraped stems, it is too wet. Confirm with a microwave test or a moisture tester, averaging several samples."
+    ],
+    [
+      "When should the last cutting of alfalfa be?",
+      "Ohio State advises a last regular cut in early September and no cutting from about mid-September to mid-October. Cut with at least 500 GDD (base 5°C, or 900 base 41°F) left before a killing freeze, or wait until fewer than 200 (360 base 41°F) remain or a killing freeze has passed."
+    ]
+  ],
+  "faqTitle": "Alfalfa cutting and baling questions",
+  "sources": [
+    {
+      "name": "University of Missouri Extension, G4575 Making and Storing Quality Hay (reviewed July 2026): cutting stage, TDN and protein by stage, baling moisture, leaf loss, preservative rates",
+      "url": "https://extension.missouri.edu/publications/g4575"
+    },
+    {
+      "name": "UC ANR Publication 8299, Orloff and Putnam, Harvest Strategies for Alfalfa (2007): stage by livestock class, yield per day, harvest interval trial, stubble height, afternoon cutting, winter cuts",
+      "url": "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8299HarvestStrategies-reg.pdf"
+    },
+    {
+      "name": "SDSU Extension, Sara Bauder, Alfalfa Harvest Timing and Objectives (updated June 6, 2022): quality and tonnage cutting systems, harvest losses",
+      "url": "https://extension.sdstate.edu/alfalfa-harvest-timing-and-objectives"
+    },
+    {
+      "name": "Iowa State University Extension, Shelby Gruss, Estimating the First-Crop Alfalfa Harvest using PEAQ (May 6, 2025): PEAQ steps and chart, RFV targets",
+      "url": "https://crops.extension.iastate.edu/cropnews/2025/05/estimating-first-crop-alfalfa-harvest-using-peaq"
+    },
+    {
+      "name": "Ohio State University Extension, Mark Sulc, Autumn Forage Harvest Management (C.O.R.N. 2022-31): fall rest period, GDD rule, Ohio last-cut dates",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2022-31/autumn-forage-harvest-management"
+    },
+    {
+      "name": "University of Wisconsin Extension, Scott Newell, Managing fall alfalfa cutting for persistence: GDD thresholds in base 41°F",
+      "url": "https://cropsandsoils.extension.wisc.edu/articles/managing-fall-alfalfa-cutting-for-persistence"
+    },
+    {
+      "name": "Ohio State University Extension, Forage Harvest Management to Speed Drying and Store High Quality Forage (C.O.R.N. 2022-14): moisture by package, swath width, raking moisture, preservatives",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2022-14/forage-harvest-management-speed-drying-and-store-high-quality"
+    },
+    {
+      "name": "Virginia Cooperative Extension 442-106, Grisso and Fike, Determining Forage Moisture Concentration (reviewed Nov 2025): twist test, meters, baling too dry",
+      "url": "https://pubs.ext.vt.edu/442/442-106.html"
+    },
+    {
+      "name": "Ohio State Buckeye Dairy News Vol. 22 Issue 2, Lewandowski, Hartschuh and Sulc, Determining Forage Moisture Content: feel guide, microwave method, tester accuracy",
+      "url": "https://dairy.osu.edu/newsletter/buckeye-dairy-news/volume-22-issue-2/determining-forage-moisture-content"
+    },
+    {
+      "name": "Nebraska Extension, Bruce Anderson, Techniques for Using Hay Moisture Testers (June 26, 2009)",
+      "url": "https://cropwatch.unl.edu/techniques-using-hay-moisture-testers"
+    },
+    {
+      "name": "University of Missouri Extension, The skinny on what your hay bales really weigh (Feb 19, 2025): round bale weights",
+      "url": "https://extension.missouri.edu/news/the-skinny-on-what-your-hay-bales-really-weigh"
+    },
+    {
+      "name": "Texas A&amp;M AgriLife FORAGEFAX, Jason Banta, Bale weight: how important is it? (June 2022): typical bale weights",
+      "url": "https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/"
+    },
+    {
+      "name": "USDA AMS Market News: hay auction reports for Rock Valley, Dakota and Pipestone",
+      "url": "https://mymarketnews.ams.usda.gov/"
+    }
+  ],
+  "sourcesNote": "Auction prices update after USDA publishes a new report and one of our scheduled checks picks it up. More guides are in <a href=\"/learn/hay-prices/\">Hay prices</a> and <a href=\"/learn/\">Learn</a>.",
+  "images": [
+    "swathing-alfalfa-hay",
+    "alfalfa-hay-windrows",
+    "baling-round-hay-bales"
+  ],
+  "schema": "Article",
+  "published": "2026-12-15",
+  "modified": "2026-12-15"
+}

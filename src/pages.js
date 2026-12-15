@@ -100,7 +100,7 @@ function lsRow(r) {
 // Normalised hay row (auction "Price" section or direct "Report Details").
 function hayRow(r) {
   const o = {
-    cls: r.class || r.commodity || "", q: r.quality || "", pkg: r.pkg || r.package || "",
+    cls: r.class || r.commodity || "", com: r.commodity || "", q: r.quality || "", pkg: r.pkg || r.package || "",
     crop: r.crop || r.crop_Age || "", desc: r.desc && r.desc !== "None" ? r.desc : "",
     pu: r.price_Unit || r.price_unit || "", pmin: num(r.min_Price ?? r.price_Min), pmax: num(r.max_Price ?? r.price_Max),
     p: num(r.average_Price ?? r.wtd_Avg_Price), qty: num(r.current_Quantity ?? r.quantity) || 0,
@@ -794,6 +794,79 @@ async function renderStateCattle(env, path, src, strip) {
 const hayKey = (r) => `${r.cls}|${r.q}|${r.pkg}|${r.pu}`;
 const hayLabel = (r) => `${r.cls}${r.pkg ? ", " + lc(r.pkg) : ""}`;
 
+// ---------- hay auction extras: quality premium, state comparison, hay mix ----------
+
+const tonRows = (rows) => rows.filter((r) => /ton/i.test(r.pu) && r.p != null);
+const hayType = (r) => (/straw|stalk|stover/i.test(r.cls + " " + r.desc + " " + (r.com || "")) ? "Straw and stalks" : /mix/i.test(r.cls) ? "Mixed" : /alfalfa/i.test(r.cls) ? "Alfalfa" : /grass/i.test(r.cls) ? "Grass" : cap(lc(r.cls || "Other")));
+const baleWord = (pkg) => (pkg ? lc(pkg) + (/bale/i.test(pkg) ? "" : " bales") : "");
+const QORD = ["Supreme", "Premium/Supreme", "Premium", "Good/Premium", "Good", "Fair/Good", "Fair", "Utility/Fair", "Utility"];
+const avgP = (rs) => wavg(rs, "p", "qty") ?? rs.reduce((t, x) => t + x.p, 0) / rs.length;
+
+// Best vs lowest grade inside each hay type and bale, per ton.
+function qualityPremium(rows) {
+  const g = new Map();
+  for (const r of tonRows(rows)) {
+    if (!QORD.includes(r.q)) continue;
+    const k = hayType(r) + "|" + (r.pkg || "");
+    if (!g.has(k)) g.set(k, new Map());
+    const m = g.get(k);
+    if (!m.has(r.q)) m.set(r.q, []);
+    m.get(r.q).push(r);
+  }
+  const out = [];
+  for (const [k, m] of g) {
+    const qs = [...m.keys()].sort((a, b) => QORD.indexOf(a) - QORD.indexOf(b));
+    if (qs.length < 2) continue;
+    const hi = avgP(m.get(qs[0])), lo = avgP(m.get(qs.at(-1)));
+    if (!(hi > lo)) continue;
+    const [t, pkg] = k.split("|");
+    out.push({ t, pkg, qh: qs[0], ql: qs.at(-1), hi, lo, d: hi - lo, pc: lo ? Math.round(((hi - lo) / lo) * 100) : null });
+  }
+  return out.sort((a, b) => b.d - a.d).slice(0, 6);
+}
+
+function premiumBlock(qp, name) {
+  if (!qp.length) return "";
+  const top = qp[0];
+  const lead = `<div class="prose"><p>At the latest sale here, ${esc(top.qh.toLowerCase())} ${esc(top.t === "Mixed" ? "mixed hay" : top.t === "Grass" ? "grass hay" : lc(top.t))}${top.pkg ? ` in ${esc(baleWord(top.pkg))}` : ""} brought <b>$${n2(top.d)} a ton more</b> than ${esc(top.ql.toLowerCase())}${top.pc != null ? `, about ${top.pc}% more` : ""}. Most of that gap comes from the forage test: higher protein and feed value mean less grain or supplement to buy. If your hay tests well, bringing the test report to the sale gives buyers a reason to bid up.</p></div>`;
+  return lead + tbl(["HAY AND BALE", "TOP GRADE", "LOWEST GRADE", "GAP $/TON"], qp.map((x) => [`${esc(x.t)}${x.pkg ? `<span>${esc(x.pkg)}</span>` : ""}`, [`${n2(x.hi)}<span>${esc(x.qh)}</span>`, "avg"], [`${n2(x.lo)}<span>${esc(x.ql)}</span>`, "avg"], "$" + n2(x.d) + (x.pc != null ? ` (${x.pc}%)` : "")]), { foot: "Per-ton rows only, weighted by tons sold. Grades as USDA reported them." });
+}
+
+function hayMix(rows) {
+  const tr = tonRows(rows).filter((r) => r.qty && hayType(r) !== "Straw and stalks");
+  const tot = tr.reduce((s, r) => s + r.qty, 0);
+  if (tot < 10) return "";
+  const m = new Map();
+  for (const r of tr) m.set(hayType(r), (m.get(hayType(r)) || 0) + r.qty);
+  const items = [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v], i) => [k.toUpperCase(), Math.round((v / tot) * 100) + "%", `${n0(v)} of ${n0(tot)} tons`, i === 0]);
+  return items.length >= 2 ? facts(items) : "";
+}
+
+// Compare with the state direct hay report, from that page's stored meta (no extra query).
+function hayStateCompare(sib, st, aAvg, gAvg, latestRows) {
+  const sp = sib.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).find((o) => o.m.kind === "state_hay" && o.m.state === st);
+  if (!sp) return null;
+  const rows = [];
+  if (aAvg != null && sp.m.alfalfa != null) rows.push(["Alfalfa, all grades", aAvg, sp.m.alfalfa]);
+  if (gAvg != null && sp.m.grass != null) rows.push(["Grass hay, all grades", gAvg, sp.m.grass]);
+  const mine = tonRows(latestRows);
+  for (const [lab, key] of [["Alfalfa", "alfRows"], ["Grass", "grassRows"]]) {
+    for (const q of QORD) {
+      const a = mine.filter((r) => hayType(r) === lab && r.q === q);
+      const b = (sp.m[key] || []).filter((x) => x[0] === q && /ton/i.test(x[3] || "") && x[2] != null);
+      if (a.length && b.length) rows.push([`${lab}, ${q}`, avgP(a), b.reduce((t, x) => t + x[2], 0) / b.length]);
+    }
+  }
+  return rows.length ? { path: sp.path, name: sp.m.name, last: sp.m.last, rows: rows.slice(0, 8) } : null;
+}
+
+function hayCompareBlock(c, name) {
+  if (!c) return "";
+  const d0 = c.rows[0][1] - c.rows[0][2];
+  return `<div class="prose"><p>${esc(c.rows[0][0])} at this auction ran $${n2(Math.abs(d0))} a ton ${d0 >= 0 ? "above" : "below"} the USDA ${esc(c.name)} direct hay average. Auction hay sells load by load in front of buyers, while the direct report covers farm-to-buyer sales across the state, so the two rarely match. See <a href="${c.path}">${esc(c.name)} hay prices</a> for the full state report.</p></div>`
+    + tbl(["HAY", "THIS AUCTION", "STATE AVG", "DIFFERENCE"], c.rows.map((r) => [esc(r[0]), [n2(r[1]), "avg"], [n2(r[2]), "avg"], chg(r[1] - r[2])]), { foot: `Auction: latest sale. State: USDA ${esc(c.name)} direct hay report of ${fmtD(c.last)}. $/ton.` });
+}
+
 async function renderHay(env, path, src, kind, strip) {
   const reps = await loadReports(env, src.slug_id);
   const title = await catalogTitle(env, src.slug_id);
@@ -863,12 +936,12 @@ async function renderHay(env, path, src, kind, strip) {
   const gmatrix = gradeMatrix(latest.rows.filter((r) => /grass/i.test(r.cls)), `Grass hay, ${fmtDY(latest.date)} · weighted average $/ton · F.O.B.`);
   const lvx = latest.vol;
   const loadsHtml = isAuction && lvx && lvx.tons ? facts([["THIS SALE", n0(lvx.tons), "tons", true], lvx.last ? ["LAST SALE", n0(lvx.last), "tons", false] : null, lvx.yr ? ["YEAR AGO", n0(lvx.yr), "tons", false] : null, lvx.last ? ["CHANGE", sgn(Math.round(((lvx.tons - lvx.last) / lvx.last) * 100)) + "%", "vs last sale", false] : null]) : "";
-  const straw = latest.rows.filter((r) => /straw|stalk|stover/i.test(r.cls + " " + r.desc));
+  const straw = latest.rows.filter((r) => /straw|stalk|stover/i.test(r.cls + " " + r.desc + " " + (r.com || "")));
   const volHtml = isAuction && vols.length >= 2 ? `<div class="panel" style="padding:18px"><h3 style="margin:0;font-size:16px">Tons sold per sale</h3>${cols(vols.map((x) => fmtD(x.date)), vols.map((x) => x.vol.tons))}</div>` : "";
   const sd = saleDays(dates.map((d) => d.date)); if (sd) sd.dates0 = dates[0].date;
 
-  const alfalfa = latest.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu));
-  const grass = latest.rows.filter((r) => /grass/i.test(r.cls) && /ton/i.test(r.pu));
+  const alfalfa = latest.rows.filter((r) => hayType(r) === "Alfalfa" && /ton/i.test(r.pu));
+  const grass = latest.rows.filter((r) => hayType(r) === "Grass" && /ton/i.test(r.pu));
   const aAvg = alfalfa.length ? wavg(alfalfa, "p", "qty") ?? alfalfa[0].p : null;
   const gAvg = grass.length ? wavg(grass, "p", "qty") ?? grass[0].p : null;
   const aBale = aAvg == null ? baleSum(latest.rows, /alfalfa/i) : null;
@@ -886,10 +959,14 @@ async function renderHay(env, path, src, kind, strip) {
   const sibs = sib.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).filter((o) => o.m.kind === kind);
   const nearHtml = sibs.length ? tbl([isAuction ? "HAY AUCTION" : "STATE", "LAST REPORT", "ALFALFA $/TON", "GRASS $/TON"], sibs.map((o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), hayCell(o.m, "alfalfa"), hayCell(o.m, "grass")])) : "";
 
+  const qp = isAuction ? qualityPremium(latest.rows) : [];
+  const hcmp = isAuction ? hayStateCompare(sib, st, aAvg, gAvg, latest.rows) : null;
   const qs = [];
   if (isAuction && sd) qs.push([`When is the ${esc(name)}?`, `USDA reports for this auction have come from a ${sd.day} sale in ${sd.n} of the last ${sd.total} reports. Check the auction's own website before you haul.`]);
   if (aAvg != null || gAvg != null) qs.push([isAuction ? `What did hay bring at the last sale in ${esc(town || name)}?` : `What is hay selling for in ${esc(stName)}?`, `In the USDA report for ${fmtDY(latest.date)}${aAvg != null ? `, alfalfa averaged $${n2(aAvg)} a ton across all grades` : ""}${gAvg != null ? `${aAvg != null ? " and" : ","} grass hay averaged $${n2(gAvg)} a ton` : ""}. Prices vary a lot with quality and bale type, so check the table for your hay.`]);
   if (aAvg == null && gAvg == null && (aBale || gBale)) qs.push([`What is hay selling for in ${esc(stName)}?`, `The USDA report for ${fmtDY(latest.date)} lists prices per bale${(aBale || gBale).ask ? ", as asking prices," : ""} with no per-ton average${aBale ? `. Alfalfa in ${esc(lc(aBale.pkg) || "small")} bales ran $${n2(aBale.lo)} to $${n2(aBale.hi)} a bale` : ""}${gBale ? `${aBale ? ", and grass" : ". Grass"} hay in ${esc(lc(gBale.pkg) || "small")} bales ran $${n2(gBale.lo)} to $${n2(gBale.hi)} a bale` : ""}. Check the table for each quality and bale type.`]);
+  if (qp.length) qs.push([`How much more does top-grade hay bring at this auction?`, `At the ${fmtD(latest.date)} sale, ${esc(qp[0].qh.toLowerCase())} ${esc(qp[0].t === "Mixed" ? "mixed hay" : qp[0].t === "Grass" ? "grass hay" : lc(qp[0].t))}${qp[0].pkg ? ` in ${esc(baleWord(qp[0].pkg))}` : ""} averaged $${n2(qp[0].hi)} a ton against $${n2(qp[0].lo)} for ${esc(qp[0].ql.toLowerCase())}, a gap of $${n2(qp[0].d)} a ton.`]);
+  if (hcmp) { const d = hcmp.rows[0][1] - hcmp.rows[0][2]; qs.push([`Is hay at this auction cheaper than the ${esc(hcmp.name)} average?`, `${esc(hcmp.rows[0][0])} at the latest sale was $${n2(Math.abs(d))} a ton ${d >= 0 ? "above" : "below"} the USDA ${esc(hcmp.name)} direct hay average of ${fmtD(hcmp.last)}. Quality and bale mix change from sale to sale, so compare the same grade.`]); }
   qs.push(["What do the quality grades mean?", "USDA grades hay from Supreme to Utility mainly by its forage test (relative feed value and crude protein). Better tests bring more per ton."]);
 
   const kw = kwFor(path, isAuction ? name.toLowerCase() : `${stName} hay prices`.toLowerCase());
@@ -905,6 +982,9 @@ async function renderHay(env, path, src, kind, strip) {
   const blocks = [
     ["results", isAuction ? `Latest ${esc(kmid(kw))} results` : `${esc(ksent(kw))} by type and quality`, resultsHtml, `${dow(latest.date)}, ${fmtDY(latest.date)}.`, `Source: USDA AMS ${esc(title)}.`],
     ["grades", "Prices by grade and bale", (matrix || gmatrix) ? `${matrix}${gmatrix ? (matrix ? '<div style="height:14px"></div>' : "") + gmatrix : ""}` : "", "Same report, laid out by USDA quality grade and bale type so you can find your hay fast."],
+    ["premium", "What quality is worth here", premiumBlock(qp, name), "The gap between the best and lowest USDA grade for the same hay and bale."],
+    ["mix", "What sold by hay type", hayMix(latest.rows), `Share of tons sold at the ${fmtD(latest.date)} sale, by hay type.`],
+    ["statecmp", `Compared with the ${esc(stName)} average`, hayCompareBlock(hcmp, name), null],
     ["volume", "Tons this sale vs last sale and a year ago", loadsHtml, "From the volume section of the USDA auction report."],
     ["straw", "Straw and stalks", straw.length ? tbl(["TYPE", "PRICE RANGE", "AVG"], straw.map((r) => [`${esc(hayLabel(r))}${r.desc ? `<span>${esc(r.desc)}</span>` : ""}`, r.pmin != null ? `${n2(r.pmin)}–${n2(r.pmax)}` : "–", [`${n2(r.p)}${/bale/i.test(r.pu) ? "<span>per bale</span>" : ""}`, "avg"]])) : "", "Bedding and roughage reported in the same report."],
     ["notes", "Market notes", narrBlock(narr, `USDA AMS report, ${fmtD(latest.date)}`)],

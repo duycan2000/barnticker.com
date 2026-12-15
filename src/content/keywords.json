@@ -113,5 +113,19 @@
   "/livestock-auctions/montana/billings/": "billings livestock commission",
   "/livestock-auctions/kentucky/lexington/": "blue grass stockyards",
   "/livestock-auctions/utah/salina/": "salina utah livestock auction",
-  "/livestock-auctions/wyoming/riverton/": "riverton livestock auction"
+  "/livestock-auctions/wyoming/riverton/": "riverton livestock auction",
+  "/hay-prices/kansas/": "kansas hay prices",
+  "/hay-prices/oklahoma/": "oklahoma hay prices",
+  "/hay-prices/missouri/": "missouri hay prices",
+  "/hay-prices/california/": "california hay prices",
+  "/hay-prices/idaho/": "idaho hay prices",
+  "/hay-prices/oregon/": "oregon hay prices",
+  "/hay-prices/washington/": "washington hay prices",
+  "/hay-prices/wyoming/": "wyoming hay prices",
+  "/hay-prices/utah/": "utah hay prices",
+  "/hay-prices/alabama/": "alabama hay prices",
+  "/hay-prices/tennessee/": "tennessee hay prices",
+  "/hay-prices/new-mexico/": "new mexico hay prices",
+  "/hay-prices/arizona/": "arizona hay prices",
+  "/hay-prices/nevada/": "nevada hay prices"
 }

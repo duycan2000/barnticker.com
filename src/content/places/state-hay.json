@@ -336,5 +336,867 @@
     "https://newsmediarelations.colostate.edu/inthenews/drought-elsewhere-upping-prices-for-weld-hay-growers-buyers/"
    ]
   ]
+ },
+ "/hay-prices/kansas/": {
+  "sections": [
+   {
+    "id": "ks-acres",
+    "h": "Kansas hay prices start with a big alfalfa and grass crop",
+    "html": "<p>Kansas grows both kinds of hay in volume, which is why Kansas hay prices on this page run from dairy alfalfa down to bluestem and brome grass. USDA NASS counted 490,000 acres of alfalfa and alfalfa mixtures in 2025, producing 1.76 million tons at 3.6 tons an acre. Other hay, mostly grass, covered 1.91 million acres and made 4.30 million tons. By our count of the NASS state table, that grass tonnage was fifth in the nation, behind Texas, Oklahoma, Missouri and Kentucky.</p><p>The 2026 crop looks much shorter. USDA's August 2026 forecast cut Kansas other hay to 2.70 million tons on 1.80 million acres, with yield falling from 2.25 to 1.50 tons an acre. That is a drop of more than a third in grass hay from one year to the next. Alfalfa was forecast at 1.62 million tons, down about 8% (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>). When you compare a 2026 offer with what you paid in 2025, keep that smaller supply in mind.</p>"
+   },
+   {
+    "id": "ks-alfalfa",
+    "h": "Kansas alfalfa cuttings, irrigation and the dairy buyer",
+    "html": "<p>K-State's Alfalfa Production Handbook says Kansas alfalfa is usually cut three to five times a season, and that it needs more water than any other Kansas crop. Net irrigation needs run from about 14 inches in Linn County in the east to 27 inches in Morton County in the far southwest. The handbook puts the last fall cut 4 to 6 weeks before the average killing freeze.</p><p>Cutting stage drives the grade. The same handbook shows crude protein falling from about 26% in vegetative alfalfa to about 14% at full bloom. Early cuts make dairy hay; late cuts make more tons of a lower grade.</p><p>Dairies are why that gap matters. NASS counted 225,000 milk cows in Kansas on January 1, 2026. In the August 4, 2026 Kansas hay summary carried by High Plains Journal, southwest Kansas alfalfa was moving ground and delivered to feedlots and dairies, and third-cutting alfalfa was yielding below average in most regions as the state waited on rain. Prairie hay yields that summer were called average.</p>"
+   },
+   {
+    "id": "ks-report",
+    "h": "How to read the Kansas Direct Hay Report before you buy",
+    "html": "<p>The Kansas Direct Hay Report is put together by USDA Market News with the Kansas Department of Agriculture. It splits the state into regions such as Southwest, South Central, Southeast, North Central and Northeast. Hay types include alfalfa, alfalfa/grass mix, bluestem, brome, sudan, teff and triticale, plus wheat straw. Alfalfa grades run Supreme, Premium, Good, Fair and Utility, based on a chart of ADF, NDF, RFV, TDN and crude protein. Most lines are dollars per ton, small squares are per bale, and the Freight/Use column says whether a price is FOB or delivered to a feedlot, stable or mill.</p><p>Read that column first. A delivered price includes trucking and an FOB price does not. K-State beef nutritionist Phillip Lancaster's advice from August 2024: buy by the ton, ask for a forage test taken with a bale core, and ask which cutting it came from. Bales of the same size can weigh very different amounts, so <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">check round bale weights</a> before you turn a bale price into a ton price. Selling calves too? See <a href=\"/cattle-prices/kansas/\">Kansas cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where do the kansas hay prices on this page come from?",
+    "From the USDA AMS Kansas Direct Hay Report, compiled with the Kansas Department of Agriculture. Its volumes cover confirmed direct trades between farms and buyers, not bids or asking prices."
+   ],
+   [
+    "How many cuttings of alfalfa does Kansas get?",
+    "Usually three to five a season, according to K-State's Alfalfa Production Handbook. Irrigated fields in western Kansas lean on center pivots to keep regrowth coming."
+   ],
+   [
+    "Why is Kansas grass hay short in 2026?",
+    "USDA's August 2026 forecast put Kansas other hay at 2.70 million tons, down from 4.30 million in 2025, as yield fell from 2.25 to 1.50 tons an acre. Summer 2026 reports said much of the state still needed rain."
+   ],
+   [
+    "What is the difference between FOB and delivered hay prices in the Kansas report?",
+    "FOB means the price at the farm, and you pay the trucking. Delivered means freight is already in the price, often to a feedlot, dairy or mill, so compare the two only after adding your hauling cost."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Cattle, January 2026 (milk cows by state), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Kansas Direct Hay Report, USDA AMS Market News and Kansas Department of Agriculture, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_2885.pdf"
+   ],
+   [
+    "Alfalfa Production Handbook (C683), K-State Research and Extension",
+    "https://bookstore.ksre.ksu.edu/pubs/c683.pdf"
+   ],
+   [
+    "Got Hay? A guide to purchasing forage, K-State Research and Extension, 2024",
+    "https://extension.k-state.edu/news-and-publications/news/stories/2024/08/agriculture-purchasing-forages.html"
+   ],
+   [
+    "Kansas Hay Report, High Plains Journal, August 4, 2026",
+    "https://hpj.com/2026/08/04/kansas-hay-market/"
+   ]
+  ]
+ },
+ "/hay-prices/oklahoma/": {
+  "sections": [
+   {
+    "id": "ok-acres",
+    "h": "Oklahoma hay prices and the second-biggest grass hay crop in the US",
+    "html": "<p>Oklahoma is grass hay country. USDA NASS counted 3.1 million acres of other hay in 2025, which made 6.05 million tons. By our count of the NASS state table, only Texas made more, and Oklahoma's total was well ahead of the 4.30 million tons Kansas made. Alfalfa was small by comparison: 235,000 acres and 564,000 tons. So most Oklahoma hay prices you see here are for Bermudagrass, prairie and mixed grass hay.</p><p>The 2026 crop is smaller. USDA's August 2026 forecast put Oklahoma other hay at 4.5 million tons, with yield down from 1.95 to 1.50 tons an acre. In OSU's Cow-Calf Corner that August, livestock marketing specialist Derrell Peel noted the state's all-hay forecast of 4.96 million tons was 10.8% under the 2015-2024 average. The cushion is carryover. Peel put May 1, 2026 hay stocks at 1.65 million tons, 48.4% above average.</p><p>That hay feeds a big herd. NASS counted 1.97 million beef cows in Oklahoma on January 1, 2026, second only to Texas.</p>"
+   },
+   {
+    "id": "ok-cuttings",
+    "h": "Bermudagrass and prairie hay cutting seasons in Oklahoma",
+    "html": "<p>Two hays lead the state, and they run on different clocks. Bermudagrass is the fertilized, multi-cut crop. OSU fact sheet PSS-2263 (2016) gives a rule of thumb of about 50 pounds of nitrogen for each ton of hay, up to 4 tons. For high-producing fields it suggests 100 pounds of N in early spring and 50 more after each harvest. Dryland yield potential runs 5 to 10 tons an acre in eastern Oklahoma and 2 to 4 tons in the Panhandle, and the fact sheet cites irrigated yields of 10 to 15 tons. Fertilizer cost and rain both end up in Bermuda hay prices.</p><p>Native prairie hay is a one-cut crop. OSU's NREM-2891 (2017) says hay meadows should be harvested once a season, ideally July 1 to 10. About 70% of the yield is grown by July 1, and protein and digestibility peak in May, so prairie hay cut in August has more tons and less feed value. When you compare two prairie hay lots, ask when each was cut.</p>"
+   },
+   {
+    "id": "ok-report",
+    "h": "Reading the Oklahoma Direct Hay Report and finding hay to buy",
+    "html": "<p>The Oklahoma Direct Hay Report comes from USDA Market News working with the Oklahoma Department of Agriculture, Food and Forestry (ODAFF). Recent editions cover Central, North Central, Northeast and Northwest regions, and hay from alfalfa and Bermuda to bluestem, Johnson grass and prairie/meadow grass. Grades run Supreme, Premium, Good, Fair and Utility, often as a pair like Good/Premium. Bales are large round, medium round, 4x4 large square and small square. Each line is marked Ask, a seller's offer, or Trade, a confirmed sale, and quotes are FOB, so trucking is on you.</p><p>Watch the wheat. In December 2026 the reporter said hay movement slowed because winter wheat pasture was available. Cattle grazing wheat eat less hay, so demand can ease in a good wheat year and pick up when wheat pasture comes up short.</p><p>To buy direct, ODAFF Market News keeps a searchable hay directory and a hay hotline. Hold an ad against the Trade lines here, not the Ask lines. See also <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> and <a href=\"/learn/hay-prices/\">our hay price guides</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What kind of hay drives oklahoma hay prices?",
+    "Grass hay. In 2025 Oklahoma made 6.05 million tons of other hay, mostly Bermudagrass and native prairie, against 564,000 tons of alfalfa, per USDA NASS."
+   ],
+   [
+    "When is prairie hay cut in Oklahoma?",
+    "Once a year, ideally July 1 to 10, according to OSU Extension fact sheet NREM-2891. Cutting later adds tons but lowers protein and digestibility."
+   ],
+   [
+    "What do Ask and Trade mean in the Oklahoma hay report?",
+    "Ask is a price a seller is offering. Trade is a confirmed sale, so Trade lines are the better guide to what hay actually brings."
+   ],
+   [
+    "Why does wheat pasture affect hay demand in Oklahoma?",
+    "Cattle grazing winter wheat need less hay. In December 2026 the USDA reporter noted hay movement slowed because wheat pasture was available."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Cattle, January 2026 (beef cows by state), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Oklahoma Direct Hay Report, USDA AMS Market News and ODAFF, December 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3095.pdf"
+   ],
+   [
+    "Cow-Calf Corner, August 17, 2026, Oklahoma State University Extension",
+    "https://extension.okstate.edu/programs/beef-extension/cow-calf-corner-the-newsletter-archives/2026/august-17-2026"
+   ],
+   [
+    "Fertilizing Bermudagrass Hay and Pasture (PSS-2263), Oklahoma State University Extension, 2016",
+    "https://extension.okstate.edu/fact-sheets/fertilizing-bermudagrass-hay-and-pasture.html"
+   ],
+   [
+    "Native Hay Meadow Management (NREM-2891), Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/native-hay-meadow-management.html"
+   ]
+  ]
+ },
+ "/hay-prices/missouri/": {
+  "sections": [
+   {
+    "id": "mo-acres",
+    "h": "Missouri hay prices and a crop built on fescue",
+    "html": "<p>Missouri makes a lot of grass hay and not much alfalfa. USDA NASS counted 2.7 million acres of other hay in 2025, which made 5.4 million tons, third in the nation by our count of the NASS table, behind Texas and Oklahoma. Alfalfa covered 285,000 acres and made 670,000 tons. USDA's August 2026 forecast held Missouri other hay nearly level at 5.36 million tons, a steadier crop than Kansas or Oklahoma had.</p><p>Most of that grass is cool-season: tall fescue, orchardgrass and bluegrass. MU Extension state forage specialist Harley Naumann said in May 2025 that May is the best time to cut these grasses, before seed forms. After that, leaves give way to stems, fiber rises and feed value falls. He also warned that the bottom 2 inches of Kentucky 31 fescue holds the most endophyte, and suggested cutting at 3.5 to 4 inches.</p><p>The hay goes to a big cow herd. NASS counted 1.81 million beef cows in Missouri on January 1, 2026, behind only Texas and Oklahoma.</p>"
+   },
+   {
+    "id": "mo-drought",
+    "h": "Drought, early feeding and Missouri hay demand in 2026",
+    "html": "<p>North and south Missouri can act like two different hay markets. In its December 3, 2026 report, USDA Market News said many producers, especially in the southern half of the state, had been feeding hay early. Drought added 45 to 60 days to a normal feeding season, so even after good hay production earlier in the year, many were buying. Northern Missouri conditions were much closer to normal.</p><p>Here is why 50 extra days hurts. Say each cow eats 30 pounds of hay a day. Fifty days is 1,500 pounds, or three-quarters of a ton per cow. For a 40-cow herd, that is 30 tons of hay nobody planned on, before any waste.</p><p>Waste is real. Naumann says hay stored uncovered on the ground can lose up to 40% of its dry matter, against about 10% for hay stored inside or on a covered rack. If you are buying to cover a short year, buy hay that was stored well, and store it well yourself.</p>"
+   },
+   {
+    "id": "mo-report",
+    "h": "How the Missouri Direct Hay Report grades hay, and where to find it",
+    "html": "<p>The Missouri Direct Hay Report comes from USDA Market News working with the Missouri Department of Agriculture (MDA). Recent editions list alfalfa, mixed grass and wheat straw. Alfalfa is graded Supreme, Premium, Good and Fair; mixed grass runs from Premium down to Fair, with split grades like Fair/Good. Bale types are small square, 3x3 medium square and large round, priced per ton or per bale, and quotes are FOB. Some weeks list no volume, so treat a thin week as a guide, not a firm market.</p><p>Missouri has two free places to find sellers. MDA runs a Hay Directory that buyers can sort by county, hay type and bale type. MU Extension and MDA also point buyers to <a href=\"https://extension.missouri.edu/programs/forages/hay-market-listings\">Feedstuff Finder</a>, a map-based site where listings show price, location and photos, and buyers can estimate delivery cost. When a round bale is priced by the bale, weigh a few or <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">estimate the weight</a> so you can compare per ton. For calf and cow sales, see <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What kind of hay sets missouri hay prices?",
+    "Mostly cool-season grass hay such as tall fescue and orchardgrass. Missouri made 5.4 million tons of other hay in 2025 and only 670,000 tons of alfalfa, per USDA NASS."
+   ],
+   [
+    "When should Missouri fescue hay be cut?",
+    "In May, before seed heads form, according to MU Extension forage specialist Harley Naumann. Waiting longer lowers feed value, and a cutting height of 3.5 to 4 inches helps the stand."
+   ],
+   [
+    "Where can I find hay for sale in Missouri?",
+    "The Missouri Department of Agriculture runs a free Hay Directory sorted by county, hay type and bale type. MU Extension and MDA also point to Feedstuff Finder, a map-based listing site."
+   ],
+   [
+    "Why were some Missouri farmers buying hay early in 2026?",
+    "USDA's December 3, 2026 report said drought in southern Missouri added 45 to 60 days to the normal feeding season, so many producers started feeding and buying hay early."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Cattle, January 2026 (beef cows by state), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Missouri Direct Hay Report, USDA AMS Market News and Missouri Department of Agriculture, December 3, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_2929.pdf"
+   ],
+   [
+    "Make hay in May for best quality, yield, University of Missouri Extension, 2025",
+    "https://extension.missouri.edu/news/make-hay-in-may-for-best-quality-yield"
+   ],
+   [
+    "Hay market listings, University of Missouri Extension",
+    "https://extension.missouri.edu/programs/forages/hay-market-listings"
+   ]
+  ]
+ },
+ "/hay-prices/tennessee/": {
+  "sections": [
+   {
+    "id": "tn-acres",
+    "h": "Tennessee hay prices and a grass hay crop grown in every county",
+    "html": "<p>Hay is grown in every Tennessee county, according to a University of Tennessee hay fact sheet, and almost all of it is grass or grass mix. USDA NASS counted 1.7 million acres of other hay in 2025, which made 3.57 million tons at 2.1 tons an acre. NASS does not list Tennessee alfalfa on its own; it falls into the other-states line. UT's fact sheet puts the 2014-2024 average alfalfa harvest at only about 15,500 acres. The same fact sheet ranks Tennessee 10th in the nation for harvested hay acres in 2024.</p><p>Hay is a real cash crop here. UT put Tennessee hay cash receipts at $236.9 million in 2023, seventh among the state's farm commodities. USDA's August 2026 forecast had other hay at 3.3 million tons on 1.65 million acres, down about 8% from 2025.</p><p>Most of that hay feeds beef cows. NASS counted 818,000 beef cows in Tennessee on January 1, 2026. So expect grass and mixed hay to fill most of the Tennessee report, with alfalfa as a specialty product.</p>"
+   },
+   {
+    "id": "tn-drought",
+    "h": "Drought and the 2026 Tennessee hay crop",
+    "html": "<p>Spring 2026 was dry. On April 30, 2026, Mike Mayfield, state executive director of USDA's Farm Service Agency in Tennessee, wrote that most counties were in D2 drought or worse, and that spring hay crops and early grazing were under stress. D2 is Severe Drought on the U.S. Drought Monitor's scale, which runs from D0, Abnormally Dry, to D4, Exceptional Drought. More than 58 Tennessee counties already met the rules for Livestock Forage Program payments, which help cover lost grazing.</p><p>A short first cutting shows up later in the year. Farmers who come up short go looking for hay sooner, and hay starts moving farther. In its late November 2026 report, USDA Market News noted good demand across the state, with trades going both to the southeast and west.</p><p>If you are short, shop early, ask for a forage test, and buy hay that was stored under cover. Grass hay grades in the Tennessee report are based on crude protein, so a test tells you which grade you are really paying for.</p>"
+   },
+   {
+    "id": "tn-report",
+    "h": "How the Tennessee Direct Hay Report prices hay by the bale",
+    "html": "<p>Tennessee's Direct Hay Report is newer than most. The Tennessee Department of Agriculture (TDA) and USDA AMS launched it on August 29, 2024. It groups trades by Central, East and West Tennessee and lists alfalfa, orchardgrass, Bermuda, timothy, clover/grass mixes, ryegrass baleage and more. Alfalfa is graded Supreme down to Utility using fiber tests and RFV. Each line is an Offer or a Trade, FOB or delivered, and many note the cutting, such as 1st cut or baleage.</p><p>The big difference is the unit. Tennessee prices run per bale, or per 21-bale bundle of small squares, not per ton. That makes bale weight the number to know. At $50 a bale, a 1,000-pound round bale is $100 a ton, but an 800-pound bale is $125 a ton. Use <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">our round bale weight guide</a> to do that math.</p><p>TDA says the report is only as good as the number of farmers who share prices, so sellers can help by reporting sales to their TDA market reporter. For cattle, see <a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are tennessee hay prices quoted per bale instead of per ton?",
+    "The Tennessee Direct Hay Report lists prices per bale and per 21-bale bundle of small squares. To compare offers, divide by bale weight to get a price per ton."
+   ],
+   [
+    "When did Tennessee start a Direct Hay Report?",
+    "The Tennessee Department of Agriculture and USDA AMS launched it on August 29, 2024. It reports hay by Central, East and West Tennessee."
+   ],
+   [
+    "How did the 2026 drought affect Tennessee hay?",
+    "USDA's Farm Service Agency in Tennessee said on April 30, 2026 that most counties were in D2 drought or worse and spring hay crops were under stress. USDA's August 2026 forecast put Tennessee other hay down about 8% from 2025."
+   ],
+   [
+    "How does the Tennessee report grade grass hay?",
+    "Grass hay grades of Premium, Good, Fair and Utility are based on crude protein. Alfalfa grades also use fiber tests and relative feed value."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Cattle, January 2026 (beef cows by state), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Tennessee Agri-Industry Brief: Hay Production Fact Sheet, University of Tennessee AREC",
+    "https://arec.tennessee.edu/wp-content/uploads/sites/17/2023/10/FINAL_HayFactSheet.pdf"
+   ],
+   [
+    "Tennessee Launches New Direct Hay Report to Support Local Farmers, Tennessee Department of Agriculture, 2024",
+    "https://www.tn.gov/agriculture/news/2024/9/5/tennessee-launches-new-direct-hay-report-to-support-local-farmers.html"
+   ],
+   [
+    "Tennessee State Newsletter, USDA Farm Service Agency, April 30, 2026",
+    "https://content.govdelivery.com/accounts/USDAFARMERS/bulletins/413c63a"
+   ],
+   [
+    "Drought Classification, U.S. Drought Monitor",
+    "https://droughtmonitor.unl.edu/About/AbouttheData/DroughtClassification.aspx"
+   ]
+  ]
+ },
+ "/hay-prices/california/": {
+  "sections": [
+   {
+    "id": "ca-acres",
+    "h": "How much hay California grows, and where it grows",
+    "html": "<p>California hay is mostly alfalfa, and it is some of the most productive alfalfa in the country. USDA NASS put the 2025 harvest at 460,000 acres and 3.13 million tons. By our count of the NASS state table, that was fourth, behind South Dakota, Idaho and Nebraska. The yield, 6.8 tons an acre, was about double the 3.42-ton national average. Other hay added 360,000 acres and 1.3 million tons. The August 2026 NASS forecast had both crops smaller, with other hay down to 1.06 million tons.</p><p>Where the hay grows shapes what you see on this page. The <a href=\"https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8287ProdSystems-reg.pdf\">UC alfalfa production guide</a> (2007) put 61% of state alfalfa in the San Joaquin Valley, 17% in the low desert of the Imperial and Palo Verde valleys, close to 10% in the Sacramento Valley and about 10% in the Intermountain area of the northeast. The USDA California report sorts sales into regions such as North Inter-Mountains, Sacramento Valley, North San Joaquin Valley, South and Southeast. Not every region trades in every issue, so a missing line usually means no confirmed sales, not no hay.</p>"
+   },
+   {
+    "id": "ca-water",
+    "h": "Cuttings, water and what moves California hay prices",
+    "html": "<p>California cuts alfalfa far more often than the Midwest does. UC says summer fields are typically cut every 26 to 28 days, and baled 3 to 10 days later. Most of the state gets six or seven cuttings a year, and the southern deserts can get up to 12, because alfalfa grows year round there on less than 3 inches of rain. The Intermountain region is different: freezing winters, about 20 inches of rain, and sprinklers instead of flood irrigation.</p><p>Water is the swing factor. Desert growers depend on Colorado River water, and the river has been short. In 2024 the Imperial Irrigation District offered growers $300 in federal money for each acre-foot they did not use if they stopped watering alfalfa, Bermuda grass or Klein grass for up to 60 days in peak summer, the Associated Press reported. Applications covered nearly 160,000 acres. Some growers told the AP the payment beat what they could earn cutting and selling hay that summer. When fields sit dry in July, less summer desert hay gets baled.</p>"
+   },
+   {
+    "id": "ca-buyers",
+    "h": "Who buys California hay: dairies, horse owners and export",
+    "html": "<p>Dairies anchor the market. UC estimated at least 75% of the state's alfalfa goes to dairy cows. That is why many lines in the USDA California report read \"F.O.B.-Dairy,\" usually large square 3x4 bales priced by the ton. \"F.O.B.-Retail\" lines are more often small three-tie bales priced by the bale, the kind horse and backyard livestock owners haul home.</p><p>Export is the third buyer. <a href=\"https://www.cdfa.ca.gov/Statistics/PDFs/2024-2025_california_agricultural_exports.pdf\">CDFA</a> counted $241 million of California hay exports in 2024, fifteenth among the state's farm exports. Japan took 31%, China and Hong Kong 26%, South Korea 20% and Saudi Arabia 11%. Export hay does not get its own line in this direct report.</p><p>A buying tip: grades follow USDA guidelines, so Supreme alfalfa tests above 185 RFV, Premium 170 to 185, Good 150 to 170 and Fair 130 to 150. Ask for the test, then put every quote on a per-ton basis. If three-tie bales weigh 110 lb, 2,000 divided by 110 is about 18 bales to the ton. Compare with <a href=\"/hay-prices/nevada/\">Nevada</a> and <a href=\"/hay-prices/arizona/\">Arizona hay prices</a>, since hay moves across those lines.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why do california hay prices vary so much between reports?",
+    "Each line is a different region, grade, bale type and buyer. Convert per-bale quotes to per ton before comparing."
+   ],
+   [
+    "How many times a year is alfalfa cut in California?",
+    "University of California says six or seven cuttings is typical for most of the state, with up to 12 in the southern desert valleys where alfalfa grows year round."
+   ],
+   [
+    "Where does California hay get exported?",
+    "CDFA reports Japan took 31% of California hay exports in 2024, China and Hong Kong 26%, South Korea 20% and Saudi Arabia 11%."
+   ],
+   [
+    "What does F.O.B.-Dairy mean in the USDA California hay report?",
+    "F.O.B. means the price is at the seller's location before freight. The Dairy tag marks hay sold to dairies, as opposed to Retail sales to horse and small livestock owners."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Alfalfa Production Systems in California, Publication 8287, UC Agriculture and Natural Resources, 2007",
+    "https://alfalfa.sf.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8287ProdSystems-reg.pdf"
+   ],
+   [
+    "A plan to replenish the Colorado River could mean dry alfalfa fields, Associated Press via ABC News, 2024",
+    "https://abcnews.go.com/US/wireStory/plan-replenish-colorado-river-dry-alfalfa-fields-farmers-112257307"
+   ],
+   [
+    "California Agricultural Exports 2024-2025, California Department of Food and Agriculture, 2025",
+    "https://www.cdfa.ca.gov/Statistics/PDFs/2024-2025_california_agricultural_exports.pdf"
+   ],
+   [
+    "California Direct Hay Report (AMS 2904), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_2904.pdf"
+   ],
+   [
+    "Hay Quality Guidelines, USDA AMS Market News",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/arizona/": {
+  "sections": [
+   {
+    "id": "az-yield",
+    "h": "Arizona hay: few acres, the highest alfalfa yields",
+    "html": "<p>Arizona does not grow many acres of hay, but each acre grows a lot. USDA NASS put the 2025 Arizona alfalfa harvest at 280,000 acres and 2.07 million tons, eleventh among states by our count. The yield, 7.4 tons an acre, was the highest of any state in the NASS alfalfa table and more than twice the 3.42-ton national average. The August 2026 forecast had the crop down to 260,000 acres and 1.82 million tons. Arizona's other hay is small enough that NASS folds it into an \"other states\" line in that report.</p><p>Heat and a long season explain the yields. <a href=\"https://www.extension.arizona.edu/sites/default/files/2024-08/az1928-2022.pdf\">University of Arizona Extension</a> says 8 to 10 harvests a year are common in the low deserts, and stands usually stay productive 3 to 4 years. Fields are laser leveled and flood irrigated in borders. Along the Colorado River, University of Arizona's La Paz County extension director told Farm Progress in 2016 that growers there farmed about 65,000 acres of alfalfa, mostly in the Parker Valley between Parker and Ehrenberg.</p>"
+   },
+   {
+    "id": "az-water",
+    "h": "Why water cuts move Arizona hay prices",
+    "html": "<p>Water decides how much Arizona hay gets baled. After the first Colorado River shortage was declared in 2022, the Central Arizona Project's agricultural pool lost 65% of its water that year and got none in 2023 or 2024, according to an <a href=\"https://azwaterinnovation.asu.edu/impacts-colorado-river-water-shortages-agriculture-central-arizona\">Arizona State University analysis</a> from August 2025. In the Maricopa-Stanfield irrigation district, alfalfa acres fell 48% and cultivated farmland dropped about 30% between 2020 and 2024, while barley acres rose.</p><p>Groundwater is under pressure too. In October 2023, Governor Katie Hobbs ended one state land lease held by Fondomonte, a foreign-owned farm that grew alfalfa for export, and set others for nonrenewal. Her office said the farm had pumped unchecked amounts of groundwater while in default on its lease.</p><p>For a hay buyer, fewer farmed acres in central Arizona means fewer nearby lots to choose from, and hauling from the river valleys or out of state adds freight. Keep an eye on <a href=\"/hay-prices/california/\">California</a> and <a href=\"/hay-prices/new-mexico/\">New Mexico hay prices</a> as the next places to source.</p>"
+   },
+   {
+    "id": "az-report",
+    "h": "How to read the Arizona Direct Hay Report",
+    "html": "<p>USDA Market News puts this report together with New Mexico Department of Agriculture Market News. It covers alfalfa, alfalfa/grass mix, Bermuda grass, mixed grass, teff and straw, and recent issues list a Central section. Grades run from Premium/Supreme down to Fair/Good. A split grade means the lot falls between two grades. Some lines also name the cutting, such as 5th cut.</p><p>Bale type changes the unit. Large square 4x4 bales are priced by the ton. Small three-tie squares may be priced by the ton or by the bale. Freight tags show the buyer: \"F.O.B.-Farm/Ranch\" for livestock producers and \"F.O.B.-Retail\" for feed stores and horse owners.</p><p>Two tips. First, check the \"last reported\" date on the volume table, because trading can be thin and the comparison issue may be weeks old. Second, buy on a test. USDA's guidelines put Premium alfalfa at 170 to 185 RFV and 20 to 22% crude protein, and a horse owner rarely needs dairy-grade hay. See the <a href=\"/learn/hay-prices/\">hay price guides</a> for more on grades.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are arizona hay prices tied to Colorado River water?",
+    "Arizona alfalfa is fully irrigated, and central Arizona farms lost Central Arizona Project water after the 2022 shortage. ASU found alfalfa acres in the Maricopa-Stanfield district fell 48% between 2020 and 2024."
+   ],
+   [
+    "How many cuttings of alfalfa does Arizona get?",
+    "University of Arizona Extension says 8 to 10 harvests a year are common in the low deserts, far more than in northern states."
+   ],
+   [
+    "Why does Arizona have such high alfalfa yields?",
+    "A long, hot growing season and full irrigation. NASS put Arizona's 2025 alfalfa yield at 7.4 tons an acre, the highest in its state table."
+   ],
+   [
+    "What hay is in the USDA Arizona hay report?",
+    "Alfalfa, alfalfa/grass mix, Bermuda grass, mixed grass, teff and straw, in large square 4x4 and small three-tie bales, graded from Premium/Supreme to Fair/Good."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Arizona Cooperative Alfalfa Forage Yield Trials (1993-2020), AZ1928, University of Arizona Cooperative Extension, 2022",
+    "https://www.extension.arizona.edu/sites/default/files/2024-08/az1928-2022.pdf"
+   ],
+   [
+    "Impacts of Colorado River water shortages on agriculture in Central Arizona, Arizona State University Kyl Center for Water Policy, August 2025",
+    "https://azwaterinnovation.asu.edu/impacts-colorado-river-water-shortages-agriculture-central-arizona"
+   ],
+   [
+    "Governor Hobbs Cancels Fondomonte Lease, State of Arizona, October 2023",
+    "https://resilient.az.gov/news/governor-hobbs-cancels-fondomonte-lease"
+   ],
+   [
+    "Arizona alfalfa industry gains acreage, tonnage, respect, Farm Progress, 2016",
+    "https://www.farmprogress.com/alfalfa/arizona-alfalfa-industry-gains-acreage-tonnage-respect"
+   ],
+   [
+    "Arizona Direct Hay Report (AMS 3784), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_3784.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/nevada/": {
+  "sections": [
+   {
+    "id": "nv-acres",
+    "h": "Nevada hay prices start with alfalfa, the state's top crop",
+    "html": "<p>Alfalfa hay is Nevada's leading cash crop, according to the <a href=\"https://agri.nv.gov/Administration/Administration/Agriculture_in_Nevada\">Nevada Department of Agriculture</a>. USDA NASS put the 2025 alfalfa harvest at 215,000 acres and 1.01 million tons, nineteenth among states by our count, with a yield of 4.7 tons an acre. The August 2026 forecast was a little larger, at 220,000 acres and 1.06 million tons. Other hay is small enough that NASS folds it into an \"other states\" line. The University of Nevada, Reno put the state's 2020 hay crop at $209 million, most of it alfalfa. Nevada's 4.7-ton yield beats the 3.42-ton national average but sits well below Arizona's 7.4 tons.</p><p>Hay grows where there is water. UNR names Churchill and Pershing counties, which irrigate from the Lahontan and Rye Patch reservoirs because local groundwater is too salty for many crops. The Carson Valley near Minden runs on Carson River water plus some wells. Diamond Valley in Eureka County depends mainly on groundwater pumped from wells.</p>"
+   },
+   {
+    "id": "nv-drought",
+    "h": "Cuttings and drought in Nevada hay country",
+    "html": "<p>Nevada's high-desert season is shorter than California's or Arizona's, so expect fewer cuttings. In a normal year, Churchill County growers take four full cuttings, a farmer there told UNR. At UNR's Great Basin research center in Diamond Valley, the 2021 crop gave two cuttings, and sheep grazed a thin third.</p><p>Drought hits hard and fast. In <a href=\"https://www.unr.edu/nevada-today/news/2021/alfalfa-drought\">2021, UNR reported</a> Rye Patch deliveries of about 1 acre-foot against the usual 3. Churchill growers got 70% of their water allocation and left 10 to 20% of their ground fallow. Carson Valley alfalfa and pasture were expected to come in 40 to 60% below normal. Short range forage sent ranchers shopping for hay at the same time, and with dairy demand on top, hay prices rose.</p><p>One UNR extension educator figured a grower needs more than half a ton per acre per cutting just to cover harvest costs. In a dry year, a weak late cutting may not get baled at all, which takes hay off the market.</p>"
+   },
+   {
+    "id": "nv-report",
+    "h": "Who buys Nevada hay and how the bi-weekly report reads",
+    "html": "<p>Much of Nevada's hay leaves the state. The Department of Agriculture says a large share goes to dairies in surrounding states, and alfalfa cubes and compressed bales ship overseas each year. A December 2026 USDA report noted some Central Nevada producers had sold out, with contracted hay going to California dairies, while small bales for stables were in good demand statewide.</p><p>The Nevada Direct Hay Report comes out every two weeks and often has only a few lines, mostly large square 3x4 alfalfa priced by the ton, with freight terms like F.O.B. or F.O.B.-Farm/Ranch. It prints its own grade tables: alfalfa from Supreme to Utility by ADF, NDF, RFV and crude protein, and grass hay by protein alone, with Premium above 13% and Good at 9 to 13%.</p><p>Because trades are few, one sale can swing the average. Before you set a price, compare with <a href=\"/hay-prices/california/\">California</a> and <a href=\"/hay-prices/utah/\">Utah hay prices</a>. Horse owners who need small bales should line up a seller early, since small bales sell out first.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are there so few sales in the nevada hay prices report?",
+    "The USDA Nevada report comes out every two weeks and counts only confirmed trades, so many issues have just a few lines. Compare with neighboring state reports before you set a price."
+   ],
+   [
+    "Where is most hay grown in Nevada?",
+    "UNR points to Churchill and Pershing counties on reservoir water, the Carson Valley near Minden and Diamond Valley in Eureka County, which runs mostly on groundwater."
+   ],
+   [
+    "How many cuttings does Nevada alfalfa get?",
+    "Fewer than in the low deserts. A normal year in Churchill County is four full cuttings, and drought years can drop to two or three."
+   ],
+   [
+    "Does Nevada export hay?",
+    "Yes. The Nevada Department of Agriculture says much of the hay goes to dairies in surrounding states, and alfalfa cubes and compressed bales are exported overseas."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Agriculture in Nevada, Nevada Department of Agriculture",
+    "https://agri.nv.gov/Administration/Administration/Agriculture_in_Nevada"
+   ],
+   [
+    "Drought, heat challenging the West's forage producers, University of Nevada, Reno (Nevada Today), September 2021",
+    "https://www.unr.edu/nevada-today/news/2021/alfalfa-drought"
+   ],
+   [
+    "Nevada Direct Hay Report (AMS 3926), USDA AMS Market News, December 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3926.pdf"
+   ],
+   [
+    "Hay Quality Guidelines, USDA AMS Market News",
+    "https://www.ams.usda.gov/sites/default/files/media/HayQualityGuidelines.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/new-mexico/": {
+  "sections": [
+   {
+    "id": "nm-acres",
+    "h": "How much hay New Mexico grows, and where",
+    "html": "<p>Alfalfa is New Mexico's main hay crop, and New Mexico State University has long called it the state's number one cash crop. USDA NASS put the 2025 alfalfa harvest at 115,000 acres and 483,000 tons, tied with New York for 25th among states by our count, at 4.2 tons an acre. The August 2026 forecast was lower, at 100,000 acres and 400,000 tons. Other hay is grouped into an \"other states\" line in that NASS report.</p><p>New Mexico spans very different growing zones, from the hot south around Las Cruces to north-central sites such as Alcalde at 5,275 feet. NMSU's <a href=\"https://pubs.nmsu.edu/variety_trials/alfalfa_2025.pdf\">2025 alfalfa variety trials</a> show what that means at harvest. The Las Cruces plots were cut six times, from April 30 to November 13, after seven cuts in each of the two years before. Los Lunas got four cuts, and the sprinkler plots at Tucumcari got three. Ask a seller which cutting you are buying, because the report lists cuttings too.</p>"
+   },
+   {
+    "id": "nm-dairy",
+    "h": "New Mexico dairies and the hay they buy",
+    "html": "<p>Dairies are the big local buyer of New Mexico hay. NMSU's dairy program counted 240,000 milk cows in 2024 on about 85 dairies. The average herd, about 2,700 cows, was the largest of any state. Most of those cows are in the east. In NMSU's county table, Curry, Chaves, Roosevelt and Lea counties together held about 208,000 cows. Doña Ana County in the south had 14,500.</p><p>Herds that size buy hay by the truckload and on a test, which is why \"F.O.B.-Dairy\" lines sit next to \"F.O.B.-Stables\" and \"F.O.B.-Retail\" lines for horse owners in the USDA New Mexico report. Dairy numbers are shrinking: NMSU says cow numbers fell about 25% from 2020 to 2024, and milk cows were down 31% from 2006. Ask a dairy buyer what test it wants before you haul; USDA guidelines put Premium alfalfa at 170 to 185 RFV.</p><p>Selling hay into a ranch market instead? Feeder and cull cow prices set what a cow-calf buyer can afford, so check <a href=\"/cattle-prices/new-mexico/\">New Mexico cattle prices</a> alongside this page.</p>"
+   },
+   {
+    "id": "nm-report",
+    "h": "Reading the New Mexico Direct Hay Report",
+    "html": "<p>The report, compiled out of Las Cruces with the New Mexico Department of Agriculture, splits sales into conventional and organic hay and into regions such as Northwest, South and Southwest. Hay types include alfalfa, alfalfa/grass mix, Bermuda grass, Sudan and wheat hay. Grades run Supreme, Premium, Good and Fair, with split grades in between. Packages include large square 3x4, medium square 3x3, small three-tie squares and bundled small squares, priced per ton, per bale or per bundle. Notes like \"4th Cut\" or \"Rain Damage\" explain why one lot sold under another.</p><p>The report is seasonal. The November 20, 2026 issue was the last of the year, with reporting set to resume in May. Over winter, look at <a href=\"/hay-prices/arizona/\">Arizona</a> and <a href=\"/hay-prices/texas/\">Texas hay prices</a>.</p><p>In a water-short year, NMSU (revised August 2025) suggests putting limited water on early cuttings and stopping later. Ending irrigation late in the season cut annual yield 25% or less, against 50 to 75% for an early or midseason cutoff. That can make spring and early summer hay the surest supply in a dry year.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When does USDA report new mexico hay prices?",
+    "The New Mexico Direct Hay Report runs weekly or every other week in season. The November 20, 2026 issue was the last of that year, with reporting set to resume in May."
+   ],
+   [
+    "How many cuttings does alfalfa get in New Mexico?",
+    "It depends on elevation. In NMSU's 2025 trials, Las Cruces plots were cut six times, Los Lunas four and Tucumcari three."
+   ],
+   [
+    "Who buys hay in New Mexico?",
+    "Dairies are the largest local buyers, with about 240,000 milk cows in 2024 per NMSU, mostly in Curry, Chaves, Roosevelt and Lea counties. Horse owners and ranchers buy too."
+   ],
+   [
+    "Does the New Mexico hay report include organic hay?",
+    "Yes. The USDA report lists organic alfalfa separately from conventional hay, so compare organic quotes only with organic lines."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Selecting Alfalfa Varieties for New Mexico, Circular 654, New Mexico State University, 2011",
+    "https://pubs.nmsu.edu/_circulars/CR654/"
+   ],
+   [
+    "New Mexico Alfalfa Variety Test Report 2025, New Mexico State University, 2025",
+    "https://pubs.nmsu.edu/variety_trials/alfalfa_2025.pdf"
+   ],
+   [
+    "Status of the New Mexico Dairy Industry, NMSU Extension Dairy Program, March 2025",
+    "https://dairy.nmsu.edu/documents/dairy-status_mar25.pdf"
+   ],
+   [
+    "Managing Alfalfa During Drought, Circular 646, New Mexico State University, revised August 2025",
+    "https://pubs.nmsu.edu/_circulars/CR646/"
+   ],
+   [
+    "New Mexico Direct Hay Report (AMS 2939), USDA AMS Market News, November 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_2939.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/idaho/": {
+  "sections": [
+   {
+    "id": "id-acres",
+    "h": "Idaho hay prices start with a big alfalfa crop",
+    "html": "<p>Idaho hay prices are mostly alfalfa prices. USDA NASS puts the 2025 Idaho alfalfa and alfalfa-mix harvest at 870,000 acres and 3.57 million tons, at 4.1 tons an acre. That was second in the nation, only about 9,000 tons behind South Dakota (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>). Other hay, mostly grass and grain hay, added 280,000 acres and 616,000 tons.</p><p>Do the math and alfalfa is about 85% of the state's 4.18 million tons of hay. That is why the Idaho Direct Hay Report on this page is built around alfalfa, with a smaller line for forage mix and straw. The report splits Idaho into East, South and Southeast sections, so check which section a trade came from before you compare it to hay near you. Freight adds real money to a load, so a trade from the far end of the state may not match your local price. If you also buy in Oregon or Washington, see <a href=\"/hay-prices/oregon/\">Oregon hay prices</a> and the <a href=\"/hay-prices/washington/\">Columbia Basin report</a>.</p>"
+   },
+   {
+    "id": "id-water",
+    "h": "Irrigation, cuttings and the 2026 water shortage in Idaho hay country",
+    "html": "<p>Southern Idaho alfalfa is irrigated desert hay. University of Idaho researchers at Kimberly describe 4-cut and 5-cut systems, with first cutting carrying about 35 to 38% of the year's yield in a 4-cut field. They figure about 6.6 inches of applied water per ton in an arid climate. So a 7.5-ton crop, the irrigated potential they cite near 4,000 feet, needs close to 50 inches of water.</p><p>When the water runs short, tonnage drops. On April 13, 2026, the Idaho Department of Water Resources declared a drought emergency in every county after the second warmest snow season on record. By late May, the Twin Falls Canal Company had cut deliveries by a third, and EastIdahoNews reported Magic Valley farmers deciding which fields to abandon. University of Idaho advice for short years is to water fewer acres well rather than all acres lightly, so expect fewer late cuttings in a dry year, not just lighter ones.</p>"
+   },
+   {
+    "id": "id-buyers",
+    "h": "Who buys Idaho hay, and how the USDA report grades it",
+    "html": "<p>Dairies drive demand. Idaho regained the No. 3 spot in U.S. milk production in 2025, and the Idaho Farm Bureau says the industry is centered in the Magic Valley. The state counted about 725,000 dairy cows. Feedlots and beef cow herds take the hay that tests lower.</p><p>The USDA report grades alfalfa by test. Supreme means RFV over 185 and crude protein over 22%. Premium runs 170 to 185 RFV, Good 150 to 170, and Fair 130 to 150. Grass hay is graded by protein only: Premium is over 13%.</p><ul><li>Most alfalfa trades are per ton in 3x4 large squares.</li><li>Supreme small squares and straw can be quoted per bale.</li><li>Freight terms tell you where the price applies: F.O.B. farm, F.O.B. stables, and so on.</li></ul><p>Ask for a lab test with RFV before you pay a Premium price. If you feed cattle, a Good or Fair lot can save money. Our <a href=\"/learn/hay-prices/\">hay price guides</a> explain the grades in more detail.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What do Idaho hay prices mostly reflect?",
+    "Alfalfa. In 2025 alfalfa made up about 85% of Idaho's hay tonnage, so the Idaho Direct Hay Report is mostly alfalfa trades sorted by grade and bale type."
+   ],
+   [
+    "How many cuttings does Idaho alfalfa get?",
+    "Irrigated fields in southern Idaho are managed as 4-cut or 5-cut systems, according to University of Idaho research at Kimberly. A short water year can end the season early."
+   ],
+   [
+    "What RFV is Premium alfalfa in the Idaho report?",
+    "USDA grades Premium alfalfa at an RFV of 170 to 185. Supreme is over 185 and Good is 150 to 170."
+   ],
+   [
+    "Why are some Idaho hay prices quoted per bale?",
+    "The USDA report quotes most alfalfa per ton, but Supreme small square bundles and straw are often sold per bale. Convert to a per-ton figure using the bale weight before you compare."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Idaho Direct Hay Report (AMS 3056), USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_3056.pdf"
+   ],
+   [
+    "Alfalfa Irrigation and Drought, University of Idaho Kimberly Research and Extension Center, 2013",
+    "https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/cals/centers/Kimberly/forage/Alfalfa-Irrigation-Facts-2013.pdf"
+   ],
+   [
+    "Order Declaring Drought Emergency, Statewide, Idaho Department of Water Resources, 2026",
+    "https://idwr.idaho.gov/wp-content/uploads/sites/2/districts/20260413-OrderDeclaringDroughtEmergency-StatewideDeclaration.pdf"
+   ],
+   [
+    "Idaho farmers abandon fields as worst water crisis in decades deepens, EastIdahoNews.com, 2026",
+    "https://www.eastidahonews.com/2026/06/idaho-farmers-abandon-fields-as-worst-water-crisis-in-decades-deepens/"
+   ],
+   [
+    "Idaho bumps Texas to reclaim No. 3 milk state, Idaho Farm Bureau Federation, 2026",
+    "https://www.idahofb.org/news-room/posts/idaho-bumps-texas-to-reclaim-no-3-milk-state/"
+   ]
+  ]
+ },
+ "/hay-prices/oregon/": {
+  "sections": [
+   {
+    "id": "or-acres",
+    "h": "How much hay Oregon grows, and why grass hay matters here",
+    "html": "<p>Oregon is a two-crop hay state. USDA NASS counted 350,000 acres of alfalfa in 2025, making 1.65 million tons at a strong 4.7 tons an acre. Other hay, mostly grass, covered even more ground: 430,000 acres and 1.2 million tons (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>). So about 42% of Oregon hay tonnage is not alfalfa, a much bigger share than in Idaho or Washington.</p><p>Hay is a top crop here. Oregon State University Extension says hay covered more acres than any other Oregon crop in 2023, about 900,000 acres, and ranked third in value in 2022 at about $785.5 million. The 2026 crop looks smaller: the August 2026 forecast had alfalfa at 1.34 million tons and other hay under 1 million tons, together down roughly 18% from 2025. Yields were expected to slip too, with alfalfa falling from 4.7 to 4.2 tons an acre. A smaller crop usually means firmer Oregon hay prices.</p>"
+   },
+   {
+    "id": "or-regions",
+    "h": "Oregon hay regions in the USDA report and the 2026 drought",
+    "html": "<p>The Oregon Direct Hay Report sorts trades by region: Crook, Deschutes, Jefferson and Wasco counties in central Oregon, Eastern Oregon, the Klamath Basin, Lake County and the Northeast. It also lists organic hay. Besides alfalfa you will see orchard grass, prairie or meadow grass, and triticale. Meadow hay from high, cold valleys sells to a different buyer than dairy alfalfa, so compare like with like.</p><p>Water is the big story for 2026. After a warm winter left snowpack at single-digit percentages of normal across much of the state, the drought emergencies piled up. On June 10, 2026, Governor Kotek added Harney, Lake, Malheur, Douglas and Gilliam counties, bringing the count to 17 of Oregon's 36 counties. The order warned that extreme dryness would likely shorten the growing season. For a hay buyer, that means fewer late cuttings and less meadow hay on the market. Ranchers who feed through a long high-desert winter may need to line up hay earlier than usual.</p>"
+   },
+   {
+    "id": "or-buying",
+    "h": "Reading Oregon hay prices before you buy",
+    "html": "<p>The USDA grades grass hay by crude protein. Premium is over 13%, Good is 9 to 13%, and Fair is 5 to 9%. Alfalfa uses the full test table, with RFV, ADF and protein. Most trades are per ton, in 3-tie small squares or 3x4 large squares.</p><p>Watch the freight terms. The report lists F.O.B. farm or ranch, F.O.B. stables, F.O.B. dairy and delivered dairy. A delivered price includes trucking, so it should run higher than the same hay F.O.B. farm. Before you call a deal cheap, subtract the trucking. On a 25-ton load, every $10 a ton in freight adds $250 to the bill.</p><p>Horse owners buying small squares should ask for the protein test and look inside a bale for mold and dust. Cow-calf buyers can often save with Fair grass hay. Growers near the Columbia can also sell into the export market tracked in the <a href=\"/hay-prices/washington/\">Washington-Oregon Columbia Basin report</a>. Idaho alfalfa prices are on the <a href=\"/hay-prices/idaho/\">Idaho hay page</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How much hay does Oregon grow?",
+    "USDA NASS put Oregon's 2025 crop at about 1.65 million tons of alfalfa and 1.2 million tons of other hay, on about 780,000 harvested acres combined."
+   ],
+   [
+    "What regions does the Oregon hay report cover?",
+    "Central Oregon (Crook, Deschutes, Jefferson and Wasco counties), Eastern Oregon, the Klamath Basin, Lake County and the Northeast, plus organic listings."
+   ],
+   [
+    "How is grass hay graded in Oregon hay prices?",
+    "By crude protein. USDA calls grass hay Premium above 13% protein, Good at 9 to 13%, and Fair at 5 to 9%."
+   ],
+   [
+    "Is Columbia Basin hay part of the Oregon report?",
+    "No. Columbia Basin hay on both sides of the river is covered in the separate Washington-Oregon (Columbia Basin) Direct Hay Report."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Oregon Direct Hay Report (AMS 3057), USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3057.pdf"
+   ],
+   [
+    "Oregon hay producers benefit from OSU research and Extension, Oregon State University Extension Service, 2025",
+    "https://extension.oregonstate.edu/impact/oregon-hay-producers-benefit-osu-research-extension"
+   ],
+   [
+    "Governor Kotek Declares Drought Emergency in Douglas, Gilliam, Harney, Lake and Malheur Counties, Office of the Governor of Oregon, 2026",
+    "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/Governor-Kotek-Declares-Drought-Emergency-in-Douglas-Gilliam-Harney-Lake-and-Malheur-Counties"
+   ],
+   [
+    "Drought declarations expand as Oregon deals with the aftermath of historically warm winter, OPB, 2026",
+    "https://www.opb.org/article/2026/04/30/drought-declarations-expand-as-oregon-deals-with-the-aftermath-of-historically-warm-winter/"
+   ]
+  ]
+ },
+ "/hay-prices/washington/": {
+  "sections": [
+   {
+    "id": "wa-report",
+    "h": "Washington hay prices come from a two-state Columbia Basin report",
+    "html": "<p>The prices on this page come from the USDA Washington-Oregon (Columbia Basin) Direct Hay Report. It is a two-state report. Trades from irrigated farms on both sides of the Columbia River are reported together under one Columbia Basin heading, so the report does not tell you which state a given load came from. For hay from the rest of Oregon, see the <a href=\"/hay-prices/oregon/\">Oregon hay prices</a> page.</p><p>On the Washington side, USDA NASS counted 340,000 acres of alfalfa in 2025, producing 1.7 million tons. The 5.0-ton yield was third best in the country, behind only Arizona and California (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>). Other hay, including timothy, added 310,000 acres and 744,000 tons. The August 2026 forecast had both crops up, with alfalfa near 1.82 million tons at 5.2 tons an acre and other hay near 837,000 tons. More tonnage on the Washington side can soften prices for mid-grade hay, while top export hay tends to hold its own market.</p>"
+   },
+   {
+    "id": "wa-export",
+    "h": "Export hay and timothy in the Columbia Basin",
+    "html": "<p>Washington hay is an export crop more than most. A 2020 HistoryLink history of Washington hay says about 35% of the crop went overseas by 2012 and about half by 2020. In 2018 the state ranked 18th in hay production but second in hay revenue, behind California, because foreign buyers paid more. Main buyers were Japan, South Korea, China, the United Arab Emirates and Saudi Arabia, shipped through Tacoma and Seattle.</p><p>Timothy is the other half of the story. Kittitas County growers started selling high-protein timothy to racehorse owners in the 1930s, and it later became the county's biggest cash crop. Timothy is usually cut twice, around June 1 and September 1. Columbia Basin alfalfa near Pasco gets about four cuttings from May to October. That is why you will see both 1st and 2nd cut timothy and several alfalfa cuttings in the report. Cutting matters to price because export and horse buyers each prefer certain cuttings.</p>"
+   },
+   {
+    "id": "wa-reading",
+    "h": "How to read the Columbia Basin hay report as a buyer or seller",
+    "html": "<p>The report lists alfalfa, orchard grass and timothy, plus bluegrass and wheat straw. Grades often come as a span, such as Premium/Supreme or Fair/Good, so the hay tested near a grade line. Most trades are per ton in 3x4 large squares or small squares.</p><p>The freight column tells you who bought it. F.O.B. export and delivered export mean the hay went to an exporter's press. F.O.B. dairy, retail and feedlot cover the domestic trade. An export price for top timothy says little about what a horse owner pays for a few small bales, so match the buyer type before you compare.</p><p>Water sets the tone each year. Washington Ecology declared a statewide drought on April 8, 2026, with snowpack at about half of normal, the fourth year in a row with a declaration. Ecology said some growers expected to cut irrigation. If you sell, lock in a test before export buyers bid. If you buy, ask how the hay was stored.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why do Washington hay prices include Oregon?",
+    "USDA publishes one Washington-Oregon (Columbia Basin) Direct Hay Report because the irrigated hay ground along the Columbia River spans both states."
+   ],
+   [
+    "How much Washington hay is exported?",
+    "About half of Washington's hay was exported by 2020, according to HistoryLink's history of Washington hay farming. Japan, South Korea and China are the main markets."
+   ],
+   [
+    "How many cuttings does Washington timothy get?",
+    "Usually two, around June 1 and September 1. Columbia Basin alfalfa usually gets about four cuttings between May and early October."
+   ],
+   [
+    "What does F.O.B. export mean in the hay report?",
+    "It means the price was paid at a point such as the farm, with the hay headed to an export buyer. Delivered export includes trucking to the exporter."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Washington-Oregon (Columbia Basin) Direct Hay Report (AMS 3058), USDA AMS Market News",
+    "https://ams.prod.usda.gov/mnreports/AMS_3058.pdf"
+   ],
+   [
+    "Hay Farming in Washington, HistoryLink.org Essay 21025, 2020",
+    "https://historylink.org/file/21025"
+   ],
+   [
+    "Statewide drought declared due to dismal snowpack, Washington State Department of Ecology, 2026",
+    "https://ecology.wa.gov/about-us/who-we-are/news/2026/april-8-statewide-drought-declared-due-to-dismal-snowpack"
+   ],
+   [
+    "Washington Agriculture Global Impact export infographic, Washington State Department of Agriculture, 2025",
+    "https://cms.agr.wa.gov/WSDAKentico/Documents/Pubs/AGR5-2505-003-GlobalImpactExportInfographic.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/wyoming/": {
+  "sections": [
+   {
+    "id": "wy-acres",
+    "h": "How much hay Wyoming grows, and what kind",
+    "html": "<p>Wyoming splits its hay ground almost evenly between alfalfa and grass. USDA NASS puts the 2025 alfalfa and alfalfa-mix harvest at 500,000 acres and 1.25 million tons, 17th among the states NASS lists. Other hay, mostly grass and meadow hay, covered 450,000 acres but made only 675,000 tons. That gap is yield: 2.5 tons an acre for alfalfa against 1.5 tons for other hay (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p><p>The August 2026 forecast showed fewer alfalfa acres, 450,000, but that estimate came out before fall reports of short crops in the eastern part of the state. Dennis Sun of the Wyoming Livestock Roundup named the Big Horn Basin, Wheatland, Goshen County, Riverton and Platte County as the big hay areas in a 2023 Cowboy State Daily story.</p><p>Irrigated alfalfa in the basins usually gets three cuttings. A University of Wyoming budget for the Powell area (1995) planned cuts in mid-June, late July and late September, with about 2 tons an acre from each of the first two and about 1 ton from the third. In western Wyoming, high-elevation fields put up grass hay instead (Cowboy State Daily, 2023).</p>"
+   },
+   {
+    "id": "wy-2026",
+    "h": "What drove Wyoming hay prices up in 2026",
+    "html": "<p>Water. Cowboy State Daily reported on November 30, 2026 that Wyoming hay was selling for more than double its 2025 price. Growers in eastern Wyoming and western Nebraska got less than a third of their usual 100 or so days of irrigation water, and harvested about a third of a normal alfalfa crop. Heat, wildfire and dry pastures added to the squeeze.</p><p>Freight made it worse. The same story said diesel costs had doubled, which roughly doubled the cost of trucking hay in. One Torrington-area broker who normally ships hay out of state was buying it from Kansas instead. Governor Mark Gordon issued an executive order allowing emergency permits for oversize and overweight loads of feed and livestock, extended through November 6.</p><p>When the nearest hay is short, compare the Wyoming report with <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a>, <a href=\"/hay-prices/colorado/\">Colorado hay prices</a> and <a href=\"/hay-prices/kansas/\">Kansas hay prices</a>, then add your freight per ton. Some ranchers chose to sell cows rather than buy winter feed, so check <a href=\"/cattle-prices/wyoming/\">Wyoming cattle prices</a> before you decide which way to go.</p>"
+   },
+   {
+    "id": "wy-buyers",
+    "h": "Who buys Wyoming hay and how the USDA report grades it",
+    "html": "<p>Wyoming hay has three main markets. High-protein alfalfa often ships to Colorado dairies. High-altitude grass hay goes to horse owners as far away as Kentucky. And the state's 22 elk feedgrounds contract grass hay, much of it near Cokeville in Lincoln County (Cowboy State Daily, 2023). A fall 2026 USDA report noted that out-of-state horse-hay buyers favor western Wyoming high-elevation hay for its green color, though some turned back loads as freight climbed.</p><p>The Wyoming Direct Hay Report splits sales into Central, East and West. Alfalfa is graded Supreme, Premium, Good, Fair or Utility; grass hay runs Premium, Good, Fair or Low. Most prices are per ton, but medium square 3x3 bales are quoted per bale. To compare, divide the bale price by the bale weight in tons. If your scale ticket says a bale weighs 800 pounds, that is 0.4 ton, so divide the bale price by 0.4.</p><p>Ask for a test. University of Wyoming Extension (2018) lists Premium alfalfa at 20 to 22% crude protein and Supreme above 22%, while Premium grass hay starts at 13%.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why are wyoming hay prices so high in 2026?",
+    "Drought cut irrigation water and hay yields, and Cowboy State Daily reported in November 2026 that prices were more than double 2025 levels. Doubled diesel costs also raised the price of trucking hay in from other states."
+   ],
+   [
+    "How many cuttings does Wyoming alfalfa get?",
+    "Irrigated alfalfa in the Big Horn Basin and similar areas usually gets three cuttings, from mid-June to late September."
+   ],
+   [
+    "What does Supreme mean on the Wyoming hay report?",
+    "Supreme is the top USDA grade for alfalfa. University of Wyoming Extension lists it as alfalfa above 22% crude protein, just above Premium at 20 to 22%."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Wyoming Ranchers Paying More Than Twice As Much For Hay, If They Can Find It, Cowboy State Daily, 2026",
+    "https://cowboystatedaily.com/2026/11/30/wyoming-ranchers-paying-more-than-twice-as-much-for-hay-if-they-can-find-it/"
+   ],
+   [
+    "Wyoming Hay Growers Enjoy Mild Summer, High Prices, Cowboy State Daily, 2023",
+    "https://cowboystatedaily.com/2023/08/18/wyoming-hay-growers-enjoy-mild-summer-high-prices/"
+   ],
+   [
+    "Wyoming Direct Hay Report (AMS 3236), USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/ams_3236.pdf"
+   ],
+   [
+    "Meadow Bromegrass-Legume Mixtures for Hay Production in Wyoming (B-1327), University of Wyoming Extension, 2018",
+    "https://www.wyoextension.org/agpubs/pubs/B-1327-web.pdf"
+   ],
+   [
+    "Crop Enterprise Budget: Alfalfa Hay, Baled, Powell Area (MP-70.2R), University of Wyoming, 1995",
+    "https://www.wyoextension.org/agpubs/pubs/Wymp70-2.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/utah/": {
+  "sections": [
+   {
+    "id": "ut-acres",
+    "h": "Utah hay prices start with irrigated alfalfa",
+    "html": "<p>Utah State University Extension calls alfalfa the state's most important crop by both acreage and revenue. USDA NASS counted 480,000 acres of alfalfa and alfalfa mix in 2025, producing 2.06 million tons at 4.3 tons an acre. That made Utah 12th in alfalfa tonnage among the states NASS lists. Utah's grass and other hay is small enough that NASS folds it into an \"other states\" line.</p><p>The August 2026 forecast called for 460,000 acres and 1.84 million tons, about 11% less hay than 2025, with yield falling to 4.0 tons an acre (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p><p>Nearly all of it is irrigated. A 2022 Salt Lake Tribune report said hay grows on nearly three-fourths of Utah's 1.1 million acres of irrigated cropland, and cited University of Utah research putting alfalfa and hay at 68% of the water the state diverts each year. Utah State economist Ryan Larsen noted that alfalfa often grows on high-elevation ground where other crops don't pay, particularly in Millard and Iron counties.</p>"
+   },
+   {
+    "id": "ut-water",
+    "h": "Cuttings, snowpack and the 2026 Utah hay crop",
+    "html": "<p>Northern Utah alfalfa can get four cuttings. In a Utah State variety trial at North Logan (published 2015), established stands were cut four times a year from 2012 to 2014. The first and second cuttings each gave about 29% of the season's yield, the third 25% and the fourth 16%. So a buyer who books first or second cutting is buying the bulk of the crop.</p><p>Every cutting depends on mountain snow. KUER reported on April 22, 2026 that Utah's snowpack was the lowest on record, peaking March 9 at 8.4 inches, about half the usual amount for early April. One Richfield farmer on the Sevier River said his water allocation was a third of normal. That fits the smaller August forecast.</p><p>Drought is not new here. A Utah State fact sheet calls Utah the third driest state, with 38% of it in severe drought in 2018 and 2019. The USDA reporter's comments on this page often cite the U.S. Drought Monitor, so read them along with the prices.</p>"
+   },
+   {
+    "id": "ut-buyers",
+    "h": "Who buys Utah hay and how the USDA report sorts it",
+    "html": "<p>Dairies and export buyers compete for the best hay. The 2022 Salt Lake Tribune report said 29% of Utah's hay harvest by value was exported overseas, about two-thirds of it to China. Larsen estimated at least half stays in the state, with higher-quality alfalfa going to dairies and lower grades to range cattle.</p><p>The Utah Direct Hay Report covers Central and South Utah. It lists alfalfa, alfalfa/grass mix, three-way mix, triticale and alfalfa cubes, in large square 3x4 bales and small squares. Alfalfa grades run Supreme, Premium, Good, Fair and Utility, using RFV and TDN guidelines; grass hay is graded on crude protein.</p><p>Watch the freight/use column. A sale marked F.O.B. export or dairy is a different market from one marked stables or retail, so compare like with like. Horse owners buying small squares should expect a different price than a dairy buying 3x4 bales by the semi load. Neighbors worth checking are <a href=\"/hay-prices/idaho/\">Idaho hay prices</a> and <a href=\"/hay-prices/nevada/\">Nevada hay prices</a>, and cattle buyers can see <a href=\"/cattle-prices/utah/\">Utah cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why did utah hay prices rise in 2026?",
+    "Utah's 2026 snowpack was the lowest on record, cutting irrigation water. USDA's August 2026 forecast put Utah alfalfa at 1.84 million tons, about 11% below 2025."
+   ],
+   [
+    "How many cuttings does Utah alfalfa get?",
+    "Four is possible in northern Utah. A Utah State trial at North Logan took four cuttings a year, with the first two carrying close to 60% of the season's yield."
+   ],
+   [
+    "Where does Utah hay go?",
+    "A 2022 Salt Lake Tribune report said 29% of the harvest by value was exported, mostly to China. At least half stays in Utah, with top alfalfa going to dairies."
+   ],
+   [
+    "What does F.O.B. stables mean on the Utah hay report?",
+    "It marks hay sold to horse stables. The report also tags sales to dairies, export, retail and farms or ranches, so compare prices within the same tag."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Alfalfa, Utah State University Extension Crops",
+    "https://extension.usu.edu/crops/alfalfa"
+   ],
+   [
+    "Irrigated Alfalfa Variety Performance, 2011-2014, North Logan, Utah, Utah State University Extension, 2015",
+    "https://extension.usu.edu/crops/research/irrigated-alfalfa-variety-performance-2011-2014-north-logan-utah"
+   ],
+   [
+    "The lousy winter and drought will have a huge domino effect on rural Utah, KUER, 2026",
+    "https://www.kuer.org/business-economy/2026-04-22/the-lousy-winter-and-drought-will-have-a-huge-domino-effect-on-rural-utah"
+   ],
+   [
+    "One crop uses more than half of Utah's water, Salt Lake Tribune, 2022",
+    "https://www.sltrib.com/news/environment/2022/11/24/one-crop-uses-more-than-half/"
+   ],
+   [
+    "Utah Direct Hay Report (AMS 3731), USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3731.pdf"
+   ]
+  ]
+ },
+ "/hay-prices/alabama/": {
+  "sections": [
+   {
+    "id": "al-acres",
+    "h": "Alabama hay is grass hay",
+    "html": "<p>Shop alabama hay prices and you are shopping grass. USDA NASS does not even publish a separate Alabama alfalfa number; it is counted with other hay. That other hay covered 720,000 acres in 2025 and made 1.87 million tons at 2.6 tons an acre, 12th among the states NASS lists. The August 2026 forecast called for 760,000 acres and 1.98 million tons (<a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt\">USDA NASS</a>).</p><p>The USDA Alabama Direct Hay Report matches that. It lists bahiagrass, bermudagrass, mixed grass and peanut hay, plus wheat straw, and no alfalfa.</p><p>Bermudagrass is the cash hay. Alabama Extension advises cutting it every 4 to 5 weeks to hold quality, and says fertilized hybrids can top 5 tons an acre. Tifton 85 fits the lower Coastal Plain, while Russell is more winter hardy than Coastal. So the same \"Good\" grade can mean quite different hay depending on species and how long it grew between cuttings. Drying weather matters too: Extension says bermudagrass can be ready to bale 24 to 36 hours after cutting in good conditions, so a pop-up shower can cost a grade.</p>"
+   },
+   {
+    "id": "al-weather",
+    "h": "How weather moves Alabama hay prices",
+    "html": "<p>Alabama hay growers fight both too much rain and too little. DTN reported on December 22, 2025 that a very wet spring kept many producers from baling on time, and some cut hay sat on saturated fields. Then the rain quit and summer drought set in, without the tropical storm moisture producers often count on.</p><p>Alabama Extension said that by late September 2025, almost 95% of the state had some level of dryness or drought, with western Alabama hit hardest. Mid- to late-summer drought usually costs the third and fourth cuttings, and late dry spells leave less stockpiled grass going into winter. That pushes cattle onto hay sooner. Extension also asks farmers to report drought to the National Drought Mitigation Center, since those reports feed the U.S. Drought Monitor and can affect federal livestock and forage aid.</p><p>Costs count too. Alabama Extension figured the variable cost of a 1,000-pound bale rose from $43.87 in 2021 to $71.88 in 2022, mostly from fertilizer. When you see a price jump on this page, check whether it follows a dry fall, a rained-on first cutting or a fertilizer spike.</p>"
+   },
+   {
+    "id": "al-buying",
+    "h": "Buying and selling hay in Alabama: bale types, grades and tips",
+    "html": "<p>The Alabama report comes out every two weeks and prices hay per ton in large round, medium round and small square bales, graded Premium, Good or Fair. Round bales vary a lot in weight. Convert before you compare: a 1,000-pound bale is half a ton, so its per-ton price is double the bale price. Our guide on <a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">how much a round bale weighs</a> shows how to estimate weight by size.</p><p>Horse owners are a separate market. Alabama Extension (2019) notes hay carries no feed tag, so horse buyers ask about mold, storage, cutting and forage tests. A forage test and barn storage answer those questions before they are asked. Storage matters for every buyer: Extension says small squares need cover to avoid heavy losses, and round bales also keep better under a roof.</p><p>To find hay, the Alabama Department of Agriculture and Industries runs a free online hay listing. It does not verify prices or quality and warns sellers about email scams. Compare asking prices with this report, <a href=\"/hay-prices/tennessee/\">Tennessee hay prices</a> and <a href=\"/cattle-prices/alabama/\">Alabama cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What affects alabama hay prices most?",
+    "Weather. A wet spring can keep hay from being baled on time, and late-summer drought cuts the third and fourth cuttings and forces cattle onto hay earlier."
+   ],
+   [
+    "Does the Alabama hay report include alfalfa?",
+    "No. The USDA Alabama Direct Hay Report covers bahiagrass, bermudagrass, mixed grass and peanut hay, plus wheat straw."
+   ],
+   [
+    "How often is the Alabama hay report published?",
+    "USDA AMS publishes the Alabama Direct Hay Report every two weeks, in cooperation with the Alabama Department of Agriculture and Industries."
+   ],
+   [
+    "Where can I find hay for sale in Alabama?",
+    "The Alabama Department of Agriculture and Industries keeps a free online hay listing where sellers register and buyers browse. The department does not check prices or quality, so ask for a forage test."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production, August 2026 (2025 final and 2026 forecast hay tables), USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/796015/crop0826.txt"
+   ],
+   [
+    "Alabama Direct Hay Report, Bi-Weekly (AMS 3050), USDA AMS Market News, 2026",
+    "https://www.ams.usda.gov/mnreports/AMS_3050.pdf"
+   ],
+   [
+    "Bermudagrass in Alabama (ANR-2631), Alabama Cooperative Extension System, 2020",
+    "https://www.aces.edu/blog/topics/farming/bermudagrass-in-alabama/"
+   ],
+   [
+    "Alabama Farmers Facing Tough Year with Drought, Alabama Cooperative Extension System, 2025",
+    "https://www.aces.edu/blog/topics/farming/alabama-farmers-facing-tough-year-with-drought/"
+   ],
+   [
+    "Weather Extremes Challenge Southeast Producers, DTN Progressive Farmer, 2025",
+    "https://www.dtnpf.com/agriculture/web/Ag/livestock/article/2025/12/22/southeast-cattle-producers-navigate"
+   ],
+   [
+    "Pricing Hay for Profit, Alabama Cooperative Extension System, 2022",
+    "https://www.aces.edu/blog/topics/farm-management/pricing-hay-for-profit/"
+   ]
+  ]
  }
 }

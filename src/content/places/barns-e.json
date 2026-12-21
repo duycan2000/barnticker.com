@@ -1,0 +1,393 @@
+{
+ "/livestock-auctions/iowa/tama/": {
+  "sections": [
+   {
+    "id": "tama-county",
+    "h": "Tama livestock auction in Tama County corn and hog country",
+    "html": "<p>The Tama livestock auction sits in Tama, a town of 3,130 people at the 2020 census, about two miles south of Toledo, the Tama County seat in east central Iowa. USDA Market News lists the barn as Tama Livestock Auction, and the Iowa Department of Agriculture includes it on its list of 34 livestock auction sites in the state.</p><p>Cattle are the third money maker here, behind grain and hogs. The <a href=\"https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19171.pdf\">2022 Census of Agriculture</a> counted 1,056 farms averaging 341 acres. Crops made up 74% of the county's $406.4 million in farm sales. Hogs brought $61.3 million and cattle and calves $43.6 million, 34th among Iowa counties. The county held about 31,500 cattle at the end of 2022.</p><p>Corn covered about 147,300 acres and soybeans about 126,400. Only about 11,000 acres went to hay and haylage, so most cow herds around Tama lean on stalks and purchased feed through winter.</p>"
+   },
+   {
+    "id": "reports",
+    "h": "What the Tama sale barn reports to USDA",
+    "html": "<p>Three USDA reports feed this page. The feeder cattle report covers steers, heifers and some bulls sold by weight. A weekly slaughter cattle report covers cows and bulls going to packers, graded under USDA live animal standards and released the day of the sale after it ends. The third is a seasonal special feeder sale report. Its releases run from December through March.</p><p>Those winter specials tend to be weaned calves. A February 2020 Tama special was billed as a preconditioned calf sale, and 71% of its 1,842 head weighed over 600 lb. A regular calf and yearling sale that November ran 829 head, with only 32% over 600 lb. If you have weaned, shot calves, the special sales are where buyers expect to find them. For how sale day works, see <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a>.</p>"
+   },
+   {
+    "id": "stalks",
+    "h": "Cornstalks and holding calves for the Tama cattle auction",
+    "html": "<p>All that corn gives Tama County cow owners cheap winter feed. Iowa State's Ag Decision Maker uses about 2 acres of stalks per cow per month. For a medium size dry cow, Iowa State figures stalks replace about 25 lb of hay equivalent a day, or 0.375 ton a month. At $100 hay, that month is worth $37.50, so each grazed acre replaces about $18.75 of hay before water, fence and hauling.</p><p>That math shapes when calves come to town. Some farmers sell at weaning in fall. Others wean, hold calves on stalks and feed, and sell heavier at a winter special. Before you hold, compare the weight slide in the BarnTicker tables with your feed cost per pound of gain. For the statewide picture see <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a>, or compare other Iowa sales at <a href=\"/livestock-auctions/iowa/kalona/\">Kalona</a> and <a href=\"/livestock-auctions/iowa/knoxville/\">Knoxville</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Tama livestock auction?",
+    "USDA lists it as Tama Livestock Auction in Tama, Iowa, a town about two miles south of Toledo, the Tama County seat in east central Iowa."
+   ],
+   [
+    "What cattle sell at the Tama sale barn?",
+    "USDA reports from Tama cover feeder steers, heifers and some bulls by weight, plus slaughter cows and bulls in a weekly slaughter cattle report."
+   ],
+   [
+    "Does Tama hold special feeder cattle sales?",
+    "Yes. USDA publishes a seasonal Tama special feeder cattle report, with releases from December through March, and a February 2020 special was a preconditioned calf sale."
+   ],
+   [
+    "How many cattle are in Tama County, Iowa?",
+    "The 2022 Census of Agriculture counted about 31,500 cattle and calves in Tama County at the end of 2022, with $43.6 million in cattle and calf sales that year."
+   ],
+   [
+    "Where can I compare Tama prices with other Iowa auctions?",
+    "Use the <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a> page, which pulls together USDA reports from sale barns across the state."
+   ]
+  ],
+  "sources": [
+   [
+    "Tama, Iowa, Wikipedia",
+    "https://en.wikipedia.org/wiki/Tama,_Iowa"
+   ],
+   [
+    "Tama County, Iowa, Wikipedia",
+    "https://en.wikipedia.org/wiki/Tama_County,_Iowa"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Tama County, Iowa, USDA NASS, 2024",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Iowa/cp19171.pdf"
+   ],
+   [
+    "Iowa Livestock Auctions, Iowa Department of Agriculture and Land Stewardship",
+    "https://iowaagriculture.gov/agricultural-diversification-market-development-bureau/iowa-livestock-auctions"
+   ],
+   [
+    "Tama Livestock Slaughter Cattle - Tama, IA, USDA AMS via ESMIS",
+    "https://esmis.nal.usda.gov/publication/tama-livestock-slaughter-cattle-tama-ia"
+   ],
+   [
+    "Tama Livestock Feeder Cattle Special - Tama, IA, USDA AMS via ESMIS",
+    "https://esmis.nal.usda.gov/publication/tama-livestock-feeder-cattle-special-tama-ia"
+   ],
+   [
+    "Tama feeder cattle auction results (Feb. 7, 2020 sale), High Plains Journal, 2020",
+    "https://hpj.com/2020/02/11/tama-feeder-cattle-auction-results-3/"
+   ],
+   [
+    "Tama feeder cattle auction results (Nov. 16, 2020 sale), High Plains Journal, 2020",
+    "https://hpj.com/2020/12/04/tama-feeder-cattle-auction-results-2/"
+   ],
+   [
+    "Estimating a Value for Corn Stover, Iowa State University Ag Decision Maker (A1-70), 2020",
+    "https://www.extension.iastate.edu/agdm/crops/html/a1-70.html"
+   ]
+  ]
+ },
+ "/livestock-auctions/nebraska/north-platte/": {
+  "sections": [
+   {
+    "id": "lincoln-county-cattle",
+    "h": "North Platte livestock auction in Lincoln County ranch country",
+    "html": "<p>The North Platte livestock auction that USDA reports as North Platte Stockyards sits in the Lincoln County seat, a city of 23,390 at the 2020 census. North Platte is where the North Platte and South Platte rivers meet to form the Platte. Grass-covered Sandhills dunes run across the county, while the river valleys carry center pivots and hay ground.</p><p>Grass wins on acreage. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Nebraska/cp31111.pdf\">2022 Census of Agriculture</a> counted 995 farms on 1.64 million acres, an average of 1,647 acres each, and about 70% of that land was pasture. Farm sales topped $1 billion, and cattle and calves alone brought $688.6 million. That is about two dollars of every three the county's farms took in. NASS estimated 300,000 cattle in Lincoln County in 2024, with 72,000 beef cows.</p>"
+   },
+   {
+    "id": "local-packer",
+    "h": "A packing plant next door to the North Platte sale barn",
+    "html": "<p>North Platte gained a beef plant in 2025. Sustainable Beef, started in 2020 by a group of Nebraska cattlemen and investors, began processing on May 28, 2025, with two loads of 80 head. Local news reported in February 2026 that the plant had reached its goal of 1,500 head a day.</p><p>A beef plant runs on finished cattle, not the calves and cows that make up most of this sale. Still, a packer in town means more demand for fed cattle in west central Nebraska. Feedyards that sell to it need feeder cattle to fill pens, and some of those feeders come through rings like this one. See the <a href=\"/cattle-prices/nebraska/\">Nebraska cattle prices</a> page for the statewide trend.</p>"
+   },
+   {
+    "id": "reading-report",
+    "h": "Reading the North Platte Stockyards report",
+    "html": "<p>USDA's North Platte report is built around feeder steers and heifers, graded Medium and Large 1 or 1-2 and sorted by weight. Slaughter cows show up in the receipts as a share of the run. The reporter comment usually compares prices with the last sale, so check how many weeks back that was before you read too much into a change.</p><ul><li><b>Watch the mix.</b> Say a sale runs 1,200 head and a quarter are slaughter cattle. That is 300 cows, and only 900 feeders left to set the calf market.</li><li><b>Tagged lots stand apart.</b> Lots marked Fancy or Replacement are priced on their own lines. Do not compare them straight to the main averages.</li></ul><p>For a full walk-through, read <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a>, then compare this barn with <a href=\"/livestock-auctions/nebraska/ogallala/\">Ogallala</a> to the west.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the North Platte livestock auction?",
+    "USDA reports it as North Platte Stockyards in North Platte, Nebraska, the Lincoln County seat where the North and South Platte rivers meet."
+   ],
+   [
+    "What cattle sell at North Platte Stockyards?",
+    "USDA's report covers feeder steers and heifers by weight, graded Medium and Large 1 and 1-2, plus slaughter cows counted in the receipts. Some heifer lots are tagged Replacement."
+   ],
+   [
+    "Is there a beef packing plant in North Platte, Nebraska?",
+    "Yes. Sustainable Beef started processing in North Platte in May 2025 and reported reaching 1,500 head a day in February 2026."
+   ],
+   [
+    "How many cattle are in Lincoln County, Nebraska?",
+    "NASS estimated 300,000 cattle and calves in Lincoln County in 2024, including 72,000 beef cows."
+   ],
+   [
+    "Has the North Platte sale barn been studied by the University of Nebraska?",
+    "Yes. North Platte Stockyards was one of four Nebraska sale barns in a University of Nebraska-Lincoln study (fieldwork in fall 2024, published 2025) of the social value of livestock auctions."
+   ]
+  ],
+  "sources": [
+   [
+    "North Platte, Nebraska, Wikipedia",
+    "https://en.wikipedia.org/wiki/North_Platte,_Nebraska"
+   ],
+   [
+    "Lincoln County, Nebraska, Wikipedia",
+    "https://en.wikipedia.org/wiki/Lincoln_County,_Nebraska"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Lincoln County, Nebraska, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Nebraska/cp31111.pdf"
+   ],
+   [
+    "Nebraska cattle county estimates, USDA NASS, 2024",
+    "https://nass.usda.gov/Statistics_by_State/Nebraska/Publications/County_Estimates/24NEcattle.pdf"
+   ],
+   [
+    "New Packers Will Source Midwest Cattle, DTN Progressive Farmer, 2025",
+    "https://www.dtnpf.com/agriculture/web/AG/livestock/article/2025/03/27/nebraska-missouri-facilities-will"
+   ],
+   [
+    "Processing begins at Sustainable Beef plant, Western Livestock Journal, 2025",
+    "https://www.wlj.net/processing-begins-at-sustainable-beef-plant/"
+   ],
+   [
+    "North Platte's Sustainable Beef reaches a major milestone, News Channel Nebraska, 2026",
+    "https://central.newschannelnebraska.com/story/203003180/north-plattes-sustainable-beef-reaches-a-major-milestone"
+   ],
+   [
+    "The Social Value of Sale Barns, UNL Center for Agricultural Profitability, 2025",
+    "https://cap.unl.edu/salebarns/intro/"
+   ],
+   [
+    "North Platte Stockyards Livestock Auction, North Platte, NE, Livestock Weighted Average Report (AMS 3653), USDA AMS",
+    "https://www.ams.usda.gov/mnreports/AMS_3653.pdf"
+   ]
+  ]
+ },
+ "/livestock-auctions/washington/toppenish/": {
+  "sections": [
+   {
+    "id": "yakima-valley",
+    "h": "Toppenish livestock auction in Yakima Valley dairy and cattle country",
+    "html": "<p>The Toppenish livestock auction is the sale USDA Market News reports as Toppenish Livestock Commission in Toppenish, Washington. The town had 8,854 people at the 2020 census. It sits about two miles south of the Yakima River, inside the Yakama Nation's reservation set aside by the Treaty of 1855, and it is the largest city on the reservation.</p><p>Cattle have left this town for a long time. The Northern Pacific built a depot here in 1884, and stockyards went in nearby after through trains began in 1886, and <a href=\"https://historylink.org/file/10400\">HistoryLink</a> describes Toppenish as a busy shipping point for cattle, hay, potatoes and hops.</p><p>Yakima County is one of the biggest farm counties in the country. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Washington/cp53077.pdf\">2022 Census of Agriculture</a> counted 2,523 farms and $2.27 billion in sales, 2nd in Washington and 13th in the US. Milk sales were $629.8 million, 1st in the state. Cattle and calf sales were $185.1 million, 3rd in the state, and the county held about 237,000 head at the end of 2022.</p>"
+   },
+   {
+    "id": "what-sells",
+    "h": "What sells at the Toppenish sale barn",
+    "html": "<p>USDA files two cattle reports from the Toppenish sale barn. The weekly auction report leans hard on slaughter cattle. In the July 10, 2025 report, for example, slaughter cows and bulls made up 72 percent of the 1,250 head sold. Feeder steers, feeder heifers and some dairy heifers filled out the rest.</p><p>That mix makes sense in a county where milk is the top livestock product. USDA splits slaughter cows into boner and lean grades and lists dairy cows on their own lines by dressing. Cows sell by the hundredweight, so a 1,350 lb cow is 13.5 cwt. Every $1 change in the cwt price moves her check by $13.50. Find the grade and dressing line that fits your cow before you compare.</p><p>The special feeder sale is a different animal. It is all feeder cattle, steers and heifers sorted by weight. USDA's release archive shows these specials mostly from September through March. Our guide on <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> explains the frame scores and weight breaks in both reports.</p>"
+   },
+   {
+    "id": "hay-pasture",
+    "h": "Toppenish cattle, hay and irrigated pasture",
+    "html": "<p>Most grass around Toppenish needs water. WSU Extension in Yakima County counts about 140,000 acres of irrigated pasture and 2.2 million acres of managed range in the county, and ranks the county first in Washington for dairy and milk. The 2022 census put forage for hay and haylage at 43,287 acres, second only to apples among the county's crops.</p><p>Local cattle feeders compete with dairies and export buyers for that hay. HistoryLink's 2020 essay on Washington hay says about half the state's hay went overseas, mostly to Asia, and that Washington ranked second in hay revenue behind California in 2018. Before you hold calves over winter, price your hay against the <a href=\"/hay-prices/washington/\">Washington hay prices</a> page and the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> table.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Toppenish livestock auction?",
+    "USDA reports it as Toppenish Livestock Commission in Toppenish, Washington, a Yakima County town inside the Yakama Nation's reservation in the lower Yakima Valley."
+   ],
+   [
+    "What cattle sell at the Toppenish weekly sale?",
+    "USDA's weekly Toppenish report is mostly slaughter cows and bulls, including dairy cows graded by dressing, plus feeder steers, feeder heifers and some dairy heifers."
+   ],
+   [
+    "What is the Toppenish special feeder cattle auction?",
+    "It is a separate sale that USDA reports on its own. It is all feeder cattle, and USDA's release archive shows it mostly from September through March."
+   ],
+   [
+    "Why are so many dairy cows sold at Toppenish?",
+    "Yakima County was first in Washington for milk sales in the 2022 Census of Agriculture, at $629.8 million, so cull dairy cows from valley farms are a big part of the supply."
+   ],
+   [
+    "Where can I check hay prices near Toppenish?",
+    "See the <a href=\"/hay-prices/washington/\">Washington hay prices</a> page, and the <a href=\"/hay-prices/oregon/\">Oregon</a> and <a href=\"/hay-prices/idaho/\">Idaho</a> pages for nearby markets."
+   ]
+  ],
+  "sources": [
+   [
+    "Toppenish, Washington, Wikipedia",
+    "https://en.wikipedia.org/wiki/Toppenish,_Washington"
+   ],
+   [
+    "Toppenish, Thumbnail History, HistoryLink.org Essay 10400",
+    "https://historylink.org/file/10400"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Yakima County, Washington, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Washington/cp53077.pdf"
+   ],
+   [
+    "Toppenish Livestock Auction, Toppenish, WA (AMS 2132), USDA AMS Market News (latest report)",
+    "https://www.ams.usda.gov/mnreports/AMS_2132.pdf"
+   ],
+   [
+    "Toppenish Livestock Auction, Toppenish, WA (AMS 2132), USDA AMS Market News, July 10, 2025",
+    "https://esmis.nal.usda.gov/sites/default/release-files/k3569436w/9z904z61c/2514qh84t/AMS_2132.PDF"
+   ],
+   [
+    "Toppenish Special Feeder Cattle Auction, Toppenish, WA (AMS 2230), USDA AMS Market News (latest report)",
+    "https://www.ams.usda.gov/mnreports/AMS_2230.pdf"
+   ],
+   [
+    "Toppenish Special Feeder Cattle Auction release archive, USDA ESMIS",
+    "https://esmis.nal.usda.gov/publication/toppenish-special-feeder-cattle-auction-toppenish-wa"
+   ],
+   [
+    "Irrigated Pastures and Grazed Forages, WSU Extension Yakima County",
+    "https://extension.wsu.edu/yakima/agriculture/irrigated-pastures-and-grazed-forages"
+   ],
+   [
+    "Hay Farming in Washington, HistoryLink.org Essay 21025 (Jim Kershner), 2020",
+    "https://historylink.org/file/21025"
+   ]
+  ]
+ },
+ "/livestock-auctions/missouri/buffalo/": {
+  "sections": [
+   {
+    "id": "dallas-county-small-ruminants",
+    "h": "Buffalo livestock auction and the Dallas County goat and sheep trade",
+    "html": "<p>This page covers the Buffalo livestock auction in Buffalo, Missouri, the seat of Dallas County. It is not Buffalo, Wyoming. Buffalo sits on U.S. Route 65 about 28 miles from Springfield. USDA AMS reports the Buffalo Livestock Market sheep and goat sale with Missouri Department of Agriculture Market News, so this page shows sheep and goats only. The same sales also feed the Missouri Weekly Sheep/Goat Auction Summary.</p><p>Volume here is real for a small-ruminant sale. In a 2014 Ozarks Farm &amp; Neighbor profile, the barn estimated it sold 20,000 to 30,000 goats and sheep a year, along with its cattle business.</p><p>Dallas County itself is cattle country. The 2022 Census of Agriculture counted 1,010 farms and 54,832 cattle, with livestock making up 90% of farm sales. Goats (1,144 head) and sheep (1,746 head) are a small side business by comparison, yet the county ranked 10th in Missouri for sheep and goat product sales at $471,000. So a lot of the stock at the Buffalo sale barn likely comes from farther out in the Ozarks, not just from Dallas County.</p>"
+   },
+   {
+    "id": "missouri-goat-numbers-timing",
+    "h": "Missouri goat numbers and when kids sell best at the Buffalo sale barn",
+    "html": "<p>Missouri is a big goat state by Midwest standards. USDA NASS counted 74,000 meat and other goats on January 1, 2026, fourth among the states NASS lists by name, behind Texas, Oklahoma and California. The state also had 10,500 milk goats and 103,000 sheep and lambs.</p><p>Most of those animals come from small herds. A 2025 survey by Lincoln University and MU Extension found a median goat herd of just 15 does. Boer (41%) and Nubian (36%) were the most common breeds, and goat sales peaked in March, April and May.</p><p>That spring peak lines up with price patterns. An Oklahoma State University fact sheet (2017) found goat prices run highest in spring, before most kids hit the market, and bottom out around August. Holiday demand moves prices too, usually 2 to 3 weeks ahead of the date:</p><ul><li><b>Easter:</b> kids of about 20 to 50 lb.</li><li><b>Cinco de Mayo and July 4:</b> kids of about 20 to 35 lb.</li><li><b>Eid al-Adha:</b> blemish-free yearlings.</li></ul><p>MU Extension's goat budget (revised 2023) is built around this. Does kid in December and January, and 50 to 60 lb kids sell in April. Compare goat and lamb returns on our <a href=\"/learn/sheep-goat-prices/lamb-vs-goat-meat-price/\">lamb vs goat meat price</a> guide.</p>"
+   },
+   {
+    "id": "reading-buffalo-report",
+    "h": "How to read the Buffalo MO goat sale report",
+    "html": "<p>The USDA report for Buffalo Livestock Market splits goats into feeder kids, slaughter goats (kids, nannies or does, billies or bucks, wethers) and replacement goats, including families of a doe with her kid. Sheep run in the same way: hair and wooled lambs, ewes, rams and replacement hair ewes.</p><p>Goats are graded by Selection, not by USDA quality grade. Market News guidelines describe Selection 1 as thickly muscled with a bulging outside leg, Selection 2 as moderately muscled, and Selection 3 as narrow and angular. A Selection 1 kid normally tops a Selection 2 kid of the same weight.</p><p>Most lines are priced per hundredweight (cwt). To turn that into dollars per head, multiply by weight and divide by 100. For example, a 55 lb kid at $350 per cwt brings 55 x 3.50 = $192.50. Some replacement does, bucks and families sell per head instead, so check the unit before you compare. For the national picture, see <a href=\"/sheep-goat-prices/\">sheep and goat prices</a>, or nearby <a href=\"/livestock-auctions/missouri/springfield/\">Springfield cattle sales</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Buffalo livestock auction?",
+    "In Buffalo, Missouri, the Dallas County seat on U.S. Route 65 north of Springfield. It is a different place from Buffalo, Wyoming."
+   ],
+   [
+    "What does Buffalo Livestock Market sell in its USDA sheep and goat report?",
+    "USDA reports feeder and slaughter kids, nannies or does, billies or bucks, wethers, replacement goats and doe-kid families, plus hair and wooled lambs, ewes and rams."
+   ],
+   [
+    "How many goats are in Missouri?",
+    "USDA NASS counted 74,000 meat and other goats and 10,500 milk goats in Missouri on January 1, 2026."
+   ],
+   [
+    "When do goat prices tend to be highest?",
+    "An Oklahoma State University study of USDA auction data found goat prices are usually highest in spring, before most kids are marketed, and lowest around August. Holiday demand can lift prices 2 to 3 weeks ahead of the date."
+   ],
+   [
+    "What does Selection 1 mean on a goat sale report?",
+    "It is a USDA Market News muscling class. Selection 1 goats are thickly muscled, Selection 2 moderately muscled, and Selection 3 narrow and angular."
+   ]
+  ],
+  "sources": [
+   [
+    "Buffalo Livestock Market Sheep/Goat, Buffalo, MO (AMS 1804), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/AMS_1804.pdf"
+   ],
+   [
+    "Missouri Weekly Sheep/Goat Auction Summary (AMS 1833), USDA AMS and Missouri Dept. of Agriculture",
+    "https://www.ams.usda.gov/mnreports/AMS_1833.pdf"
+   ],
+   [
+    "Eye on Agribusiness: Buffalo Livestock Market LLC, Ozarks Farm & Neighbor, 2014",
+    "https://ozarksfn.com/?p=20310"
+   ],
+   [
+    "2022 Census of Agriculture County Profile: Dallas County, MO, USDA NASS, 2024",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29059.pdf"
+   ],
+   [
+    "Sheep and Goats, January 2026, USDA NASS, 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.txt"
+   ],
+   [
+    "Missouri Small Ruminant Production Survey Report, Lincoln University and MU Extension, 2025",
+    "https://www.lincolnu.edu/publications/animal-science/pdfs/missouri-small-ruminant-survey-report-oct-2025.pdf"
+   ],
+   [
+    "Meat Goat Marketing and Price Seasonality (AGEC-622), Oklahoma State University Extension, 2017",
+    "https://extension.okstate.edu/fact-sheets/meat-goat-marketing-and-price-seasonality.html"
+   ],
+   [
+    "Goats (Early Kidding) Planning Budget (G690), University of Missouri Extension, 2023",
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00690.pdf"
+   ],
+   [
+    "Slaughter Goat Grading, Virginia Department of Agriculture and Consumer Services (from USDA grading training manual, 2002)",
+    "https://www.vdacs.virginia.gov/pdf/slaughtergoatgrading.pdf"
+   ],
+   [
+    "Buffalo, Missouri, Wikipedia",
+    "https://en.wikipedia.org/wiki/Buffalo,_Missouri"
+   ]
+  ]
+ },
+ "/livestock-auctions/new-mexico/belen/": {
+  "sections": [
+   {
+    "id": "valencia-county",
+    "h": "Belen livestock auction in the Middle Rio Grande Valley",
+    "html": "<p>The Belen livestock auction is Cattlemen's Livestock Auction, which USDA Market News and the New Mexico Department of Agriculture report as \"Cattlemen's Livestock Auction - Belen, NM.\" Belen sits on the west bank of the Rio Grande about 35 miles south of Albuquerque, at 4,810 feet, with Interstate 25 along the west edge of town. It is the second largest city in Valencia County, with 7,360 people at the 2020 census.</p><p>Valencia County is mostly grass. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35061.pdf\">2022 Census of Agriculture</a> counted 978 farms, down 28% from 2017, on 450,426 acres. About 433,600 of those acres were pasture, against only 13,463 acres of cropland. Livestock made up 72% of the county's $33.3 million in farm sales, and farms held 16,228 cattle and calves at the end of 2022. NMSU's Valencia County extension office puts it another way: public and private rangeland carries about 15,000 beef cattle a year.</p><p>Belen averages just 7.6 inches of rain a year, most of it in July and August. Divide the county's pasture by its cattle and you get roughly 27 acres a head, which is why ranches here run wide and thin.</p>"
+   },
+   {
+    "id": "valley-hay",
+    "h": "Ditch water, hay and Belen cattle",
+    "html": "<p>The green strip along the river is where the feed grows. NMSU's county office says most of Valencia County's roughly 8,500 irrigated farm acres go to forage. USDA NASS <a href=\"https://data.nass.usda.gov/Statistics_by_State/New_Mexico/Publications/News_Releases/2025/NM-Hay-County-Estimates-05232025.pdf\">county hay estimates</a> show 5,500 acres of alfalfa cut in Valencia County in 2024, at 4.2 tons an acre for 23,100 tons.</p><p>Here is what an acre of that alfalfa means in cow terms. NMSU Circular 586 counts one animal unit month as about 1,000 pounds of air-dry forage, or 33 pounds a day with waste allowed for. An acre at 4.2 tons is 8,400 pounds, so it holds roughly eight months of feed for one cow. Check <a href=\"/hay-prices/new-mexico/\">New Mexico hay prices</a> to put a dollar figure on that before you decide to buy hay or sell cows.</p><p>When ditch water runs short, NMSU forage specialist Mark Marsalis's March 2025 notes for the valley point to summer annuals. Sorghum-sudan and pearl millet can make 4 to 6 tons an acre in about 60 days, and small grains can be grazed once they reach 4 to 6 inches. One warning: drought-stressed sorghum and millet can build up nitrates, and sorghum can carry prussic acid. Test before you graze or feed them.</p>"
+   },
+   {
+    "id": "belen-sale",
+    "h": "What sells at the Belen cattle auction",
+    "html": "<p>USDA's weighted average report from Belen sorts the sale into feeder, slaughter and replacement cattle.</p><ul><li><b>Feeder cattle.</b> Steers, heifers and bulls are graded Medium and Large 1, 1-2 and 2, with a Small 4 line for plainer cattle. Dairy steers get a row of their own.</li><li><b>Slaughter cattle.</b> Cows are listed as Boner or Lean with a dressing grade (Average, Low or Very Low), plus a return to feed line for thin cows worth feeding back up. Slaughter bulls sell as one class.</li><li><b>Replacement cattle.</b> Stock cows, bred cows by size and stage of pregnancy, and cow-calf pairs split by calf weight, 150 to 300 pounds or over 300.</li></ul><p>Know how far along your bred cows are and how heavy the calves on your pairs are before you compare a price. A pair with a 350 pound calf belongs in a different row from one with a 200 pound calf. The <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">market report guide</a> explains the grades. For the eastern side of the state, compare <a href=\"/livestock-auctions/new-mexico/clovis/\">Clovis</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Belen livestock auction?",
+    "Cattlemen's Livestock Auction is in Belen, Valencia County, on the west side of the Rio Grande about 35 miles south of Albuquerque near Interstate 25."
+   ],
+   [
+    "What cattle does USDA report from the Belen cattle auction?",
+    "The Belen report lists feeder steers, heifers and bulls with a separate dairy steer line, slaughter cows graded Boner or Lean with return-to-feed lines, slaughter bulls, and replacement stock cows, bred cows and pairs sorted by calf weight."
+   ],
+   [
+    "How many cattle are in Valencia County, New Mexico?",
+    "The 2022 Census of Agriculture counted 16,228 cattle and calves in Valencia County at the end of 2022. NMSU's county extension office says local rangeland supports about 15,000 beef cattle a year."
+   ],
+   [
+    "Is there another sale barn near Belen?",
+    "Yes. The New Mexico Livestock Board also licenses Southwest Livestock Auction in Los Lunas, the Valencia County seat."
+   ]
+  ],
+  "sources": [
+   [
+    "Belen, New Mexico, Wikipedia",
+    "https://en.wikipedia.org/wiki/Belen,_New_Mexico"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Valencia County, New Mexico, USDA NASS, 2024",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/New_Mexico/cp35061.pdf"
+   ],
+   [
+    "New Mexico Hay County Estimates, 2023 and 2024, USDA NASS, 2025",
+    "https://data.nass.usda.gov/Statistics_by_State/New_Mexico/Publications/News_Releases/2025/NM-Hay-County-Estimates-05232025.pdf"
+   ],
+   [
+    "Agriculture and Horticulture, NMSU Valencia County Cooperative Extension",
+    "https://valenciaextension.nmsu.edu/other/agandhort.html"
+   ],
+   [
+    "Crop Considerations for Reduced Water in the Middle Rio Grande Valley, NMSU Extension (Mark Marsalis), March 2025",
+    "https://valenciaextension.nmsu.edu/Crop_Considerations_2025_Water_Reductions-2.pdf"
+   ],
+   [
+    "Irrigated Pasture Management in New Mexico, Circular 586, NMSU, revised 2018",
+    "https://pubs.nmsu.edu/_circulars/CR586/index.html"
+   ],
+   [
+    "Licensed Sale Barns, New Mexico Livestock Board",
+    "https://www.nmlbonline.com/salebarns"
+   ],
+   [
+    "Cattlemen's Livestock Auction, Belen, NM, Livestock Weighted Average Report (AMS 1783), USDA AMS",
+    "https://www.ams.usda.gov/mnreports/AMS_1783.pdf"
+   ]
+  ]
+ }
+}

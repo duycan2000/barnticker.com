@@ -140,5 +140,10 @@
   "/livestock-auctions/texas/": "texas livestock auctions",
   "/livestock-auctions/arkansas/": "arkansas cattle auction",
   "/livestock-auctions/alabama/": "alabama livestock auctions",
-  "/livestock-auctions/south-carolina/": "sc livestock auctions"
+  "/livestock-auctions/south-carolina/": "sc livestock auctions",
+  "/livestock-auctions/iowa/tama/": "tama livestock auction",
+  "/livestock-auctions/nebraska/north-platte/": "north platte livestock auction",
+  "/livestock-auctions/washington/toppenish/": "toppenish livestock auction",
+  "/livestock-auctions/missouri/buffalo/": "buffalo livestock auction",
+  "/livestock-auctions/new-mexico/belen/": "belen livestock auction"
 }

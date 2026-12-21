@@ -113,6 +113,16 @@
  "/cattle-prices/": {
   "sections": [
    {
+    "id": "today",
+    "h": "Cattle prices today: how fresh the numbers are",
+    "html": "<p>Most people who search for cattle prices today want one thing: what a calf like theirs brought at a sale this week. The cattle market today is set at hundreds of sale barns, and each USDA reporter files a report after the sale ends. The AMS reporter handbook says an auction report is due within 12 hours, so an evening sale usually posts by the next morning.</p><p>BarnTicker checks USDA Market News five times a day and rebuilds a page as soon as a new report lands. Each table shows the sale date it comes from, so you always know how old the price of cattle today on the page really is. For one barn's results, open its page from the <a href=\"/livestock-auctions/\">livestock auction reports</a> list.</p>"
+   },
+   {
+    "id": "livevs",
+    "h": "Live cattle prices today vs feeder and slaughter cattle prices",
+    "html": "<p>Three words cause most of the mix-ups. <b>Feeder cattle</b> are calves and yearlings sold to go on grass or into a feedlot. <b>Live cattle</b> usually means finished steers and heifers sold to a packer, and live cattle prices today are quoted per cwt on a live or dressed weight basis. <b>Slaughter cattle</b> at a sale barn are mostly cull cows and bulls, sold by grade such as Breaker, Boner and Lean.</p><p>The state pages below show feeder and slaughter cattle prices today from USDA auction reports. BarnTicker does not show futures quotes. If you want the cattle market news behind a price move, the USDA reporter's comments sit under each barn's latest report. <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">How to read a cattle market report</a> walks through one line by line.</p>"
+   },
+   {
     "id": "season",
     "h": "When calf prices peak and dip during the year",
     "html": "<p>Feeder cattle prices usually run highest in spring and lowest in fall. Most beef calves are born in spring and weaned in fall, so the biggest supply hits sale barns at the same time. University of Arkansas Extension (FSA3159) built a seasonal index from 2011 to 2020 Arkansas sales:</p><ul><li>500 to 600 lb steers: high in March at 6.0% over the yearly average, low in September at 5.4% under</li><li>400 to 500 lb steers: March high of 6.0%, September low of 4.8%</li><li>700 to 800 lb steers: March only 1.6% over, December 1.4% under</li></ul><p>Try it on a calf. If 500 to 600 lb steers average $300 per cwt over a year, the index puts March near $318 and September near $284. On a 550 lb calf that gap is about $188 a head. Heavy feeders barely move, so the seasonal swing is mostly a lightweight calf story.</p><p>Seasonality is a tendency, not a rule. University of Florida figures show October prices in the Southern Plains averaged 96% of the yearly average from 2014 to 2023, but ranged from 86% to 108%.</p>"
@@ -144,6 +154,14 @@
    }
   ],
   "faq": [
+   [
+    "Where can I see cattle prices today?",
+    "Pick your state on this page or open a sale barn page. Each one shows the newest USDA auction report and its sale date, so you can see how current the price is."
+   ],
+   [
+    "What are live cattle prices today based on?",
+    "Live cattle usually means finished steers and heifers sold to packers, priced per cwt of live or dressed weight. Sale barn reports mostly cover feeder cattle and slaughter cows and bulls, which BarnTicker shows by state and by barn."
+   ],
    [
     "What month are feeder cattle prices highest?",
     "Lightweight feeder cattle usually peak in March. A University of Arkansas index for 2011 to 2020 put 500 to 600 lb steers 6.0% above the yearly average in March and 5.4% below in September."
@@ -209,6 +227,10 @@
    [
     "Impact of Higher Corn Prices on Feeding Cost of Gain and Net Returns for Cattle Finishing, Purdue University (Michael Langemeier), 2022",
     "https://ag.purdue.edu/commercialag/home/resource/2022/04/impact-of-higher-corn-prices-on-feeding-cost-of-gain-and-net-returns-for-cattle-finishing/"
+   ],
+   [
+    "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
    ]
   ]
  },
@@ -663,6 +685,39 @@
    [
     "Tracking Feeder Cattle Basis in South Carolina: It's More Than Transportation Costs, Clemson Extension, 2025",
     "https://lgpress.clemson.edu/publication/tracking-feeder-cattle-basis-in-south-carolina-its-more-than-transportation-costs/"
+   ]
+  ]
+ },
+ "/livestock-auctions/near-me/": {
+  "sections": [
+   {
+    "id": "pick",
+    "h": "Sale barn near me: how to use this list",
+    "html": "<p>Searching for a sale barn near me or a cattle auction near me usually means you want three answers: where the closest sale is, what it sells and what cattle brought there last time. Pick your state above and the table answers the first two from USDA's own report list. Barns with a BarnTicker page link to their full price report for the third.</p><p>Closest is not always best. A barn one county farther away may draw more buyers for the cattle you have, such as weaned calves, cull cows or goats. Compare the last report at two or three cattle auctions near you before you pick one. <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">How cattle auctions work</a> covers fees and selling day, and the <a href=\"/cattle-prices/\">cattle prices by state</a> page shows the state average to measure a barn against.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How do I find a cattle auction near me?",
+    "Choose your state in the finder on this page. It lists every auction town with a recent USDA market report, what it sells and the date of its last report."
+   ],
+   [
+    "Why is my local sale barn not on the list?",
+    "Only barns that file reports with USDA Market News are listed. Many smaller barns have no USDA reporter, so call them or check their own site."
+   ],
+   [
+    "Are cattle auctions near me open every week?",
+    "Many sell weekly, but days change for holidays, special sales and the season. The sale day shown comes from USDA reports, so call the barn before you haul."
+   ]
+  ],
+  "sources": [
+   [
+    "USDA AMS Market News (MyMarketNews)",
+    "https://mymarketnews.ams.usda.gov/"
+   ],
+   [
+    "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
    ]
   ]
  }

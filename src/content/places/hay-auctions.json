@@ -133,6 +133,11 @@
     "id": "pip-test",
     "h": "Testing and hauling hay you buy at Pipestone",
     "html": "<p>A lab test runs about $25, says Missouri Extension, and it should come from cores of 10 to 15 bales. University of Minnesota Extension defines a lot as hay of the same type from the same field and cutting day; one test does not cover a mixed load.</p><p>Before loading, ask whether the hay was stored covered and off the ground. K-State notes that hay picking up moisture after sampling will not match its test. Pipestone reports usually carry no market comment, so for a sense of direction, line Pipestone prices up against <a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley</a> and <a href=\"/hay-auctions/dakota-corsica-sd/\">Corsica</a> from the same week.</p>"
+   },
+   {
+    "id": "pip-stalks",
+    "h": "Buying corn stalk bales at the Pipestone hay auction",
+    "html": "<p>Corn stalk bales show up on the Pipestone report next to alfalfa and grass hay, which makes sense in a county where corn covers more ground than hay. Stalk bales are cheap roughage, but they vary a lot. Nebraska Extension forage specialist Bruce Anderson wrote in 2015 that he had seen stalk bale protein as low as 3% and as high as 7%. Many bales test near 60% TDN, and stalks rained on before baling can drop below 50%.</p><p>Compare that with the cow. Anderson put a dry pregnant cow's protein need at 7% to 8% of her diet. So a 7% bale needs little help, while a 3% bale needs a lot of supplement to hold her condition. He favors a mostly natural, rumen-degradable protein supplement over urea.</p><p>Before you bid on stalks at Pipestone, ask for a protein and energy test, and a nitrate test if the corn was hit by drought or hail (<a href=\"https://cropwatch.unl.edu/how-much-nutrition-those-baled-corn-stalks\">Nebraska Extension CropWatch</a>). Then price the supplement into the bale. A stalk bale that needs a pound or two of protein a day for 90 days may not be the bargain it looks like next to grass hay. For more, see <a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">hay versus straw</a>.</p>"
    }
   ],
   "faq": [
@@ -147,6 +152,14 @@
    [
     "How many bales should I sample for a hay test?",
     "Missouri Extension says to core 10 to 15 bales from the lot. A test costs about $25."
+   ],
+   [
+    "Are corn stalk bales good feed for cows?",
+    "They can work for dry pregnant cows, but Nebraska Extension found protein from 3% to 7%, while those cows need 7% to 8%. Most stalk bales need a protein supplement."
+   ],
+   [
+    "Should I test corn stalk bales before buying?",
+    "Yes. Test for protein and energy, and for nitrates if the corn was stressed by drought or hail."
    ]
   ],
   "sources": [
@@ -177,6 +190,10 @@
    [
     "Pipestone, Minnesota, Wikipedia",
     "https://en.wikipedia.org/wiki/Pipestone,_Minnesota"
+   ],
+   [
+    "How Much Nutrition is in Those Baled Corn Stalks?, Nebraska Extension CropWatch, 2015",
+    "https://cropwatch.unl.edu/how-much-nutrition-those-baled-corn-stalks"
    ]
   ]
  },

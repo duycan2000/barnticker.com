@@ -129,6 +129,11 @@
     "id": "sd-cuts",
     "h": "Cuttings, buyers and where to buy hay in South Dakota",
     "html": "<p>SDSU Extension describes two alfalfa schedules: cut every 32 to 35 days for quality, or every 40 to 45 days for tonnage, through late August or early September. A three-cut tonnage system may add a fourth cut in mid to late October. A fifth cut is not common on dryland hay.</p><p>Buyers range from ranchers wintering cows to dairies looking for high-testing alfalfa. You can watch the <a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota hay auction at Corsica</a> or shop across the line with <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> and the free Nebraska Hay and Forage Hotline. Ask for a forage test, and a nitrate test on drought hay.</p>"
+   },
+   {
+    "id": "sd-storage",
+    "h": "How much South Dakota hay is lost in outdoor storage",
+    "html": "<p>Large round bales stored outside are one of the most common ways South Dakota hay is kept, and SDSU Extension says the losses frequently come from water getting into the bale. A 2023 SDSU Extension article by Julie Walker and Sara Bauder lists dry matter losses by storage method, taken from a 2007 study by Craig Saxe:</p><ul><li>Under a roof: 2 to 10%</li><li>Plastic wrap on the ground: 4 to 7%</li><li>Net wrap, uncovered on the ground: 6 to 25%</li><li>Uncovered on the ground: 5 to 61%</li></ul><p>That spread changes what a bale is worth. Say you pay $120 a ton for bales that then lose 20% sitting on wet ground. The hay your cows actually eat costs $150 a ton.</p><p>SDSU's storage advice is simple. Run rows north to south, leave 3 to 4 feet between rows, keep bales out of the shade, and pick a well-drained spot or rock pad on a slight south-facing slope (<a href=\"https://extension.sdstate.edu/best-management-practices-reducing-dry-hay-storage-loss\">SDSU Extension</a>). Net wrap sheds water better than sisal twine. When you buy, ask how the hay was stored and look at the bottom of a few bales before you load.</p>"
    }
   ],
   "faq": [
@@ -147,6 +152,14 @@
    [
     "Should I test drought hay for nitrates?",
     "Yes. SDSU Extension offered nitrate quick tests during the 2021 drought, and drought-stressed forage is the hay most likely to carry high nitrate."
+   ],
+   [
+    "How much hay is lost storing round bales outside?",
+    "SDSU Extension lists dry matter losses of 5 to 61% for bales left uncovered on the ground, against 2 to 10% under a roof."
+   ],
+   [
+    "How should round bales be lined up outside in South Dakota?",
+    "SDSU Extension says north to south, with 3 to 4 feet between rows and no shade, so the sun can dry the bales after rain."
    ]
   ],
   "sources": [
@@ -169,6 +182,14 @@
    [
     "Drought emergency order provides flexibility for forage transportation, SDSU Extension, 2026",
     "https://extension.sdstate.edu/drought-emergency-order-provides-flexibility-forage-transportation"
+   ],
+   [
+    "Best Management Practices for Reducing Dry Hay Storage Loss, SDSU Extension, 2023",
+    "https://extension.sdstate.edu/best-management-practices-reducing-dry-hay-storage-loss"
+   ],
+   [
+    "Round Bale Storage Conservation, SDSU Extension, 2021",
+    "https://extension.sdstate.edu/round-bale-storage-conservation"
    ]
   ]
  },
@@ -188,6 +209,11 @@
     "id": "ne-buyers",
     "h": "Who buys Nebraska hay and how to find it",
     "html": "<p>Cattle drive demand. Nebraska had 2.8 million head on feed and 1.56 million beef cows on January 1, 2026, per the Nebraska Department of Agriculture. Feedyards and cow-calf ranchers both need roughage, which keeps a floor under demand. Supply is the part that swings. After the 2022 drought, Texas A&M AgriLife reported Nebraska hay stocks at least 30% below the year before.</p><p>The Nebraska Hay and Forage Hotline is free for buyers and sellers. The department posts a Sellers List; you call sellers and make your own deal, and listings older than a year drop off. Price a seller's offer against the Nebraska trades USDA reported on this page and against <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> in other states.</p>"
+   },
+   {
+    "id": "ne-waste",
+    "h": "Making Nebraska hay go further at the bale feeder",
+    "html": "<p>Paying for hay is half the bill. The other half is what cattle trample, soil and bed on. In a December 2025 Nebraska Extension article, range and forage specialist Jerry Volesky and educator Ben Beckman wrote that cattle can waste 25% to 45% of hay fed with no restrictions. Cows given a four-day supply at once waste 20% to 30% more than cows fed one day at a time. He put that gap at $50 to $75 more per cow over a four-month feeding period.</p><p>Run the math on a Nebraska cow herd. If hay costs $100 a ton and cows waste 35% of it, the hay they eat really costs about $154 a ton. Cut the waste to 15% and it costs about $118. Feed 100 tons at 35% waste and the cows eat 65 tons. At 15% waste you need only about 76 tons to feed the same amount, roughly $2,350 saved before you change suppliers.</p><p>Their fixes are bale rings or racks, barriers and electric fence that limit access, and feeding smaller amounts more often. They also warn about overfeeding protein: extra protein passes out as nitrogen in urine. That matters when you choose between a high-testing alfalfa and Sandhills meadow hay for dry cows (<a href=\"https://cropwatch.unl.edu/pasture-and-forage-minute-tips-safe-efficient-hay-feeding-during-winter\">Nebraska Extension CropWatch</a>). See also our guide to <a href=\"/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/\">bales per cow for winter</a>.</p>"
    }
   ],
   "faq": [
@@ -202,6 +228,14 @@
    [
     "Is there a hay directory in Nebraska?",
     "Yes. The Nebraska Department of Agriculture runs a free Hay and Forage Hotline with a Sellers List. Buyers contact sellers directly."
+   ],
+   [
+    "How much hay do cattle waste?",
+    "Nebraska Extension says cattle can waste 25% to 45% of hay fed with no restrictions. Bale rings, barriers and feeding less at a time cut that down."
+   ],
+   [
+    "Is it better to feed hay daily or several days at once?",
+    "Daily. Nebraska Extension reports cows fed a four-day supply waste 20% to 30% more hay, about $50 to $75 more per cow over four months."
    ]
   ],
   "sources": [
@@ -228,6 +262,10 @@
    [
     "Hay supply near 50-year low, prices near record highs, Texas A&M AgriLife Today, 2023",
     "https://agrilifetoday.tamu.edu/?p=313476"
+   ],
+   [
+    "Pasture and Forage Minute: Tips for Safe, Efficient Hay Feeding During Winter, Nebraska Extension CropWatch, 2025",
+    "https://cropwatch.unl.edu/pasture-and-forage-minute-tips-safe-efficient-hay-feeding-during-winter"
    ]
   ]
  },
@@ -247,6 +285,11 @@
     "id": "mt-buy",
     "h": "Who buys Montana hay and how to find it",
     "html": "<p>Winter cow feed is a big use. Montana Outdoors describes round bales hauled onto rangeland and unrolled in a long strip for cattle. In good years Montana ranchers sell surplus hay to neighbors and to ranchers in other states hit by drought or flooding.</p><p>The Montana Department of Agriculture runs a free Hay Hotline where you can list or search hay and pasture for sale or donation. The department does not broker sales or vouch for quality, and it suggests bonds, insurance or bank services on big deals. Look at recent Montana sales in the USDA data here and <a href=\"/hay-prices/alfalfa/\">alfalfa prices elsewhere</a> before you sign.</p>"
+   },
+   {
+    "id": "mt-weedfree",
+    "h": "Certified weed seed free hay in Montana",
+    "html": "<p>Montana runs a Noxious Weed Seed Free Forage program for hay and straw grown on fields found free of noxious weed seeds. Under the Montana Department of Agriculture's 2019 producer booklet, county extension agents and weed district coordinators do the inspections. A hay field has to be inspected within 7 days before cutting, and again before every cutting and every year. MSU Extension says the program started in 1972 in Gallatin and Lewis and Clark counties.</p><p>The buyers are specific. The booklet says certified forage is required on public lands when horses, mules or pack animals are used, and agencies and utilities must use weed seed free mulch, bedding and erosion barriers. MSU Extension adds that hunters and backcountry riders with horses have taken up the program.</p><p>To check a load, look for one strand of orange and blue twine or a tag on each bale. Every certified load sold also needs a transportation certificate, and the buyer gets the original. Hay going out of state needs regional certification under the North American Standards, which the booklet says covers 22 other states. In 2019 the inspection fee was $4.50 an acre, so a 40-acre field cost $180 to inspect for one cutting, plus tags at $50 for a bag of 100 (<a href=\"https://agr.mt.gov/_docs/NWSFF-docs/NWSFF_Producers_Booklet_2019.pdf\">Montana Department of Agriculture</a>).</p>"
    }
   ],
   "faq": [
@@ -261,6 +304,14 @@
    [
     "Where can I list or find hay in Montana?",
     "The Montana Department of Agriculture Hay Hotline is a free online listing for hay and pasture. Buyers deal directly with sellers."
+   ],
+   [
+    "What does certified weed seed free hay mean in Montana?",
+    "The field was inspected before cutting and found free of noxious weed seeds under the Montana Department of Agriculture program. It is required when you take horses or pack stock onto public land."
+   ],
+   [
+    "How can I tell if Montana hay is certified weed seed free?",
+    "Each bale carries orange and blue twine or a certification tag, and the seller should hand you a transportation certificate for the load."
    ]
   ],
   "sources": [
@@ -279,6 +330,14 @@
    [
     "Hay Hotline helps producers list and find available forage or pasture, KTVH Montana Ag Network, 2022",
     "https://www.ktvh.com/news/montana-ag-network/hay-hotline-helps-producers-list-and-find-available-forage-or-pasture"
+   ],
+   [
+    "Noxious Weed Seed Free Forage Producers Booklet, Montana Department of Agriculture, 2019",
+    "https://agr.mt.gov/_docs/NWSFF-docs/NWSFF_Producers_Booklet_2019.pdf"
+   ],
+   [
+    "Curb Spread of Noxious Weeds, MSU Animal and Range Sciences Extension",
+    "https://animalrangeextension.montana.edu/forage/curb_noxious_weeds.html"
    ]
   ]
  },
@@ -298,6 +357,11 @@
     "id": "co-directory",
     "h": "Using the Colorado Hay Directory to buy hay",
     "html": "<p>The Colorado Department of Agriculture publishes a yearly Colorado Hay Directory with CSU Extension. Listings are grouped by region and show hay type, amount, bale size, whether a lab analysis is available, certified weed-free status and organic hay. You can read it online or ask CDA for a printed copy.</p><p>Ask for the lab test before you load, then check the seller's price against the USDA sales above and our <a href=\"/learn/hay-prices/\">hay price guides</a>. Weed-free certification only matters if you need it, so don't pay extra for it when you don't.</p>"
+   },
+   {
+    "id": "co-testing",
+    "h": "Testing Colorado hay for quality and nitrates",
+    "html": "<p>Two Colorado loads of the same hay type can feed very differently, so a lab test is the cheap way to know what you are paying for. The Colorado State University Soil, Water and Plant Testing Laboratory lists a complete forage panel at $50 a sample. It covers moisture, crude protein, ADF, NDF, TDN, net energy and relative feed value. A nitrate test alone is $35, and the lab says results come in 5 to 10 business days (price list checked in December 2026).</p><p>The sample matters as much as the test. The lab's 2026 instructions call for cores from at least 20 random bales, 12 to 18 inches deep, with two cores from each big square bale, one from each end. Send about half a gallon.</p><p>Nitrates are the worry after a dry summer. In 2020, CSU Extension agent Scott Stinnett in the Golden Plains Area warned that hay, stover and weeds could run high. His table rates under 4,400 ppm nitrate as safe under all conditions and 17,700 ppm or more as toxic even with rationing (<a href=\"https://goldenplains.extension.colostate.edu/wp-content/uploads/sites/56/2020/10/PR_NitrateTestingOnlyasGoodastheSample.pdf\">CSU Extension</a>). The math is easy: both tests run $85, or about $3.40 a ton on a 25-ton lot.</p>"
    }
   ],
   "faq": [
@@ -312,6 +376,14 @@
    [
     "Where can I find hay for sale in Colorado?",
     "The Colorado Department of Agriculture's Colorado Hay Directory lists producers by region, with lab analysis and certified weed-free status noted."
+   ],
+   [
+    "Where can I get hay tested in Colorado?",
+    "The Colorado State University Soil, Water and Plant Testing Laboratory tests forage. Its complete panel was listed at $50 and a nitrate test at $35 in late 2026."
+   ],
+   [
+    "What nitrate level in hay is safe for cattle?",
+    "CSU Extension rates hay under 4,400 ppm nitrate as safe under all conditions. Higher levels call for limiting how much is fed, and 17,700 ppm or more should not be fed."
    ]
   ],
   "sources": [
@@ -334,6 +406,18 @@
    [
     "Drought elsewhere upping prices for Weld hay growers, buyers, Colorado State University, 2011",
     "https://newsmediarelations.colostate.edu/inthenews/drought-elsewhere-upping-prices-for-weld-hay-growers-buyers/"
+   ],
+   [
+    "Forage Samples, Soil, Water and Plant Testing Laboratory, Colorado State University, 2026",
+    "https://agsci.colostate.edu/soiltestinglab/soil-water-plant-testing-laboratory/forage-samples/"
+   ],
+   [
+    "Instructions to Collect and Submit Forage Samples, CSU Soil, Water and Plant Testing Laboratory, 2026",
+    "https://agsci.colostate.edu/soiltestinglab/wp-content/uploads/sites/140/2026/03/Instructions-to-Collect-Forage-Samples-03062026.pdf"
+   ],
+   [
+    "Nitrate Testing Only as Good as the Sample, CSU Extension Golden Plains Area, 2020",
+    "https://goldenplains.extension.colostate.edu/wp-content/uploads/sites/56/2020/10/PR_NitrateTestingOnlyasGoodastheSample.pdf"
    ]
   ]
  },

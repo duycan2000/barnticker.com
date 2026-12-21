@@ -308,3 +308,6 @@
 .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
 .photos .pfig{margin:0}
 @media (max-width:760px){.photos{grid-template-columns:1fr}}
+/* wide tables in guides and trust pages scroll inside their box on phones, not the whole page */
+div.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+div.tbl>table{min-width:max(100%,540px)}

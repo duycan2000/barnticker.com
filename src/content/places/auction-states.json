@@ -194,7 +194,7 @@
    {
     "id": "ar-herds",
     "h": "Why the Arkansas cattle auction suits small herds",
-    "html": "<p>The Arkansas cattle auction is built for farms that sell a few calves at a time. Arkansas Farm Bureau counts 20,294 cattle farms, more than half of the state's 37,756 farms, with an average of 43 head per operation. NASS counted 848,000 beef cows on January 1, 2026.</p><p>A farm that size rarely fills a truck. So calves from dozens of farms come through the ring, and order buyers sort them into groups that can ship together. That is the job a local barn does well, and it is why so many Arkansas calves sell through a ring rather than off the farm.</p><p>Grass carries the system. Farm Bureau says about 6 million of the state's 13.7 million farm acres go to hay and grazing. The beef cow herd peaked at 1.29 million in 1975 and has run well below that since, so sale barns today handle fewer calves than a generation ago.</p><p>Much of that grass is tall fescue. The Division of Agriculture warns that common Ky-31 fescue carries toxic alkaloids that lower livestock performance, which buyers keep in mind when calves come off fescue pasture.</p>"
+    "html": "<p>The Arkansas cattle auction is built for farms that sell a few calves at a time. Arkansas Farm Bureau counts 20,294 cattle farms, more than half of the state's 37,756 farms. The University of Arkansas Division of Agriculture puts the average beef herd at 35 head, and about 80% of farms run fewer than 50. NASS counted 848,000 beef cows on January 1, 2026.</p><p>A farm that size rarely fills a truck. So calves from dozens of farms come through the ring, and order buyers sort them into groups that can ship together. That is the job a local barn does well, and it is why so many Arkansas calves sell through a ring rather than off the farm.</p><p>Grass carries the system. Farm Bureau says about 6 million of the state's 13.7 million farm acres go to hay and grazing. The beef cow herd peaked at 1.29 million in 1975 and has run well below that since, so sale barns today handle fewer calves than a generation ago.</p><p>Much of that grass is tall fescue. The Division of Agriculture warns that common Ky-31 fescue carries toxic alkaloids that lower livestock performance, which buyers keep in mind when calves come off fescue pasture.</p>"
    },
    {
     "id": "ar-reports",
@@ -218,7 +218,7 @@
    ],
    [
     "How many cattle farms are in Arkansas?",
-    "Arkansas Farm Bureau counts 20,294 farms with cattle, more than half of all farms in the state, averaging 43 head per operation."
+    "Arkansas Farm Bureau counts 20,294 farms with cattle, more than half of all farms in the state. The University of Arkansas Division of Agriculture puts the average beef herd at 35 head."
    ]
   ],
   "sources": [
@@ -229,6 +229,10 @@
    [
     "Cattle, Commodity Corner, Arkansas Farm Bureau",
     "https://arfb.com/pages/arkansas-agriculture/commodity-corner/cattle/"
+   ],
+   [
+    "Beef Production in Arkansas, University of Arkansas Division of Agriculture",
+    "https://uaex.uada.edu/farm-ranch/animals-forages/beef-cattle"
    ],
    [
     "Market Reports, Arkansas Department of Agriculture",

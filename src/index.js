@@ -9,9 +9,10 @@ import { renderPages, servePage } from "./pages.js";
 
 const API = "https://marsapi.ams.usda.gov/services/v1.2";
 const CATALOG_MAX_AGE_DAYS = 7;   // refresh the report list weekly
-const MAX_SOURCES_PER_RUN = 12;   // keep each run short and cheap
+const MAX_SOURCES_PER_RUN = 18;   // keep each run short and cheap
 const FIRST_LOOKBACK_DAYS = 98;   // first fetch of a source: ~14 weeks for trends
 const LOOKBACK_DAYS = 15;         // later fetches only need the last two weeks
+const GRAIN_LOOKBACK_DAYS = 6;    // grain bids come out every business day
 
 export default {
   // Only runs when no static file matches (data pages and 404s).
@@ -83,24 +84,25 @@ async function refreshCatalog(env) {
 // A source is due when it has never been fetched, or when min_hours have
 // passed AND its next report could be out (gap_days after the last report
 // date: 5 for weekly sales, 10 for weekly state summaries, 12 for biweekly
-// direct hay). A weekly safety refetch catches USDA corrections. So most
+// direct hay, 1 for daily grain bids, which go first because they age fastest).
+// A weekly safety refetch catches USDA corrections. So most
 // runs call USDA only for the few markets that just held a sale.
 async function fetchDueSources(env) {
   const { results } = await env.DB.prepare(
-    `SELECT slug_id, min_hours, last_fetch, page FROM sources
+    `SELECT slug_id, min_hours, last_fetch, page, kind FROM sources
      WHERE active = 1 AND (
        last_fetch IS NULL
        OR ((julianday('now') - julianday(last_fetch)) * 24 >= min_hours
            AND (last_report_date IS NULL OR date('now') >= date(last_report_date, '+' || gap_days || ' days')))
        OR (julianday('now') - julianday(last_fetch)) >= 7)
-     ORDER BY last_fetch IS NOT NULL, last_fetch LIMIT ?`
+     ORDER BY last_fetch IS NOT NULL, kind != 'state_grain', last_fetch LIMIT ?`
   ).bind(MAX_SOURCES_PER_RUN).all();
   if (!results.length) return { note: "", changed: new Set() };
   const end = new Date();
   const out = [];
   const changed = new Set();
   for (const s of results) {
-    const days = s.last_fetch ? LOOKBACK_DAYS : FIRST_LOOKBACK_DAYS;
+    const days = !s.last_fetch ? FIRST_LOOKBACK_DAYS : s.kind === "state_grain" ? GRAIN_LOOKBACK_DAYS : LOOKBACK_DAYS;
     const q = `report_begin_date=${mdy(new Date(end.getTime() - days * 864e5))}:${mdy(end)}`;
     let status = "ok", latest = null;
     try {

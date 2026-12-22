@@ -73,7 +73,7 @@ USDA MyMarketNews API (marsapi.ams.usda.gov/services/v1.2, Basic auth = AMS_API_
         ▼
 Worker "barnticker" (src/index.js → scheduled)
   1. refreshCatalog: danh mục báo cáo AMS, làm mới mỗi 7 ngày → bảng catalog
-  2. fetchDueSources: tối đa 12 nguồn/lượt, chỉ nguồn "đến hạn" → bảng reports
+  2. fetchDueSources: tối đa 18 nguồn/lượt, chỉ nguồn "đến hạn" → bảng reports
   3. renderPages: dựng HTML trang bẩn (dirty) → bảng pages (tối đa 60 trang lá/lượt)
         ▼
 D1 "barnticker"  ◄── fetch(): mỗi lượt xem = 1 SELECT html FROM pages WHERE path=?
@@ -117,7 +117,7 @@ Một nguồn được gọi USDA khi:
 - đã qua `min_hours` giờ kể từ lần lấy trước **và** hôm nay ≥ `last_report_date + gap_days`, **hoặc**
 - đã 7 ngày chưa lấy (lấy lại an toàn để bắt USDA sửa số).
 
-Nguồn chưa lấy bao giờ được ưu tiên trước. Lần đầu lấy 98 ngày lịch sử, các lần sau 15 ngày. Giới hạn **12 nguồn/lượt** để mỗi lượt ngắn và rẻ.
+Nguồn chưa lấy bao giờ được ưu tiên trước. Lần đầu lấy 98 ngày lịch sử, các lần sau 15 ngày (giá ngũ cốc hằng ngày: 6 ngày, được lấy trước). Giới hạn **18 nguồn/lượt** để mỗi lượt ngắn và rẻ.
 
 Giá trị đang dùng (D1 16/12): mọi nguồn `min_hours = 4`; `gap_days` = 5 (barn, chợ cỏ hằng tuần), 7 (một số barn, chợ cỏ, 16 bang bò mới), 10 (11 bang bò cũ), 12 (cỏ trực tiếp 2 tuần/lần), 18 và 35 (cỏ trực tiếp ra thưa).
 
@@ -139,6 +139,7 @@ Trang nội dung chưa có trong D1 được dựng ngay lần đầu có ngư�
 | barn | `/livestock-auctions/<state>/<town>/` | `renderBarn` |
 | state_cattle | `/cattle-prices/<state>/` | `renderStateCattle` |
 | state_hay | `/hay-prices/<state>/` | `renderHay` |
+| state_grain (từ 22/12) | `/grain-prices/<state>/` | `renderStateGrain` (`src/grain.js`), `min_hours` 17, `gap_days` 1 |
 | hay_auction | `/hay-auctions/<town>-<st>/` | `renderHay` |
 | hub_auctions, hub_cattle, hub_hay, hub_alfalfa, hub_goat, hub_states, hub_near, hub_astate | `/livestock-auctions/`, `/cattle-prices/`, `/hay-prices/`, `/hay-prices/alfalfa/`, `/sheep-goat-prices/`, `/states/`, `/livestock-auctions/near-me/`, `/livestock-auctions/{montana,texas,arkansas,alabama,south-carolina}/` | `renderHub` (danh sách `HUBS` đầu `src/pages.js`) |
 | home | `/` | `src/home.js` + `src/partials/home.html` |
@@ -190,11 +191,11 @@ Lưu ý: **`README.md` trong repo đã cũ** (vẫn nói "toàn bộ số liệu
    INSERT INTO sources (slug_id, page, label, kind, active, min_hours, gap_days)
    VALUES ('1234', '/livestock-auctions/<state>/<town>/', '<tên báo cáo>', 'barn', 1, 4, 5);
    ```
-   `kind` ∈ `barn`, `state_cattle`, `state_hay`, `hay_auction`. Một barn có thể có nhiều nguồn (ví dụ bò + cừu dê) cùng `page`.
+   `kind` ∈ `barn`, `state_cattle`, `state_hay`, `hay_auction`, `state_grain`. Một barn có thể có nhiều nguồn (ví dụ bò + cừu dê) cùng `page`.
 3. Thêm focus keyword vào `src/content/keywords.json` (thường "<town> livestock auction", "<state> cattle prices", "hay prices <state>"...).
 4. Viết đoạn văn có nguồn vào file `places/*.json` tương ứng (qua đội agent, mục 6).
 5. Kiểm ảnh: trang lấy 3 ảnh theo topic từ `src/images-data.js` (đủ cho mọi loại hiện có). Barn chỉ có cừu dê dùng topic `barn_sg`.
-6. Push lên `main`. Cron lấy nguồn mới (12 nguồn/lượt), dựng trang và tự đưa trang vào hub, trang bang, near-me, image sitemap.
+6. Push lên `main`. Cron lấy nguồn mới (18 nguồn/lượt), dựng trang và tự đưa trang vào hub, trang bang, near-me, image sitemap.
 7. Sau khi trang lên: kiểm HTML trong D1 (`SELECT html FROM pages WHERE path=...`), chấm Rank Math, kiểm ≥ 3 ảnh.
 
 ### 5.4 Ảnh

@@ -1,7 +1,7 @@
 // Page images. Rules: docs/IMAGE-RULES.md. Every page gets 3 licensed,
 // self-hosted WebP photos with alt text, width/height, lazy loading after
-// the first, ImageObject JSON-LD and og:image. Photos are generic livestock
-// or hay scenes; captions never claim a photo shows the barn on the page.
+// the first, ImageObject JSON-LD and og:image. Photos are generic livestock,
+// hay or grain scenes; captions never claim a photo shows the barn on the page.
 
 import { IMG } from "./images-data.js";
 
@@ -40,7 +40,19 @@ const FIXED = {
   hub_alfalfa: ["alfalfa-hay-windrows", "swathing-alfalfa-hay", "alfalfa-field-cutting"],
   hub_goat: ["boer-goats-pasture", "meat-goats-grazing", "sheep-grazing-montana"],
   hub_states: ["beef-heifers-rangeland", "feeder-calves-at-auction", "loading-small-square-bales"],
+  hub_grain: ["grain-elevator-nebraska", "corn-belt-contour-rows", "soybeans-close-up"],
+  hub_corn: ["corn-field-fertilizer", "farm-grain-bins", "corn-belt-contour-rows"],
+  hub_soybean: ["soybean-field-harvest", "soybeans-close-up", "country-grain-elevator"],
+  hub_wheat: ["wheat-harvest-combine", "grain-elevator-kansas", "country-grain-elevator"],
   hub_near: ["livestock-auction-buyers", "cattle-in-auction-ring", "feeder-calves-at-auction"],
+};
+// Grain pages of states with their own photos, or where wheat leads.
+const GRAIN_PICK = {
+  KS: ["grain-elevator-kansas", "wheat-harvest-combine", "country-grain-elevator"],
+  NE: ["grain-elevator-nebraska", "farm-grain-bins", "corn-belt-contour-rows"],
+  ND: ["wheat-harvest-combine", "soybean-field-harvest", "farm-grain-bins"],
+  SD: ["farm-grain-bins", "wheat-harvest-combine", "soybeans-close-up"],
+  IA: ["corn-belt-contour-rows", "corn-field-fertilizer", "soybeans-close-up"],
 };
 const TOPICS = {
   barn: ["auction", "auction", "cattle"],
@@ -49,11 +61,13 @@ const TOPICS = {
   state_hay: ["hay", "alfalfa", "hay"],
   hay_auction: ["hay", "hay", "alfalfa"],
   hub_astate: ["auction", "cattle", "auction"],
+  state_grain: ["grain", "corn", "soy"],
 };
 
 // Three photo slugs for a page, stable across renders.
 export function pickImages(kind, path, st) {
   if (FIXED[kind]) return FIXED[kind];
+  if (kind === "state_grain" && GRAIN_PICK[st]) return GRAIN_PICK[st];
   const topics = TOPICS[kind] || ["auction", "cattle", "hay"];
   const out = [];
   for (const t of topics) {
@@ -73,7 +87,7 @@ export function imageSet(kind, path, st, kw) {
 }
 
 function credit(v) {
-  return `Photo: <a href="${esc(v.src)}" rel="nofollow noopener">${esc(v.by)}</a>, ${v.lic === "CC0" ? "CC0" : "public domain"}`;
+  return `Photo: <a href="${esc(v.src)}" rel="nofollow noopener">${esc(v.by)}</a>, ${v.lic === "CC0" ? "CC0" : /^CC BY/.test(v.lic) ? `<a href="${esc(v.licUrl)}" rel="nofollow noopener">${esc(v.lic)}</a>` : "public domain"}`;
 }
 
 export function figure(im, { hero = false, cls = "pfig" } = {}) {

@@ -671,5 +671,221 @@ export const IMG = {
 "lic": "Public domain",
 "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Corriedale_sheep_MT.JPG"
+},
+"grain-elevator-nebraska": {
+"alt": "Concrete grain elevator and steel bin beside the road in western Nebraska",
+"cap": "High Plains Co-op grain elevator in Kimball, Nebraska",
+"topic": "grain",
+"lg": [
+"grain-elevator-nebraska-1600.webp",
+1600,
+1062
+],
+"sm": [
+"grain-elevator-nebraska-800.webp",
+800,
+531
+],
+"og": [
+"grain-elevator-nebraska-og.webp",
+1200,
+630
+],
+"by": "Jamesmartin111",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:High_Plains_Co-op_grain.jpg"
+},
+"grain-elevator-kansas": {
+"alt": "White concrete grain elevator under a blue sky in a Kansas town",
+"cap": "Farmers co-op grain elevator in Lyons, Kansas",
+"topic": "grain",
+"lg": [
+"grain-elevator-kansas-1600.webp",
+1600,
+1067
+],
+"sm": [
+"grain-elevator-kansas-800.webp",
+800,
+533
+],
+"og": [
+"grain-elevator-kansas-og.webp",
+1200,
+630
+],
+"by": "Catboy69",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Farmer%27s_Co-op_grain_elevator_in_Lyons,_KS.jpg"
+},
+"country-grain-elevator": {
+"alt": "Country grain elevator behind trees on a gravel road in western Kansas",
+"cap": "Country grain elevator in Utica, Kansas",
+"topic": "grain",
+"lg": [
+"country-grain-elevator-1600.webp",
+1600,
+1067
+],
+"sm": [
+"country-grain-elevator-800.webp",
+800,
+533
+],
+"og": [
+"country-grain-elevator-og.webp",
+1200,
+630
+],
+"by": "Catboy69",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Utica_Kansas_Grain_Elevator.jpg"
+},
+"farm-grain-bins": {
+"alt": "Three steel grain bins with a bucket elevator at the edge of a field",
+"cap": "Grain bins in Sholes, Nebraska",
+"topic": "grain",
+"lg": [
+"farm-grain-bins-1600.webp",
+1600,
+866
+],
+"sm": [
+"farm-grain-bins-800.webp",
+800,
+433
+],
+"og": [
+"farm-grain-bins-og.webp",
+1200,
+630
+],
+"by": "Ammodramus",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Sholes,_Nebraska_grain_bins_1.JPG"
+},
+"corn-belt-contour-rows": {
+"alt": "Green rows of a young crop planted on the contour of an Iowa hillside",
+"cap": "Contour rows on an Iowa slope",
+"topic": "corn",
+"lg": [
+"corn-belt-contour-rows-1000.webp",
+1000,
+714
+],
+"sm": [
+"corn-belt-contour-rows-800.webp",
+800,
+571
+],
+"og": [
+"corn-belt-contour-rows-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Tim McCabe",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:NRCSIA99171_-_Iowa_(3043)(NRCS_Photo_Gallery).jpg"
+},
+"corn-field-fertilizer": {
+"alt": "Tractor putting nitrogen fertilizer on young corn in a field",
+"cap": "Nitrogen going on young corn in Hardin County, Iowa",
+"topic": "corn",
+"lg": [
+"corn-field-fertilizer-1200.webp",
+1200,
+857
+],
+"sm": [
+"corn-field-fertilizer-800.webp",
+800,
+571
+],
+"og": [
+"corn-field-fertilizer-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Lynn Betts",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Fertilizer_applied_to_corn_field.jpg"
+},
+"soybeans-close-up": {
+"alt": "Close view of harvested yellow soybeans",
+"cap": "Soybeans out of the field",
+"topic": "soy",
+"lg": [
+"soybeans-close-up-1200.webp",
+1200,
+885
+],
+"sm": [
+"soybeans-close-up-800.webp",
+800,
+590
+],
+"og": [
+"soybeans-close-up-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Lynn Betts",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:NRCSIA99679_-_Iowa_(3979)(NRCS_Photo_Gallery).jpg"
+},
+"soybean-field-harvest": {
+"alt": "Dry soybean pods on the stem against a cloudy evening sky",
+"cap": "Soybeans ready for harvest",
+"topic": "soy",
+"lg": [
+"soybean-field-harvest-1600.webp",
+1600,
+1062
+],
+"sm": [
+"soybean-field-harvest-800.webp",
+800,
+531
+],
+"og": [
+"soybean-field-harvest-og.webp",
+1200,
+630
+],
+"by": "United Soybean Board",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soybeans_Ready_for_Harvest_(9622666611).jpg"
+},
+"wheat-harvest-combine": {
+"alt": "Combine cutting ripe wheat on a wide hillside field",
+"cap": "Wheat harvest on rolling ground",
+"topic": "wheat",
+"lg": [
+"wheat-harvest-combine-1100.webp",
+1100,
+748
+],
+"sm": [
+"wheat-harvest-combine-800.webp",
+800,
+544
+],
+"og": [
+"wheat-harvest-combine-og.webp",
+1200,
+630
+],
+"by": "USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_field.jpg"
 }
 };

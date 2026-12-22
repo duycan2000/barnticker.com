@@ -133,8 +133,9 @@ export function lineChart(cid, title, labels, series, { prefix = "$", dec = 2, n
     const dash = kk === 2 ? ' stroke-dasharray="5 5"' : "";
     lines += `<polyline class="${cls[kk]}" points="${xy(series[kk][1]).join(" ")}" fill="none" stroke-width="${kk === 0 ? 2.5 : 1.8}"${dash} stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`;
   }
+  const yf = ymax - ymin < 10 ? n2 : n0; // small ranges ($/bushel) need cents on the axis
   let yt = "";
-  for (let k = 0; k < ticks; k++) yt += `<span>${prefix}${n0(ymax - ((ymax - ymin) * k) / (ticks - 1))}</span>`;
+  for (let k = 0; k < ticks; k++) yt += `<span>${prefix}${yf(ymax - ((ymax - ymin) * k) / (ticks - 1))}</span>`;
   const xl = [labels[0], labels[Math.floor(n / 3)], labels[Math.floor((2 * n) / 3)], labels[n - 1]];
   const leg = series.map(([nm], k) => `<span><i class="${["", "s2", "s3"][k]}"></i>${nm}</span>`).join("");
   const data = { l: labels, s: series.map(([nm, v]) => ({ n: nm, v })), min: ymin, max: ymax, p: prefix, dec };

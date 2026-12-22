@@ -109,7 +109,7 @@
    {
     "id": "ozarks-cattle",
     "h": "Springfield Livestock Marketing Center and Ozarks cattle country",
-    "html": "<p>Springfield sits in Greene County in the Missouri Ozarks, and the land around it is grass country. In the 2022 Census of Agriculture, Greene County's biggest crop by far was hay and haylage at 52,536 acres; the next crop, soybeans, covered barely 2,300. The county counted 62,493 cattle and calves on 1,668 farms and sold $31.5 million of cattle and calves, 23rd in Missouri.</p><p>Missouri ranks second only to Texas in beef cows, according to the state Department of Agriculture. A central sale barn lets a 25-cow producer sell next to a 300-cow outfit and face the same buyers.</p><p>USDA publishes more than one report for this market, including feeder cattle and a slaughter and replacement cattle report covering cull cows, bulls, bred cows and pairs.</p>"
+    "html": "<p>Springfield sits in Greene County in the Missouri Ozarks, and the land around it is grass country. In the 2022 Census of Agriculture, Greene County's biggest crop by far was hay and haylage at 52,536 acres; the next crop, soybeans, covered barely 2,300. The county had 1,668 farms of all kinds and 62,493 cattle and calves, and it sold $31.5 million of cattle and calves, 23rd in Missouri.</p><p>Missouri had 1.806 million beef cows on January 1, 2026, third behind Texas and Oklahoma in the USDA NASS count. A central sale barn lets a 25-cow producer sell next to a 300-cow outfit and face the same buyers.</p><p>USDA publishes more than one report for this market, including feeder cattle and a slaughter and replacement cattle report covering cull cows, bulls, bred cows and pairs.</p>"
    },
    {
     "id": "fescue-and-selling",
@@ -150,8 +150,8 @@
     "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29077.pdf"
    ],
    [
-    "Missouri Cattle Buyer Snapshot, Missouri Department of Agriculture, 2020",
-    "https://www.agriculture.mo.gov/abd/intmkt/pdf/missouri-cattle-buyer-snapshot-for-buyers.pdf"
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
    ],
    [
     "Tall Fescue Toxicosis (G4669), MU Extension (Harley Naumann), revised 2026",
@@ -357,7 +357,7 @@
    {
     "id": "johnson-county-cattle",
     "h": "Kingsville livestock auction and Johnson County cattle",
-    "html": "<p>Kingsville is a village of 245 people (2020 census) in western Johnson County, Missouri, at Route 58 and supplemental routes W and T. It sits about 2.5 miles east of the Cass County line, with Holden about five miles east and Strasburg about five miles west.</p><p>Johnson County is a serious cattle county. The 2022 Census of Agriculture counted 78,059 cattle and calves on 1,526 farms and $40.2 million in cattle and calf sales, 10th in Missouri. Crop ground splits between soybeans at 85,539 acres and hay and haylage at 67,901 acres, with 45,551 acres of corn. That mix of grass, hay and grain gives local producers the option to background calves at home instead of selling straight off the cow.</p><p>Missouri ranks second to Texas in beef cows, per the state Department of Agriculture, so a west-central ring like this draws from a deep supply.</p>"
+    "html": "<p>Kingsville is a village of 245 people (2020 census) in western Johnson County, Missouri, at Route 58 and supplemental routes W and T. It sits about 2.5 miles east of the Cass County line, with Holden about five miles east and Strasburg about five miles west.</p><p>Johnson County is a serious cattle county. The 2022 Census of Agriculture counted 1,526 farms of all kinds, 78,059 cattle and calves and $40.2 million in cattle and calf sales, 10th in Missouri. Crop ground splits between soybeans at 85,539 acres and hay and haylage at 67,901 acres, with 45,551 acres of corn. That mix of grass, hay and grain gives local producers the option to background calves at home instead of selling straight off the cow.</p><p>Missouri is third in beef cows, behind Texas and Oklahoma, in the USDA NASS count for January 1, 2026, so a west-central ring like this draws from a deep supply.</p>"
    },
    {
     "id": "kingsville-tips",
@@ -398,8 +398,8 @@
     "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29101.pdf"
    ],
    [
-    "Missouri Cattle Buyer Snapshot, Missouri Department of Agriculture, 2020",
-    "https://www.agriculture.mo.gov/abd/intmkt/pdf/missouri-cattle-buyer-snapshot-for-buyers.pdf"
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
    ],
    [
     "Tall Fescue Toxicosis (G4669), MU Extension (Harley Naumann), revised 2026",
@@ -424,7 +424,7 @@
    {
     "id": "marion-county-cattle",
     "h": "Knoxville livestock auction and Marion County cattle",
-    "html": "<p>Knoxville is the county seat of Marion County in south-central Iowa, a city of 7,595 (2020 census) about 35 miles southeast of Des Moines and about 4 miles south of Lake Red Rock.</p><p>South-central Iowa is cow country by Iowa standards. NASS county estimates for Jan. 1, 2024 show Marion County with 19,800 cattle and 9,500 beef cows. By our count of those county figures, its South Central district holds more beef cows than any other district in the state. The 2022 Census of Agriculture counted 947 farms in the county, and cattle and calves were its top livestock sale at $14.1 million, ahead of hogs at $11.2 million.</p><p>With that many cows nearby, a local ring draws cull cows, bred cows and calves as well as feeders.</p>"
+    "html": "<p>Knoxville is the county seat of Marion County in south-central Iowa, a city of 7,595 (2020 census) about 35 miles southeast of Des Moines and about 4 miles south of Lake Red Rock.</p><p>South-central Iowa is cow country by Iowa standards. NASS county estimates for Jan. 1, 2024 show Marion County with 19,800 cattle and 9,500 beef cows. Add up the counties NASS publishes and the South Central district comes out with the most beef cows in the state, though NASS withholds some counties. The 2022 Census of Agriculture counted 947 farms in the county, and cattle and calves were its top livestock sale at $14.1 million, ahead of hogs at $11.2 million.</p><p>With that many cows nearby, a local ring draws cull cows, bred cows and calves as well as feeders.</p>"
    },
    {
     "id": "south-central-iowa-tips",
@@ -448,7 +448,7 @@
    ],
    [
     "Which part of Iowa has the most beef cows?",
-    "By our count of USDA NASS 2024 county estimates, the South Central district, which includes Marion County, has more beef cows than any other Iowa district."
+    "The South Central district, which includes Marion County, has the most when you add up the counties USDA NASS published for January 1, 2024. NASS withholds some counties, so treat that as a close estimate."
    ],
    [
     "How much hay does a cow need for winter near Knoxville, Iowa?",

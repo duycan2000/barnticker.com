@@ -12,7 +12,6 @@
   "h1": "H1 text (HTML allowed)", "em": "optional italic tail", "h1plain": "H1 as plain text",
   "lede": "First paragraph under the H1. Must contain the focus keyword.",
   "upd": ["Updated <b>Dec 13, 2026</b>", "From USDA AMS reports"],
-  "layout": "doc (sticky table of contents) | sect (plain sections)",
   "sections": [{"id":"slug","title":"H2 text","html":"<div class=\"prose\"><p>…</p></div>","sub":"optional note under the H2","src":"optional source line"}],
   "faq": [["Question?","Answer."]], "faqTitle": "optional",
   "sources": [{"name":"Publisher, title (date)","url":"https://…","note":"what we used"}],

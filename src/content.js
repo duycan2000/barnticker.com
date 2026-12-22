@@ -145,14 +145,6 @@ function heroHtml(s, cr) {
 </div></header>`;
 }
 
-function sectLayout(sections) {
-  return `<div class="wrap">\n` + sections.map((x, i) =>
-    `<section class="sect" id="${x.id}" aria-labelledby="${x.id}-h"${i === 0 ? ' style="border-top:0;padding-top:8px"' : ""}${i === sections.length - 1 ? ' style="padding-bottom:64px"' : ""}>
- <h2 id="${x.id}-h">${x.title}</h2>${x.sub ? `<p class="sub">${x.sub}</p>` : ""}
- ${x.html}
-</section>`).join("\n") + "\n</div>";
-}
-
 export function renderContent(spec0, D) {
   const s = deep(spec0, D, spec0.path);
   const cr = s.crumbs;
@@ -165,10 +157,8 @@ export function renderContent(spec0, D) {
       s.sources.map((x) => `<li><a href="${esc(x.url)}" rel="noopener" target="_blank">${x.name}</a>${x.note ? `: ${x.note}` : ""}</li>`).join("") +
       `</ul>${s.sourcesNote ? `<p>${s.sourcesNote}</p>` : ""}</div>` });
   }
-  // Guides and guide hubs (CollectionPage) get the sticky table of contents.
-  const body = heroHtml(s, cr) + "\n" + (s.layout === "doc" || s.schema === "CollectionPage"
-    ? doc(secs.map((x) => [x.id, x.title, x.html, x.sub, x.src]))
-    : sectLayout(secs));
+  // Every content page gets the sticky table of contents.
+  const body = heroHtml(s, cr) + "\n" + doc(secs.map((x) => [x.id, x.title, x.html, x.sub, x.src]));
   const imgs = imagesFor(s.images, s.kw);
   const ld = [crumbsLd(cr)];
   const pub = { "@type": "Organization", name: SITE.name, url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com" };

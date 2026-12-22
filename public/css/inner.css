@@ -270,9 +270,6 @@
 .feat .num{font-family:var(--disp);font-size:72px;font-weight:800;line-height:.9;color:var(--hot)}
 .feat .num small{display:block;font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute);margin-top:8px}
 .blk>h2+:is(.cards,.steps,.feat){margin-top:20px}
-.sect{padding:44px 0;border-top:1px solid var(--line)}
-.sect>h2{margin:0 0 6px;font-family:var(--disp);font-size:34px;font-weight:800}
-.sect>.sub{margin:0 0 20px;color:var(--soft)}
 /* ---- people / trust ---- */
 .person{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:start}
 .person .av{width:120px;height:120px;border-radius:50%;background:var(--sunk);display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:48px;font-weight:800;color:var(--hot)}

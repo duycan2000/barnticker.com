@@ -24,7 +24,6 @@
     "USDA reports through <b>{{lastReport}}</b>",
     "<a href=\"/about/data/\">How we report</a>"
   ],
-  "layout": "sect",
   "sections": [
     {
       "id": "what",

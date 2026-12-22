@@ -52,7 +52,7 @@ const GRAIN_PICK = {
   NE: ["grain-elevator-nebraska", "farm-grain-bins", "corn-belt-contour-rows"],
   ND: ["wheat-harvest-combine", "soybean-field-harvest", "farm-grain-bins"],
   SD: ["farm-grain-bins", "wheat-harvest-combine", "soybeans-close-up"],
-  IA: ["corn-belt-contour-rows", "corn-field-fertilizer", "soybeans-close-up"],
+  IA: ["corn-field-fertilizer", "corn-belt-contour-rows", "soybeans-close-up"],
 };
 const TOPICS = {
   barn: ["auction", "auction", "cattle"],

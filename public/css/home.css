@@ -422,3 +422,5 @@ html.menu-open,html.menu-open body{overflow:hidden}
 }
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* footer: one column on the narrowest phones, so long links do not widen the page */
+@media (max-width:359px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}

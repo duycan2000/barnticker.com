@@ -345,6 +345,13 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 
 ---
 
+### 8.7 Internal link (22/12/2026)
+
+- `src/related.js` thêm khối "More <bang> prices and guides" vào mọi trang barn, bang, chợ cỏ, ngũ cốc, và "Related guides" vào mọi bài viết.
+- Trang dữ liệu: link tới trang cùng bang (bò, chợ, cỏ, ngũ cốc), link lên hub, và 3 bài viết chọn theo nhóm chủ đề. Trang đã có link sẵn trong nội dung thì không lặp lại.
+- Thêm bài mới: thêm một dòng trong `NEXT` (3 bài nên đọc tiếp) và đưa path vào nhóm phù hợp (`CATTLE`, `HAY`, `SHEEP`, `GRAIN`).
+- Đổi khuôn trang hoặc header thì trang bang và barn chỉ đổi khi dựng lại. Chạy `UPDATE pages SET dirty = 1` cho các trang đó, mỗi lượt cron dựng tối đa 60 trang.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

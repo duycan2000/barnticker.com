@@ -6,6 +6,7 @@
 // re-renders the hubs; a page view is still one D1 read.
 import { page, crumbs, crumbsLd, doc, faq, faqLd, esc, n0, DOM } from "./html.js";
 import { imagesFor } from "./images.js";
+import { nextGuides } from "./related.js";
 import SITE from "./content/site.json";
 import BLOG from "./content/learn.json";
 import HAYCAT from "./content/learn-hay-prices.json";
@@ -156,6 +157,8 @@ export function renderContent(spec0, D) {
   const s = deep(spec0, D, spec0.path);
   const cr = s.crumbs;
   const secs = [...s.sections];
+  const next = nextGuides(s.path);
+  if (next) secs.push({ id: "related", title: "Related guides", html: next });
   if (s.faq && s.faq.length) secs.push({ id: "faq", title: s.faqTitle || "Questions", html: faq(s.faq) });
   if (s.sources && s.sources.length) {
     secs.push({ id: "sources", title: "Sources", html: '<div class="prose"><ul>' +

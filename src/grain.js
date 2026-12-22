@@ -7,6 +7,7 @@ import {
 import { imageSet } from "./images.js";
 import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
+import { addRelated, statePaths } from "./related.js";
 import { STATES, expand, catalogTitle, narrBlock, stateSlug, fmtD, fmtDY, addDays, weekKey, fit60, fit160 } from "./pages.js";
 
 const MAX_DAYS = 75;      // daily reports read per page: about 15 weeks
@@ -312,6 +313,7 @@ export async function renderStateGrain(env, path, src, strip) {
     ["sources", "Sources and method", `<div class="prose"><p>Bids come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. The ${esc(area)} average is the simple average of USDA's regional averages for country elevators, or for all the buyers quoted when USDA lists only one country elevator region, because USDA does not publish bushels sold. Organic and non-GMO bids are left out.</p><p>We do not show futures prices or copy any elevator's own bid sheet.</p></div>`],
   ];
   applyPlace(path, blocks, qs);
+  addRelated(blocks, { path, kind: "state_grain", state: stName, slug, paths: await statePaths(env, slug) });
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} daily cash grain prices`, description: `Daily cash bids for ${listText(names)} by region in ${area}, from USDA AMS.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
   const imgs = imageSet("state_grain", path, st, kmid(kw));
   const html = page({
@@ -419,6 +421,7 @@ export function renderGrainHub(path, kind, all, strip) {
   const heroHtml = hero({ cr, kick, h1: H.h1, em: "today", lede, upd: `<span>Updated <b>${fmtDY(newest)}</b></span><span>From USDA AMS</span>`, factsHtml });
   const imgs = imageSet(kind, path, "", kw);
   applyPlace(path, blocks, qs);
+  addRelated(blocks, { path, kind, paths: new Set() });
   const html = page({ title, desc: fit160([desc]), path, ld: [crumbsLd(cr), faqLd(qs)], body: heroHtml + "\n" + doc(blocks), strip, imgs });
   return { html, meta: { kind, last: newest, imgs: imgs.map((i) => i.slug) } };
 }

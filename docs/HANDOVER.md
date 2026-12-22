@@ -358,13 +358,13 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 
 ## 10. Vấn đề đã biết và điều chưa kiểm
 
-1. **Arkansas 43 hay 35 con/trại – đang chờ DUY trả lời.** Trang `/livestock-auctions/arkansas/` (file `places/auction-states.json`) dùng số Arkansas Farm Bureau: 43 con mỗi trại. Trang `/cattle-prices/arkansas/` (`places/state-cattle.json`) dùng số University of Arkansas Division of Agriculture: 35 con. Đã hỏi DUY 15/12 19:33 UTC "Có thống nhất theo Đại học Arkansas không?", chưa có câu trả lời. **[DUY quyết]**
+1. **Arkansas 43 hay 35 con/trại: đã xong, thống nhất 35 con theo Đại học Arkansas (PR đã merge 21–22/12).** Ghi chú cũ: Trang `/livestock-auctions/arkansas/` (file `places/auction-states.json`) dùng số Arkansas Farm Bureau: 43 con mỗi trại. Trang `/cattle-prices/arkansas/` (`places/state-cattle.json`) dùng số University of Arkansas Division of Agriculture: 35 con. Đã hỏi DUY 15/12 19:33 UTC "Có thống nhất theo Đại học Arkansas không?", chưa có câu trả lời. **[DUY quyết]**
 2. **Rushville VA (chợ cỏ, nguồn 3489)**: báo cáo hiện tại không ghi tên bang; writer xác nhận Virginia từ báo cáo USDA-VA 2019. Khi trang lên, kiểm trang hiển thị đúng "Rushville, VA" và breadcrumb/hub đúng bang.
 3. **Mobile 390px chưa kiểm thật**: công cụ trình duyệt trước chỉ thu nhỏ được tới 500px. Cần kiểm ở 360–390px.
 4. **Biến động tuần trên phiên nhỏ bị nhiễu**: % thay đổi tuần qua tuần có thể nhảy mạnh khi ít đầu con. Chưa có ngưỡng ẩn.
 5. **Giá cỏ Texas**: trước đây trung bình alfalfa/grass bị trống (đơn vị theo kiện). Đã sửa ở commit 7c9e642 (quy đổi theo kiện) **[Chưa kiểm lại trên trang hiện tại]**.
 6. **Lỗi đã sửa 15/12**: cỏ trộn (mixed hay) và rơm bị tính sai loại; đã sửa ở 4413f20, giá trung bình các trang cỏ đổi nhẹ.
-7. **Câu chữ "mềm" writer đã đánh dấu**: Woodward "phiên đấu giá bò thương mại đầu tiên ở Oklahoma" (nguồn OHS + Wikipedia); số liệu nuôi cừu Greeley Tribune 2020; thứ hạng quận NASS đọc từ PDF lỗi định dạng; thứ hạng NASS ghi "our count"; phiên thứ Hai ở Billings theo mùa; bài Drovers không có ngày; số liệu Washington từ HistoryLink 2020; diện tích New Mexico lệch giữa nguồn (đã dùng NASS). Nên kiểm lại trước khi ra mắt.
+7. **Câu chữ "mềm": đã kiểm với nguồn 22/12/2026.** Giữ nguyên vì khớp nguồn: Woodward (Oklahoma Historical Society ghi "the state's first commercial-grade cattle auction"), số liệu Washington từ HistoryLink 2020 (trên trang đã ghi rõ năm), diện tích alfalfa New Mexico (NASS: 115.000 acre), mọi thứ hạng bang ghi "our count". Thứ hạng quận 2022 khớp hồ sơ quận NASS, trừ ba quận không mở được file nên chưa kiểm trực tiếp: Greene MO (hạng 23 bò), Fayette KY (hạng 1 ngựa, hạng 50 bò) và Bond IL (hạng 27 sữa). Đã sửa: Billings (báo cáo 14/12 không có câu "last Monday sale", nay dẫn theo ngày phát hành ở ESMIS), Greeley (bỏ câu 70–80% cừu Mỹ, vốn là lời chủ tịch Mountain States Rosen), Joplin (bài Drovers viết lại từ podcast, không có ngày), Knoxville IA (NASS giấu số một số quận), Virginia (bỏ số "30 bang"), Springfield và Kingsville MO (Missouri hạng 3 về bò thịt, không phải hạng 2), và ba trang Missouri ghi tổng số trại thành số trại có bò.
 8. **Torrington WY** (2103/2101): lấy được lúc 14:20 UTC 15/12, đã dựng. Không còn vấn đề đã biết.
 9. **Arthur IL** còn một báo cáo phiên thứ Bảy theo mùa (AMS 3872) chưa thêm.
 10. **Email** `contact@barnticker.com` đã ghi trên site nhưng **chưa nhận được thư** cho tới khi mua domain và bật Email Routing.
@@ -418,7 +418,7 @@ Thứ tự gợi ý (DUY chưa duyệt): 11.1 → A (5 chợ lớn trước) →
 6. Kiểm canonical, og:url, JSON-LD đều là `https://barnticker.com` (hằng `DOM` trong `src/html.js` đã đúng).
 7. Kiểm mobile thật ở 360–390px trên trang chủ, barn, bang, chợ cỏ, bài viết, near-me.
 8. Thêm site vào **Google Search Console** (DUY xác minh quyền sở hữu domain), gửi `sitemap.xml` và `image-sitemap.xml`. Theo Doc quy trình SEO: phát hành theo đợt, mở đợt sau khi ≥ 70% đã index **[DUY quyết cách chia đợt]**.
-9. Kiểm lại các câu "mềm" ở mục 10.7 và câu Arkansas.
+9. ~~Kiểm lại các câu "mềm" ở mục 10.7 và câu Arkansas.~~ Đã xong 22/12/2026.
 10. Cân nhắc bật observability tạm thời để đo CPU cron sau ra mắt.
 
 ---

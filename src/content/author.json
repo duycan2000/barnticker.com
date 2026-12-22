@@ -28,7 +28,6 @@
     "<a href=\"/about/\">About BarnTicker</a>",
     "<a href=\"/about/data/\">How we report</a>"
   ],
-  "layout": "sect",
   "sections": [
     {
       "id": "writes",

@@ -28,7 +28,6 @@
     "USDA reports through <b>{{lastReport}}</b>",
     "{{reports}} reports stored"
   ],
-  "layout": "doc",
   "sections": [
     {
       "id": "reports",

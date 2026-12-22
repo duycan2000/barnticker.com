@@ -7,6 +7,11 @@
     "html": "<p>Typing livestock auction near me into a search bar usually turns up a mix of barns, some closed and some miles off. Start with the list on this page instead. Filter it by your state and the day you can haul. Every barn here files a USDA Market News report, and the ones BarnTicker tracks link to a full price page with past sales.</p><p>Sale day tells you what sells. Many barns run feeder calves and yearlings on one day and slaughter cows and bulls on another, and some hold a separate sheep and goat sale. In Billings, for example, USDA reports cattle at two barns plus a sheep and goat sale at one of them. Watch for special sales too: weaned and vaccinated calf sales, replacement heifer and bred cow sales, and bull sales.</p><p>Video auctions are the other option. Northern Livestock Video Auction in Billings and Superior Livestock sell cattle on film, often months ahead, and the cattle stay home until delivery day. They suit sellers with uniform truckload lots. If you have a few head, a local ring is usually the better fit.</p>"
    },
    {
+    "id": "pick",
+    "h": "Sale barn near me: how to use this list",
+    "html": "<p>Searching for a sale barn near me or a cattle auction near me usually means you want three answers: where the closest sale is, what it sells and what cattle brought there last time. Pick your state above and the table answers the first two from USDA's own report list. Barns with a BarnTicker page link to their full price report for the third.</p><p>Closest is not always best. A barn one county farther away may draw more buyers for the cattle you have, such as weaned calves, cull cows or goats. Compare the last report at two or three cattle auctions near you before you pick one. <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">How cattle auctions work</a> covers fees and selling day, and the <a href=\"/cattle-prices/\">cattle prices by state</a> page shows the state average to measure a barn against.</p>"
+   },
+   {
     "id": "check",
     "h": "What to check before you haul to a sale barn",
     "html": "<p>Call first. The Montana Department of Livestock tells sellers to contact the market to confirm a sale is on and what will sell that day, and that advice holds in every state. Ask when cattle must be in, whether the barn wants them sorted, and how it handles cows that may be bred.</p><p>Paperwork depends on where you live. California's agriculture department lists 14 western states that require brand inspection, including Montana, Nebraska, Colorado and the Dakotas. Where it applies, an inspector checks brands before the cattle change hands, so ask the barn what the seller needs to bring. For interstate moves, USDA's traceability rule covers sexually intact cattle 18 months or older, all dairy cattle, and rodeo or exhibition cattle; most feeder cattle are left out.</p><p>Then ask for the fee sheet. Barns charge commission, either a flat rate per head or a share of the sale, plus yardage, and some add insurance. The $1 a head Beef Checkoff is due each time cattle sell. Our <a href=\"/livestock-auctions/\">livestock auction guide</a> walks through a full fee example.</p>"
@@ -42,6 +47,10 @@
    [
     "Can I sell cattle without hauling them to a barn?",
     "Yes. Video auctions such as Northern Livestock and Superior Livestock sell cattle on film, and they stay on the ranch until the delivery date."
+   ],
+   [
+    "Are cattle auctions near me open every week?",
+    "Many sell weekly, but days change for holidays, special sales and the season. The sale day shown comes from USDA reports, so call the barn before you haul."
    ]
   ],
   "sources": [
@@ -68,6 +77,10 @@
    [
     "Who pays into the Beef Checkoff?, Cattlemen's Beef Board",
     "https://beefboard.org/checkoff/frequently-asked-questions/who-pays-into-the-beef-checkoff"
+   ],
+   [
+    "USDA AMS Market News (MyMarketNews)",
+    "https://mymarketnews.ams.usda.gov/"
    ]
   ]
  },

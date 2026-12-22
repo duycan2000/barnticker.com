@@ -687,38 +687,5 @@
     "https://lgpress.clemson.edu/publication/tracking-feeder-cattle-basis-in-south-carolina-its-more-than-transportation-costs/"
    ]
   ]
- },
- "/livestock-auctions/near-me/": {
-  "sections": [
-   {
-    "id": "pick",
-    "h": "Sale barn near me: how to use this list",
-    "html": "<p>Searching for a sale barn near me or a cattle auction near me usually means you want three answers: where the closest sale is, what it sells and what cattle brought there last time. Pick your state above and the table answers the first two from USDA's own report list. Barns with a BarnTicker page link to their full price report for the third.</p><p>Closest is not always best. A barn one county farther away may draw more buyers for the cattle you have, such as weaned calves, cull cows or goats. Compare the last report at two or three cattle auctions near you before you pick one. <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">How cattle auctions work</a> covers fees and selling day, and the <a href=\"/cattle-prices/\">cattle prices by state</a> page shows the state average to measure a barn against.</p>"
-   }
-  ],
-  "faq": [
-   [
-    "How do I find a cattle auction near me?",
-    "Choose your state in the finder on this page. It lists every auction town with a recent USDA market report, what it sells and the date of its last report."
-   ],
-   [
-    "Why is my local sale barn not on the list?",
-    "Only barns that file reports with USDA Market News are listed. Many smaller barns have no USDA reporter, so call them or check their own site."
-   ],
-   [
-    "Are cattle auctions near me open every week?",
-    "Many sell weekly, but days change for holidays, special sales and the season. The sale day shown comes from USDA reports, so call the barn before you haul."
-   ]
-  ],
-  "sources": [
-   [
-    "USDA AMS Market News (MyMarketNews)",
-    "https://mymarketnews.ams.usda.gov/"
-   ],
-   [
-    "Livestock, Poultry and Grain Market News Reporter Handbook, USDA AMS",
-    "https://www.ams.usda.gov/sites/default/files/media/LPGMNReporterHandbook.pdf"
-   ]
-  ]
  }
 }

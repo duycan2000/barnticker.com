@@ -30,6 +30,7 @@ const HUBS = {
 // State livestock auction pages (slug -> state code).
 const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC" };
 const SITEMAP = "/image-sitemap.xml";
+const PAGE_SITEMAP = "/sitemap.xml";
 const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices", hub_states: "cattle and hay prices by state", hub_near: "livestock auction near me", hub_astate: "livestock auctions" };
 const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -216,7 +217,7 @@ export async function renderPages(env, changed) {
      SELECT DISTINCT s.page, 1 FROM sources s WHERE s.active = 1 AND s.last_report_date IS NOT NULL`
   ).run();
   const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
-  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP);
+  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP);
   const done = [];
   for (const path of leaf) {
     try {
@@ -275,6 +276,12 @@ export async function renderPages(env, changed) {
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
     ).bind(SITEMAP, imageSitemap(entries), new Date().toISOString()).run();
+    // Page sitemap: every rendered HTML page with its last build date.
+    const { results: all } = await env.DB.prepare("SELECT path, updated_at FROM pages WHERE html IS NOT NULL AND kind IS NOT NULL AND kind != 'sitemap' ORDER BY path").all();
+    await env.DB.prepare(
+      `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
+       ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
+    ).bind(PAGE_SITEMAP, pageSitemap(all), new Date().toISOString()).run();
   }
   return done.length ? `rendered ${done.length}: ${done.join(", ")}${pending.n ? ` | ${pending.n} left` : ""}` : "";
 }
@@ -295,7 +302,7 @@ async function renderLeaf(env, path) {
   const strip = await stripInfo(env);
   if (kind === "barn") return renderBarn(env, path, sources, strip);
   if (kind === "state_cattle") return renderStateCattle(env, path, sources[0], strip);
-  if (kind === "state_hay" || kind === "hay_auction") return renderHay(env, path, sources[0], kind, strip);
+  if (kind === "state_hay" || kind === "hay_auction") return renderHay(env, path, sources, kind, strip);
   return null;
 }
 
@@ -876,9 +883,13 @@ function hayCompareBlock(c, name) {
     + tbl(["HAY", "THIS AUCTION", "STATE AVG", "DIFFERENCE"], c.rows.map((r) => [esc(r[0]), [n2(r[1]), "avg"], [n2(r[2]), "avg"], chg(r[1] - r[2])]), { foot: `Auction: latest sale. State: USDA ${esc(c.name)} direct hay report of ${fmtD(c.last)}. $/ton.` });
 }
 
-async function renderHay(env, path, src, kind, strip) {
-  const reps = await loadReports(env, src.slug_id);
-  const title = await catalogTitle(env, src.slug_id);
+async function renderHay(env, path, srcs, kind, strip) {
+  // A market can have more than one USDA report (e.g. a seasonal Saturday sale); merge them by sale date.
+  srcs = [...srcs].sort((a, b) => (a.slug_id < b.slug_id ? -1 : 1));
+  const reps = [];
+  const titles = [];
+  for (const s of srcs) { reps.push(...(await loadReports(env, s.slug_id))); titles.push(await catalogTitle(env, s.slug_id)); }
+  const title = titles.join("; ");
   const byDate = new Map();
   for (const rep of reps) {
     const raw = expand(rep.body);
@@ -904,7 +915,7 @@ async function renderHay(env, path, src, kind, strip) {
   const st = h.market_location_state || "";
   const stName = STATES[st] || st;
   const isAuction = kind === "hay_auction";
-  const name = isAuction ? (h.market_location_name || title.split(" - ")[0]) : `${stName} hay prices`;
+  const name = isAuction ? (h.market_location_name || titles[0].split(" - ")[0]) : `${stName} hay prices`;
   const town = h.market_location_city || "";
 
   // Group latest rows by class + package + unit; table rows by quality.
@@ -1004,7 +1015,7 @@ async function renderHay(env, path, src, kind, strip) {
     ["qual", "USDA hay quality grades", HAY_GRADES, "What Supreme, Premium, Good, Fair and Utility mean in a forage test."],
     ["read", "How to read hay prices", HOW_HAY],
     ["faq", "Questions", faq(qs)],
-    ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. Averages are weighted by the quantity USDA reports for each row. We do not copy schedules, prices or photos from the market's own website.</p></div>`],
+    ["sources", "Sources and method", `<div class="prose"><p>Prices come from the USDA AMS ${reportLinks(srcs.map((s, i) => [s.slug_id, titles[i]]))}. Averages are weighted by the quantity USDA reports for each row. We do not copy schedules, prices or photos from the market's own website.</p></div>`],
   ];
   applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: isAuction ? `${name} results` : `${stName} hay prices`, url: DOM + path, description: "Hay prices from USDA AMS reports.", isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
@@ -1260,4 +1271,11 @@ export async function renderHub(env, path, kind) {
   const placeLd = applyPlace(path, blocks, null);
   const html = page({ title, desc, path, ld: [crumbsLd(cr), placeLd].filter(Boolean), body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
   return { html, meta: { kind, last: newest, imgs: hubImgs.map((i) => i.slug) } };
+}
+
+// <urlset> of all rendered pages; lastmod is the page's last build day.
+function pageSitemap(rows) {
+  const loc = (p) => DOM + p.replace(/&/g, "&amp;");
+  const urls = rows.map((r) => ` <url><loc>${loc(r.path)}</loc>${r.updated_at ? `<lastmod>${String(r.updated_at).slice(0, 10)}</lastmod>` : ""}</url>`);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
 }

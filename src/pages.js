@@ -10,9 +10,10 @@ import { imageSet, imageSitemap } from "./images.js";
 import { CONTENT, contentData, renderContentPath } from "./content.js";
 import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
+import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
 
 const MAX_PAGES_PER_RUN = 60;
-const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
+export const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
 const HUBS = {
   "/livestock-auctions/": "hub_auctions",
   "/cattle-prices/": "hub_cattle",
@@ -26,6 +27,7 @@ const HUBS = {
   "/livestock-auctions/arkansas/": "hub_astate",
   "/livestock-auctions/alabama/": "hub_astate",
   "/livestock-auctions/south-carolina/": "hub_astate",
+  ...GRAIN_HUBS,
 };
 // State livestock auction pages (slug -> state code).
 const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC" };
@@ -71,18 +73,18 @@ export async function servePage(request, env) {
 
 const num = (v) => (v == null || v === "" ? null : Number(v));
 const isoToDate = (iso) => new Date(iso + "T12:00:00Z");
-const fmtD = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; };
-const fmtDY = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
+export const fmtD = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; };
+export const fmtDY = (iso) => { const d = isoToDate(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`; };
 const dow = (iso) => DAY[isoToDate(iso).getUTCDay()];
-const addDays = (iso, n) => new Date(isoToDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
-const weekKey = (iso) => { const d = isoToDate(iso); const k = new Date(d.getTime() - ((d.getUTCDay() + 6) % 7) * 864e5); return k.toISOString().slice(0, 10); };
+export const addDays = (iso, n) => new Date(isoToDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+export const weekKey = (iso) => { const d = isoToDate(iso); const k = new Date(d.getTime() - ((d.getUTCDay() + 6) % 7) * 864e5); return k.toISOString().slice(0, 10); };
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : "");
 const lc = (s) => String(s || "").toLowerCase();
 const pct = (a, b) => (a && b ? Math.round(((a - b) / b) * 100) : null);
 const sgn = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v);
 
 // Expand a stored { h, c, r } body back into row objects.
-function expand(body) {
+export function expand(body) {
   const b = typeof body === "string" ? JSON.parse(body) : body;
   if (Array.isArray(b)) return b;
   return b.r.map((vals) => { const o = { ...b.h }; b.c.forEach((k, i) => (o[k] = vals[i])); return o; });
@@ -183,7 +185,7 @@ async function loadReports(env, slug) {
   const { results } = await env.DB.prepare("SELECT report_date, section, body FROM reports WHERE slug_id = ? ORDER BY report_date").bind(slug).all();
   return results;
 }
-async function catalogTitle(env, slug) {
+export async function catalogTitle(env, slug) {
   const r = await env.DB.prepare("SELECT report_title FROM catalog WHERE slug_id = ?").bind(slug).first();
   return r ? r.report_title : "";
 }
@@ -236,6 +238,7 @@ export async function renderPages(env, changed) {
     for (const [path, kind] of Object.entries(HUBS)) {
       try {
         const out = await renderHub(env, path, kind);
+        if (!out) continue; // grain hubs wait for the first state report
         await env.DB.prepare(
           `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,?,?,?,0)
            ON CONFLICT(path) DO UPDATE SET html=excluded.html, meta=excluded.meta, kind=excluded.kind, updated_at=excluded.updated_at, dirty=0`
@@ -303,6 +306,7 @@ async function renderLeaf(env, path) {
   if (kind === "barn") return renderBarn(env, path, sources, strip);
   if (kind === "state_cattle") return renderStateCattle(env, path, sources[0], strip);
   if (kind === "state_hay" || kind === "hay_auction") return renderHay(env, path, sources, kind, strip);
+  if (kind === "state_grain") return renderStateGrain(env, path, sources[0], strip);
   return null;
 }
 
@@ -349,7 +353,7 @@ function mixBar(groups) {
 <ul class="mixl">${parts.map((x) => `<li><i style="background:${x.col}"></i>${esc(x.k)} ${n0(x.h)}</li>`).join("")}${groups.length > 4 ? `<li>Other classes ${n0(groups.slice(4).reduce((s, [, rs]) => s + rs.reduce((t, r) => t + r.hc, 0), 0))}</li>` : ""}</ul>`;
 }
 
-function narrBlock(text, footer) {
+export function narrBlock(text, footer) {
   if (!text) return "";
   const paras = String(text).split(/\n+|(?<=\.)\s{2,}/).map((s) => s.trim()).filter(Boolean);
   return `<blockquote class="narr">${paras.map((p) => `<p>${esc(p)}</p>`).join("")}<footer>${footer}</footer></blockquote>`;
@@ -524,7 +528,7 @@ function slideBlock(wt, name) {
   return chart + `<div class="prose"><p>${t.join(" ")}</p></div>`;
 }
 
-const stateSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+export const stateSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 async function stateCompare(env, stateName, wt, barnDate) {
   if (!stateName || wt.length < 2) return null;
   const src = await env.DB.prepare("SELECT slug_id, page FROM sources WHERE kind = 'state_cattle' AND page = ? LIMIT 1").bind(`/cattle-prices/${stateSlug(stateName)}/`).first();
@@ -566,8 +570,8 @@ function specialsBlock(ss) {
 }
 
 // Pick the first title or description that fits Rank Math length limits.
-const fit60 = (a) => a.find((t) => t.length <= 60) || a.at(-1);
-const fit160 = (a) => a.find((t) => t.length <= 160) || a.at(-1).slice(0, 157) + "...";
+export const fit60 = (a) => a.find((t) => t.length <= 60) || a.at(-1);
+export const fit160 = (a) => a.find((t) => t.length <= 160) || a.at(-1).slice(0, 157) + "...";
 
 async function renderBarn(env, path, sources, strip) {
   const series = [];
@@ -1077,10 +1081,12 @@ export async function renderHub(env, path, kind) {
   const strip = await stripInfo(env);
   const { results } = await env.DB.prepare("SELECT path, meta FROM pages WHERE meta IS NOT NULL AND kind IS NOT NULL").all();
   const all = results.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).filter((o) => o.m.kind);
+  if (GRAIN_HUBS[path]) return renderGrainHub(path, kind, all, strip);
   const barns = all.filter((o) => o.m.kind === "barn").sort((a, b) => (b.m.last > a.m.last ? 1 : -1));
   const states = all.filter((o) => o.m.kind === "state_cattle").sort((a, b) => (b.m.bench?.v || 0) - (a.m.bench?.v || 0));
   const hayS = all.filter((o) => o.m.kind === "state_hay");
   const hayA = all.filter((o) => o.m.kind === "hay_auction");
+  const grainS = all.filter((o) => o.m.kind === "state_grain");
   let cr, title, desc, kick, h1, em, lede, blocks, factsHtml = "";
   const barnRow = (o) => [`<a href="${o.path}">${esc(o.m.name)}</a><span>${esc(o.m.town)}, ${esc(o.m.state)}</span>`, `${fmtD(o.m.last)}<span>${dow(o.m.last).slice(0, 3)}</span>`, o.m.head ? n0(o.m.head) : "–", o.m.bench ? [`${n2(o.m.bench.v)}<span>${esc(o.m.bench.label)}</span>`, "avg"] : "–", chg(o.m.bench?.chg)];
   const hayRowH = (o) => [`<a href="${o.path}">${esc(o.m.name)}</a>${o.m.town ? `<span>${esc(o.m.town)}, ${esc(o.m.state)}</span>` : ""}`, fmtD(o.m.last), hayCell(o.m, "alfalfa"), hayCell(o.m, "grass")];
@@ -1151,16 +1157,17 @@ export async function renderHub(env, path, kind) {
       ["sources", "Sources and method", '<div class="prose"><p>From <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> direct hay reports (by state) and hay auction reports. Averages are weighted by the quantity reported.</p></div>'],
     ];
   } else if (kind === "hub_states") {
-    const STATE_N = new Set([...states, ...hayS, ...barns, ...hayA].map((o) => o.m.state).filter(Boolean)).size;
+    const STATE_N = new Set([...states, ...hayS, ...barns, ...hayA, ...grainS].map((o) => o.m.state).filter(Boolean)).size;
     cr = [["Home", "/"], ["States", path]];
     title = `Cattle and Hay Prices by State (${STATE_N} States) | BarnTicker`;
     desc = "Cattle and hay prices by state: each state we track with its USDA weekly cattle summary, hay report, sale barns and hay auctions on one list.";
     kick = "STATES · CATTLE · HAY · USDA"; h1 = "Cattle and hay prices"; em = "by state";
     lede = "Every state BarnTicker tracks, with its weekly feeder cattle price, its hay price and the sale barns and hay auctions we report on. Select a state page for the full report.";
     const by = new Map();
-    const slot = (code) => { if (!by.has(code)) by.set(code, { cattle: null, hay: null, barns: [], hayA: [] }); return by.get(code); };
+    const slot = (code) => { if (!by.has(code)) by.set(code, { cattle: null, hay: null, grain: null, barns: [], hayA: [] }); return by.get(code); };
     for (const o of states) slot(o.m.state).cattle = o;
     for (const o of hayS) slot(o.m.state).hay = o;
+    for (const o of grainS) slot(o.m.state).grain = o;
     for (const o of barns) slot(o.m.state).barns.push(o);
     for (const o of hayA) slot(o.m.state).hayA.push(o);
     const codes = [...by.keys()].filter((c) => c).sort((a, b) => (STATES[a] || a).localeCompare(STATES[b] || b));
@@ -1170,18 +1177,20 @@ export async function renderHub(env, path, kind) {
       `<b>${nm(c)}</b><span>${esc(c)}</span>`,
       e.cattle ? (e.cattle.m.bench ? [`<a href="${e.cattle.path}">${n2(e.cattle.m.bench.v)}</a><span>steers 5–6, $/cwt</span>`, "avg"] : `<a href="${e.cattle.path}">Cattle prices</a>`) : "–",
       e.hay ? (e.hay.m.alfalfa != null || e.hay.m.grass != null ? [`<a href="${e.hay.path}">${e.hay.m.alfalfa != null ? n2(e.hay.m.alfalfa) : n2(e.hay.m.grass)}</a><span>${e.hay.m.alfalfa != null ? "alfalfa" : "grass"}, $/ton</span>`, "avg"] : e.hay.m.alfBale || e.hay.m.grassBale ? (() => { const b = e.hay.m.alfBale || e.hay.m.grassBale; return `<a href="${e.hay.path}">${n2(b.lo)}–${n2(b.hi)}</a><span>${e.hay.m.alfBale ? "alfalfa" : "grass"}, per bale</span>`; })() : `<a href="${e.hay.path}">Hay prices</a>`) : "–",
+      e.grain?.m.crops.corn ? [`<a href="${e.grain.path}">${n2(e.grain.m.crops.corn.avg)}</a><span>corn, $/bu</span>`, "avg"] : e.grain ? `<a href="${e.grain.path}">Grain prices</a>` : "–",
       e.barns.length ? String(e.barns.length) : "–",
       e.hayA.length ? String(e.hayA.length) : "–",
     ]; });
     const list = codes.map((c) => { const e = by.get(c); const links = [
       e.cattle ? `<a href="${e.cattle.path}">${nm(c)} cattle prices</a>` : "",
       e.hay ? `<a href="${e.hay.path}">${nm(c)} hay prices</a>` : "",
+      e.grain ? `<a href="${e.grain.path}">${nm(c)} grain prices</a>` : "",
       ...e.barns.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
       ...e.hayA.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
     ].filter(Boolean); return `<li>${nm(c)}<small>${links.join(" · ")}</small></li>`; }).join("");
     blocks = [
-      ["bystate", "Latest prices in each state", tbl(["STATE", "FEEDER STEERS", "HAY", "SALE BARNS", "HAY AUCTIONS"], rows, { foot: "Feeder steers: medium and large 1, 500–600 lb, head-weighted weekly state average. Hay: all grades, weighted by quantity, from the latest USDA report. A dash means we have no page of that kind for the state yet." }), "States in alphabetical order. Select a price for the state's full page."],
-      ["pages", "Every page by state", `<ul class="rel">${list}</ul>`, "Cattle, hay, sale barn and hay auction pages for each state."],
+      ["bystate", "Latest prices in each state", tbl(["STATE", "FEEDER STEERS", "HAY", "CORN", "SALE BARNS", "HAY AUCTIONS"], rows, { foot: "Feeder steers: medium and large 1, 500–600 lb, head-weighted weekly state average. Hay: all grades, weighted by quantity, from the latest USDA report. Corn: average country elevator cash bid. A dash means we have no page of that kind for the state yet." }), "States in alphabetical order. Select a price for the state's full page."],
+      ["pages", "Every page by state", `<ul class="rel">${list}</ul>`, "Cattle, hay, grain, sale barn and hay auction pages for each state."],
       ["what", "How cattle and hay prices by state are reported", `<div class="prose"><p><b>Cattle prices by state</b> come from the USDA weekly cattle auction summary for that state: feeder steers and heifers by weight, slaughter cows and bulls, and the week's head count. <b>Hay prices by state</b> come from the USDA direct hay report: alfalfa and grass hay by quality grade and bale type, per ton. <b>Sale barn pages</b> show one barn's latest USDA-reported sale, and <b>hay auction pages</b> show one hay auction's latest sale.</p><p>Not every state has every kind of report. USDA publishes weekly cattle summaries and hay reports for some states and not others, so a state can have a hay page and no cattle page, or the other way round.</p></div>`],
       ["sources", "Sources and method", '<div class="prose"><p>All figures come from <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> reports. We refresh each page when USDA publishes a new report. See <a href="/about/data/">our data</a> for how we calculate averages.</p></div>'],
     ];

@@ -145,5 +145,19 @@
   "/livestock-auctions/nebraska/north-platte/": "north platte livestock auction",
   "/livestock-auctions/washington/toppenish/": "toppenish livestock auction",
   "/livestock-auctions/missouri/buffalo/": "buffalo livestock auction",
-  "/livestock-auctions/new-mexico/belen/": "belen livestock auction"
+  "/livestock-auctions/new-mexico/belen/": "belen livestock auction",
+  "/grain-prices/": "grain prices",
+  "/grain-prices/corn/": "corn prices",
+  "/grain-prices/soybean/": "soybean prices",
+  "/grain-prices/wheat/": "wheat prices",
+  "/grain-prices/iowa/": "iowa grain prices",
+  "/grain-prices/illinois/": "illinois grain prices",
+  "/grain-prices/indiana/": "indiana grain prices",
+  "/grain-prices/nebraska/": "nebraska grain prices",
+  "/grain-prices/minnesota/": "minnesota grain prices",
+  "/grain-prices/kansas/": "kansas grain prices",
+  "/grain-prices/north-dakota/": "north dakota grain prices",
+  "/grain-prices/south-dakota/": "south dakota grain prices",
+  "/grain-prices/ohio/": "ohio grain prices",
+  "/grain-prices/missouri/": "missouri grain prices"
 }

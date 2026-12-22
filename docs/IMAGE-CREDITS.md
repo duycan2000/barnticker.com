@@ -1,6 +1,6 @@
 # Image credits
 
-All images are self-hosted WebP copies. Public domain = US government work (USDA). CC0 = no rights reserved.
+All images are self-hosted WebP copies. Public domain = US government work (USDA). CC0 = no rights reserved. CC BY = credit and license link shown under the photo; the copies are resized and cropped.
 
 | File | Source | Author | License |
 |---|---|---|---|
@@ -32,3 +32,12 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | boer-goats-pasture-1600.webp | https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0053_EDIT.jpg | USDA | Public domain |
 | meat-goats-grazing-1600.webp | https://commons.wikimedia.org/wiki/File:Goats_graze_in_a_pasture_in_Lovelock,_Nevada_on_13_September_2023_-_20230913-FPAC-KLS-0043_EDIT.jpg | USDA | Public domain |
 | sheep-grazing-montana-1400.webp | https://commons.wikimedia.org/wiki/File:Corriedale_sheep_MT.JPG | USDA NRCS / Bob Nichols | Public domain |
+| grain-elevator-nebraska-1600.webp | https://commons.wikimedia.org/wiki/File:High_Plains_Co-op_grain.jpg | Jamesmartin111 | CC0 |
+| grain-elevator-kansas-1600.webp | https://commons.wikimedia.org/wiki/File:Farmer%27s_Co-op_grain_elevator_in_Lyons,_KS.jpg | Catboy69 | CC0 |
+| country-grain-elevator-1600.webp | https://commons.wikimedia.org/wiki/File:Utica_Kansas_Grain_Elevator.jpg | Catboy69 | CC0 |
+| farm-grain-bins-1600.webp | https://commons.wikimedia.org/wiki/File:Sholes,_Nebraska_grain_bins_1.JPG | Ammodramus | Public domain |
+| corn-belt-contour-rows-1000.webp | https://commons.wikimedia.org/wiki/File:NRCSIA99171_-_Iowa_(3043)(NRCS_Photo_Gallery).jpg | USDA NRCS / Tim McCabe | Public domain |
+| corn-field-fertilizer-1200.webp | https://commons.wikimedia.org/wiki/File:Fertilizer_applied_to_corn_field.jpg | USDA NRCS / Lynn Betts | Public domain |
+| soybeans-close-up-1200.webp | https://commons.wikimedia.org/wiki/File:NRCSIA99679_-_Iowa_(3979)(NRCS_Photo_Gallery).jpg | USDA NRCS / Lynn Betts | Public domain |
+| soybean-field-harvest-1600.webp | https://commons.wikimedia.org/wiki/File:Soybeans_Ready_for_Harvest_(9622666611).jpg | United Soybean Board | CC BY 2.0 |
+| wheat-harvest-combine-1100.webp | https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_field.jpg | USDA | Public domain |

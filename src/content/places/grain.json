@@ -1,0 +1,559 @@
+{
+ "/grain-prices/": {
+  "sections": [
+   {
+    "id": "whatsets",
+    "h": "What sets cash grain prices at the elevator",
+    "html": "<p>Start with futures, then add the basis. University of Missouri Extension uses this example: corn at $4.20 cash with December futures at $4.45 is a basis of 25 cents under. Futures carry the national and world story. Basis carries the local one, such as how full the bins are and who needs grain this week.</p><p>That is why two elevators 40 miles apart can post different grain prices on the same afternoon. When futures jump and your bid does not follow all the way, the basis got weaker. When futures sit still and the bid climbs, a local buyer wants your grain.</p>"
+   },
+   {
+    "id": "season",
+    "h": "When grain prices tend to be weakest",
+    "html": "<p>Harvest is usually the soft spot. University of Wisconsin Extension describes the usual pattern: cash prices slip from summer into fall harvest, when supply is largest, and the basis widens. After harvest the basis tends to strengthen into spring as bins empty out.</p><p>It is a habit, not a rule. A plant that needs to fill a train, or an elevator with full bins, can break the pattern in a single week. Compare the four-week change on a state page with the day change before you call a trend.</p>"
+   },
+   {
+    "id": "discounts",
+    "h": "Why your check can be lower than the posted grain price",
+    "html": "<p>The posted bid is for grain that meets grade. Penn State Extension worked through two Pennsylvania soybean schedules from 2019. On 500 bushels at 16.1% moisture, 53.9 lb test weight, 3.1% foreign material and a $9.00 price, the checks came to $4,087 and $4,040. At face value the load was worth $4,500.</p><p>So ask for the discount sheet as well as the price. Moisture is usually the biggest line. A better bid with a harsher schedule can pay less than the elevator down the road.</p>"
+   },
+   {
+    "id": "crop",
+    "h": "How big the 2025 grain crop was",
+    "html": "<p>USDA put the 2025 corn crop at 17.02 billion bushels on a yield of 186.5 bushels an acre. Soybeans came to 4.26 billion bushels at 53.0 an acre. Winter, spring and durum wheat together were about 1.98 billion bushels. Iowa, Illinois, Nebraska, Minnesota and South Dakota were the five largest corn states that year.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the difference between a cash grain price and a grain bid?",
+    "They are the same thing seen from two sides. The buyer posts a bid, and it becomes your cash price when you deliver grain that meets the grade."
+   ],
+   [
+    "Which weight does a bushel of grain use?",
+    "The standard is 56 lb for corn and sorghum, 60 lb for soybeans and wheat, and 32 lb for oats."
+   ]
+  ],
+  "sources": [
+   [
+    "An Introduction to Basis (G606), University of Missouri Extension, reviewed January 2026",
+    "https://extension.missouri.edu/publications/g606"
+   ],
+   [
+    "Understanding Basis in Grain Marketing, University of Wisconsin Extension",
+    "https://farms.extension.wisc.edu/articles/understanding-basis-in-grain-marketing"
+   ],
+   [
+    "Understanding Grain Discount Schedules, Penn State Extension",
+    "https://extension.psu.edu/understanding-grain-discount-schedules"
+   ],
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Production executive briefing, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Useful Nutrient Management Planning Data, Mississippi State University Extension",
+    "https://extension.msstate.edu/publications/useful-nutrient-management-planning-data"
+   ]
+  ]
+ },
+ "/grain-prices/corn/": {
+  "sections": [
+   {
+    "id": "cashfut",
+    "h": "Cash corn prices and the futures price on the news",
+    "html": "<p>The corn price on the radio is a futures price. What you get paid is that price plus or minus the basis at your elevator. A bid of 30 under December means the elevator pays 30 cents less than the December contract that day.</p><p>Follow both parts. If your bid is down a dime and futures are down a dime, nothing local changed. If your bid is down a dime and futures are flat, your elevator wants less corn, and it may be worth calling the next one.</p>"
+   },
+   {
+    "id": "states",
+    "h": "Where US corn comes from and where corn prices run higher",
+    "html": "<p>Iowa grew 2.77 billion bushels of corn in 2025 and Illinois 2.35 billion, out of a national crop of 17.02 billion, according to USDA. Nebraska and Minnesota came next. Heavy supply far from a river or a big feeder tends to mean a lower bid. Corn that sits near feedlots, ethanol plants or barge terminals tends to earn more.</p><p>For the 2025 crop, USDA's preliminary season price was $3.80 a bushel in both Dakotas, $4.10 in Iowa and Nebraska, and $4.30 in Indiana. The national figure was $4.10.</p>"
+   },
+   {
+    "id": "feeders",
+    "h": "What corn prices mean for cattle feeders",
+    "html": "<p>Corn is priced by the bushel but fed by the pound. At 56 lb to the bushel, every 28 cents on the corn price is half a cent a pound of feed, or $10 a ton. A steer eating 20 lb of corn a day costs 10 cents more a day for each 28-cent rise.</p><p>That feeds straight back into calf bids. When corn is cheap, buyers can pay more for light calves because the gain costs less. See <a href=\"/cattle-prices/\">feeder cattle prices by state</a> next to this page when you decide whether to sell calves or feed them.</p>"
+   },
+   {
+    "id": "moist",
+    "h": "Moisture and the price of a bushel of corn",
+    "html": "<p>A standard bushel of shelled corn is 56 lb at 15.5% moisture, by Ohio State University Extension's table. Wetter corn weighs more but holds less dry matter, so the elevator shrinks the bushels or docks the price. Ask how your buyer handles it, because the method changes the check even when the posted corn price is the same.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the price of a bushel of corn based on?",
+    "A bushel means 56 lb of shelled corn at 15.5% moisture. The bid assumes the grade in the USDA report, US No. 2 yellow corn for most states."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "An Introduction to Basis (G606), University of Missouri Extension, reviewed January 2026",
+    "https://extension.missouri.edu/publications/g606"
+   ],
+   [
+    "Tables for Weights and Measurements: Crops (AGF-503), Ohio State University Extension",
+    "https://ohioline.osu.edu/factsheet/agf-503"
+   ]
+  ]
+ },
+ "/grain-prices/soybean/": {
+  "sections": [
+   {
+    "id": "crush",
+    "h": "Soybean prices follow the crushers and the river",
+    "html": "<p>Soybeans go two main ways: to a crush plant that turns them into meal and oil, or to a port. A plant that runs every day needs beans every day, so its bid often beats the country elevator's. A river terminal does the same when boats are waiting downstream.</p><p>USDA's Agricultural Marketing Service says barges carried 48% of the soybeans headed for export in 2022. When low water cut barge loads by 20% to 27% in fall 2024, moving grain cost more, and the agency notes that higher transport cost can lower cash bids inland.</p>"
+   },
+   {
+    "id": "states",
+    "h": "Which states grow the most soybeans",
+    "html": "<p>Illinois led in 2025 with 639 million bushels, followed by Iowa with 596 million, Minnesota with 371 million, Indiana with 323 million and Nebraska with 314 million. The US crop was 4.26 billion bushels at 53.0 bushels an acre.</p><p>USDA's preliminary 2025 soybean prices show how location pays: $9.60 a bushel in South Dakota and $9.65 in North Dakota, against $10.50 in Illinois and $10.60 in Ohio.</p>"
+   },
+   {
+    "id": "season",
+    "h": "Soybean prices around harvest",
+    "html": "<p>Missouri Extension's look at Kansas City shows soybean basis weakening fast going into fall and getting stronger again from mid-November into early January. Purdue saw the same sort of dip and rebound in 2026: soybean basis fell in many districts through October, then rose in all 38 districts it tracks by the third week of November.</p><p>If you have bin space, that rebound is what you are being paid to wait for. Weigh it against interest and the risk of holding beans.</p>"
+   },
+   {
+    "id": "weigh",
+    "h": "What a load of soybeans has to test",
+    "html": "<p>A bushel of soybeans is 60 lb at 13% moisture. Go over that and discounts start. In one 2019 schedule quoted by Penn State Extension, beans at 14.1% to 14.5% moisture lost 39 cents a bushel. Very dry beans carry no discount, but you haul fewer pounds and so sell fewer bushels.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why is the soybean price higher at a processor?",
+    "A crush plant uses soybeans every day and skips the cost of shipping them on, so it can often bid more than a country elevator. You still have to haul them there."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production executive briefing, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "A Reliable Waterway System Is Important to Agriculture, USDA AMS, April 2025",
+    "https://ams.prod.usda.gov/sites/default/files/media/ReliableWaterwaySystem042025.pdf"
+   ],
+   [
+    "An Introduction to Basis (G606), University of Missouri Extension, reviewed January 2026",
+    "https://extension.missouri.edu/publications/g606"
+   ],
+   [
+    "Corn and Soybean Basis Update, Purdue Center for Commercial Agriculture, November 20, 2026",
+    "https://ag.purdue.edu/commercialag/home/resource/2026/11/november-2026-corn-soybean-basis-update/"
+   ],
+   [
+    "Understanding Grain Discount Schedules, Penn State Extension",
+    "https://extension.psu.edu/understanding-grain-discount-schedules"
+   ],
+   [
+    "Tables for Weights and Measurements: Crops (AGF-503), Ohio State University Extension",
+    "https://ohioline.osu.edu/factsheet/agf-503"
+   ]
+  ]
+ },
+ "/grain-prices/wheat/": {
+  "sections": [
+   {
+    "id": "classes",
+    "h": "Why wheat prices differ by class",
+    "html": "<p>There is no single wheat price. USDA's Economic Research Service splits the crop into classes, and each has its own buyers.</p><ul><li><b>Hard red winter</b>, about 40% of US wheat, grows on the Great Plains from Texas to Montana and mostly makes bread flour.</li><li><b>Hard red spring</b>, about 25%, comes from the Northern Plains and is prized for protein.</li><li><b>Soft red winter</b>, usually 15% to 20%, grows along the Mississippi and in the East for cakes, cookies and crackers.</li><li><b>White wheat</b>, 12% to 17%, goes into noodles, cereal and crackers.</li><li><b>Durum</b>, 3% to 6%, is for pasta.</li></ul>"
+   },
+   {
+    "id": "protein",
+    "h": "Protein and the price of a bushel of wheat",
+    "html": "<p>Spring wheat bids name a protein level, often 14%. Millers blend high-protein spring wheat with weaker wheat, so they pay for it. Winter wheat in many state reports is quoted as ordinary protein, meaning no premium is built in.</p><p>When you compare wheat prices, match the class and the protein first. A spring wheat bid in North Dakota and a soft red bid in Ohio are for two different products.</p>"
+   },
+   {
+    "id": "states",
+    "h": "Where the 2025 wheat crop grew",
+    "html": "<p>Kansas harvested 346.8 million bushels of winter wheat in 2025. North Dakota grew 276.7 million bushels of spring wheat other than durum, more than half of the US total of 496.8 million, plus 53.2 million bushels of durum. In the soft red states, Illinois grew 61.6 million bushels and Ohio 45.6 million.</p>"
+   },
+   {
+    "id": "harvest",
+    "h": "When new-crop wheat reaches the elevator",
+    "html": "<p>Winter wheat goes in the ground in fall and is cut the next summer. Spring wheat is planted from mid-March through early June and cut in late summer or fall. So harvest supply arrives in two waves. That is why some state reports show June and July delivery bids months ahead: buyers are already pricing the next winter wheat crop.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Which type of wheat brings the highest price?",
+    "It changes with the crop. High-protein hard red spring often earns a premium in years when protein is short. Check the class next to each state in the table above."
+   ]
+  ],
+  "sources": [
+   [
+    "Wheat Sector at a Glance, USDA Economic Research Service",
+    "https://www.ers.usda.gov/topics/crops/wheat/wheat-sector-at-a-glance"
+   ],
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ]
+  ]
+ },
+ "/grain-prices/iowa/": {
+  "sections": [
+   {
+    "id": "why",
+    "h": "Why Iowa corn prices depend on ethanol",
+    "html": "<p>Iowa is the biggest corn state. USDA counted 2.77 billion bushels in 2025 from 13.2 million acres, a yield of 210 bushels an acre. Much of it never leaves the state as grain. The Iowa Renewable Fuels Association lists 42 ethanol refineries and says they create more than 1 billion bushels of corn demand.</p><p>For a farmer that means a plant is often one of the buyers within hauling range. When margins at the plants are good they compete for corn, and the Iowa basis firms up around them.</p>"
+   },
+   {
+    "id": "beans",
+    "h": "Iowa soybean prices and the crush plants",
+    "html": "<p>Iowa raised about 596 million bushels of soybeans in 2025, second to Illinois. Processors buy a lot of them. They can also back away quickly: Purdue noted that basis at Iowa soybean processors dropped 85 cents a bushel in early October 2026 and by the third week of November was still 62 cents below its late September level.</p><p>So check the mill and processor rows on this page along with the country elevator rows. The gap between them is not fixed.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What was the average corn price in Iowa for the 2025 crop?",
+    "USDA's preliminary figure is $4.10 a bushel, the same as the national average. Iowa soybeans were $10.20."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Production executive briefing, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "Corn and Soybean Basis Update, Purdue Center for Commercial Agriculture, November 20, 2026",
+    "https://ag.purdue.edu/commercialag/home/resource/2026/11/november-2026-corn-soybean-basis-update/"
+   ],
+   [
+    "Iowa ethanol statistics, Iowa Renewable Fuels Association",
+    "https://iowarfa.org/resource-center/statistics/"
+   ]
+  ]
+ },
+ "/grain-prices/illinois/": {
+  "sections": [
+   {
+    "id": "river",
+    "h": "How the river shapes Illinois grain prices",
+    "html": "<p>Illinois has 1,118 miles of navigable water, counting the Illinois and Mississippi rivers, and the state agriculture department says about 44% of its grain is sold for export. That gives USDA something to report here that most states lack: barge loading bids on the Mississippi, the north Illinois River and the south Illinois River.</p><p>Compare those rows with the country elevator rows. When the river bid is far enough above your local bid to cover the truck, the river is your market. When barge freight jumps, that edge shrinks.</p>"
+   },
+   {
+    "id": "crop",
+    "h": "Illinois soybeans, corn and soft red wheat",
+    "html": "<p>Illinois grew more soybeans than any other state in 2025, about 639 million bushels at 62.5 an acre. Its corn crop was 2.35 billion bushels at 214 an acre, second to Iowa. Winter wheat added 61.6 million bushels at 88 an acre.</p><p>Wheat bids are thinner. USDA often lists only a few Illinois wheat locations, and some are for June or July delivery, so read the delivery column before you compare.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is Little Egypt in the USDA Illinois grain report?",
+    "It is the name USDA's report uses for a bidding region in far southern Illinois. Wabash is another regional name in the same report."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Production executive briefing, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Facts About Illinois Agriculture, Illinois Department of Agriculture",
+    "https://agr.illinois.gov/about/facts-about-illinois-agriculture.html"
+   ]
+  ]
+ },
+ "/grain-prices/indiana/": {
+  "sections": [
+   {
+    "id": "east",
+    "h": "Indiana corn prices against the rest of the Corn Belt",
+    "html": "<p>Indiana corn often brings more than corn farther west. USDA's preliminary 2025 season price was $4.30 a bushel in Indiana, against $4.10 in Iowa and Nebraska and $3.80 in the Dakotas. Purdue's November 2026 update called Indiana the regional benchmark for corn basis, with the southwest corner among the strongest spots.</p><p>The state harvested 1.07 billion bushels in 2025 at 204 an acre. Local demand and Ohio River access help keep bids up.</p>"
+   },
+   {
+    "id": "harvest",
+    "h": "Indiana grain prices before and after harvest",
+    "html": "<p>Purdue tracked the 2026 pattern closely. Corn basis slid through October in parts of Indiana as combines rolled. Then it gained about 18 cents a bushel on average in the three weeks to mid-November, the most of any state in its region. Southeast Indiana soybean basis rose 51 cents in the same stretch.</p><p>That is one season, not a promise. Still, it shows what a few weeks of storage was worth to someone who had the bin space.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many bushels of wheat does Indiana grow?",
+    "USDA counted 21.4 million bushels of winter wheat in Indiana in 2025, at 89 bushels an acre."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "Corn and Soybean Basis Update, Purdue Center for Commercial Agriculture, November 20, 2026",
+    "https://ag.purdue.edu/commercialag/home/resource/2026/11/november-2026-corn-soybean-basis-update/"
+   ]
+  ]
+ },
+ "/grain-prices/nebraska/": {
+  "sections": [
+   {
+    "id": "west",
+    "h": "Why corn prices in western Nebraska can top the east",
+    "html": "<p>Look at the region table and you will often see western Nebraska corn bid above eastern Nebraska. More corn is grown in the east. Out west there is less of it around, so a feeder or mill that runs short has to bid enough to pull trucks its way.</p><p>The state grew 2.03 billion bushels in 2025 at 194 an acre, up 12% from 2024, University of Nebraska CropWatch reported. If you feed cattle, set this page beside <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> to price the whole ration.</p>"
+   },
+   {
+    "id": "other",
+    "h": "Nebraska soybean, sorghum and wheat prices",
+    "html": "<p>Soybeans came to 314 million bushels in 2025 at 65.5 an acre, eight bushels better than the year before. Sorghum is a small crop, 17.8 million bushels from 205,000 acres, so expect single bids instead of ranges in several regions. Winter wheat made 37.8 million bushels at 47 an acre, and USDA quotes hard red winter bids mostly in the western and southern regions.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is the Nebraska grain report the same as my co-op's price?",
+    "No. It averages country elevator bids by region. Your co-op's bid can be above or below, depending on freight and how much grain it needs."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Nebraska 2025 Annual Crop Production Summary, University of Nebraska CropWatch",
+    "https://cropwatch.unl.edu/news/nebraska-2025-annual-crop-production-summary"
+   ]
+  ]
+ },
+ "/grain-prices/minnesota/": {
+  "sections": [
+   {
+    "id": "south",
+    "h": "What the southern Minnesota grain report covers",
+    "html": "<p>USDA's report here is for southern Minnesota elevators, the main corn and soybean end of the state. It does not cover the spring wheat country in the northwest. If you farm up there, the <a href=\"/grain-prices/north-dakota/\">North Dakota grain prices</a> page may be a closer match for your wheat.</p><p>Minnesota as a whole grew 1.70 billion bushels of corn in 2025 at 201 an acre, and 371 million bushels of soybeans, third in the country.</p>"
+   },
+   {
+    "id": "price",
+    "h": "How Minnesota grain prices compare",
+    "html": "<p>Distance costs money. USDA's preliminary 2025 season price for Minnesota corn was $3.95 a bushel, 15 cents under the national figure. Soybeans were $9.90, 30 cents under. Grain here travels a long way to the Gulf or the West Coast, and the freight comes out of the bid.</p><p>That makes the local buyers worth checking first. Any plant or feeder within trucking range saves that freight and can share some of it with you.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How much spring wheat and oats does Minnesota grow?",
+    "USDA counted 75.9 million bushels of spring wheat and 14.4 million bushels of oats in Minnesota in 2025."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Production executive briefing, USDA NASS, January 12, 2026",
+    "https://data.nass.usda.gov/Newsroom/Executive_Briefings/2026/01-12-2026.pdf"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ]
+  ]
+ },
+ "/grain-prices/kansas/": {
+  "sections": [
+   {
+    "id": "wheat",
+    "h": "Kansas wheat prices: hard red winter and hard white",
+    "html": "<p>Kansas harvested 346.8 million bushels of winter wheat in 2025 at 51 an acre. The USDA report quotes two classes, hard red winter and hard white, both at ordinary protein. If your wheat tests high, ask about a premium, because it will not show in these averages.</p><p>Terminal elevators usually bid more than country elevators, and you will see both in the table. The difference roughly pays for the haul and the handling in between.</p>"
+   },
+   {
+    "id": "corn",
+    "h": "Why southwest Kansas pays up for corn",
+    "html": "<p>Cattle set the corn market out here. Kansas grew 942.5 million bushels in 2025, yet the state still brings in large amounts by rail from Nebraska, Iowa and Illinois, the Kansas News Service reported in October 2025. One feedlot near Garden City can hold up to 70,000 head.</p><p>That is why the southwest region often tops the state's corn bids. Compare with <a href=\"/cattle-prices/\">feeder cattle prices</a> to see both sides of the feedlot's math.</p>"
+   },
+   {
+    "id": "milo",
+    "h": "Kansas sorghum prices",
+    "html": "<p>Kansas is the heart of US sorghum, also called milo. It grew 252 million of the country's 436.8 million bushels in 2025, about 58%. Sorghum bids usually sit below corn. Yields were 90 bushels an acre against 145 for corn, but sorghum gets by on less water, which is why it holds its place on dryland acres.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Does this page show Kansas City wheat futures?",
+    "No. These are cash bids from Kansas elevators and mills. USDA quotes the basis against futures, and we show that basis, but not the futures price."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Kansas made itself part of the Corn Belt, Kansas News Service/KCUR, October 7, 2025",
+    "https://www.kcur.org/2025-10-07/kansas-made-itself-part-of-the-corn-belt-but-that-may-not-be-sustainable"
+   ]
+  ]
+ },
+ "/grain-prices/north-dakota/": {
+  "sections": [
+   {
+    "id": "wheat",
+    "h": "North Dakota spring wheat prices and protein",
+    "html": "<p>North Dakota grew 276.7 million bushels of spring wheat in 2025, not counting durum. That was more than half of the US crop. The USDA report quotes milling-quality hard red spring at 14% protein. Wheat that tests lower is usually docked and higher protein can earn more, on a scale that moves with the crop.</p><p>Durum is a separate market. The state raised 53.2 million bushels in 2025, about 62% of the US total, but the daily grain bid report does not always carry a durum price.</p>"
+   },
+   {
+    "id": "rail",
+    "h": "Why North Dakota corn and soybean prices run low",
+    "html": "<p>It is a long way to a port. A USDA rail profile of the state found that from 2006 to 2010 about 90% of the soybeans railed out of North Dakota went to the Portland and Seattle-Tacoma areas, along with about two-thirds of the corn. The study is old, so read it as background, but it shows how far this grain has to go.</p><p>Freight comes out of the bid. For the 2025 crop USDA's preliminary price was $3.80 a bushel for corn and $9.65 for soybeans, both among the lowest of the states we track.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What does FOB mean in the North Dakota grain report?",
+    "The price is set at the elevator, before outbound freight. Several other state reports quote grain delivered by truck to the buyer."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "North Dakota State Rail Statistics, USDA AMS",
+    "https://www.ams.usda.gov/sites/default/files/media/NorthDakotaStateRailStatistics.pdf"
+   ]
+  ]
+ },
+ "/grain-prices/south-dakota/": {
+  "sections": [
+   {
+    "id": "beans",
+    "h": "South Dakota soybean prices and the Mitchell plant",
+    "html": "<p>Most South Dakota soybeans used to face a long rail trip. A multi-seed plant that opened near Mitchell in September 2025 changed part of that. It can crush about 35 million bushels a year, and it also handles sunflowers and canola. A buyer that size gives farmers in the southeast another bid to call.</p><p>For the 2025 crop, USDA's preliminary soybean price in the state was $9.60 a bushel, 60 cents under the US figure. Watch the southeast row in the table to see how close it gets.</p>"
+   },
+   {
+    "id": "mix",
+    "h": "Corn, two wheats and oats in one report",
+    "html": "<p>Few state reports carry this many crops. South Dakota grew 1.09 billion bushels of corn in 2025. Wheat was split almost evenly: 31.5 million bushels of winter wheat and 32.6 million of spring wheat. That is why the report quotes both hard red winter and hard red spring. Do not mix them up when you compare South Dakota grain prices, because spring wheat is quoted at 14% protein.</p><p>Oats add another 11.6 million bushels, with bids in only a couple of regions.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Which part of South Dakota has the best corn price?",
+    "It moves around, but in the USDA report of October 23, 2026 the southeast had the highest average, $4.07 a bushel against $3.71 in the north central region. The region table shows the latest order."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "$500 Million Soybean Processing Plant Opens in Mitchell, SD, American Ag Network, September 11, 2025",
+    "https://www.americanagnetwork.com/2025/09/11/500-million-soybean-processing-plant-opens-in-mitchell-sd/"
+   ]
+  ]
+ },
+ "/grain-prices/ohio/": {
+  "sections": [
+   {
+    "id": "river",
+    "h": "The Ohio River and Ohio grain prices",
+    "html": "<p>Ohio grain has more than one way out, and it shows in the bids. Purdue reported that corn basis along the Ohio River rose 68 cents a bushel in two months to reach 7 cents over futures in November 2026. In the same update east-central Ohio corn basis fell 20 cents. Same state, same month, opposite directions.</p><p>So the state average hides a lot here. Look at the row for your own area and the one next to it before you book a load.</p>"
+   },
+   {
+    "id": "crop",
+    "h": "Ohio soybean, corn and wheat prices by the numbers",
+    "html": "<p>USDA's preliminary 2025 season price for Ohio soybeans was $10.60 a bushel, 40 cents over the national figure. Corn was $4.25, 15 cents over. The state grew 584.6 million bushels of corn at 185 an acre and 45.6 million bushels of winter wheat at 86 an acre.</p><p>Ohio wheat is soft red winter, used for cookies, cakes and crackers. Compare it with other soft red states such as Indiana and Illinois, not with Kansas.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Why do Ohio grain prices differ so much across the state?",
+    "River terminals, processors and feeders each pull grain their way. An area with several buyers in range usually has a stronger basis than one with a single elevator."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "Corn and Soybean Basis Update, Purdue Center for Commercial Agriculture, November 20, 2026",
+    "https://ag.purdue.edu/commercialag/home/resource/2026/11/november-2026-corn-soybean-basis-update/"
+   ],
+   [
+    "Wheat Sector at a Glance, USDA Economic Research Service",
+    "https://www.ers.usda.gov/topics/crops/wheat/wheat-sector-at-a-glance"
+   ]
+  ]
+ },
+ "/grain-prices/missouri/": {
+  "sections": [
+   {
+    "id": "river",
+    "h": "Missouri grain prices start at the river",
+    "html": "<p>Missouri has an edge few states can match. University of Missouri Extension noted in a 2015 study that most soybeans export from ports at or south of St. Louis, below the last of the Mississippi's locks. In winter, when northern barge traffic can freeze, boats still load there.</p><p>You can see it in the table. Barge loading elevators in southeast Missouri and the St. Louis terminals often bid well over country elevators in the north of the state. Check whether the difference covers your truck.</p>"
+   },
+   {
+    "id": "crop",
+    "h": "Soybeans, corn and two kinds of wheat",
+    "html": "<p>Missouri grew 677 million bushels of corn in 2025 at 185 an acre and 36.8 million bushels of winter wheat at 80 an acre. USDA's preliminary soybean price for that crop was $10.40 a bushel, 20 cents over the national figure.</p><p>The daily report quotes soft red winter wheat around the state and hard red winter at the Kansas City market. They are different classes with different prices, so match yours before you compare Missouri grain prices.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What share of Missouri soybeans is crushed in the state?",
+    "In 2014, 71% of the crop, by University of Missouri Extension's estimate. The rest was shipped out of the state."
+   ]
+  ],
+  "sources": [
+   [
+    "Crop Production 2025 Summary, USDA NASS, January 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt"
+   ],
+   [
+    "Crop Values 2025 Summary, USDA NASS, February 2026",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795791/cpvl0226.pdf"
+   ],
+   [
+    "Missouri's Soybean Value Chain, University of Missouri Extension, December 2015",
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pro/AgBusinessPolicyExtension/Docs/MOSoybeanValueChain.pdf"
+   ]
+  ]
+ }
+}

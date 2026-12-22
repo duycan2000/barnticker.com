@@ -17,13 +17,21 @@
   const links=$$('ol a',toc),secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean),
    btn=toc.querySelector('.tocbtn'),lab=btn&&btn.querySelector('span'),bar=toc.querySelector('.bar i'),content=document.querySelector('.content');
   const close=()=>{toc.classList.remove('open');if(btn)btn.setAttribute('aria-expanded','false')};
-  if(btn)btn.addEventListener('click',()=>{const o=!toc.classList.contains('open');toc.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o))});
-  links.forEach(a=>a.addEventListener('click',close));
+  if(btn)btn.addEventListener('click',()=>{const o=!toc.classList.contains('open');toc.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));if(o)follow()});
+  /* a tapped link stays active until the reader scrolls: short sections at the page end cannot reach the top */
+  let pin=-1;
+  links.forEach((a,i)=>a.addEventListener('click',()=>{pin=i;close();upd()}));
+  ['wheel','touchmove','pointerdown','keydown'].forEach(t=>addEventListener(t,()=>{pin=-1},{passive:true}));
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toc.classList.contains('open')){close();btn.focus()}});
   document.addEventListener('click',e=>{if(!toc.contains(e.target))close()});
+  /* keep the active link in view when the list is taller than its box (sidebar on desktop, open dropdown on phones) */
+  const list=toc.querySelector('ol');let last=-1;
+  const follow=()=>{const a=links[last],box=btn&&btn.offsetParent?list:toc;if(!a||box.scrollHeight<=box.clientHeight+1)return;
+   const r=a.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.top<b.top+40||r.bottom>b.bottom-40)box.scrollTop+=r.top-b.top-(b.height-r.height)/2;};
   let ticking=false;
-  const upd=()=>{ticking=false;const y=innerHeight*.3;let cur=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=y)cur=i});
+  const upd=()=>{ticking=false;const y=innerHeight*.3;let cur=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=y)cur=i});if(innerHeight+scrollY>=root.scrollHeight-2)cur=secs.length-1;if(pin>=0)cur=pin;
    links.forEach((a,i)=>{a.classList.toggle('on',i===cur);if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+   if(cur!==last){last=cur;follow()}
    if(lab)lab.textContent=links[cur].textContent;
    if(bar&&content){const r=content.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.3-r.top)/r.height));bar.style.width=(p*100).toFixed(1)+'%';}};
   addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();

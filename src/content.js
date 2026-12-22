@@ -165,7 +165,8 @@ export function renderContent(spec0, D) {
       s.sources.map((x) => `<li><a href="${esc(x.url)}" rel="noopener" target="_blank">${x.name}</a>${x.note ? `: ${x.note}` : ""}</li>`).join("") +
       `</ul>${s.sourcesNote ? `<p>${s.sourcesNote}</p>` : ""}</div>` });
   }
-  const body = heroHtml(s, cr) + "\n" + (s.layout === "doc"
+  // Guides and guide hubs (CollectionPage) get the sticky table of contents.
+  const body = heroHtml(s, cr) + "\n" + (s.layout === "doc" || s.schema === "CollectionPage"
     ? doc(secs.map((x) => [x.id, x.title, x.html, x.sub, x.src]))
     : sectLayout(secs));
   const imgs = imagesFor(s.images, s.kw);

@@ -45,7 +45,7 @@ const lowAll = (s) => String(s || "").toLowerCase();
 const range = (lo, hi) => (lo == null ? "–" : n2(lo) === n2(hi) ? n2(lo) : `${n2(lo)}–${n2(hi)}`);
 const sg = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + n0(Math.abs(v));
 // A move under half a cent shows as steady.
-const step = (v) => chg(v != null && Math.abs(v) < 0.005 ? 0 : v);
+const step = (v) => chg(v != null && Math.abs(v) < 0.005 ? 0 : v && v + Math.sign(v) * 1e-6);
 const moved = (v) => (v == null ? "" : Math.abs(v) < 0.005 ? "unchanged" : `${v > 0 ? "up" : "down"} ${n0(Math.abs(v) * 100)} cent${n0(Math.abs(v) * 100) === "1" ? "" : "s"}`);
 
 // ---------- report rows ----------
@@ -84,37 +84,43 @@ function bidRow(r) {
   const cents = /¢|cent/i.test(r.basis_unit || "");
   const fm = (v) => { const m = /\((\w)\)/.exec(v || ""); return m ? FM[m[1]] || "" : ""; };
   return {
-    k: ck[0], label: ck[1], reg: String(r.trade_loc || r.location_City || r.location_State || "State").trim(), dp: String(r.delivery_point || "").trim(),
-    prot: String(r.protein ?? "").trim(), cur: !/^no$/i.test(r.current || "") && !r.delivery_start, ds: r.delivery_start || "",
+    k: ck[0], label: ck[1], reg: String(r.trade_loc || r.location_City || r.location_State || "Statewide").trim(), dp: String(r.delivery_point || "").trim(),
+    prot: String(r.protein ?? "").trim(), grade: String(r.grade || "").trim(), mode: String(r.trans_mode || "").trim(), cur: !/^no$/i.test(r.current || "") && !r.delivery_start, ds: r.delivery_start || "",
     p, lo, hi, ya: conv(r.avg_price_year_ago),
     b1: cents ? num(r["basis Min"]) : null, b2: cents ? num(r["basis Max"]) : null, m1: fm(r["basis Min Futures Month"]), m2: fm(r["basis Max Futures Month"]),
   };
 }
 
 const isCountry = (r) => /country/i.test(r.dp);
-const isTotal = (r) => /state ?wide|average|^state$/i.test(r.reg);
 const rowId = (r) => `${r.reg}|${r.dp}`;
+// USDA can quote one place twice, by grade or by truck and rail.
+const fullId = (r) => `${rowId(r)}|${r.prot}|${r.grade}|${r.mode}`;
 const place = (r) => (/^(north|south|east|west|central)/i.test(r.reg) && !/river|missouri/i.test(r.reg) ? `${r.reg} region` : r.reg);
 
-const inPlace = (s) => (/ region$/.test(s) ? `in the ${esc(s)}` : `at ${esc(s)}`);
+const inPlace = (s) => (s === "Statewide" ? "statewide" : / region$/.test(s) ? `in the ${esc(s)}` : /River$/.test(s) && !/ - /.test(s) ? `on the ${esc(s)}` : `at ${esc(s)}`);
 
-// Rows that make up a crop's state figure: country elevators, spot delivery.
-// Falls back to every delivery point when a report has no country elevators.
-function headline(rows, k, prot) {
-  let xs = rows.filter((r) => r.k === k && r.cur && !isTotal(r));
+// Country elevators speak for the state when USDA quotes at least two regions
+// of them, or quotes nobody else. Decided on the latest report, then kept for
+// the older ones so every change and trend compares like with like.
+function countryOnly(rows, k) {
+  const xs = rows.filter((r) => r.k === k && r.cur), c = xs.filter(isCountry);
+  return c.length > 0 && (c.length === xs.length || new Set(c.map(rowId)).size > 1);
+}
+// Rows that make up a crop's state figure, spot delivery.
+function headline(rows, k, prot, country) {
+  let xs = rows.filter((r) => r.k === k && r.cur);
   if (prot != null && xs.some((r) => r.prot === prot)) xs = xs.filter((r) => r.prot === prot);
-  const c = xs.filter(isCountry);
-  const use = c.length ? c : xs;
+  const use = country ? xs.filter(isCountry) : xs;
   // one value per region and delivery point
   const m = new Map();
   for (const r of use) { const id = rowId(r); if (!m.has(id)) m.set(id, []); m.get(id).push(r); }
-  return { country: !!c.length, m: new Map([...m].map(([id, rs]) => [id, mean(rs.map((r) => r.p))])), rows: use };
+  return { m: new Map([...m].map(([id, rs]) => [id, mean(rs.map((r) => r.p))])), rows: use };
 }
 const hAvg = (h) => mean([...h.m.values()]);
 // Change between two dates, only across places quoted on both.
 function matched(a, b) {
   const ids = [...a.m.keys()].filter((id) => b.m.has(id));
-  return ids.length && a.country === b.country ? mean(ids.map((id) => a.m.get(id) - b.m.get(id))) : null;
+  return ids.length ? mean(ids.map((id) => a.m.get(id) - b.m.get(id))) : null;
 }
 
 function monthLabel(ds) {
@@ -202,18 +208,19 @@ export async function renderStateGrain(env, path, src, strip) {
     // Some wheat is quoted at several protein levels: follow the most common one.
     const pc = new Map(); for (const r of latest.rows) if (r.k === k && r.cur) pc.set(r.prot, (pc.get(r.prot) || 0) + 1);
     const prot = pc.size > 1 ? [...pc].sort((a, b) => b[1] - a[1])[0][0] : null;
-    const h = headline(latest.rows, k, prot);
+    const country = countryOnly(latest.rows, k);
+    const h = headline(latest.rows, k, prot, country);
     if (!h.m.size) continue;
-    const at = (d) => (d ? headline(d.rows, k, prot) : null);
+    const at = (d) => (d ? headline(d.rows, k, prot, country) : null);
     const hp = at(prev), hw = at(wk), h4 = at(m4);
     const wya = h.rows.filter((r) => r.ya != null);
     const bs = h.rows.filter((r) => r.b1 != null);
-    const spot = latest.rows.filter((r) => r.k === k && r.cur && !isTotal(r)).sort((a, b) => b.p - a.p);
+    const spot = latest.rows.filter((r) => r.k === k && r.cur).sort((a, b) => b.p - a.p);
     const dps = {}; for (const r of spot) (dps[r.dp || "Other"] = dps[r.dp || "Other"] || []).push(r.p);
     const mon = [...new Set(bs.flatMap((r) => [r.m1, r.m2]).filter(Boolean))];
     crops[k] = {
       label: labels.get(k) + (prot && /\d/.test(prot) ? `, ${prot}${/%/.test(prot) ? "" : "%"} protein` : ""),
-      avg: hAvg(h), lo: Math.min(...h.rows.map((r) => r.lo ?? r.p)), hi: Math.max(...h.rows.map((r) => r.hi ?? r.p)), n: h.m.size, country: h.country,
+      avg: hAvg(h), lo: Math.min(...h.rows.map((r) => r.lo ?? r.p)), hi: Math.max(...h.rows.map((r) => r.hi ?? r.p)), n: h.m.size, country,
       day: hp ? matched(h, hp) : null, week: hw ? matched(h, hw) : null, month: h4 ? matched(h, h4) : null,
       ya: wya.length * 2 >= h.rows.length ? mean(wya.map((r) => r.ya)) : null, yad: wya.length * 2 >= h.rows.length ? mean(wya.map((r) => r.p - r.ya)) : null,
       b1: bs.length ? Math.min(...bs.map((r) => r.b1)) : null, b2: bs.length ? Math.max(...bs.map((r) => r.b2 ?? r.b1)) : null, bm: mon.length === 1 ? mon[0] : "",
@@ -228,12 +235,14 @@ export async function renderStateGrain(env, path, src, strip) {
   const list = ks.map((k) => ({ k, ...crops[k] }));
 
   // Bids by region, one tab per crop.
-  const prevRow = (r) => prev && prev.rows.find((x) => x.k === r.k && x.cur && rowId(x) === rowId(r) && x.prot === r.prot);
+  const prevRow = (r) => prev && prev.rows.find((x) => x.k === r.k && x.cur && fullId(x) === fullId(r));
+  // Name the grade or transport only where it tells two rows apart.
+  const extra = (r, rs) => { const tw = rs.filter((x) => rowId(x) === rowId(r) && x.prot === r.prot); return ["grade", "mode"].filter((f) => new Set(tw.map((x) => x[f])).size > 1).map((f) => r[f]); };
   const panels = ks.map((k) => {
     const rs = latest.rows.filter((r) => r.k === k && r.cur).sort((a, b) => (isCountry(b) - isCountry(a)) || a.dp.localeCompare(b.dp) || b.p - a.p);
     return [k, esc(labels.get(k)), tbl(["REGION", "BID RANGE", "AVG $/BU", "CHANGE", "BASIS, ¢", "YEAR AGO"], rs.map((r) => {
       const q = prevRow(r);
-      return [`${esc(r.reg)}<span>${esc([r.dp, r.prot && /\d/.test(r.prot) ? `${r.prot}${/%/.test(r.prot) ? "" : "%"} protein` : ""].filter(Boolean).join(" · "))}</span>`, range(r.lo, r.hi), [n2(r.p), "avg"], step(q ? r.p - q.p : null), basisText(r.b1, r.b2, r.m1 === r.m2 ? r.m1 : [r.m1, r.m2].filter(Boolean).join("/")), r.ya != null ? n2(r.ya) : "–"];
+      return [`${esc(r.reg)}<span>${esc([r.dp, r.prot && /\d/.test(r.prot) ? `${r.prot}${/%/.test(r.prot) ? "" : "%"} protein` : "", ...extra(r, rs)].filter(Boolean).join(" · "))}</span>`, range(r.lo, r.hi), [n2(r.p), "avg"], step(q ? r.p - q.p : null), basisText(r.b1, r.b2, r.m1 === r.m2 ? r.m1 : [r.m1, r.m2].filter(Boolean).join("/")), r.ya != null ? n2(r.ya) : "–"];
     }), { foot: `Spot bids for ${low1(esc(labels.get(k)))}, $ per bushel. Change is against ${prev ? `the ${fmtD(prev.date)} report` : "the last report"}.` })];
   });
 
@@ -241,7 +250,7 @@ export async function renderStateGrain(env, path, src, strip) {
 
   const spread = list.filter((x) => x.best && x.worst && x.best[2] - x.worst[2] > 0.005);
   const s0 = spread[0];
-  const spreadHtml = s0 ? `<div class="prose"><p>The widest gap is worth a phone call. On ${fmtD(latest.date)} the top ${low1(esc(s0.label))} bid average was ${usd(s0.best[2])} ${inPlace(s0.best[0])}${s0.best[1] ? ` (${lowAll(esc(s0.best[1]))})` : ""}, against ${usd(s0.worst[2])} ${inPlace(s0.worst[0])}${s0.worst[1] && s0.worst[1] !== s0.best[1] ? ` (${lowAll(esc(s0.worst[1]))})` : ""}. That is ${n0((s0.best[2] - s0.worst[2]) * 100)} cents a bushel, or <b>$${n0((s0.best[2] - s0.worst[2]) * 1000)}</b> on 1,000 bushels before the extra trucking.</p></div>`
+  const spreadHtml = s0 ? `<div class="prose"><p>The widest gap is worth a phone call. On ${fmtD(latest.date)} the top ${low1(esc(s0.label)).replace("soybeans", "soybean")} bid average was ${usd(s0.best[2])} ${inPlace(s0.best[0])}${s0.best[1] ? ` (${lowAll(esc(s0.best[1]))})` : ""}, against ${usd(s0.worst[2])} ${inPlace(s0.worst[0])}${s0.worst[1] && s0.worst[1] !== s0.best[1] ? ` (${lowAll(esc(s0.worst[1]))})` : ""}. That is ${n0((s0.best[2] - s0.worst[2]) * 100)} cents a bushel, or <b>$${n0((s0.best[2] - s0.worst[2]) * 1000)}</b> on 1,000 bushels before the extra trucking.</p></div>`
     + tbl(["GRAIN", "HIGHEST", "LOWEST", "GAP, ¢/BU"], spread.map((x) => [esc(x.label), [`${n2(x.best[2])}<span class="tsub">${esc(x.best[0])}${x.best[1] ? ", " + lowAll(esc(x.best[1])) : ""}</span>`, "avg"], [`${n2(x.worst[2])}<span class="tsub">${esc(x.worst[0])}${x.worst[1] ? ", " + lowAll(esc(x.worst[1])) : ""}</span>`, "avg"], n0((x.best[2] - x.worst[2]) * 100)]), { foot: "Averages for spot delivery, all buyer types in the USDA report." }) : "";
 
   const dpN = [...new Set(list.flatMap((x) => Object.keys(x.dps)))];
@@ -258,7 +267,7 @@ export async function renderStateGrain(env, path, src, strip) {
 
   // Weekly series: last report of each week.
   const wks = new Map(); for (const d of days) wks.set(weekKey(d.date), d);
-  const series = [...wks.values()].slice(-SERIES_WEEKS).map((d) => ({ d: d.date, v: Object.fromEntries(ks.map((k) => { const v = hAvg(headline(d.rows, k, crops[k].prot)); return [k, v == null ? null : +v.toFixed(4)]; }).filter((x) => x[1] != null)) }));
+  const series = [...wks.values()].slice(-SERIES_WEEKS).map((d) => ({ d: d.date, v: Object.fromEntries(ks.map((k) => { const v = hAvg(headline(d.rows, k, crops[k].prot, crops[k].country)); return [k, v == null ? null : +v.toFixed(4)]; }).filter((x) => x[1] != null)) }));
   const line = (k, id) => { const pts = series.filter((x) => x.v[k] != null); return pts.length >= 3 ? lineChart(id, `${esc(crops[k].label)}, ${esc(area)} average`, pts.map((x) => fmtD(x.d)), [[esc(labels.get(k)), pts.map((x) => x.v[k])]], { note: "Last USDA report of each week, $ per bushel." }) : ""; };
   const trend = ks.slice(0, 2).map((k, i) => line(k, "ch" + (i + 1))).filter(Boolean).join('<div style="height:14px"></div>');
 
@@ -277,7 +286,7 @@ export async function renderStateGrain(env, path, src, strip) {
   const listText = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " and " + xs.at(-1) : xs[0]);
   qs.push([`What are ${esc(stName)} grain prices today?`, `In the USDA report for ${fmtDY(latest.date)}, ${listText(list.slice(0, 3).map((x) => `${low1(esc(x.label))} averaged ${usd(x.avg)}`))} a bushel across ${esc(area)}. Your elevator's bid can sit above or below that, so check the region table.`]);
   if (c0.week != null) qs.push([`Is ${low1(esc(labels.get(c0.k)))} up or down this week in ${esc(stName)}?`, `The average ${esc(area)} bid was ${moved(c0.week)}${Math.abs(c0.week) < 0.005 ? "" : " a bushel"} from the USDA report a week earlier${c0.month != null ? ` and ${moved(c0.month)} from four weeks earlier` : ""}, comparing the same regions on both dates.`]);
-  if (c0.b1 != null) qs.push([`What is the ${low1(esc(labels.get(c0.k)))} basis in ${esc(stName)}?`, `Bids on ${fmtD(latest.date)} ran from ${sg(c0.b1)} to ${sg(c0.b2)} cents against ${c0.bm ? c0.bm + " " : ""}futures at ${c0.country ? "country elevators" : "the locations USDA quotes"}. A number closer to zero is a stronger basis.`]);
+  if (c0.b1 != null) qs.push([`What is the ${low1(esc(labels.get(c0.k))).replace("soybeans", "soybean")} basis in ${esc(stName)}?`, `Bids on ${fmtD(latest.date)} ran from ${sg(c0.b1)} to ${sg(c0.b2)} cents against ${c0.bm ? c0.bm + " " : ""}futures at ${c0.country ? "country elevators" : "the locations USDA quotes"}. A number closer to zero is a stronger basis.`]);
   qs.push([`Where do these ${esc(stName)} grain prices come from?`, `From the USDA AMS ${esc(title)}, published on business days. USDA reporters collect bids from grain buyers, and we add each report after USDA releases it. We do not copy bids from any elevator's website.`]);
 
   const crumbsArr = [["Home", "/"], ["Grain prices", "/grain-prices/"], [esc(stName), path]];
@@ -300,7 +309,7 @@ export async function renderStateGrain(env, path, src, strip) {
     ["local", `More ${esc(stName)} prices`, localHtml],
     ["read", "How to read grain bids", HOW_GRAIN],
     ["faq", "Questions", faq(qs)],
-    ["sources", "Sources and method", `<div class="prose"><p>Bids come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. The ${esc(area)} average is the simple average of USDA's regional averages for ${c0.country ? "country elevators" : "the locations quoted"}, because USDA does not publish bushels sold. Organic and non-GMO bids are left out.</p><p>We do not show futures prices or copy any elevator's own bid sheet.</p></div>`],
+    ["sources", "Sources and method", `<div class="prose"><p>Bids come from the USDA AMS ${reportLinks([[src.slug_id, title]])}. The ${esc(area)} average is the simple average of USDA's regional averages for country elevators, or for all the buyers quoted when USDA lists only one country elevator region, because USDA does not publish bushels sold. Organic and non-GMO bids are left out.</p><p>We do not show futures prices or copy any elevator's own bid sheet.</p></div>`],
   ];
   applyPlace(path, blocks, qs);
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} daily cash grain prices`, description: `Daily cash bids for ${listText(names)} by region in ${area}, from USDA AMS.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
@@ -351,7 +360,7 @@ export function renderGrainHub(path, kind, all, strip) {
   const link = (o, sub) => `<a href="${o.path}">${esc(o.m.name)}</a><span>${sub || fmtD(o.m.last)}</span>`;
   const qs = [];
   let cr, title, desc, kick, lede, factsHtml, blocks;
-  const srcP = `<div class="prose"><p>All prices come from the state cash grain bid reports of <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>, published on business days. A state average is the simple average of USDA's regional averages for country elevators. We do not show futures prices or copy bids from elevator websites. See <a href="/about/data/">our data</a> for the full method.</p></div>`;
+  const srcP = `<div class="prose"><p>All prices come from the state cash grain bid reports of <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>, published on business days. A state average is the simple average of USDA's regional averages for country elevators, or for all buyers quoted when USDA lists fewer than two country elevator regions beside other buyers. We do not show futures prices or copy bids from elevator websites. See <a href="/about/data/">our data</a> for the full method.</p></div>`;
 
   if (kind === "hub_grain") {
     const crops = [["corn", "Corn", "/grain-prices/corn/"], ["soybeans", "Soybeans", "/grain-prices/soybean/"], ["wheat", "Wheat", "/grain-prices/wheat/"]];
@@ -368,7 +377,7 @@ export function renderGrainHub(path, kind, all, strip) {
     qs.push(["Can I see bids from my own elevator?", "Not here. USDA reports bids by region and buyer type, without naming the elevator. Use the regional average to judge the bid your own elevator gives you."]);
     blocks = [
       ["today", "Grain prices today by crop", tbl(["GRAIN", "AVG $/BU", "DAY", "WEEK", "HIGHEST STATE", "LOWEST STATE"], [...crops.map((x) => row(...x)), row("sorghum", "Sorghum"), row("oats", "Oats")].filter(Boolean), { foot: "Average of the state averages, spot delivery. Wheat combines all classes; see the wheat page for each class." }), `USDA reports through ${fmtDY(newest)}.`],
-      ["states", "Cash grain prices by state", tbl(["STATE", "CORN", "SOYBEANS", "WHEAT", "SORGHUM"], S.map((o) => { const wh = wheatOf(o.m); return [link(o), cell(o.m.crops.corn), cell(o.m.crops.soybeans), wh ? cell(wh[1], esc(wh[1].label.replace(/ wheat.*/, ""))) : "–", cell(o.m.crops.sorghum)]; }), { foot: "Country elevator averages, $ per bushel. For wheat, the class with the most regions in that state's report." }), "Select a state for every region, basis and the trend."],
+      ["states", "Cash grain prices by state", tbl(["STATE", "CORN", "SOYBEANS", "WHEAT", "SORGHUM"], S.map((o) => { const wh = wheatOf(o.m); return [link(o), cell(o.m.crops.corn), cell(o.m.crops.soybeans), wh ? cell(wh[1], esc(wh[1].label.replace(/ wheat.*/, ""))) : "–", cell(o.m.crops.sorghum)]; }), { foot: "Country elevator averages, or all buyers where few elevators are quoted, $ per bushel. For wheat, the class with the most regions in that state's report." }), "Select a state for every region, basis and the trend."],
       ["trend", "Corn price trend", hubChart(S, [["corn", "Corn"]], "Cash corn, average of tracked states"), "Week by week."],
       ["perton", "Grain price per ton", perTon([["corn", "Corn"], ["soybeans", "Soybeans"], ["wheat", "Wheat"], ["sorghum", "Sorghum"], ["oats", "Oats"]].map(([k, l]) => ({ k, label: l, avg: avgOf(k) }))), 'Compare with <a href="/hay-prices/">hay prices per ton</a> when you price feed.'],
       ["read", "How to read grain bids", HOW_GRAIN],
@@ -396,7 +405,7 @@ export function renderGrainHub(path, kind, all, strip) {
     const dps = new Map(); for (const y of E) for (const [d, v] of Object.entries(y.x.dps)) { if (!dps.has(d)) dps.set(d, []); dps.get(d).push([y, v]); }
     const ch = wheat ? [["wheat_hrw", "Hard red winter"], ["wheat_hrs", "Hard red spring"], ["wheat_srw", "Soft red winter"]] : [[H.crop, N]];
     blocks = [
-      ["bystate", `${ksent(kw)} by state`, tbl(["STATE", "AVG $/BU", "DAY", "WEEK", "BASIS, ¢", "YEAR AGO"], E.map((y) => [link(y.o, cls(y)), [n2(y.x.avg), "avg"], step(y.x.day), step(y.x.week), basisText(y.x.b1, y.x.b2, y.x.bm), y.x.ya != null ? n2(y.x.ya) : "–"]), { foot: "Country elevator averages for spot delivery, $ per bushel, or all quoted buyers where USDA lists no country elevator. Basis shows the lowest and highest bid in the state." }), `Highest first. USDA reports through ${fmtDY(newest)}.`],
+      ["bystate", `${ksent(kw)} by state`, tbl(["STATE", "AVG $/BU", "DAY", "WEEK", "BASIS, ¢", "YEAR AGO"], E.map((y) => [link(y.o, cls(y)), [n2(y.x.avg), "avg"], step(y.x.day), step(y.x.week), basisText(y.x.b1, y.x.b2, y.x.bm), y.x.ya != null ? n2(y.x.ya) : "–"]), { foot: "Country elevator averages for spot delivery, $ per bushel, or all quoted buyers where USDA lists fewer than two country elevator regions beside other buyers. Basis shows the lowest and highest bid in the state." }), `Highest first. USDA reports through ${fmtDY(newest)}.`],
       ["trend", `${N} price trend`, hubChart(S, ch, `Cash ${n}, average of tracked states`), "Week by week, cash bids only."],
       ["best", `Where ${n} bids are highest`, tbl(["REGION", "BUYER", "AVG $/BU"], best.map(({ y, b }) => [`<a href="${y.o.path}">${esc(y.o.m.name)}</a><span>${esc(b[0])}${wheat ? " · " + esc(y.x.label.replace(/ wheat.*/, "")) : ""}</span>`, esc(b[1] || "–"), [n2(b[2]), "avg"]]), { foot: "The top regional average in each state report, any buyer type." }), "Processors and river terminals usually top the list."],
       ["buyers", `${N} bids by type of buyer`, dps.size >= 2 ? tbl(["BUYER", "AVG $/BU", "STATE REPORTS"], [...dps].map(([d, vs]) => [esc(d), [n2(mean(vs.map((v) => v[1]))), "avg"], String(new Set(vs.map((v) => v[0].o.path)).size)]), { foot: "Not every state report covers every buyer type, so compare within a state page before you haul." }) : ""],

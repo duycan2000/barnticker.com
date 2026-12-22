@@ -398,11 +398,11 @@ export function renderGrainHub(path, kind, all, strip) {
     title = `${kcap(kw)} Today per Bushel by State | BarnTicker`;
     desc = `${ksent(kw)} today per bushel in ${nSt} states from USDA cash bid reports: state averages${wheat ? " by wheat class" : ""}, basis, highest regional bids, daily change and trend.`;
     kick = `GRAIN PRICES · ${N.toUpperCase()} · USDA CASH BIDS`;
-    lede = `${ksent(kw)} per bushel at country elevators, state by state, from the daily USDA bid reports${wheat ? ", split by wheat class" : ""}. These are cash prices, not futures.`;
+    lede = `Current ${kmid(kw)} per bushel at country elevators, state by state, from the daily USDA bid reports${wheat ? ", split by wheat class" : ""}. These are cash prices, not futures.`;
     factsHtml = facts([[`${N.toUpperCase()}, AVERAGE`, usd(avg), md != null ? `${step(md)[0]} on the day` : "per bushel", true], ["HIGHEST STATE", usd(hi.x.avg), esc(hi.o.m.name), false], ["LOWEST STATE", usd(lo.x.avg), esc(lo.o.m.name), false], ["STATES", String(nSt), `newest report ${fmtD(newest)}`, false]]);
-    qs.push([`What is the price of ${n} today?`, `Cash ${n} averaged ${usd(avg)} a bushel across the ${nSt} states we track, in USDA reports through ${fmtDY(newest)}${mw != null ? `. That is ${moved(mw)} from a week earlier` : ""}. The state averages ran from ${usd(lo.x.avg)} in ${esc(lo.o.m.name)} to ${usd(hi.x.avg)} in ${esc(hi.o.m.name)}.`]);
+    qs.push([`What is the price of ${n} per bushel today?`, `Cash ${n} averaged ${usd(avg)} a bushel across the ${nSt} states we track, in USDA reports through ${fmtDY(newest)}${mw != null ? `. That is ${moved(mw)} from a week earlier` : ""}. The state averages ran from ${usd(lo.x.avg)} in ${esc(lo.o.m.name)} to ${usd(hi.x.avg)} in ${esc(hi.o.m.name)}.`]);
     qs.push([`Why is the ${n} price here different from the futures price?`, `Futures are for a standard contract at set delivery points. A cash bid is for ${n} at one place today, so it moves with local supply, local buyers and the cost of hauling. The gap between the two is the basis.`]);
-    qs.push([`How much is a ton of ${n}?`, `At ${usd(avg)} a bushel and ${CROPS[H.crop].lb} lb to the bushel, a 2,000 lb ton of ${n} is worth about $${n2((avg / CROPS[H.crop].lb) * 2000)} before freight.`]);
+    qs.push([`How much is a ton of ${n}?`, `At a ${kmid(kw).replace(/s$/, "")} per bushel of ${usd(avg)} and ${CROPS[H.crop].lb} lb to the bushel, a 2,000 lb ton of ${n} is worth about $${n2((avg / CROPS[H.crop].lb) * 2000)} before freight.`]);
     const best = E.filter((y) => y.x.best).map((y) => ({ y, b: y.x.best })).sort((a, b) => b.b[2] - a.b[2]).slice(0, 10);
     const dps = new Map(); for (const y of E) for (const [d, v] of Object.entries(y.x.dps)) { if (!dps.has(d)) dps.set(d, []); dps.get(d).push([y, v]); }
     const ch = wheat ? [["wheat_hrw", "Hard red winter"], ["wheat_hrs", "Hard red spring"], ["wheat_srw", "Soft red winter"]] : [[H.crop, N]];
@@ -413,7 +413,7 @@ export function renderGrainHub(path, kind, all, strip) {
       ["buyers", `${N} bids by type of buyer`, dps.size >= 2 ? tbl(["BUYER", "AVG $/BU", "STATE REPORTS"], [...dps].map(([d, vs]) => [esc(d), [n2(mean(vs.map((v) => v[1]))), "avg"], String(new Set(vs.map((v) => v[0].o.path)).size)]), { foot: "Not every state report covers every buyer type, so compare within a state page before you haul." }) : ""],
       ["perton", `${N} price per ton`, perTon(wheat ? E.map((y) => ({ k: y.k, label: `${y.o.m.name}, ${low1(y.x.label)}`, avg: y.x.avg })) : E.map((y) => ({ k: y.k, label: y.o.m.name, avg: y.x.avg })))],
       ["read", "How to read grain bids", HOW_GRAIN],
-      ["more", "Other grain prices", `<ul class="rel">${Object.values(HUB).filter((h) => h.path !== path).map((h) => `<li><a href="${h.path}">${h.h1}${h.crop ? " by state" : " today, all crops"}</a></li>`).join("")}<li><a href="/cattle-prices/">Feeder cattle prices</a><small>What corn is worth on the hoof</small></li></ul>`],
+      ["more", "Other grain prices", `<ul class="rel">${Object.values(HUB).filter((h) => h.path !== path).map((h) => `<li><a href="${h.path}">${h.h1}${h.crop ? " by state" : " today, all crops"}</a></li>`).join("")}<li><a href="/learn/grain-prices/">Grain price guide</a><small>Bids, basis, yields and harvest</small></li><li><a href="/cattle-prices/">Feeder cattle prices</a><small>What corn is worth on the hoof</small></li></ul>`],
       ["faq", "Questions", faq(qs)],
       ["sources", "Sources and method", srcP],
     ];

@@ -352,6 +352,12 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - Thêm bài mới: thêm một dòng trong `NEXT` (3 bài nên đọc tiếp) và đưa path vào nhóm phù hợp (`CATTLE`, `HAY`, `SHEEP`, `GRAIN`).
 - Đổi khuôn trang hoặc header thì trang bang và barn chỉ đổi khi dựng lại. Chạy `UPDATE pages SET dirty = 1` cho các trang đó, mỗi lượt cron dựng tối đa 60 trang.
 
+### 8.8 Hướng dẫn ngũ cốc (22/12/2026)
+
+- Danh mục `/learn/grain-prices/` và 6 bài: khi nào trồng ngô, khi nào thu hoạch ngô, năng suất ngô mỗi acre, năng suất đậu nành mỗi acre, lúa mì được thu hoạch thế nào, kho ngũ cốc là gì.
+- Token giá ngũ cốc (Iowa, Illinois, Kansas) lấy từ metadata trang bang, xem `docs/agent-team/tokens.md`.
+- Bảng năng suất theo bang dùng dự báo USDA tháng 11/2026. **Sau báo cáo Crop Production tháng 1/2027 cần cập nhật** `corn-bushels-per-acre.json` và `soybean-bushels-per-acre.json` bằng số cuối vụ.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

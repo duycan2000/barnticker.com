@@ -1,0 +1,124 @@
+{
+  "path": "/learn/grain-prices/",
+  "kind": "blog_category",
+  "kw": "grain price guide",
+  "title": "Grain Price Guide: Bids, Basis, Bushels and Yields",
+  "desc": "Grain price guide for corn, soybeans and wheat: how to read an elevator bid, work out basis, turn pounds into bushels, and see what an acre is worth.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ]
+  ],
+  "kick": "GRAIN PRICE GUIDES",
+  "h1": "Grain price guide",
+  "em": "Bids, basis and bushels",
+  "h1plain": "Grain price guide: bids, basis and bushels",
+  "lede": "This grain price guide explains the numbers on an elevator's bid sheet: what the bid covers, how basis works, how pounds become bushels, and what gets taken off your check. Then it links six guides on planting, harvest, yields and elevators, plus live corn, soybean and wheat prices from USDA.",
+  "upd": [
+    "Updated <b>Dec 22, 2026</b>",
+    "From USDA and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "read-a-bid",
+      "title": "Grain price guide: how to read a bid",
+      "html": "<div class=\"prose\"><p>A bid sheet has one line per crop and delivery month. Each line carries three things: a cash price, a basis and a futures month. A line might read corn, March delivery, $4.25, -35H. The cash price is what you are paid per bushel. The -35 is the basis in cents. H is the code for the March futures contract.</p></div><div class=\"tbl\"><table><thead><tr><th>Code</th><th>Futures month</th><th>Code</th><th>Futures month</th></tr></thead><tbody><tr><td>F</td><td>January</td><td>N</td><td>July</td></tr><tr><td>H</td><td>March</td><td>Q</td><td>August</td></tr><tr><td>K</td><td>May</td><td>U</td><td>September</td></tr><tr><td>X</td><td>November</td><td>Z</td><td>December</td></tr></tbody></table></div><div class=\"prose\"><p>Corn and wheat contracts run March, May, July, September and December. Soybeans use January, March, May, July, August, September and November.</p></div>"
+    },
+    {
+      "id": "basis",
+      "title": "How basis works, with the arithmetic",
+      "html": "<div class=\"prose\"><p><b>Basis = cash price − futures price.</b> The <a href=\"https://extension.missouri.edu/publications/g606\" target=\"_blank\" rel=\"noopener\">University of Missouri</a> uses corn at $4.20 cash with futures at $4.45, a basis of 25 cents under. Futures move with the world market. Basis moves with your area: freight, local supply and how much a buyer needs grain.</p><p>Track it for your own elevator. Write down the bid and the futures price on the same day each week. After a year you will know what a normal basis is in November and in May, and a strong one will stand out.</p><p><a href=\"https://farms.extension.wisc.edu/articles/understanding-basis-in-grain-marketing\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> describes the usual pattern: basis is widest at harvest, when bins are full, and tends to improve into spring.</p></div>"
+    },
+    {
+      "id": "bushels",
+      "title": "Pounds to bushels",
+      "html": "<div class=\"prose\"><p>Elevators weigh trucks in pounds and pay in bushels. Divide the net weight by the figure for the crop.</p></div><div class=\"tbl\"><table><thead><tr><th>Crop</th><th>Pounds per bushel</th><th>Bushels in a 50,000 lb load</th></tr></thead><tbody><tr><td>Corn</td><td>56</td><td>893</td></tr><tr><td>Sorghum</td><td>56</td><td>893</td></tr><tr><td>Soybeans</td><td>60</td><td>833</td></tr><tr><td>Wheat</td><td>60</td><td>833</td></tr><tr><td>Oats</td><td>32</td><td>1,563</td></tr></tbody></table></div><div class=\"prose\"><p>Those weights assume dry grain. Corn is usually priced at 15.5 percent moisture and soybeans at 13. Wetter loads are shrunk to that standard, docked, or both.</p></div>"
+    },
+    {
+      "id": "today",
+      "title": "What the numbers look like now",
+      "html": "<div class=\"prose\"><p>On {{iaGrainDate}}, USDA's country elevator averages were {{iaCorn}} for corn and {{iaSoy}} for soybeans in Iowa. Illinois averaged {{ilCorn}} and {{ilSoy}} on {{ilGrainDate}}. Kansas hard red winter wheat averaged {{ksWheat}} on {{ksGrainDate}}.</p><p>At those prices a 200 bushel acre of Iowa corn grosses {{iaCornAcre200}}, and a 60 bushel acre of Iowa soybeans {{iaSoyAcre60}}. The guides below use the same live figures, so the examples change when USDA posts a new report.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Grain guides",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/grain-prices/when-to-plant-corn/\"><p class=\"kick\">CORN</p><h3>When to plant corn</h3><p>Soil temperature, USDA dates for 20 states, seed depth and spacing, and what a late start costs.</p><p class=\"meta\"><span>Planting</span><span>By state</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/when-to-harvest-corn/\"><p class=\"kick\">CORN</p><h3>When to harvest corn</h3><p>Black layer, moisture targets, drying math, harvest dates by state and when to pick sweet corn.</p><p class=\"meta\"><span>Harvest</span><span>By state</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\"><p class=\"kick\">CORN</p><h3>How many bushels of corn per acre?</h3><p>US average, yields for 31 states, a field estimate you can do yourself, and value per acre.</p><p class=\"meta\"><span>Yield</span><span>Live prices</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/how-many-bushels-of-soybeans-per-acre/\"><p class=\"kick\">SOYBEANS</p><h3>How many bushels of soybeans per acre?</h3><p>State yields, the pod count formula and the bushels lost by cutting too dry.</p><p class=\"meta\"><span>Yield</span><span>Live prices</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/how-is-wheat-harvested/\"><p class=\"kick\">WHEAT</p><h3>How is wheat harvested?</h3><p>What a combine does, the right moisture, dates by state and custom cutting crews.</p><p class=\"meta\"><span>Harvest</span><span>By state</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/what-is-a-grain-elevator/\"><p class=\"kick\">ELEVATORS</p><h3>What is a grain elevator?</h3><p>How grain is lifted, tested and paid for, and the contracts farmers use to sell it.</p><p class=\"meta\"><span>Selling</span><span>How it works</span></p></a></li></ul>"
+    },
+    {
+      "id": "prices",
+      "title": "Live grain prices",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/grain-prices/\"><p class=\"kick\">LIVE PRICES</p><h3>Grain prices by state</h3><p>Every state report we track, updated from USDA's daily bids.</p></a></li><li><a class=\"card\" href=\"/grain-prices/corn/\"><p class=\"kick\">LIVE PRICES</p><h3>Corn prices</h3><p>Cash corn by state, with the change on the day and the week.</p></a></li><li><a class=\"card\" href=\"/grain-prices/soybean/\"><p class=\"kick\">LIVE PRICES</p><h3>Soybean prices</h3><p>Country elevator, river and processor bids for soybeans.</p></a></li><li><a class=\"card\" href=\"/grain-prices/wheat/\"><p class=\"kick\">LIVE PRICES</p><h3>Wheat prices</h3><p>Hard red winter, spring and soft red wheat by state.</p></a></li></ul><div class=\"prose\"><p>Feeding the grain instead of selling it? See <a href=\"/learn/cattle-prices/what-is-cattle-feeding/\">what cattle feeding is</a> and <a href=\"/learn/cattle-prices/\">cattle price guides</a>, or go back to <a href=\"/learn/\">all guides</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What does basis mean in grain prices?",
+      "It is the cash price minus the futures price. A bid of $4.20 with futures at $4.45 is a basis of 25 cents under."
+    ],
+    [
+      "How many pounds are in a bushel of grain?",
+      "56 for corn and sorghum, 60 for soybeans and wheat, 32 for oats."
+    ],
+    [
+      "Why is my elevator's price lower than the price on the news?",
+      "The news quotes futures. Your elevator pays futures plus or minus its local basis, which covers freight and handling."
+    ],
+    [
+      "How often do cash grain prices change?",
+      "Usually every trading day, because futures move every trading day. USDA publishes its state bid reports on weekdays."
+    ]
+  ],
+  "faqTitle": "Grain price questions",
+  "sources": [
+    {
+      "name": "University of Missouri Extension, An Introduction to Basis (G606, reviewed January 2026)",
+      "url": "https://extension.missouri.edu/publications/g606",
+      "note": "definition and worked example"
+    },
+    {
+      "name": "University of Wisconsin Extension, Understanding Basis in Grain Marketing",
+      "url": "https://farms.extension.wisc.edu/articles/understanding-basis-in-grain-marketing",
+      "note": "seasonal pattern"
+    },
+    {
+      "name": "Ohio State University Extension, Tables for Weights and Measurements: Crops (AGF-503)",
+      "url": "https://ohioline.osu.edu/factsheet/agf-503",
+      "note": "bushel weights and standard moisture"
+    },
+    {
+      "name": "USDA AMS Market News, state grain bid reports",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "daily cash bids"
+    }
+  ],
+  "images": [
+    "grain-elevator-kansas",
+    "combine-unloading-corn",
+    "farm-grain-bins"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-22",
+  "modified": "2026-12-22",
+  "list": [
+    "/learn/grain-prices/when-to-plant-corn/",
+    "/learn/grain-prices/when-to-harvest-corn/",
+    "/learn/grain-prices/how-many-bushels-of-corn-per-acre/",
+    "/learn/grain-prices/how-many-bushels-of-soybeans-per-acre/",
+    "/learn/grain-prices/how-is-wheat-harvested/",
+    "/learn/grain-prices/what-is-a-grain-elevator/",
+    "/grain-prices/",
+    "/grain-prices/corn/",
+    "/grain-prices/soybean/",
+    "/grain-prices/wheat/"
+  ]
+}

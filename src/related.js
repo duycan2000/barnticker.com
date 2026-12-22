@@ -5,7 +5,7 @@
 import { CONTENT } from "./content.js";
 import { esc } from "./html.js";
 
-const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/";
+const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/", G = "/learn/grain-prices/";
 
 // Guides that fit each kind of data page. A page shows three of its pool.
 const CATTLE = [
@@ -19,14 +19,20 @@ const HAY = [
   [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
 ];
 const GRAIN = [
-  [C + "what-is-cattle-feeding/"],
-  [C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/"],
-  [C + "why-are-cattle-prices-so-high/", C + "cattle-price-forecast-2026/"],
+  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/"],
+  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/"],
+  [C + "what-is-cattle-feeding/", C + "what-to-feed-calves-to-gain-weight/", C + "why-are-cattle-prices-so-high/"],
 ];
 const SHEEP = [[S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/"], [H + "can-goats-eat-alfalfa-hay/"]];
 
 // Hand-picked next reads for each guide, by subject.
 const NEXT = {
+  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/"],
+  [G + "when-to-harvest-corn/"]: [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "how-is-wheat-harvested/"],
+  [G + "how-many-bushels-of-corn-per-acre/"]: [G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", H + "how-many-bales-of-hay-per-acre/"],
+  [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-grain-elevator/", G + "when-to-harvest-corn/"],
+  [G + "how-is-wheat-harvested/"]: [G + "what-is-a-grain-elevator/", H + "difference-between-hay-and-straw/", G + "when-to-harvest-corn/"],
+  [G + "what-is-a-grain-elevator/"]: [G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/", A + "how-do-cattle-auctions-work/"],
   [C + "are-longhorn-cattle-good-for-beef/"]: [C + "what-type-of-cattle-is-used-for-beef/", C + "how-are-kobe-beef-cattle-raised/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "cattle-price-calculator/"]: [C + "why-are-cattle-prices-so-high/", C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "cattle-price-forecast-2026/"]: [C + "why-are-cattle-prices-so-high/", C + "how-to-read-cattle-market-report/", C + "cattle-price-calculator/"],
@@ -42,7 +48,7 @@ const NEXT = {
   [C + "scours-in-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "when-is-calving-season-for-cows/", C + "what-to-feed-calves-to-gain-weight/"],
   [C + "what-happens-to-dairy-cows-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "do-cows-mourn-their-calves/"],
   [C + "what-is-a-cull-cow/"]: [C + "when-does-a-cow-come-in-heat-after-calving/", C + "how-to-read-cattle-market-report/", C + "cattle-price-calculator/"],
-  [C + "what-is-cattle-feeding/"]: [C + "what-to-feed-calves-to-gain-weight/", C + "how-are-kobe-beef-cattle-raised/", H + "when-to-stop-feeding-hay-to-cattle/"],
+  [C + "what-is-cattle-feeding/"]: [C + "what-to-feed-calves-to-gain-weight/", C + "how-are-kobe-beef-cattle-raised/", G + "how-many-bushels-of-corn-per-acre/"],
   [C + "what-is-grazing-cattle/"]: [C + "how-many-acres-per-cow-for-grazing/", S + "what-is-sheep-grazing/", H + "when-to-stop-feeding-hay-to-cattle/"],
   [C + "what-to-feed-calves-to-gain-weight/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "scours-in-calves/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "what-type-of-cattle-is-used-for-beef/"]: [C + "how-are-kobe-beef-cattle-raised/", C + "how-many-beef-cattle-are-in-the-us/", C + "how-to-start-a-beef-cattle-business/"],

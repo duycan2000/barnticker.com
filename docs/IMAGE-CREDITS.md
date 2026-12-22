@@ -41,3 +41,13 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | soybeans-close-up-1200.webp | https://commons.wikimedia.org/wiki/File:NRCSIA99679_-_Iowa_(3979)(NRCS_Photo_Gallery).jpg | USDA NRCS / Lynn Betts | Public domain |
 | soybean-field-harvest-1600.webp | https://commons.wikimedia.org/wiki/File:Soybeans_Ready_for_Harvest_(9622666611).jpg | United Soybean Board | CC BY 2.0 |
 | wheat-harvest-combine-1100.webp | https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_field.jpg | USDA | Public domain |
+| corn-planter-in-field-1000.webp | https://commons.wikimedia.org/wiki/File:-Plant2020_(20200429-FPAC-Planting-059).jpg | USDA / Preston Keres | Public domain |
+| ripe-corn-ear-1200.webp | https://commons.wikimedia.org/wiki/File:CORN_HARVEST_close_up_of_ear_(48980552538).jpg | Alabama Extension | CC0 |
+| combine-unloading-corn-1200.webp | https://commons.wikimedia.org/wiki/File:Combine-harvesting-corn.jpg | USDA | Public domain |
+| corn-harvest-combine-1200.webp | https://commons.wikimedia.org/wiki/File:Popcorn_Harvest_(20210930-NRCS-BJOC-003).jpg | USDA NRCS / Brandon O'Connor | Public domain |
+| combine-corn-head-1200.webp | https://commons.wikimedia.org/wiki/File:Popcorn_Harvest_(20210930-NRCS-BJOC-043).jpg | USDA NRCS / Brandon O'Connor | Public domain |
+| soybean-harvest-combine-1200.webp | https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323652).jpg | USDA NRCS / Brandon O'Connor | Public domain |
+| soybean-harvest-grain-cart-1200.webp | https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52491278470).jpg | USDA NRCS / Brandon O'Connor | Public domain |
+| wheat-field-combine-indiana-1200.webp | https://commons.wikimedia.org/wiki/File:Indiana_Wheat_Harvest_(20210628-NRCS-CSW-004).jpg | USDA NRCS / Carly Whitmore | Public domain |
+| combine-cutting-wheat-1200.webp | https://commons.wikimedia.org/wiki/File:Harvest_(20190828-NRCS-LSC-1109).jpg | USDA NRCS / Lance Cheung | Public domain |
+| truck-unloading-grain-elevator-1200.webp | https://commons.wikimedia.org/wiki/File:TRANSPORTATION_(20120106-OC-AMW-0789).jpg | USDA / Bill Tarpenning | Public domain |

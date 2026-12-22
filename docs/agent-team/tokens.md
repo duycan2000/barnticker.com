@@ -64,3 +64,8 @@ Prefixes: rv = Rock Valley Hay Auction (IA), dk = Dakota Hay Auction (Corsica SD
 - psGrassBale880 = $43
 - psGrassBale1100 = $54
 - psGrassBale1584 = $78
+
+Grain (USDA AMS state grain bid reports, state average cash bid, $ per bushel): ia = Iowa, il = Illinois, ks = Kansas.
+- iaGrainDate, ilGrainDate, ksGrainDate = Dec 21, 2026
+- iaCorn = $4.18, iaSoy = $12.27, ilCorn = $4.26, ilSoy = $12.79, ksWheat = $5.31 (hard red winter)
+- Value of one acre = price × bushels: iaCornAcre120|150|180|200|220|250, iaSoyAcre40|50|60|70, same for il, ksWheatAcre9|40|50|60|80

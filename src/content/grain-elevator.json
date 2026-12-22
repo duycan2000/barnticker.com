@@ -1,0 +1,165 @@
+{
+  "path": "/learn/grain-prices/what-is-a-grain-elevator/",
+  "kind": "article",
+  "kw": "what is a grain elevator",
+  "title": "What Is a Grain Elevator? How It Works and How It Pays",
+  "desc": "What is a grain elevator? A business that buys, stores and ships grain, named for the bucket belt that lifts it. How it works, types and how farmers get paid.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "What is a grain elevator",
+      "/learn/grain-prices/what-is-a-grain-elevator/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "What is a grain elevator?",
+  "em": "How it works and how it pays",
+  "h1plain": "What is a grain elevator? How it works and how it pays",
+  "lede": "What is a grain elevator? It is a place that takes in grain from farmers, weighs and tests it, lifts it into tall bins, and later loads it onto trucks, trains or barges. The name comes from the belt of buckets that elevates the grain. It is also a business: the elevator posts a price every day, and for many farmers it is where a crop turns into a check.",
+  "upd": [
+    "Updated <b>Dec 22, 2026</b>",
+    "Prices from USDA AMS, sources listed below",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "title": "What is a grain elevator used for?",
+      "html": "<div class=\"prose\"><p>One elevator does four jobs.</p></div><div class=\"prose\"><ul><li><b>Buying.</b> It posts bids for corn, soybeans, wheat and other crops, and pays for what is delivered.</li><li><b>Storing.</b> It holds grain it owns, and grain farmers still own, for a fee.</li><li><b>Conditioning.</b> It dries, cleans and blends grain so that it meets a grade.</li><li><b>Shipping.</b> It gathers small truckloads into trainloads and barge loads for mills, ethanol plants, feedlots and ports.</li></ul></div><div class=\"prose\"><p>The US had <a href=\"https://www.grainjournal.com/article/1123293/usda-releases-2025-u-s-off-farm-grain-storage-report\" target=\"_blank\" rel=\"noopener\">7,844 commercial grain storage facilities</a> on December 1, 2025, able to hold 11.9 billion bushels, by USDA's count of storage off farms. Iowa has the most sites, 820. Illinois has the most room, 1.67 billion bushels. Kansas is third on both lists.</p></div>"
+    },
+    {
+      "id": "how",
+      "title": "How does a grain elevator work?",
+      "html": "<div class=\"prose\"><p>Gravity does most of the work. The machinery only has to get the grain to the top once. The <a href=\"https://plainshumanities.unl.edu/encyclopedia/doc/egp.arc.026.html\" target=\"_blank\" rel=\"noopener\">Encyclopedia of the Great Plains</a> describes the path:</p></div><div class=\"prose\"><ol><li>A truck dumps its load through a grate into a pit below the driveway.</li><li>The grain runs to the boot, the bottom of a tall shaft called the leg.</li><li>Inside the leg, a belt fitted with buckets scoops it up and carries it to the headhouse, the tower on top.</li><li>A distributor in the headhouse turns to point at the right bin, and the grain slides down a spout.</li><li>To ship, a gate opens at the bottom of the bin and grain runs out into a truck or railcar.</li></ol></div><div class=\"prose\"><p>That is why elevators are so tall. The higher the grain starts, the more bins and vehicles it can reach without being lifted again.</p></div>"
+    },
+    {
+      "id": "delivery",
+      "title": "What happens when a farmer delivers grain",
+      "html": "<div class=\"prose\"><ol><li>The loaded truck is weighed.</li><li>A probe pulls a sample, which is tested for moisture, test weight, damage and foreign material.</li><li>The truck dumps and is weighed again empty. The difference is the grain.</li><li>The driver gets a scale ticket. <a href=\"https://agriculture.mo.gov/grains/pdf/grsbrochure.pdf\" target=\"_blank\" rel=\"noopener\">Missouri’s Department of Agriculture</a> tells farmers to check that it shows the weight, the grade or discount factors, and whether the grain is sold or stored.</li></ol></div><div class=\"prose\"><p>Weight is then turned into bushels: 56 lb for corn and sorghum, 60 lb for soybeans and wheat. Wet corn is shrunk to the market standard first. Purdue's example: <a href=\"https://www.agry.purdue.edu/ext/corn/news/timeless/WaterShrink.html\" target=\"_blank\" rel=\"noopener\">100,000 lb of corn at 20 percent moisture</a> becomes 94,118 lb at 15 percent, or 1,681 bushels.</p></div><div class=\"prose\"><p>Keep every ticket until you are paid. It is your proof of delivery.</p></div>"
+    },
+    {
+      "id": "price",
+      "title": "How the elevator sets its price",
+      "html": "<div class=\"prose\"><p>The posted bid is the futures price plus or minus the basis. If March corn futures are $4.60 and the bid is $4.25, the basis is 35 cents under. That gap covers freight, handling and how badly the elevator wants grain that week.</p><p>Country elevators averaged {{iaCorn}} for corn and {{iaSoy}} for soybeans in Iowa on {{iaGrainDate}}. In Illinois it was {{ilCorn}} and {{ilSoy}} on {{ilGrainDate}}. River terminals and processors often pay more, but you have to haul the grain farther.</p></div><div class=\"prose\"><p>Then come discounts for moisture, light test weight and damage. Penn State's guide to <a href=\"https://extension.psu.edu/understanding-grain-discount-schedules\" target=\"_blank\" rel=\"noopener\">discount schedules</a> shows how two buyers can pay different amounts for the same load. Compare bids on <a href=\"/grain-prices/\">grain prices by state</a> and ask for the discount sheet before you haul.</p></div>"
+    },
+    {
+      "id": "contracts",
+      "title": "Ways to sell grain at an elevator",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Method</th><th>How it works</th><th>Watch for</th></tr></thead><tbody><tr><td>Cash sale</td><td>Price is set at delivery and you are paid soon after</td><td>Harvest is often the low point for bids</td></tr><tr><td>Forward contract</td><td>Price is agreed now for delivery later</td><td>You owe the bushels even if the crop is short</td></tr><tr><td>Storage</td><td>You still own the grain and pay to keep it there</td><td>Monthly storage charges</td></tr><tr><td>Delayed price</td><td>You hand over the grain now and pick the price later</td><td>In Missouri it is not covered by any bond</td></tr><tr><td>Deferred payment</td><td>Price is set, payment comes on a later date</td><td>You are a creditor until you are paid</td></tr><tr><td>Basis contract</td><td>The basis is locked, the futures part is open</td><td>You carry the futures risk</td></tr></tbody></table></div><div class=\"prose\"><p>The bond warning comes from <a href=\"https://agriculture.mo.gov/grains/pdf/grsbrochure.pdf\" target=\"_blank\" rel=\"noopener\">the Missouri Department of Agriculture</a>. Other states run their own licensing and protection programs. Before you deliver, look for a current grain dealer and warehouse license, usually posted in the office.</p></div>"
+    },
+    {
+      "id": "types",
+      "title": "Country, river and terminal elevators",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Type</th><th>Where</th><th>What it does</th></tr></thead><tbody><tr><td>Country elevator</td><td>Farm towns, along rail lines</td><td>Buys from local farmers. <a href=\"https://www.grit.com/farm-and-garden/grain-elevators-ze0z1204zwar\" target=\"_blank\" rel=\"noopener\">Holds about 30,000 to over a million bushels</a></td></tr><tr><td>Subterminal</td><td>Main rail lines</td><td>Loads whole trains for ports and often pays a bit more</td></tr><tr><td>River elevator</td><td>On navigable rivers</td><td>Loads barges bound for export</td></tr><tr><td>Terminal elevator</td><td>Large markets and ports</td><td>Blends and ships in bulk. Can hold 20 million bushels or more</td></tr><tr><td>Processor</td><td>Next to a mill or plant</td><td>Stores grain it will use itself, such as a flour mill or soybean crusher</td></tr></tbody></table></div><div class=\"prose\"><p>USDA's daily bid reports list prices separately for country elevators, terminals, barge loaders and processors. You can see the split on our <a href=\"/grain-prices/illinois/\">Illinois</a> and <a href=\"/grain-prices/kansas/\">Kansas</a> pages.</p></div>"
+    },
+    {
+      "id": "vs-silo",
+      "title": "Grain elevator vs silo vs grain bin",
+      "html": "<div class=\"prose\"><p>People use these words for each other, but they are different things.</p></div><div class=\"prose\"><ul><li><b>Grain elevator:</b> the whole facility, with a scale, pit, leg and many bins.</li><li><b>Silo:</b> strictly, a tall sealed tower on a livestock farm that holds silage, which is chopped, wet and fermented feed. The round concrete tubes at an elevator are often called silos too.</li><li><b>Grain bin:</b> a round steel building with a pointed roof that stores dry grain, on a farm or at an elevator.</li></ul></div>"
+    },
+    {
+      "id": "history",
+      "title": "Who invented the grain elevator?",
+      "html": "<div class=\"prose\"><p><a href=\"https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/elevators-grain\" target=\"_blank\" rel=\"noopener\">Joseph Dart</a>, a grain merchant in Buffalo, New York, built the first steam powered one in 1842. Engineer Robert Dunbar worked on it with him. Boats that had taken days to unload by hand could be emptied in hours. The bucket belt itself was older: Oliver Evans had used it in flour mills in the late 1700s.</p><p>Elevators then followed the railroads. By the 1880s there was one at nearly every stop on the lines west of the Mississippi. The early ones were wood wrapped in iron sheet, and they burned often. Around 1900 builders moved to round concrete bins, which are the ones you still see from miles away.</p></div>"
+    },
+    {
+      "id": "safety",
+      "title": "Why grain elevators are dangerous",
+      "html": "<div class=\"prose\"><p>Grain dust in the air can explode, and flowing grain can bury a person. <a href=\"https://osha.gov/grain-handling\" target=\"_blank\" rel=\"noopener\">OSHA</a> says it takes only two to three seconds to become helpless in moving grain. Nobody should enter a bin while it is being emptied, or alone, or without a harness and someone watching. The same goes for bins on the farm.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Why is it called an elevator?",
+      "Because it elevates grain. A belt with buckets lifts it to the top of the building so gravity can move it from there."
+    ],
+    [
+      "How do I find a grain elevator near me?",
+      "Ask neighbors and your state department of agriculture, which licenses grain dealers in many states. To see whether a bid is fair, compare it with the average for your region on our grain price pages."
+    ],
+    [
+      "Who owns grain elevators?",
+      "Some belong to farmer cooperatives, some to local families and some to large grain companies. A farmer who is a co-op member may also get a share of its profits."
+    ],
+    [
+      "What does a grain elevator operator do?",
+      "Weighs trucks, tests samples, runs the legs and dryers, watches stored grain for heat and insects, and loads trucks and trains."
+    ],
+    [
+      "Do grain elevators buy small loads?",
+      "Most country elevators will take a pickup or wagon load, but call first. Ask about hours, minimum loads and which crops they are taking."
+    ]
+  ],
+  "faqTitle": "Grain elevator questions",
+  "sources": [
+    {
+      "name": "Encyclopedia of the Great Plains, George O. Carney, Grain Elevators",
+      "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.arc.026.html",
+      "note": "how the leg, boot and headhouse work, building materials"
+    },
+    {
+      "name": "Encyclopedia.com, Elevators, Grain",
+      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/elevators-grain",
+      "note": "Dart, Evans and the spread of elevators"
+    },
+    {
+      "name": "Wikipedia, Grain elevator",
+      "url": "https://en.wikipedia.org/wiki/Grain_elevator",
+      "note": "Robert Dunbar's part in the 1842 Buffalo elevator"
+    },
+    {
+      "name": "Grain Journal, USDA Releases 2025 US Off-Farm Grain Storage Report (January 2026)",
+      "url": "https://www.grainjournal.com/article/1123293/usda-releases-2025-u-s-off-farm-grain-storage-report",
+      "note": "number of facilities and capacity"
+    },
+    {
+      "name": "Grit, Types of Grain Elevators",
+      "url": "https://www.grit.com/farm-and-garden/grain-elevators-ze0z1204zwar",
+      "note": "country, subterminal and terminal sizes"
+    },
+    {
+      "name": "Missouri Department of Agriculture, Grain Regulatory Services brochure",
+      "url": "https://agriculture.mo.gov/grains/pdf/grsbrochure.pdf",
+      "note": "scale tickets, licenses, delayed price and deferred payment"
+    },
+    {
+      "name": "Purdue University, Bob Nielsen, corn moisture shrink (updated July 2025)",
+      "url": "https://www.agry.purdue.edu/ext/corn/news/timeless/WaterShrink.html",
+      "note": "worked shrink example"
+    },
+    {
+      "name": "Penn State Extension, Understanding Grain Discount Schedules",
+      "url": "https://extension.psu.edu/understanding-grain-discount-schedules",
+      "note": "how discounts change the check"
+    },
+    {
+      "name": "OSHA, Grain Handling",
+      "url": "https://osha.gov/grain-handling",
+      "note": "engulfment and dust hazards"
+    },
+    {
+      "name": "USDA AMS Market News, state grain bid reports",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "elevator prices"
+    }
+  ],
+  "images": [
+    "grain-elevator-nebraska",
+    "truck-unloading-grain-elevator",
+    "country-grain-elevator"
+  ],
+  "schema": "Article",
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+}

@@ -1,0 +1,145 @@
+{
+  "path": "/learn/grain-prices/how-many-bushels-of-corn-per-acre/",
+  "kind": "article",
+  "kw": "how many bushels of corn per acre",
+  "title": "How Many Bushels of Corn per Acre? Average by State",
+  "desc": "How many bushels of corn per acre? USDA puts 2026 at 179.6, after a record 186.5 in 2025. Yields for 31 states, a field estimate and value per acre.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Bushels of corn per acre",
+      "/learn/grain-prices/how-many-bushels-of-corn-per-acre/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "How many bushels of corn per acre?",
+  "em": "US average, states and your own field",
+  "h1plain": "How many bushels of corn per acre? US average, states and your own field",
+  "lede": "How many bushels of corn per acre is normal? USDA's November 2026 forecast is 179.6 bushels for the US, down from a record 186.5 in 2025. Iowa is forecast at 219 and Oklahoma at 93, so your state matters more than the national number. Here are the yields for 31 states, a way to estimate your own field before harvest, and what an acre brings at current cash prices.",
+  "upd": [
+    "Updated <b>Dec 22, 2026</b>",
+    "Yields from USDA NASS, prices from USDA AMS",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "average",
+      "title": "How many bushels of corn per acre on average",
+      "html": "<div class=\"prose\"><p>USDA's <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf\" target=\"_blank\" rel=\"noopener\">November 2026 Crop Production report</a> forecasts 179.6 bushels an acre on 88.5 million harvested acres, for a crop of 15.9 billion bushels. The final 2026 figure comes out in January 2027.</p></div><div class=\"tbl\"><table><thead><tr><th>Crop year</th><th>US corn yield, bu/acre</th></tr></thead><tbody><tr><td>2023</td><td>177.3</td></tr><tr><td>2024</td><td>179.3</td></tr><tr><td>2025</td><td>186.5 (record)</td></tr><tr><td>2026</td><td>179.6 (November forecast)</td></tr></tbody></table></div><div class=\"prose\"><p>One bushel of shelled corn is 56 lb at 15.5 percent moisture. So a 180 bushel acre is 10,080 lb of grain, about 5 tons. A truck carrying 50,000 lb of corn holds about 893 bushels, which is the crop from roughly 5 acres.</p></div>"
+    },
+    {
+      "id": "by-state",
+      "title": "Corn yield per acre by state",
+      "html": "<div class=\"prose\"><p>Final 2025 yields and the November 2026 forecast, in bushels per acre, sorted by the 2026 number.</p></div><div class=\"tbl\"><table><thead><tr><th>State</th><th>2025</th><th>2026 forecast</th></tr></thead><tbody><tr><td>Washington</td><td>251</td><td>241</td></tr><tr><td>Iowa</td><td>210</td><td>219</td></tr><tr><td>Minnesota</td><td>201</td><td>204</td></tr><tr><td>Idaho</td><td>209</td><td>202</td></tr><tr><td>Illinois</td><td>214</td><td>200</td></tr><tr><td>Ohio</td><td>184</td><td>200</td></tr><tr><td>Mississippi</td><td>180</td><td>196</td></tr><tr><td>Indiana</td><td>204</td><td>195</td></tr><tr><td>Arkansas</td><td>182</td><td>190</td></tr><tr><td>Kentucky</td><td>167</td><td>189</td></tr><tr><td>Tennessee</td><td>162</td><td>188</td></tr><tr><td>Delaware</td><td>191</td><td>186</td></tr><tr><td>Nebraska</td><td>194</td><td>184</td></tr><tr><td>Wisconsin</td><td>188</td><td>184</td></tr><tr><td>Missouri</td><td>185</td><td>176</td></tr><tr><td>Louisiana</td><td>193</td><td>171</td></tr><tr><td>Michigan</td><td>178</td><td>170</td></tr><tr><td>Virginia</td><td>168</td><td>169</td></tr><tr><td>Georgia</td><td>187</td><td>168</td></tr><tr><td>Pennsylvania</td><td>151</td><td>167</td></tr><tr><td>Maryland</td><td>171</td><td>165</td></tr><tr><td>New York</td><td>140</td><td>162</td></tr><tr><td>South Dakota</td><td>171</td><td>153</td></tr><tr><td>Alabama</td><td>152</td><td>149</td></tr><tr><td>North Dakota</td><td>158</td><td>129</td></tr><tr><td>Kansas</td><td>145</td><td>124</td></tr><tr><td>Texas</td><td>135</td><td>120</td></tr><tr><td>North Carolina</td><td>144</td><td>117</td></tr><tr><td>South Carolina</td><td>138</td><td>97</td></tr><tr><td>Colorado</td><td>133</td><td>93</td></tr><tr><td>Oklahoma</td><td>122</td><td>93</td></tr></tbody></table></div><div class=\"prose\"><p>Washington tops the list with a small irrigated crop. Among the big corn states, Iowa leads in 2026. Look at the swings too: North Carolina and South Carolina lost 27 and 41 bushels from one year to the next, while Kentucky and Tennessee gained more than 20.</p><p>A state average hides wide gaps between farms. For local numbers, look up your county in USDA's yearly county estimates. In Illinois, <a href=\"https://farmdocdaily.illinois.edu/2026/05/2025-nass-county-corn-soybean-and-winter-wheat-yields.html\" target=\"_blank\" rel=\"noopener\">Stark, McLean and DeKalb counties</a> each topped 240 bushels in 2025 while the state averaged 214.</p></div>"
+    },
+    {
+      "id": "good",
+      "title": "What is a good corn yield?",
+      "html": "<div class=\"prose\"><p>Judge a yield against your own ground, your county and that year's weather. As a starting point, beating the state average by 10 percent in the same season is good corn. That would be about 241 bushels in Iowa this year and 136 in Kansas.</p><p>A better test is break-even. Purdue's <a href=\"https://ag.purdue.edu/commercialag/home/paer-article/2026-purdue-crop-cost-and-return-guide\" target=\"_blank\" rel=\"noopener\">2026 crop budget</a> for average Indiana soil assumes 198 bushels for corn after soybeans. It counts $659 an acre in variable costs and lands at $5.34 a bushel once every cost is in. At the same spending, each extra bushel lowers that number.</p><p>Contest corn lives in another world. David Hula of Virginia set the National Corn Growers Association record at <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/15/hula-tops-2026-ncga-corn-yield-entry\" target=\"_blank\" rel=\"noopener\">623.8 bushels in 2023</a> and won 2026 with 497.6. Those are small, intensively managed plots.</p></div>"
+    },
+    {
+      "id": "estimate",
+      "title": "How to estimate bushels of corn per acre before harvest",
+      "html": "<div class=\"prose\"><p>The yield component method needs a tape measure and ten minutes a stop. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/estimating-corn-grain-yield-prior-to-harvest-2\" target=\"_blank\" rel=\"noopener\">Purdue</a> and <a href=\"https://crops.extension.iastate.edu/post/yield-checks-using-yield-component-method\" target=\"_blank\" rel=\"noopener\">Iowa State</a> both teach it.</p></div><div class=\"prose\"><ol><li>Measure 1/1,000 of an acre of one row: 17 feet 5 inches in 30 inch rows, 26 feet 2 inches in 20 inch rows.</li><li>Count the ears you could harvest in that length.</li><li>Pick every fifth ear. On each one count the kernel rows and the kernels along a row, skipping the tiny ones at the tip. Multiply the two.</li><li>Average the kernels per ear.</li><li>Multiply ears by average kernels, then divide by 85. Use 75 if kernels are big and plump, 95 or more if the field was stressed.</li><li>Repeat in at least five spots and average them.</li></ol></div><div class=\"prose\"><p>Purdue's example: 30 ears averaging 511 kernels gives 15,330. Divide by 75, 85 and 95 and you get about 204, 180 and 161 bushels an acre.</p></div><div class=\"tbl\"><table><thead><tr><th>Ears in 1/1,000 acre</th><th>450 kernels per ear</th><th>500 kernels</th><th>550 kernels</th></tr></thead><tbody><tr><td>26</td><td>138</td><td>153</td><td>168</td></tr><tr><td>28</td><td>148</td><td>165</td><td>181</td></tr><tr><td>30</td><td>159</td><td>176</td><td>194</td></tr><tr><td>32</td><td>169</td><td>188</td><td>207</td></tr><tr><td>34</td><td>180</td><td>200</td><td>220</td></tr></tbody></table></div><div class=\"prose\"><p>The table uses 85 as the divisor. Expect to be off by up to 20 bushels either way, which is the accuracy Purdue gives for this method. It is good enough to plan bins and trucks, not to sign a contract for every bushel.</p></div>"
+    },
+    {
+      "id": "worth",
+      "title": "What an acre of corn is worth",
+      "html": "<div class=\"prose\"><p>In USDA's newest reports, country elevators averaged {{iaCorn}} a bushel in Iowa on {{iaGrainDate}} and {{ilCorn}} in Illinois on {{ilGrainDate}}. Multiply by yield:</p></div><div class=\"tbl\"><table><thead><tr><th>Yield, bu/acre</th><th>At Iowa's {{iaCorn}}</th><th>At Illinois' {{ilCorn}}</th></tr></thead><tbody><tr><td>120</td><td>{{iaCornAcre120}}</td><td>{{ilCornAcre120}}</td></tr><tr><td>150</td><td>{{iaCornAcre150}}</td><td>{{ilCornAcre150}}</td></tr><tr><td>180</td><td>{{iaCornAcre180}}</td><td>{{ilCornAcre180}}</td></tr><tr><td>200</td><td>{{iaCornAcre200}}</td><td>{{ilCornAcre200}}</td></tr><tr><td>220</td><td>{{iaCornAcre220}}</td><td>{{ilCornAcre220}}</td></tr><tr><td>250</td><td>{{iaCornAcre250}}</td><td>{{ilCornAcre250}}</td></tr></tbody></table></div><div class=\"prose\"><p>That is gross income before seed, fertilizer, rent, drying and hauling. Bids change every weekday; see <a href=\"/grain-prices/corn/\">corn prices by state</a> for the current ones, and <a href=\"/learn/grain-prices/what-is-a-grain-elevator/\">how a grain elevator pays</a> for what comes off the check.</p></div>"
+    },
+    {
+      "id": "why",
+      "title": "Why yields differ so much",
+      "html": "<div class=\"prose\"><ul><li><b>Water.</b> Corn that runs short around silking sets fewer kernels, and nothing later in the season brings them back. Dryland corn in western Kansas and irrigated corn in the same county are almost different crops.</li><li><b>Soil.</b> Deep, dark prairie soil holds more water and nitrogen than sandy or shallow ground.</li><li><b>Planting date.</b> Purdue estimates a loss of about 0.3 percent a day after May 1, rising to 1 percent by late May. See <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a>.</li><li><b>Stand.</b> Minnesota's guide calls for 34,000 to 36,000 seeds an acre. Skips and late plants cost ears.</li><li><b>Harvest loss.</b> Two kernels per square foot on the ground is a bushel an acre. See <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a>.</li></ul></div>"
+    },
+    {
+      "id": "history",
+      "title": "How corn yields have changed",
+      "html": "<div class=\"prose\"><p>From 1866 to the mid 1930s the US average sat near <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/historical-corn-grain-yields-in-the-u-s-4\" target=\"_blank\" rel=\"noopener\">26 bushels an acre</a> and barely moved. Hybrid seed arrived in the late 1930s and yields began to climb by about 0.8 bushel a year. Since the mid 1950s the gain has been about 1.9 bushels a year, according to Purdue's Bob Nielsen.</p><p>Bad weather still knocks a year off that line. The 2012 drought cut the national yield 22 percent below trend. The worst year in the record is 1901, at 30 percent below.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many bushels of corn can you get per acre?",
+      "Most US farms land between 100 and 250, depending on rain, soil and irrigation. The national average has run from 177 to 187 since 2023."
+    ],
+    [
+      "How many acres of corn are in the US?",
+      "USDA's November 2026 report counts 88.5 million acres to be harvested for grain in 2026. More is planted, because some is cut for silage or abandoned."
+    ],
+    [
+      "How many pounds of corn per acre is that?",
+      "Multiply bushels by 56. At 179.6 bushels an acre it is about 10,058 lb, or 5 tons."
+    ],
+    [
+      "How many bushels does one ear of corn make?",
+      "A bushel is roughly 85,000 kernels in a normal year. At 500 kernels per ear, it takes about 170 ears."
+    ],
+    [
+      "What state has the highest corn yield per acre?",
+      "Washington, at 251 bushels in 2025, from a small irrigated crop. Of the large corn states, Illinois led in 2025 with 214 and Iowa is forecast to lead in 2026 with 219."
+    ]
+  ],
+  "faqTitle": "Corn yield questions",
+  "sources": [
+    {
+      "name": "USDA NASS, Crop Production (November 10, 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf",
+      "note": "2026 forecast and 2025 yields by state"
+    },
+    {
+      "name": "USDA NASS, Crop Production 2025 Summary (January 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt",
+      "note": "2023 and 2024 US yields, 2025 record"
+    },
+    {
+      "name": "Purdue University, Bob Nielsen, Estimating Corn Grain Yield Prior to Harvest (August 2019)",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/estimating-corn-grain-yield-prior-to-harvest-2",
+      "note": "yield formula, worked example and accuracy"
+    },
+    {
+      "name": "Iowa State University Extension, Meaghan Anderson, Yield Checks Using the Yield Component Method (updated December 2023)",
+      "url": "https://crops.extension.iastate.edu/post/yield-checks-using-yield-component-method",
+      "note": "field method and kernels per bushel"
+    },
+    {
+      "name": "Purdue University, Michael Langemeier, 2026 Purdue Crop Cost and Return Guide (March 2026)",
+      "url": "https://ag.purdue.edu/commercialag/home/paer-article/2026-purdue-crop-cost-and-return-guide",
+      "note": "costs, yield and break-even for average soil"
+    },
+    {
+      "name": "Purdue University, Bob Nielsen, Historical Corn Grain Yields in the US (March 2023)",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/historical-corn-grain-yields-in-the-u-s-4",
+      "note": "yield trends since 1866"
+    },
+    {
+      "name": "DTN Progressive Farmer, 2026 NCGA corn yield contest (December 2026)",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/15/hula-tops-2026-ncga-corn-yield-entry",
+      "note": "contest results"
+    },
+    {
+      "name": "USDA AMS Market News, state grain bid reports",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "corn prices used in the value table"
+    }
+  ],
+  "images": [
+    "combine-unloading-corn",
+    "ripe-corn-ear",
+    "farm-grain-bins"
+  ],
+  "schema": "Article",
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+}

@@ -71,8 +71,15 @@ import G_CALF_WEIGHT_GAIN from "./content/calf-weight-gain.json";
 import G_LAMB_GOAT_PRICE from "./content/lamb-goat-meat-price.json";
 import G_BEEF_BUSINESS from "./content/beef-cattle-business.json";
 import G_BOTTLE_CALF from "./content/bottle-calf-feeding.json";
+import G_LEARN_GRAIN_PRICES from "./content/learn-grain-prices.json";
+import G_PLANT_CORN from "./content/plant-corn.json";
+import G_HARVEST_CORN from "./content/harvest-corn.json";
+import G_CORN_PER_ACRE from "./content/corn-bushels-per-acre.json";
+import G_SOY_PER_ACRE from "./content/soybean-bushels-per-acre.json";
+import G_WHEAT_HARVEST from "./content/wheat-harvest.json";
+import G_GRAIN_ELEVATOR from "./content/grain-elevator.json";
 
-const SPECS = [BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, G_GRAZING_CATTLE, G_ALFALFA_VS_PELLETS, G_WHY_CATTLE_PRICES_HIGH, G_KOBE_BEEF_CATTLE, G_STACK_HAY_BALES, G_ACRES_PER_COW, G_CATTLE_PRICE_FORECAST, G_HAY_BALE_USES, G_PLANT_ALFALFA, G_ALFALFA_FOR_HORSES, G_CATTLE_AUCTIONS_WORK, G_COW_HEAT_AFTER_CALVING, G_DAIRY_MILK_WITHOUT_CALF, G_READ_CATTLE_MARKET_REPORT, G_BALES_PER_COW_WINTER, G_COWS_MOURN_CALVES, G_LONGHORN_BEEF, G_HAY_BALE_FIRE, G_CATTLE_PRICES_GO_DOWN, G_BALES_IN_A_TON, G_HAY_BALE_LAST, G_GOATS_ALFALFA_HAY, G_HOW_TO_GROW_HAY, G_SCOURS_IN_CALVES, G_CATTLE_FEEDING, G_DAIRY_COW_CALVES, G_HOW_TO_MAKE_HAY, G_DO_COWS_EAT_HAY, G_HOW_MANY_BEEF_CATTLE_IN_US, G_LEARN_LIVESTOCK_AUCTIONS, G_LEARN_SHEEP_GOAT_PRICES, G_HAY_BALE_COST, G_ALFALFA_HAY_LOOK, G_BEEF_CATTLE_TYPES, G_SHEEP_GRAZING, G_WRAPPED_HAY_BALES, G_CATTLE_PRICE_CALC, G_ALFALFA_BLOAT, G_WHERE_BUY_HAY, G_CALVING_SEASON, G_CUT_ALFALFA, G_FEEDING_HAY_SEASON, G_CALF_WEIGHT_GAIN, G_LAMB_GOAT_PRICE, G_BEEF_BUSINESS, G_BOTTLE_CALF, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
+const SPECS = [BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, G_GRAZING_CATTLE, G_ALFALFA_VS_PELLETS, G_WHY_CATTLE_PRICES_HIGH, G_KOBE_BEEF_CATTLE, G_STACK_HAY_BALES, G_ACRES_PER_COW, G_CATTLE_PRICE_FORECAST, G_HAY_BALE_USES, G_PLANT_ALFALFA, G_ALFALFA_FOR_HORSES, G_CATTLE_AUCTIONS_WORK, G_COW_HEAT_AFTER_CALVING, G_DAIRY_MILK_WITHOUT_CALF, G_READ_CATTLE_MARKET_REPORT, G_BALES_PER_COW_WINTER, G_COWS_MOURN_CALVES, G_LONGHORN_BEEF, G_HAY_BALE_FIRE, G_CATTLE_PRICES_GO_DOWN, G_BALES_IN_A_TON, G_HAY_BALE_LAST, G_GOATS_ALFALFA_HAY, G_HOW_TO_GROW_HAY, G_SCOURS_IN_CALVES, G_CATTLE_FEEDING, G_DAIRY_COW_CALVES, G_HOW_TO_MAKE_HAY, G_DO_COWS_EAT_HAY, G_HOW_MANY_BEEF_CATTLE_IN_US, G_LEARN_LIVESTOCK_AUCTIONS, G_LEARN_SHEEP_GOAT_PRICES, G_HAY_BALE_COST, G_ALFALFA_HAY_LOOK, G_BEEF_CATTLE_TYPES, G_SHEEP_GRAZING, G_WRAPPED_HAY_BALES, G_CATTLE_PRICE_CALC, G_ALFALFA_BLOAT, G_WHERE_BUY_HAY, G_CALVING_SEASON, G_CUT_ALFALFA, G_FEEDING_HAY_SEASON, G_CALF_WEIGHT_GAIN, G_LAMB_GOAT_PRICE, G_BEEF_BUSINESS, G_BOTTLE_CALF, G_LEARN_GRAIN_PRICES, G_PLANT_CORN, G_HARVEST_CORN, G_CORN_PER_ACRE, G_SOY_PER_ACRE, G_WHEAT_HARVEST, G_GRAIN_ELEVATOR, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY].filter((s) => s && s.path && !s.draft);
 export const CONTENT = Object.fromEntries(SPECS.map((s) => [s.path, s]));
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -123,8 +130,23 @@ export async function contentData(env) {
       if (v) for (const lb of [880, 1100, 1584]) D[`${p}${k}Bale${lb}`] = money((v * lb) / 2000);
     }
   }
+  // Grain figures (USDA AMS state grain bid reports, $ per bushel).
+  for (const [pfx, st, crops] of [["ia", "iowa", { Corn: "corn", Soy: "soybeans" }], ["il", "illinois", { Corn: "corn", Soy: "soybeans" }], ["ks", "kansas", { Wheat: "wheat_hrw" }]]) {
+    const m = await meta(`/grain-prices/${st}/`);
+    if (!m || !m.crops) continue;
+    D[pfx + "GrainDate"] = fmtDY(m.last);
+    for (const [name, key] of Object.entries(crops)) {
+      const v = m.crops[key] && m.crops[key].avg;
+      if (!v) continue;
+      const cents = Math.round(v * 100) / 100;
+      D[pfx + name] = "$" + cents.toFixed(2);
+      for (const bu of ACRE_YIELDS[name]) D[`${pfx}${name}Acre${bu}`] = money(cents * bu);
+    }
+  }
   return D;
 }
+// Yields used for "what an acre is worth" examples: price × bushels.
+const ACRE_YIELDS = { Corn: [120, 150, 180, 200, 220, 250], Soy: [40, 50, 60, 70], Wheat: [9, 40, 50, 60, 80] };
 
 function fill(s, D, path) {
   return String(s).replace(/\{\{(\w+)\}\}/g, (m, k) => {

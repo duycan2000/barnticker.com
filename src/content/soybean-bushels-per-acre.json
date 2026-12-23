@@ -1,0 +1,160 @@
+{
+  "path": "/learn/grain-prices/how-many-bushels-of-soybeans-per-acre/",
+  "kind": "article",
+  "kw": "how many bushels of soybeans per acre",
+  "title": "How Many Bushels of Soybeans per Acre? Yield by State",
+  "desc": "How many bushels of soybeans per acre? USDA's 2026 forecast is 53.3 after 53.0 in 2025. Yields by state, a pod count formula and the value per acre.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Bushels of soybeans per acre",
+      "/learn/grain-prices/how-many-bushels-of-soybeans-per-acre/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "How many bushels of soybeans per acre?",
+  "em": "Averages, pod counts and value",
+  "h1plain": "How many bushels of soybeans per acre? Averages, pod counts and value",
+  "lede": "How many bushels of soybeans per acre should a field make? The US average is a little over 53: USDA reported 53.0 bushels in 2025 and forecast 53.3 for 2026 in its November report. Iowa and Illinois run in the mid 60s, and dry parts of the Plains can fall to 20 or 30. Below are yields by state, a pod count you can do in August, and what an acre brings at today's cash bids.",
+  "upd": [
+    "Updated <b>Dec 22, 2026</b>",
+    "Yields from USDA NASS, prices from USDA AMS",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "average",
+      "title": "How many bushels of soybeans per acre on average",
+      "html": "<div class=\"prose\"><p>USDA's <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf\" target=\"_blank\" rel=\"noopener\">November 2026 Crop Production report</a> forecasts 53.3 bushels an acre on 85.9 million harvested acres, a crop of 4.57 billion bushels. The yields before that were 50.7 in 2024 and 53.0 in 2025, which was a record when it was published.</p><p>A bushel of soybeans is 60 lb at 13 percent moisture. A 53 bushel acre is 3,180 lb of beans, a little over a ton and a half. Corn on the same ground often makes three to four times as many bushels, but soybeans sell for much more per bushel.</p></div>"
+    },
+    {
+      "id": "by-state",
+      "title": "Soybean yield per acre by state",
+      "html": "<div class=\"prose\"><p>Final 2025 yields and the November 2026 forecast, in bushels per acre.</p></div><div class=\"tbl\"><table><thead><tr><th>State</th><th>2025</th><th>2026 forecast</th></tr></thead><tbody><tr><td>Iowa</td><td>63.5</td><td>65</td></tr><tr><td>Illinois</td><td>62.5</td><td>64</td></tr><tr><td>Indiana</td><td>59.5</td><td>63</td></tr><tr><td>Nebraska</td><td>65.5</td><td>62</td></tr><tr><td>Ohio</td><td>53</td><td>62</td></tr><tr><td>Mississippi</td><td>56</td><td>59</td></tr><tr><td>Pennsylvania</td><td>44</td><td>57</td></tr><tr><td>Arkansas</td><td>55</td><td>56</td></tr><tr><td>Louisiana</td><td>53.5</td><td>56</td></tr><tr><td>Minnesota</td><td>52.5</td><td>54</td></tr><tr><td>Wisconsin</td><td>56</td><td>54</td></tr><tr><td>Kentucky</td><td>42</td><td>54</td></tr><tr><td>Delaware</td><td>49</td><td>54</td></tr><tr><td>Tennessee</td><td>42</td><td>52</td></tr><tr><td>Maryland</td><td>44</td><td>51</td></tr><tr><td>Michigan</td><td>48.5</td><td>50</td></tr><tr><td>New York</td><td>40</td><td>47</td></tr><tr><td>Missouri</td><td>50</td><td>46</td></tr><tr><td>South Dakota</td><td>47</td><td>45</td></tr><tr><td>Georgia</td><td>49</td><td>45</td></tr><tr><td>Virginia</td><td>38</td><td>44</td></tr><tr><td>Alabama</td><td>37</td><td>40</td></tr><tr><td>North Carolina</td><td>36</td><td>39</td></tr><tr><td>North Dakota</td><td>34.5</td><td>33</td></tr><tr><td>Texas</td><td>32</td><td>31</td></tr><tr><td>South Carolina</td><td>31</td><td>31</td></tr><tr><td>Kansas</td><td>48.5</td><td>30</td></tr><tr><td>Oklahoma</td><td>29</td><td>20</td></tr></tbody></table></div><div class=\"prose\"><p>Ohio made the jump people ask about, from 53 to a forecast 62. Kansas went the other way, from 48.5 to 30. Soybeans are often grown without irrigation on the Plains, so a dry August shows up quickly in the state number.</p></div>"
+    },
+    {
+      "id": "good",
+      "title": "What is a good soybean yield?",
+      "html": "<div class=\"prose\"><p>In the central Corn Belt, 60 bushels is solid and 70 or more is very good. In the Carolinas or on the northern Plains, 45 would be a fine crop. Compare yourself with your own state and year in the table above.</p><p>Money is the other yardstick. Purdue's <a href=\"https://ag.purdue.edu/commercialag/home/paer-article/2026-purdue-crop-cost-and-return-guide\" target=\"_blank\" rel=\"noopener\">2026 budget</a> for average Indiana soil assumes 60 bushels after corn, with $349 an acre in variable costs, and breaks even at $12.47 a bushel after all costs. Illinois elevators averaged {{ilSoy}} on {{ilGrainDate}}.</p><p>The world record belongs to Alex Harrell of Leesburg, Georgia, who cut <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2024/08/13/alex-harrell-breaks-world-record-218\" target=\"_blank\" rel=\"noopener\">218.3 bushels an acre</a> from an irrigated plot of about 2.6 acres in August 2024.</p></div>"
+    },
+    {
+      "id": "calculate",
+      "title": "How to calculate soybean yield before harvest",
+      "html": "<div class=\"prose\"><p>Laura Lindsey at Ohio State gives <a href=\"https://agcrops.osu.edu/newsletter/corn-newsletter/2018-24/estimating-soybean-yield\" target=\"_blank\" rel=\"noopener\">this formula</a>, which works best once the pods are filling:</p><p><b>Bushels per acre = plants in 1/1,000 acre × pods per plant × seeds per pod ÷ (seeds per pound × 0.06)</b></p></div><div class=\"prose\"><ol><li>Count the plants in 1/1,000 of an acre. That is 17 feet 5 inches of one row at 30 inch spacing, 34 feet 10 inches at 15 inches, or 69 feet 8 inches at 7.5 inches.</li><li>Pull ten plants in a row and count every pod with beans in it. Divide by ten.</li><li>Use 2.5 seeds per pod unless your own counts say otherwise.</li><li>Use 3,000 seeds per pound for a normal finish, or 3,500 if August was hot and dry.</li></ol></div><div class=\"prose\"><p>Say you count 100 plants, 40 pods and 2.5 seeds. That is 10,000 seeds, divided by 180, or 55.6 bushels an acre. With small, stressed seed the divisor is 210 and the same plants make 47.6.</p></div><div class=\"tbl\"><table><thead><tr><th>Pods per plant</th><th>80 plants</th><th>100 plants</th><th>120 plants</th></tr></thead><tbody><tr><td>25</td><td>27.8</td><td>34.7</td><td>41.7</td></tr><tr><td>30</td><td>33.3</td><td>41.7</td><td>50.0</td></tr><tr><td>35</td><td>38.9</td><td>48.6</td><td>58.3</td></tr><tr><td>40</td><td>44.4</td><td>55.6</td><td>66.7</td></tr><tr><td>45</td><td>50.0</td><td>62.5</td><td>75.0</td></tr></tbody></table></div><div class=\"prose\"><p>The table assumes 2.5 seeds per pod and 3,000 seeds per pound. Plants vary a lot within a few feet, so check at least five places. Treat the result as a range.</p></div>"
+    },
+    {
+      "id": "worth",
+      "title": "What an acre of soybeans is worth",
+      "html": "<div class=\"prose\"><p>Average country elevator bids were {{iaSoy}} a bushel in Iowa on {{iaGrainDate}}. Illinois averaged {{ilSoy}} on {{ilGrainDate}}. Gross income per acre at those prices:</p></div><div class=\"tbl\"><table><thead><tr><th>Yield, bu/acre</th><th>Iowa</th><th>Illinois</th></tr></thead><tbody><tr><td>40</td><td>{{iaSoyAcre40}}</td><td>{{ilSoyAcre40}}</td></tr><tr><td>50</td><td>{{iaSoyAcre50}}</td><td>{{ilSoyAcre50}}</td></tr><tr><td>60</td><td>{{iaSoyAcre60}}</td><td>{{ilSoyAcre60}}</td></tr><tr><td>70</td><td>{{iaSoyAcre70}}</td><td>{{ilSoyAcre70}}</td></tr></tbody></table></div><div class=\"prose\"><p>Check today's bids on <a href=\"/grain-prices/soybean/\">soybean prices by state</a>. If you are choosing between crops, run the same math with <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn bushels per acre</a>.</p></div>"
+    },
+    {
+      "id": "dry",
+      "title": "The bushels you lose by cutting soybeans too dry",
+      "html": "<div class=\"prose\"><p>Elevators pay by weight, and a bushel is 60 lb at 13 percent. Beans at 9 percent weigh less because you left water in the field, and nobody pays you extra for being dry. <a href=\"https://cropwatch.unl.edu/harvest-soybeans-13-moisture\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> worked it out per bushel. Here it is for a 60 bushel acre:</p></div><div class=\"tbl\"><table><thead><tr><th>Moisture at harvest</th><th>Weight lost per bushel</th><th>Bushels not sold per acre</th></tr></thead><tbody><tr><td>13%</td><td>0</td><td>0</td></tr><tr><td>12%</td><td>0.68 lb</td><td>0.7</td></tr><tr><td>11%</td><td>1.35 lb</td><td>1.4</td></tr><tr><td>10%</td><td>2.00 lb</td><td>2.0</td></tr><tr><td>9%</td><td>2.64 lb</td><td>2.6</td></tr><tr><td>8%</td><td>3.26 lb</td><td>3.3</td></tr></tbody></table></div><div class=\"prose\"><p>Dry pods also split. Four to five beans on every square foot of ground is about a bushel an acre lost. Nebraska's <a href=\"https://cropwatch.unl.edu/2023/how-estimate-harvest-losses-soybeans-and-corn-fields\" target=\"_blank\" rel=\"noopener\">harvest loss guide</a> says total losses under 3 percent are a good sign. Starting a little above 13 percent and finishing before the field gets brittle usually beats waiting for every pod to rattle.</p></div>"
+    },
+    {
+      "id": "plant",
+      "title": "How much soybean seed to plant per acre, in bushels",
+      "html": "<div class=\"prose\"><p>Iowa State agronomists recommended <a href=\"https://crops.extension.iastate.edu/encyclopedia/how-many-seeds-does-it-really-take-get-100000-plants-acre-harvest\" target=\"_blank\" rel=\"noopener\">125,000 to 140,000 seeds an acre</a> to end up with about 100,000 plants at harvest. Going to 175,000 raised the stand but not the yield in their trials.</p><p>At 3,000 seeds a pound, 125,000 seeds weigh about 42 lb and 140,000 weigh about 47 lb. That is 0.7 to 0.8 of a bushel per acre. Seed size varies by variety, so use the seeds per pound printed on the tag.</p></div>"
+    },
+    {
+      "id": "raise",
+      "title": "What moves soybean yield up or down",
+      "html": "<div class=\"prose\"><ul><li><b>Planting early.</b> Iowa State's Mark Licht and Zachary Clemens say <a href=\"https://crops.extension.iastate.edu/post/corn-and-soybean-planting-date-considerations\" target=\"_blank\" rel=\"noopener\">early planting can add 3 to 4 bushels an acre</a> in Iowa, and that beans should be in by May 20.</li><li><b>August rain.</b> Soybeans fill pods late in the summer. A field that looks average on August 1 can still finish well if it rains, which is why early pod counts often miss.</li><li><b>Pods per plant.</b> Thin stands branch out and make up part of the difference, so check the pod count before you give up on a gappy field.</li><li><b>Seed size.</b> Dry weather at the end shrinks the beans. In the formula above, going from 3,000 to 3,500 seeds a pound takes 14 percent off the yield.</li><li><b>Harvest timing.</b> Beans left standing too long lose weight and split pods. The next rain can start the clock over again.</li></ul></div><div class=\"prose\"><p>The same ground often grows corn the year before. Our guides on <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest it</a> cover the other half of the rotation.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is the average bushel per acre for soybeans?",
+      "About 53. USDA reported 50.7 in 2024 and 53.0 in 2025, and forecast 53.3 for 2026."
+    ],
+    [
+      "What is the soybean yield per acre in Ohio?",
+      "Ohio averaged 53 bushels in 2025, and USDA's November 2026 forecast is 62."
+    ],
+    [
+      "How many pounds of soybeans per acre is a good crop?",
+      "At 60 bushels an acre it is 3,600 lb. Each bushel is 60 lb at 13 percent moisture."
+    ],
+    [
+      "Why do soybeans yield fewer bushels than corn?",
+      "Soybean seed is rich in protein and oil, which take more energy for the plant to make than corn starch. That is also part of why a bushel of beans is worth more."
+    ],
+    [
+      "Which state grows the most soybeans per acre?",
+      "Nebraska led in 2025 at 65.5 bushels. Iowa is forecast to lead in 2026 at 65."
+    ]
+  ],
+  "faqTitle": "Soybean yield questions",
+  "sources": [
+    {
+      "name": "USDA NASS, Crop Production (November 10, 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf",
+      "note": "2026 forecast and 2025 yields by state"
+    },
+    {
+      "name": "USDA NASS, Crop Production 2025 Summary (January 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.txt",
+      "note": "2025 US yield and change from 2024"
+    },
+    {
+      "name": "Ohio State University Extension, Laura Lindsey, Estimating Soybean Yield (2018)",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2018-24/estimating-soybean-yield",
+      "note": "pod count formula and row lengths"
+    },
+    {
+      "name": "Nebraska Extension, Thomas Dorn, Harvest Soybeans at 13% Moisture (January 2009)",
+      "url": "https://cropwatch.unl.edu/harvest-soybeans-13-moisture",
+      "note": "weight lost to over-dry beans, shatter loss"
+    },
+    {
+      "name": "Nebraska Extension CropWatch, How to Estimate Harvest Losses in Soybeans and Corn Fields (October 2023)",
+      "url": "https://cropwatch.unl.edu/2023/how-estimate-harvest-losses-soybeans-and-corn-fields",
+      "note": "3 percent loss guide"
+    },
+    {
+      "name": "Iowa State University Extension, Mark Licht and Zachary Clemens, Corn and Soybean Planting Date Considerations (April 2021)",
+      "url": "https://crops.extension.iastate.edu/post/corn-and-soybean-planting-date-considerations",
+      "note": "gain from early planting"
+    },
+    {
+      "name": "Iowa State University Extension, Palle Pedersen and Jason De Bruin, How many seeds does it really take to get 100,000 plants per acre at harvest? (2007)",
+      "url": "https://crops.extension.iastate.edu/encyclopedia/how-many-seeds-does-it-really-take-get-100000-plants-acre-harvest",
+      "note": "seeding rate and stand"
+    },
+    {
+      "name": "Purdue University, Michael Langemeier, 2026 Purdue Crop Cost and Return Guide (March 2026)",
+      "url": "https://ag.purdue.edu/commercialag/home/paer-article/2026-purdue-crop-cost-and-return-guide",
+      "note": "soybean costs and break-even"
+    },
+    {
+      "name": "DTN Progressive Farmer, Alex Harrell Breaks World Record (August 2024)",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2024/08/13/alex-harrell-breaks-world-record-218",
+      "note": "record yield"
+    },
+    {
+      "name": "USDA AMS Market News, state grain bid reports",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "soybean prices used in the value table"
+    }
+  ],
+  "images": [
+    "soybean-harvest-combine",
+    "soybean-harvest-grain-cart",
+    "soybean-field-harvest"
+  ],
+  "schema": "Article",
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+}

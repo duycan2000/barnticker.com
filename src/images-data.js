@@ -887,5 +887,245 @@ export const IMG = {
 "lic": "Public domain",
 "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_on_field.jpg"
+},
+"corn-planter-in-field": {
+"alt": "Tractor pulling a planter across a field of crop residue in spring",
+"cap": "Corn going in near Keymar, Maryland, late April",
+"topic": "grain_guide",
+"lg": [
+"corn-planter-in-field-1000.webp",
+1000,
+666
+],
+"sm": [
+"corn-planter-in-field-800.webp",
+800,
+533
+],
+"og": [
+"corn-planter-in-field-og.webp",
+1200,
+630
+],
+"by": "USDA / Preston Keres",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:-Plant2020_(20200429-FPAC-Planting-059).jpg"
+},
+"ripe-corn-ear": {
+"alt": "Ripe ear of yellow field corn with dry husks pulled back on the stalk",
+"cap": "Dry ear of feed corn in Montgomery County, Alabama",
+"topic": "grain_guide",
+"lg": [
+"ripe-corn-ear-1200.webp",
+1200,
+800
+],
+"sm": [
+"ripe-corn-ear-800.webp",
+800,
+533
+],
+"og": [
+"ripe-corn-ear-og.webp",
+1200,
+630
+],
+"by": "Alabama Extension",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:CORN_HARVEST_close_up_of_ear_(48980552538).jpg"
+},
+"combine-unloading-corn": {
+"alt": "Green combine with a corn head unloading shelled corn into a truck",
+"cap": "Shelled corn going from the combine to the truck",
+"topic": "grain_guide",
+"lg": [
+"combine-unloading-corn-1200.webp",
+1200,
+814
+],
+"sm": [
+"combine-unloading-corn-800.webp",
+800,
+542
+],
+"og": [
+"combine-unloading-corn-og.webp",
+1200,
+630
+],
+"by": "USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Combine-harvesting-corn.jpg"
+},
+"corn-harvest-combine": {
+"alt": "Red combine with a corn head unloading into a grain cart behind a tractor",
+"cap": "Popcorn harvest near Salem, Indiana",
+"topic": "grain_guide",
+"lg": [
+"corn-harvest-combine-1200.webp",
+1200,
+764
+],
+"sm": [
+"corn-harvest-combine-800.webp",
+800,
+509
+],
+"og": [
+"corn-harvest-combine-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Brandon O'Connor",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Popcorn_Harvest_(20210930-NRCS-BJOC-003).jpg"
+},
+"combine-corn-head": {
+"alt": "Close view of a combine taking dry corn stalks into its corn head",
+"cap": "Corn head taking in rows of dry popcorn in Indiana",
+"topic": "grain_guide",
+"lg": [
+"combine-corn-head-1200.webp",
+1200,
+800
+],
+"sm": [
+"combine-corn-head-800.webp",
+800,
+533
+],
+"og": [
+"combine-corn-head-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Brandon O'Connor",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Popcorn_Harvest_(20210930-NRCS-BJOC-043).jpg"
+},
+"soybean-harvest-combine": {
+"alt": "Combine cutting ripe brown soybeans under a blue sky",
+"cap": "Soybean harvest in Brownsburg, Indiana",
+"topic": "grain_guide",
+"lg": [
+"soybean-harvest-combine-1200.webp",
+1200,
+800
+],
+"sm": [
+"soybean-harvest-combine-800.webp",
+800,
+533
+],
+"og": [
+"soybean-harvest-combine-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Brandon O'Connor",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323652).jpg"
+},
+"soybean-harvest-grain-cart": {
+"alt": "Combine unloading soybeans into a grain cart beside standing beans",
+"cap": "Unloading soybeans on the go in Brownsburg, Indiana",
+"topic": "grain_guide",
+"lg": [
+"soybean-harvest-grain-cart-1200.webp",
+1200,
+800
+],
+"sm": [
+"soybean-harvest-grain-cart-800.webp",
+800,
+533
+],
+"og": [
+"soybean-harvest-grain-cart-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Brandon O'Connor",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52491278470).jpg"
+},
+"wheat-field-combine-indiana": {
+"alt": "Combine working along the edge of a ripe wheat field",
+"cap": "Wheat harvest in Brownsburg, Indiana, late June",
+"topic": "grain_guide",
+"lg": [
+"wheat-field-combine-indiana-1200.webp",
+1200,
+801
+],
+"sm": [
+"wheat-field-combine-indiana-800.webp",
+800,
+534
+],
+"og": [
+"wheat-field-combine-indiana-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Carly Whitmore",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Indiana_Wheat_Harvest_(20210628-NRCS-CSW-004).jpg"
+},
+"combine-cutting-wheat": {
+"alt": "Combine cutting ripe wheat with a wide header below a mountain slope",
+"cap": "Late August wheat harvest near the Ruby Reservoir in Montana",
+"topic": "grain_guide",
+"lg": [
+"combine-cutting-wheat-1200.webp",
+1200,
+800
+],
+"sm": [
+"combine-cutting-wheat-800.webp",
+800,
+533
+],
+"og": [
+"combine-cutting-wheat-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Lance Cheung",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Harvest_(20190828-NRCS-LSC-1109).jpg"
+},
+"truck-unloading-grain-elevator": {
+"alt": "Semi truck tipped up on a platform to dump grain beside storage bins",
+"cap": "Dump platform at a rice elevator in Jonesboro, Arkansas",
+"topic": "grain_guide",
+"lg": [
+"truck-unloading-grain-elevator-1200.webp",
+1200,
+800
+],
+"sm": [
+"truck-unloading-grain-elevator-800.webp",
+800,
+533
+],
+"og": [
+"truck-unloading-grain-elevator-og.webp",
+1200,
+630
+],
+"by": "USDA / Bill Tarpenning",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:TRANSPORTATION_(20120106-OC-AMW-0789).jpg"
 }
 };

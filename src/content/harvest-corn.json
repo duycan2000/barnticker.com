@@ -1,0 +1,160 @@
+{
+  "path": "/learn/grain-prices/when-to-harvest-corn/",
+  "kind": "article",
+  "kw": "when to harvest corn",
+  "title": "When to Harvest Corn: Moisture, Signs and Dates by State",
+  "desc": "When to harvest corn: start field corn near 25% moisture and finish before 20%. How to tell it is ready, USDA dates by state, drying math and sweet corn.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "When to harvest corn",
+      "/learn/grain-prices/when-to-harvest-corn/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "When to harvest corn",
+  "em": "Moisture, signs and dates",
+  "h1plain": "When to harvest corn Moisture, signs and dates",
+  "lede": "When to harvest corn depends on which corn you have. Field corn is mature at about 30 to 35 percent kernel moisture, and most growers start combining around 25 percent and try to finish before it falls under 20. Sweet corn is picked much earlier, about 18 to 24 days after the silks show. This guide covers both, with USDA harvest dates by state and the cost of waiting.",
+  "upd": [
+    "Updated <b>Dec 22, 2026</b>",
+    "Dates from USDA NASS, advice from extension",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "When to harvest corn: the short answer",
+      "html": "<div class=\"prose\"><p>Wisconsin's corn agronomy program recommends starting at about <a href=\"https://corn.agronomy.wisc.edu/Management/L032.aspx\" target=\"_blank\" rel=\"noopener\">24 to 25 percent grain moisture</a> for corn that will be dried and stored. Below 20 percent the drying bill shrinks, but losses in the field grow. Purdue's January 2026 write-up says much the same: <a href=\"https://ag.purdue.edu/news/department/agry/kernel-news/2026/01/importance-of-corn-harvest-timing-potential-impacts-kernel-dry-weight.html\" target=\"_blank\" rel=\"noopener\">harvest before moisture drops below about 20 percent</a>, sooner if stalks are weak.</p></div><div class=\"tbl\"><table><thead><tr><th>Kernel moisture</th><th>What it means</th><th>What to do</th></tr></thead><tbody><tr><td>30 to 35%</td><td>Mature, black layer formed</td><td>Scout stalks, get bins ready</td></tr><tr><td>25 to 26%</td><td>Shells well in the combine</td><td>Start with the weakest fields</td></tr><tr><td>20 to 23%</td><td>Test weight has leveled off</td><td>Main harvest window</td></tr><tr><td>15.5%</td><td>Market standard for a bushel</td><td>No shrink or drying dock</td></tr><tr><td>Under 15%</td><td>Dry but standing at risk</td><td>Finish quickly, expect more loss on the ground</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "ready",
+      "title": "How to know when corn is ready to harvest",
+      "html": "<div class=\"prose\"><p>Look at the kernel, not the leaves. Brown, papery husks mean the plant is shutting down, but they do not tell you the moisture.</p></div><div class=\"prose\"><ol><li><b>Find the black layer.</b> Break a kernel from the middle of the ear and scrape its tip. A thin dark line means the plant has stopped filling it. The corn is mature, at roughly 30 to 35 percent moisture.</li><li><b>Count from silking.</b> Purdue says maturity usually comes 55 to 65 days after silks appear. If silks showed on July 15, look for black layer from about September 8 to 18.</li><li><b>Test the moisture.</b> Shell ears from several spots, not the edge rows, and run them through a meter. An elevator will often test a sample for you.</li><li><b>Push the stalks.</b> Push plants sideways at chest height as you walk a row. If many fold instead of springing back, move that field to the front of the line.</li></ol></div>"
+    },
+    {
+      "id": "dry-down",
+      "title": "How fast corn dries in the field",
+      "html": "<div class=\"prose\"><p>Iowa State gives typical field drying of <a href=\"https://crops.extension.iastate.edu/encyclopedia/how-fast-can-corn-dry-down\" target=\"_blank\" rel=\"noopener\">0.4 to 0.8 percent moisture a day</a>, up to about 1 percent on good days. Purdue uses about half a point a day as an average. Wisconsin sees it slow to between half and three quarters of a point by early to mid October.</p></div><div class=\"tbl\"><table><thead><tr><th>From 30% down to</th><th>At 0.4 a day</th><th>At 0.6 a day</th><th>At 0.8 a day</th></tr></thead><tbody><tr><td>25%</td><td>13 days</td><td>8 days</td><td>6 days</td></tr><tr><td>20%</td><td>25 days</td><td>17 days</td><td>13 days</td></tr><tr><td>15.5%</td><td>36 days</td><td>24 days</td><td>18 days</td></tr></tbody></table></div><div class=\"prose\"><p>That is why planting date matters in fall. Corn that matures in early September dries in warm weather. Corn that matures in October may never get to 15 percent on the stalk in a northern state.</p></div>"
+    },
+    {
+      "id": "dates",
+      "title": "When corn is harvested by state",
+      "html": "<div class=\"prose\"><p>Usual harvest dates for corn for grain, from USDA. Begin is about 5 percent cut, most active is 15 to 85 percent, end is about 95 percent.</p></div><div class=\"tbl\"><table><thead><tr><th>State</th><th>Begin</th><th>Most active</th><th>End</th></tr></thead><tbody><tr><td>Texas</td><td>Jul 18</td><td>Aug 1 to Oct 11</td><td>Nov 8</td></tr><tr><td>Georgia</td><td>Aug 6</td><td>Aug 16 to Sep 22</td><td>Oct 7</td></tr><tr><td>North Carolina</td><td>Aug 25</td><td>Sep 10 to Oct 10</td><td>Nov 1</td></tr><tr><td>Tennessee</td><td>Aug 25</td><td>Sep 1 to Oct 10</td><td>Oct 30</td></tr><tr><td>Missouri</td><td>Aug 29</td><td>Sep 8 to Nov 3</td><td>Dec 22</td></tr><tr><td>Kansas</td><td>Sep 1</td><td>Sep 10 to Oct 25</td><td>Nov 10</td></tr><tr><td>Illinois</td><td>Sep 14</td><td>Sep 23 to Nov 5</td><td>Nov 20</td></tr><tr><td>Indiana</td><td>Sep 15</td><td>Oct 1 to Nov 10</td><td>Nov 25</td></tr><tr><td>Nebraska</td><td>Sep 18</td><td>Oct 4 to Nov 10</td><td>Nov 20</td></tr><tr><td>Iowa</td><td>Sep 21</td><td>Oct 5 to Nov 9</td><td>Nov 21</td></tr><tr><td>South Dakota</td><td>Sep 24</td><td>Oct 6 to Nov 16</td><td>Dec 3</td></tr><tr><td>Minnesota</td><td>Sep 27</td><td>Oct 8 to Nov 8</td><td>Nov 23</td></tr><tr><td>Ohio</td><td>Sep 27</td><td>Oct 11 to Nov 20</td><td>Dec 1</td></tr><tr><td>North Dakota</td><td>Sep 28</td><td>Oct 8 to Nov 19</td><td>Dec 6</td></tr><tr><td>Wisconsin</td><td>Oct 2</td><td>Oct 14 to Nov 17</td><td>Nov 28</td></tr></tbody></table></div><div class=\"prose\"><p>Source: <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/vm40xr56k/dv13zw65p/z603r1055/planting-10-29-2010.txt\" target=\"_blank\" rel=\"noopener\">USDA NASS usual planting and harvesting dates</a>, October 2010. A warm fall can pull these a week or two earlier.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "Harvest wet and dry it, or wait?",
+      "html": "<div class=\"prose\"><p>Wet corn costs you twice: the dryer, and the water that leaves. South Dakota State works it out as <a href=\"https://extension.sdstate.edu/corn-grain-moisture-discount-why-and-how-much\" target=\"_blank\" rel=\"noopener\">11.24 percent moisture shrink</a> going from 25 to 15.5 percent. Take a load of 56,000 lb, which is 1,000 bushels by weight:</p></div><div class=\"tbl\"><table><thead><tr><th>Load tested at</th><th>Bushels at 15.5%</th><th>Shrink</th></tr></thead><tbody><tr><td>25%</td><td>888</td><td>11.2%</td></tr><tr><td>22%</td><td>923</td><td>7.7%</td></tr><tr><td>20%</td><td>947</td><td>5.3%</td></tr><tr><td>18%</td><td>970</td><td>3.0%</td></tr><tr><td>15.5%</td><td>1,000</td><td>0%</td></tr></tbody></table></div><div class=\"prose\"><p>Shrink is not lost corn. It is water you were never going to be paid for. The real cost of wet corn is drying and handling. North Carolina State put drying from 25 percent at <a href=\"https://corn.ces.ncsu.edu/2018/08/harvesting-corn-what-grain-moisture-should-i-harvest-corn-at/\" target=\"_blank\" rel=\"noopener\">about $0.50 a bushel</a> for propane and power, and points out that with $4.00 corn this equals losing 12.5 percent of the crop.</p><p>So compare the two. On 200 bushel corn, 50 cents of drying is $100 an acre. Waiting pays while field losses stay well below that, and stops paying the week a windstorm flattens the field. Prices move the answer too: Iowa elevators averaged {{iaCorn}} on {{iaGrainDate}}.</p></div>"
+    },
+    {
+      "id": "losses",
+      "title": "Check what you leave on the ground",
+      "html": "<div class=\"prose\"><p>Two rules of thumb work in any field. <a href=\"https://cropwatch.unl.edu/2023/how-estimate-harvest-losses-soybeans-and-corn-fields\" target=\"_blank\" rel=\"noopener\">Two kernels per square foot</a> equal one bushel an acre. One normal ear in a hundredth of an acre, which is 436 square feet, is also about one bushel an acre. Nebraska Extension calls total losses of 2 to 4 percent common.</p><p>Ohio State traces about <a href=\"https://agcrops.osu.edu/newsletter/corn-newsletter/2021-33/minimizing-corn-harvest-losses-combine\" target=\"_blank\" rel=\"noopener\">66 percent of machine losses</a> in corn to the header. That means deck plates, gathering chain speed and ground speed deserve attention before you touch the sieves.</p></div>"
+    },
+    {
+      "id": "how",
+      "title": "How is corn harvested?",
+      "html": "<div class=\"prose\"><p>Field corn is harvested with a combine wearing a corn head. The machine does the whole job in one pass:</p></div><div class=\"prose\"><ol><li>Snouts on the corn head guide each row between a pair of rolls. The rolls pull the stalk down.</li><li>Deck plates above the rolls are set too narrow for the ear, so it snaps off and rides gathering chains to an auger.</li><li>The ears go up to a rotor or cylinder, which rubs kernels off the cob against a curved grate called the concave.</li><li>Sieves and a fan separate kernels from cob and husk.</li><li>Clean corn fills the tank, then an auger unloads it to a cart or truck. Stalks, cobs and husks go back on the field.</li></ol></div><div class=\"prose\"><p>From there it goes to a farm bin and dryer, a feedlot, an ethanol plant or a <a href=\"/learn/grain-prices/what-is-a-grain-elevator/\">grain elevator</a>. Corn cut for silage is a separate harvest: the whole plant is chopped while still green.</p></div>"
+    },
+    {
+      "id": "sweet-corn",
+      "title": "When to pick sweet corn",
+      "html": "<div class=\"prose\"><p>Sweet corn is eaten immature, so forget the moisture meter. <a href=\"https://extension.umn.edu/vegetables/growing-sweet-corn\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> says ears are usually ready 18 to 24 days after the first silks show. The silks will be dry and brown, and kernels in the middle of the ear will be full.</p><p>Pop a kernel with your thumbnail. Milky juice means pick it now. Clear juice means wait a couple of days. Standard sugary types lose sweetness fast, so pick them the day you eat them. Supersweet types hold for about a week in the refrigerator.</p><p>To pick, hold the stalk, pull the ear down, twist and snap it off.</p></div>"
+    },
+    {
+      "id": "storage",
+      "title": "How dry corn has to be to store",
+      "html": "<div class=\"prose\"><p>South Dakota State's guide: <a href=\"https://extension.sdstate.edu/corn-grain-moisture-discount-why-and-how-much\" target=\"_blank\" rel=\"noopener\">15.5 percent for up to six months, 14 percent for up to a year, 13 percent for longer</a>. Corn going straight to the elevator is priced at 15.5 percent in most places, and wetter loads are shrunk or docked.</p><p>Before you haul, compare bids on <a href=\"/grain-prices/corn/\">corn prices by state</a> and check your own yield against the <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">average bushels of corn per acre</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What month is corn harvested?",
+      "Mostly September through November. Texas and Georgia begin in July and August, while Iowa, Illinois and Nebraska do most of their combining in October."
+    ],
+    [
+      "How do you know when corn is ready to harvest?",
+      "For field corn, find the black layer at the kernel tip, then test moisture and start near 25 percent. For sweet corn, look for brown silks and milky juice in the kernels."
+    ],
+    [
+      "Why do farmers leave corn standing until it is brown?",
+      "To let it dry for free. Mature corn holds 30 percent water or more, and every point it loses in the field is a point the dryer does not have to remove."
+    ],
+    [
+      "Can you harvest corn at 15 percent moisture?",
+      "Yes, and there is no drying bill. The risk is what happened while you waited: dropped ears, broken stalks and shelling at the header."
+    ],
+    [
+      "How many days from planting to harvest?",
+      "It depends on the hybrid and the heat. USDA dates show about five to six months between the middle of planting and the middle of harvest in Iowa."
+    ]
+  ],
+  "faqTitle": "Corn harvest questions",
+  "sources": [
+    {
+      "name": "Wisconsin Corn Agronomy, Grain Harvesting (updated March 2016)",
+      "url": "https://corn.agronomy.wisc.edu/Management/L032.aspx",
+      "note": "24 to 25 percent starting point, October drying rates"
+    },
+    {
+      "name": "Purdue University, Evan Cohagen and Dan Quinn, Importance of Corn Harvest Timing (January 2026)",
+      "url": "https://ag.purdue.edu/news/department/agry/kernel-news/2026/01/importance-of-corn-harvest-timing-potential-impacts-kernel-dry-weight.html",
+      "note": "maturity 55 to 65 days after silking, 20 percent guide, half a point a day"
+    },
+    {
+      "name": "Iowa State University Extension, Roger Elmore and Lori Abendroth, How Fast Can Corn Dry Down? (September 2007)",
+      "url": "https://crops.extension.iastate.edu/encyclopedia/how-fast-can-corn-dry-down",
+      "note": "0.4 to 0.8 percent a day"
+    },
+    {
+      "name": "USDA NASS, Field Crops: Usual Planting and Harvesting Dates (October 2010)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/vm40xr56k/dv13zw65p/z603r1055/planting-10-29-2010.txt",
+      "note": "harvest dates by state"
+    },
+    {
+      "name": "South Dakota State University Extension, David Karki, Corn Grain Moisture Discount (August 2020)",
+      "url": "https://extension.sdstate.edu/corn-grain-moisture-discount-why-and-how-much",
+      "note": "moisture shrink and storage moisture"
+    },
+    {
+      "name": "NC State Extension, Ron Heiniger, Harvesting Corn: What Grain Moisture Should I Harvest Corn At? (updated August 2026)",
+      "url": "https://corn.ces.ncsu.edu/2018/08/harvesting-corn-what-grain-moisture-should-i-harvest-corn-at/",
+      "note": "drying cost and its yield equivalent"
+    },
+    {
+      "name": "Ohio State University Extension, Jason Hartschuh and Elizabeth Hawkins, Minimizing Corn Harvest Losses in the Combine (2021)",
+      "url": "https://agcrops.osu.edu/newsletter/corn-newsletter/2021-33/minimizing-corn-harvest-losses-combine",
+      "note": "header share of losses"
+    },
+    {
+      "name": "Nebraska Extension CropWatch, How to Estimate Harvest Losses in Soybeans and Corn Fields (October 2023)",
+      "url": "https://cropwatch.unl.edu/2023/how-estimate-harvest-losses-soybeans-and-corn-fields",
+      "note": "kernels and ears per bushel, normal loss"
+    },
+    {
+      "name": "University of Minnesota Extension, Growing Sweet Corn (reviewed 2026)",
+      "url": "https://extension.umn.edu/vegetables/growing-sweet-corn",
+      "note": "when sweet corn is ready"
+    }
+  ],
+  "images": [
+    "ripe-corn-ear",
+    "corn-harvest-combine",
+    "combine-corn-head"
+  ],
+  "schema": "Article",
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+}

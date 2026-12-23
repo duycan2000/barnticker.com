@@ -1,0 +1,130 @@
+{
+  "path": "/learn/cattle-prices/class-3-milk-price/",
+  "kind": "article",
+  "kw": "class 3 milk price",
+  "title": "Class 3 Milk Price: Latest USDA Number and Formula",
+  "desc": "The Class 3 milk price was $17.75 per hundredweight in November 2026. See each month since 2022, the USDA formula step by step, and what moves your milk check.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Class 3 milk price",
+      "/learn/cattle-prices/class-3-milk-price/"
+    ]
+  ],
+  "kick": "MILK PRICES GUIDE",
+  "h1": "Class 3 milk price",
+  "em": "this month, history and how USDA sets it",
+  "h1plain": "Class 3 milk price this month, history and how USDA sets it",
+  "lede": "The Class 3 milk price for November 2026 is $17.75 per hundredweight, up $2.59 from October and 57 cents above a year ago. USDA writes it as Class III. It is the minimum value of milk used for hard cheese, and it is worked out from cheese, butter and dry whey prices. Below are five years of prices and the full formula with real numbers in it.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Based on the USDA report of Dec 2, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "latest",
+      "title": "Class 3 milk price and the other classes",
+      "html": "<div class=\"prose\"><p>USDA prices milk by what it becomes. <a href=\"https://www.ams.usda.gov/mnreports/DYMClassPrices.pdf\" target=\"_blank\" rel=\"noopener\">The announcement of December 2, 2026</a> set these prices for November, per 100 lb of milk at 3.5 percent butterfat:</p></div><div class=\"tbl\"><table><thead><tr><th>Class</th><th>Used for</th><th>November 2026</th><th>October 2026</th></tr></thead><tbody><tr><td>Class I (base)</td><td>Milk for drinking</td><td>$20.27</td><td>$18.88</td></tr><tr><td>Class II</td><td>Ice cream, yogurt, cottage cheese, cream</td><td>$20.88</td><td>$19.15</td></tr><tr><td>Class III</td><td>Hard cheese and whey</td><td>$17.75</td><td>$15.16</td></tr><tr><td>Class IV</td><td>Butter and dry milk</td><td>$20.93</td><td>$20.54</td></tr></tbody></table></div><div class=\"prose\"><p>Class IV is $3.18 above Class III. A gap that size matters. Milk handlers can choose not to pool milk when its class is worth more than the average, and that changes the check of everyone left in the pool.</p><p>The December price comes out in early January 2027.</p></div>"
+    },
+    {
+      "id": "history",
+      "title": "Class III price history by month",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Month</th><th>2026</th><th>2025</th><th>2024</th><th>2023</th><th>2022</th></tr></thead><tbody><tr><td>Jan</td><td>$14.59</td><td>$20.34</td><td>$15.17</td><td>$19.43</td><td>$20.38</td></tr><tr><td>Feb</td><td>$14.94</td><td>$20.18</td><td>$16.08</td><td>$17.78</td><td>$20.91</td></tr><tr><td>Mar</td><td>$16.16</td><td>$18.62</td><td>$16.34</td><td>$18.10</td><td>$22.45</td></tr><tr><td>Apr</td><td>$16.82</td><td>$17.48</td><td>$15.50</td><td>$18.52</td><td>$24.42</td></tr><tr><td>May</td><td>$16.92</td><td>$18.57</td><td>$18.55</td><td>$16.11</td><td>$25.21</td></tr><tr><td>Jun</td><td>$15.98</td><td>$18.82</td><td>$19.87</td><td>$14.91</td><td>$24.33</td></tr><tr><td>Jul</td><td>$15.52</td><td>$17.32</td><td>$19.79</td><td>$13.77</td><td>$22.52</td></tr><tr><td>Aug</td><td>$16.64</td><td>$17.24</td><td>$20.66</td><td>$17.19</td><td>$20.10</td></tr><tr><td>Sep</td><td>$16.04</td><td>$17.59</td><td>$23.34</td><td>$18.39</td><td>$19.82</td></tr><tr><td>Oct</td><td>$15.16</td><td>$16.91</td><td>$22.85</td><td>$16.64</td><td>$21.81</td></tr><tr><td>Nov</td><td>$17.75</td><td>$17.18</td><td>$19.95</td><td>$17.15</td><td>$21.01</td></tr><tr><td>Dec</td><td>–</td><td>$15.86</td><td>$18.62</td><td>$16.04</td><td>$20.50</td></tr><tr><td>Average</td><td>$16.05</td><td>$18.01</td><td>$18.89</td><td>$17.00</td><td>$21.95</td></tr></tbody></table></div><div class=\"prose\"><p>Monthly prices are USDA figures as <a href=\"https://cheesereporter.com/prices/milk/\" target=\"_blank\" rel=\"noopener\">listed by Cheese Reporter</a>; we worked out the averages, and 2026 covers eleven months. The high in this table is $25.21 in May 2022. The low is $13.77 in July 2023. That is a drop of $11.44 in 14 months.</p><p>The average so far in 2026 is $16.05, which is $1.96 below 2025 and $5.91 below 2022. November was the best month of the year.</p></div>"
+    },
+    {
+      "id": "formula",
+      "title": "How the Class 3 milk price is calculated",
+      "html": "<div class=\"prose\"><p>USDA surveys what manufacturers were paid for butter, block cheddar and dry whey. From each it takes off a make allowance, which is a fixed cost of turning milk into the product. The rest is the value of the fat, protein and other solids in the milk. The current allowances took effect in June 2025.</p><p>Here is November 2026, worked through with the survey prices:</p></div><div class=\"tbl\"><table><thead><tr><th>Step</th><th>Formula</th><th>November 2026</th></tr></thead><tbody><tr><td>1. Butterfat, per lb</td><td>(butter − 0.2272) × 1.211</td><td>(1.3387 − 0.2272) × 1.211 = $1.3460</td></tr><tr><td>2. Protein, per lb</td><td>(cheese − 0.2519) × 1.383, plus [(cheese − 0.2519) × 1.589 − butterfat × 0.91] × 1.17</td><td>cheese at 1.6773 gives $3.1882</td></tr><tr><td>3. Other solids, per lb</td><td>(dry whey − 0.2668) × 1.03</td><td>(0.7510 − 0.2668) × 1.03 = $0.4987</td></tr><tr><td>4. Skim milk, per cwt</td><td>protein × 3.3 + other solids × 6.0</td><td>$13.51</td></tr><tr><td>5. Class III, per cwt</td><td>skim × 0.965 + butterfat × 3.5</td><td>$17.75</td></tr></tbody></table></div><div class=\"prose\"><p>The result matches the published price. The same factors appear in <a href=\"https://www.ams.usda.gov/sites/default/files/media/ClassIIIworksheetDec2025.pdf\" target=\"_blank\" rel=\"noopener\">USDA’s Class III worksheet</a>, so you can put in new butter, cheese and whey prices and get next month's figure close to right before it is announced.</p></div>"
+    },
+    {
+      "id": "moves",
+      "title": "What moves the price most",
+      "html": "<div class=\"prose\"><p>Run the formula with one input changed at a time and the answer is clear. We did that:</p></div><div class=\"tbl\"><table><thead><tr><th>If this rises 1 cent per lb</th><th>Class III changes by</th></tr></thead><tbody><tr><td>Cheese</td><td>about 10 cents per cwt</td></tr><tr><td>Dry whey</td><td>about 6 cents per cwt</td></tr><tr><td>Butter</td><td>almost nothing</td></tr></tbody></table></div><div class=\"prose\"><p>Butter surprises people. A higher butter price lifts the value of fat, but the protein formula then subtracts nearly the same amount. The two cancel out. So Class III is really a cheese and whey price.</p><p>The table below holds butter at November's average and tries different cheese and whey prices.</p></div><div class=\"tbl\"><table><thead><tr><th>Cheese, per lb</th><th>Class III with whey at $0.75</th><th>Class III with whey at $0.50</th></tr></thead><tbody><tr><td>$1.50</td><td>$15.92</td><td>$14.42</td></tr><tr><td>$1.60</td><td>$16.95</td><td>$15.46</td></tr><tr><td>$1.70</td><td>$17.99</td><td>$16.49</td></tr><tr><td>$1.80</td><td>$19.02</td><td>$17.52</td></tr><tr><td>$1.90</td><td>$20.05</td><td>$18.55</td></tr><tr><td>$2.00</td><td>$21.08</td><td>$19.59</td></tr></tbody></table></div><div class=\"prose\"><p>Find the current cheese and whey averages in USDA's weekly dairy product sales report, pick the closest row, and you have a fair guess at where the month is heading. Whey deserves more notice than it gets. A 25 cent swing in whey is worth $1.50 per hundredweight.</p><p>November shows how fast it can move. The cheese average rose to $1.6773, protein went from about $2.40 to $3.19 a pound, and Class III jumped even though butterfat slipped 3 cents.</p></div>"
+    },
+    {
+      "id": "check",
+      "title": "Why your milk check does not say $17.75",
+      "html": "<div class=\"prose\"><p>Class III is a building block, not a pay price. Several things sit between it and the check. Two farms in the same county can be paid $2 apart in the same month and both be paid correctly:</p></div><div class=\"prose\"><ul><li><b>Your components.</b> The class price assumes 3.5 percent butterfat and about 3.2 percent protein. Many herds test well above that and are paid for the extra pounds.</li><li><b>The pool.</b> In most federal orders, farms share the value of all four classes. The difference between that blend and Class III shows up as the producer price differential, or PPD. It can be negative.</li><li><b>Milk quality.</b> A low somatic cell count earns a small bonus in some orders. The November rate was 0.084 cents for each 1,000 cells.</li><li><b>Deductions.</b> Hauling, co-op dues, promotion and any market adjustment come off.</li></ul></div>"
+    },
+    {
+      "id": "all-milk",
+      "title": "All-milk prices by state",
+      "html": "<div class=\"prose\"><p>The all-milk price is closer to what farms receive before deductions. <a href=\"https://agsist.com/milk-prices\" target=\"_blank\" rel=\"noopener\">USDA put it at $20.00</a> for the US in October 2026. By state, per cwt:</p></div><div class=\"tbl\"><table><thead><tr><th>State</th><th>October 2026</th></tr></thead><tbody><tr><td>Georgia</td><td>$25.60</td></tr><tr><td>Florida</td><td>$25.10</td></tr><tr><td>Virginia</td><td>$24.80</td></tr><tr><td>Indiana</td><td>$21.60</td></tr><tr><td>Ohio</td><td>$21.60</td></tr><tr><td>Vermont</td><td>$21.20</td></tr><tr><td>Washington</td><td>$21.20</td></tr><tr><td>New York</td><td>$21.10</td></tr><tr><td>California</td><td>$21.00</td></tr><tr><td>Idaho</td><td>$20.90</td></tr><tr><td>Pennsylvania</td><td>$20.70</td></tr><tr><td>Utah</td><td>$20.50</td></tr><tr><td>Texas</td><td>$20.10</td></tr><tr><td>Arizona</td><td>$20.00</td></tr><tr><td>Oregon</td><td>$20.00</td></tr><tr><td>Illinois</td><td>$19.40</td></tr><tr><td>Michigan</td><td>$19.20</td></tr><tr><td>Minnesota</td><td>$19.10</td></tr><tr><td>Colorado</td><td>$18.90</td></tr><tr><td>South Dakota</td><td>$18.40</td></tr><tr><td>Iowa</td><td>$18.30</td></tr><tr><td>New Mexico</td><td>$18.10</td></tr><tr><td>Wisconsin</td><td>$17.80</td></tr><tr><td>Kansas</td><td>$17.60</td></tr></tbody></table></div><div class=\"prose\"><p>The Southeast is at the top because it is short of milk and most of it is sold for drinking. Wisconsin is near the bottom because most of its milk goes into cheese, which ties it to Class III. In October that class was only $15.16.</p></div>"
+    },
+    {
+      "id": "use",
+      "title": "How a dairy can use this number",
+      "html": "<div class=\"prose\"><ol><li>Work out your breakeven per cwt. Add up feed, labor, repairs, interest and family living, then divide by the hundredweight you ship.</li><li>Compare it with your own mailbox price over the last 12 months, not with Class III. Note the usual gap between the two.</li><li>When Class III moves, apply that gap to guess your next check. Farms that ship mostly to bottling plants should follow Class I in the same way, since their check tracks that price more closely.</li><li>Ask your co-op or a dairy economist about Dairy Margin Coverage and other price protection before you need it.</li></ol></div><div class=\"prose\"><p>Cull cows and bull calves are part of the income too, and both have brought strong money. See <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is worth</a> and <a href=\"/livestock-auctions/\">this week’s sale barn reports</a>. For the price at the store, read <a href=\"/learn/cattle-prices/gallon-of-milk-price/\">gallon of milk price</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is the Class 3 milk price today?",
+      "The latest is $17.75 per hundredweight for November 2026, announced on December 2. USDA sets it once a month, so it does not change from day to day."
+    ],
+    [
+      "What is Class III milk used for?",
+      "Hard cheeses such as cheddar, plus cream cheese and the whey left over from making them."
+    ],
+    [
+      "What is the difference between Class III and Class IV milk?",
+      "Class III is valued from cheese and whey, Class IV from butter and nonfat dry milk. In November 2026 Class IV was worth $3.18 more per hundredweight."
+    ],
+    [
+      "How much is that per gallon?",
+      "Divide by 11.63, the gallons in 100 lb. At $17.75 it is about $1.53 a gallon."
+    ],
+    [
+      "When is the next Class III price announced?",
+      "USDA normally releases it in the first days of the following month. The December 2026 price is due in early January 2027."
+    ]
+  ],
+  "faqTitle": "Questions about Class III milk",
+  "sources": [
+    {
+      "name": "USDA AMS, Announcement of Class and Component Prices (December 2, 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/DYMClassPrices.pdf",
+      "note": "November prices, product averages and formulas"
+    },
+    {
+      "name": "USDA AMS, Class III worksheet",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/ClassIIIworksheetDec2025.pdf",
+      "note": "make allowances and yield factors"
+    },
+    {
+      "name": "Cheese Reporter, milk price history",
+      "url": "https://cheesereporter.com/prices/milk/",
+      "note": "monthly Class III prices, 2022 to 2026"
+    },
+    {
+      "name": "Progressive Dairy, November class prices",
+      "url": "https://www.agproud.com/articles/64528-milk-prices-climb-in-november-class-reports",
+      "note": "month and year comparisons"
+    },
+    {
+      "name": "AgSist, milk prices",
+      "url": "https://agsist.com/milk-prices",
+      "note": "USDA all-milk prices by state, October 2026"
+    }
+  ],
+  "images": [
+    "dairy-cows-milking",
+    "holstein-dairy-cows",
+    "milk-gallons-store"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

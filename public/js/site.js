@@ -78,6 +78,23 @@
  const bw=$('bw');
  if(bw){const f=()=>{const dia=num('b-dia',0),wid=num('b-wid',0),den=num('b-den',0),vol=Math.PI*Math.pow(dia/2,2)*wid;
    $('b-vol').textContent=int(vol)+' cu ft';$('b-out').textContent=int(vol*den)+' lb';};bw.addEventListener('input',f);noSubmit(bw);f();}
+ /* corn yield from ear counts */
+ const yc=$('ycalc');
+ if(yc){const f=()=>{const sp=num('y-sp',30),e=num('y-ears',0),k=num('y-rows',0)*num('y-kern',0),z=num('y-size',85),y=e*k/z,L=522.72/sp;
+   let ft=Math.floor(L),inch=Math.round((L-ft)*12);if(inch===12){ft++;inch=0}
+   $('y-len').textContent=ft+' ft '+inch+' in';$('y-kpe').textContent=int(k);$('y-lo').textContent=int(e*k/95)+' bu';$('y-hi').textContent=int(e*k/75)+' bu';
+   $('y-val').textContent='$'+int(y*num('y-price',0));$('y-out').textContent=int(y)+' bu';};yc.addEventListener('input',f);noSubmit(yc);f();}
+ /* soybean yield from pod counts */
+ const sy=$('sycalc');
+ if(sy){const f=()=>{const n=num('s-pods',0)*num('s-seeds',0);$('s-lo').textContent=(n/21).toFixed(1)+' bu';$('s-hi').textContent=(n/15).toFixed(1)+' bu';$('s-out').textContent=(n/num('s-size',18)).toFixed(1)+' bu';};
+  sy.addEventListener('input',f);noSubmit(sy);f();}
+ /* growing degree days (temperatures may be below zero, so not num()) */
+ const gd=$('gdcalc');
+ if(gd){const f=()=>{const [b,u]=$('g-crop').value.split('|').map(Number),t=id=>parseFloat($(id).value),clip=v=>Math.min(Math.max(v,b),u),hi=t('g-hi'),lo=t('g-lo'),ok=isFinite(hi)&&isFinite(lo)&&hi>=lo;
+   const h=clip(hi),l=clip(lo),g=ok?(h+l)/2-b:0,one=n=>n.toLocaleString('en-US',{maximumFractionDigits:1});
+   $('g-uh').textContent=ok?one(h)+'°F':'–';$('g-ul').textContent=ok?one(l)+'°F':'–';$('g-day').textContent=ok?one(g):'–';
+   $('g-need').textContent=g>0?int(Math.ceil(num('g-goal',0)/g)):'–';$('g-out').textContent=ok?one(g*Math.round(num('g-days',0))):'–';};
+  gd.addEventListener('input',f);noSubmit(gd);f();}
  /* demo forms */
  $$('form[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Template only: nothing was sent.';}));
 })();

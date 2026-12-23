@@ -10,7 +10,7 @@ const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livesto
 // Guides that fit each kind of data page. A page shows three of its pool.
 const CATTLE = [
   [C + "how-to-read-cattle-market-report/", A + "how-do-cattle-auctions-work/", C + "cattle-price-calculator/", C + "what-is-a-cull-cow/"],
-  [C + "why-are-cattle-prices-so-high/", C + "when-will-cattle-prices-go-down/", C + "cattle-price-forecast-2026/", C + "how-many-beef-cattle-are-in-the-us/"],
+  [C + "why-are-cattle-prices-so-high/", C + "when-will-cattle-prices-go-down/", C + "cattle-price-forecast-2026/", C + "how-many-beef-cattle-are-in-the-us/", C + "cattle-on-feed-report/"],
   [C + "when-is-calving-season-for-cows/", C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/", C + "what-type-of-cattle-is-used-for-beef/", C + "when-does-a-cow-come-in-heat-after-calving/", C + "are-longhorn-cattle-good-for-beef/", C + "scours-in-calves/", H + "when-to-stop-feeding-hay-to-cattle/"],
 ];
 const HAY = [
@@ -19,30 +19,38 @@ const HAY = [
   [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
 ];
 const GRAIN = [
-  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/"],
-  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/"],
+  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", G + "fertilizer-prices/"],
+  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", G + "corn-yield-calculator/", G + "growing-degree-days-calculator/", G + "what-is-a-combine-harvester/", G + "urea-fertilizer/"],
   [C + "what-is-cattle-feeding/", C + "what-to-feed-calves-to-gain-weight/", C + "why-are-cattle-prices-so-high/"],
 ];
 const SHEEP = [[S + "how-much-does-a-goat-cost/", S + "lamb-price-per-pound/"], [S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/", H + "can-goats-eat-alfalfa-hay/"]];
 
 // Hand-picked next reads for each guide, by subject.
 const NEXT = {
+  [C + "gallon-of-milk-price/"]: [C + "class-3-milk-price/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "what-happens-to-dairy-cows-calves/"],
+  [C + "class-3-milk-price/"]: [C + "gallon-of-milk-price/", C + "what-is-a-cull-cow/", G + "corn-price-forecast/"],
+  [C + "cattle-on-feed-report/"]: [C + "how-to-read-cattle-market-report/", C + "cattle-price-forecast-2026/", C + "what-is-cattle-feeding/"],
+  [G + "fertilizer-prices/"]: [G + "urea-fertilizer/", G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/"],
+  [G + "urea-fertilizer/"]: [G + "fertilizer-prices/", G + "growing-degree-days-calculator/", H + "how-to-grow-hay/"],
+  [G + "corn-yield-calculator/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "growing-degree-days-calculator/", G + "when-to-harvest-corn/"],
+  [G + "growing-degree-days-calculator/"]: [G + "when-to-plant-corn/", G + "corn-yield-calculator/", G + "urea-fertilizer/"],
+  [G + "what-is-a-combine-harvester/"]: [G + "how-is-wheat-harvested/", G + "when-to-harvest-corn/", G + "how-is-rice-harvested/"],
   [G + "how-is-rice-harvested/"]: [G + "how-are-peanuts-harvested/", G + "how-is-wheat-harvested/", G + "what-is-a-grain-elevator/"],
   [G + "how-are-peanuts-harvested/"]: [G + "how-is-rice-harvested/", G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/"],
-  [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-plant-corn/", C + "cattle-price-forecast-2026/"],
+  [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "fertilizer-prices/", C + "cattle-price-forecast-2026/"],
   [S + "how-much-does-a-goat-cost/"]: [S + "lamb-vs-goat-meat-price/", H + "can-goats-eat-alfalfa-hay/", S + "what-is-sheep-grazing/"],
   [S + "lamb-price-per-pound/"]: [S + "lamb-vs-goat-meat-price/", S + "how-much-does-a-goat-cost/", S + "what-is-sheep-grazing/"],
-  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "corn-price-forecast/"],
+  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "growing-degree-days-calculator/"],
   [G + "when-to-harvest-corn/"]: [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "how-is-wheat-harvested/"],
-  [G + "how-many-bushels-of-corn-per-acre/"]: [G + "corn-price-forecast/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/"],
-  [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-grain-elevator/", G + "when-to-harvest-corn/"],
-  [G + "how-is-wheat-harvested/"]: [G + "how-is-rice-harvested/", H + "difference-between-hay-and-straw/", G + "how-are-peanuts-harvested/"],
+  [G + "how-many-bushels-of-corn-per-acre/"]: [G + "corn-price-forecast/", G + "how-many-bushels-of-soybeans-per-acre/", G + "corn-yield-calculator/"],
+  [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-combine-harvester/", G + "when-to-harvest-corn/"],
+  [G + "how-is-wheat-harvested/"]: [G + "how-is-rice-harvested/", H + "difference-between-hay-and-straw/", G + "what-is-a-combine-harvester/"],
   [G + "what-is-a-grain-elevator/"]: [G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/", A + "how-do-cattle-auctions-work/"],
   [C + "are-longhorn-cattle-good-for-beef/"]: [C + "what-type-of-cattle-is-used-for-beef/", C + "how-are-kobe-beef-cattle-raised/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "cattle-price-calculator/"]: [C + "why-are-cattle-prices-so-high/", C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/"],
-  [C + "cattle-price-forecast-2026/"]: [C + "why-are-cattle-prices-so-high/", C + "how-to-read-cattle-market-report/", C + "cattle-price-calculator/"],
+  [C + "cattle-price-forecast-2026/"]: [C + "why-are-cattle-prices-so-high/", C + "how-to-read-cattle-market-report/", C + "cattle-on-feed-report/"],
   [C + "do-cows-mourn-their-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "when-is-calving-season-for-cows/", C + "do-dairy-cows-produce-milk-without-having-a-calf/"],
-  [C + "do-dairy-cows-produce-milk-without-having-a-calf/"]: [C + "when-does-a-cow-come-in-heat-after-calving/", C + "how-much-milk-replacer-to-feed-calves/", C + "do-cows-mourn-their-calves/"],
+  [C + "do-dairy-cows-produce-milk-without-having-a-calf/"]: [C + "when-does-a-cow-come-in-heat-after-calving/", C + "how-much-milk-replacer-to-feed-calves/", C + "gallon-of-milk-price/"],
   [C + "how-are-kobe-beef-cattle-raised/"]: [C + "are-longhorn-cattle-good-for-beef/", C + "what-type-of-cattle-is-used-for-beef/", C + "what-is-cattle-feeding/"],
   [C + "how-many-acres-per-cow-for-grazing/"]: [C + "what-is-grazing-cattle/", S + "what-is-sheep-grazing/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "how-many-beef-cattle-are-in-the-us/"]: [C + "cattle-price-forecast-2026/", C + "why-are-cattle-prices-so-high/", C + "what-type-of-cattle-is-used-for-beef/"],
@@ -51,7 +59,7 @@ const NEXT = {
   [C + "how-to-read-cattle-market-report/"]: [C + "cattle-price-calculator/", C + "cattle-price-forecast-2026/", C + "why-are-cattle-prices-so-high/"],
   [C + "how-to-start-a-beef-cattle-business/"]: [C + "when-is-calving-season-for-cows/", C + "what-to-feed-calves-to-gain-weight/", H + "where-buy-hay-bales/"],
   [C + "scours-in-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "when-is-calving-season-for-cows/", C + "what-to-feed-calves-to-gain-weight/"],
-  [C + "what-happens-to-dairy-cows-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "do-cows-mourn-their-calves/"],
+  [C + "what-happens-to-dairy-cows-calves/"]: [C + "how-much-milk-replacer-to-feed-calves/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "class-3-milk-price/"],
   [C + "what-is-a-cull-cow/"]: [C + "when-does-a-cow-come-in-heat-after-calving/", C + "how-to-read-cattle-market-report/", C + "cattle-price-calculator/"],
   [C + "what-is-cattle-feeding/"]: [C + "what-to-feed-calves-to-gain-weight/", C + "how-are-kobe-beef-cattle-raised/", G + "how-many-bushels-of-corn-per-acre/"],
   [C + "what-is-grazing-cattle/"]: [C + "how-many-acres-per-cow-for-grazing/", S + "what-is-sheep-grazing/", H + "when-to-stop-feeding-hay-to-cattle/"],
@@ -60,7 +68,7 @@ const NEXT = {
   [C + "when-does-a-cow-come-in-heat-after-calving/"]: [C + "when-is-calving-season-for-cows/", C + "do-cows-mourn-their-calves/", C + "do-dairy-cows-produce-milk-without-having-a-calf/"],
   [C + "when-is-calving-season-for-cows/"]: [C + "scours-in-calves/", C + "do-cows-mourn-their-calves/", C + "how-much-milk-replacer-to-feed-calves/"],
   [C + "when-to-wean-calves/"]: [C + "what-to-feed-calves-to-gain-weight/", C + "do-cows-mourn-their-calves/", C + "when-is-calving-season-for-cows/"],
-  [C + "when-will-cattle-prices-go-down/"]: [C + "cattle-price-forecast-2026/", C + "why-are-cattle-prices-so-high/", C + "how-to-read-cattle-market-report/"],
+  [C + "when-will-cattle-prices-go-down/"]: [C + "cattle-price-forecast-2026/", C + "why-are-cattle-prices-so-high/", C + "cattle-on-feed-report/"],
   [C + "why-are-cattle-prices-so-high/"]: [C + "cattle-price-forecast-2026/", S + "lamb-vs-goat-meat-price/", C + "cattle-price-calculator/"],
   [H + "alfalfa-hay-vs-pellets/"]: [H + "does-alfalfa-hay-cause-bloat/", H + "is-alfalfa-hay-good-for-horses/", H + "what-does-alfalfa-hay-look-like/"],
   [H + "alfalfa-vs-timothy-hay/"]: [H + "alfalfa-hay-vs-pellets/", H + "is-alfalfa-hay-good-for-horses/", H + "what-does-alfalfa-hay-look-like/"],
@@ -76,7 +84,7 @@ const NEXT = {
   [H + "how-many-flakes-in-a-bale-of-hay/"]: [H + "is-alfalfa-hay-good-for-horses/", H + "alfalfa-hay-vs-pellets/", H + "how-much-hay-bales-cost/"],
   [H + "how-much-does-a-round-bale-of-hay-weigh/"]: [H + "how-many-bales-of-hay-in-a-ton/", H + "how-much-hay-bales-cost/", H + "why-are-hay-bales-wrapped-in-plastic/"],
   [H + "how-much-hay-bales-cost/"]: [H + "where-buy-hay-bales/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/"],
-  [H + "how-to-grow-hay/"]: [H + "how-to-plant-alfalfa-hay/", H + "when-to-cut-alfalfa-for-hay/", H + "how-to-stack-bales-of-hay/"],
+  [H + "how-to-grow-hay/"]: [H + "how-to-plant-alfalfa-hay/", H + "when-to-cut-alfalfa-for-hay/", G + "urea-fertilizer/"],
   [H + "how-to-make-hay/"]: [H + "when-to-cut-alfalfa-for-hay/", H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/"],
   [H + "how-to-plant-alfalfa-hay/"]: [H + "when-to-cut-alfalfa-for-hay/", H + "what-does-alfalfa-hay-look-like/", H + "does-alfalfa-hay-cause-bloat/"],
   [H + "how-to-stack-bales-of-hay/"]: [H + "what-are-hay-bales-used-for/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "where-buy-hay-bales/"],

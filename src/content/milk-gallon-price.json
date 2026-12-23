@@ -1,0 +1,135 @@
+{
+  "path": "/learn/cattle-prices/gallon-of-milk-price/",
+  "kind": "article",
+  "kw": "gallon of milk price",
+  "title": "Gallon of Milk Price in 2026: US Average and 30 Cities",
+  "desc": "The average gallon of milk price was $4.19 in November 2026. See prices by month and in 30 US cities, and how much of each gallon goes back to the dairy farm.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Gallon of milk price",
+      "/learn/cattle-prices/gallon-of-milk-price/"
+    ]
+  ],
+  "kick": "MILK PRICES GUIDE",
+  "h1": "Gallon of milk price",
+  "em": "US average, 30 cities and the farm share",
+  "h1plain": "Gallon of milk price US average, 30 cities and the farm share",
+  "lede": "The average gallon of milk price in US cities was $4.19 in November 2026, for whole milk. That is 19 cents more than a year earlier. Where you live matters more than the month: in USDA's store survey a gallon ran from about $2.54 in Louisville to $5.52 in Chicago. Here are the monthly prices, the 30 cities, and what the farmer gets.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Prices through Nov 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "average",
+      "title": "What is the average gallon of milk price?",
+      "html": "<div class=\"prose\"><p>The Bureau of Labor Statistics collects shelf prices for its inflation report every month. Its <a href=\"https://fred.stlouisfed.org/data/APU0000709112\" target=\"_blank\" rel=\"noopener\">average for a gallon of fresh whole milk</a> is the number most news stories quote. It was $4.19 in November 2026, up from $4.10 in October.</p></div><div class=\"tbl\"><table><thead><tr><th>Month</th><th>2026</th><th>2025</th><th>2024</th></tr></thead><tbody><tr><td>Jan</td><td>$4.10</td><td>$4.03</td><td>$3.96</td></tr><tr><td>Feb</td><td>$4.03</td><td>$4.03</td><td>$3.94</td></tr><tr><td>Mar</td><td>$4.07</td><td>$4.05</td><td>$3.89</td></tr><tr><td>Apr</td><td>$4.14</td><td>$4.07</td><td>$3.87</td></tr><tr><td>May</td><td>$4.22</td><td>$4.02</td><td>$3.86</td></tr><tr><td>Jun</td><td>$4.32</td><td>$4.03</td><td>$3.96</td></tr><tr><td>Jul</td><td>$4.31</td><td>$4.16</td><td>$3.98</td></tr><tr><td>Aug</td><td>$4.23</td><td>$4.17</td><td>$4.04</td></tr><tr><td>Sep</td><td>$4.11</td><td>$4.13</td><td>$4.02</td></tr><tr><td>Oct</td><td>$4.10</td><td>–</td><td>$4.04</td></tr><tr><td>Nov</td><td>$4.19</td><td>$4.00</td><td>$4.14</td></tr><tr><td>Dec</td><td>–</td><td>$4.05</td><td>$4.10</td></tr></tbody></table></div><div class=\"prose\"><p>June 2026, at $4.32, is the highest month from 2021 on. The previous high in that stretch was $4.22, in November 2022. The government shutdown left a hole in October 2025, when no price was collected. December 2026 is not out yet.</p><p>Averaged over the months available, whole milk cost $3.98 in 2024, $4.07 in 2025 and $4.16 so far in 2026. That is a rise of about 3 percent this year. January prices show the longer climb: $2.79 in 2000, $3.24 in 2010, $3.25 in 2020 and $4.10 in 2026.</p></div>"
+    },
+    {
+      "id": "cities",
+      "title": "Gallon of milk price by city",
+      "html": "<div class=\"prose\"><p>USDA surveys stores in 30 metro areas and publishes <a href=\"https://www.ams.usda.gov/mnreports/ams_3356.pdf\" target=\"_blank\" rel=\"noopener\">retail milk prices</a> for each. These are averages for January to September 2026, sorted from cheapest to dearest.</p></div><div class=\"tbl\"><table><thead><tr><th>City</th><th>Whole, gallon</th><th>2%, gallon</th><th>Organic whole, half gallon</th></tr></thead><tbody><tr><td>Louisville</td><td>$2.54</td><td>$2.54</td><td>$4.40</td></tr><tr><td>Indianapolis</td><td>$2.76</td><td>$2.76</td><td>$4.38</td></tr><tr><td>Cincinnati</td><td>$2.77</td><td>$2.77</td><td>$4.40</td></tr><tr><td>Phoenix</td><td>$2.79</td><td>$2.79</td><td>$4.88</td></tr><tr><td>Wichita</td><td>$2.79</td><td>$2.79</td><td>$4.27</td></tr><tr><td>Dallas</td><td>$2.80</td><td>$2.80</td><td>$4.51</td></tr><tr><td>Detroit</td><td>$2.90</td><td>$2.90</td><td>$4.65</td></tr><tr><td>Cleveland</td><td>$3.04</td><td>$3.04</td><td>$4.60</td></tr><tr><td>Atlanta</td><td>$3.16</td><td>$3.16</td><td>$4.52</td></tr><tr><td>Houston</td><td>$3.28</td><td>$3.28</td><td>$4.28</td></tr><tr><td>Syracuse</td><td>$3.56</td><td>$3.54</td><td>$4.52</td></tr><tr><td>Boston</td><td>$3.63</td><td>$3.63</td><td>$4.96</td></tr><tr><td>Denver</td><td>$3.65</td><td>$3.64</td><td>$4.90</td></tr><tr><td>Miami</td><td>$3.69</td><td>$3.69</td><td>$4.58</td></tr><tr><td>Baltimore</td><td>$3.76</td><td>$3.84</td><td>$5.62</td></tr><tr><td>Portland</td><td>$3.81</td><td>$3.82</td><td>$6.60</td></tr><tr><td>Washington, DC</td><td>$4.03</td><td>$4.03</td><td>$5.41</td></tr><tr><td>Seattle</td><td>$4.12</td><td>$4.12</td><td>$4.75</td></tr><tr><td>Oklahoma City</td><td>$4.14</td><td>$4.14</td><td>$5.86</td></tr><tr><td>St. Louis</td><td>$4.21</td><td>$3.99</td><td>$5.57</td></tr><tr><td>New York</td><td>$4.50</td><td>$4.45</td><td>$5.13</td></tr><tr><td>New Orleans</td><td>$4.70</td><td>$4.64</td><td>$6.15</td></tr><tr><td>Minneapolis</td><td>$4.71</td><td>$4.41</td><td>$5.92</td></tr><tr><td>Hartford</td><td>$4.75</td><td>$4.74</td><td>$5.49</td></tr><tr><td>Sacramento</td><td>$4.75</td><td>$4.74</td><td>$6.29</td></tr><tr><td>Milwaukee</td><td>$4.84</td><td>$4.60</td><td>$6.41</td></tr><tr><td>Pittsburgh</td><td>$4.95</td><td>$4.80</td><td>$6.69</td></tr><tr><td>Kansas City</td><td>$4.98</td><td>$4.80</td><td>$5.54</td></tr><tr><td>Philadelphia</td><td>$5.35</td><td>$5.17</td><td>$5.88</td></tr><tr><td>Chicago</td><td>$5.52</td><td>$5.56</td><td>$6.13</td></tr></tbody></table></div><div class=\"prose\"><p>Across all 30, whole milk averaged $3.88, 2% averaged $3.84 and an organic half gallon $5.24. The USDA figure is lower than the BLS one because the two agencies visit different stores and cities, so compare a city only with others in the same table.</p><p>Notice that whole and 2% cost the same, or within a few cents, in most cities. Organic is another matter. Two half gallons at $5.24 come to $10.48, about 2.7 times a regular gallon.</p></div>"
+    },
+    {
+      "id": "why-differ",
+      "title": "Why milk costs twice as much in some cities",
+      "html": "<div class=\"prose\"><p>Chicago and Louisville are 300 miles apart, and both are close to dairy farms. Yet one gallon costs twice the other. Farm milk prices cannot explain that, since they differ by far less. Most of the gap comes from the store.</p></div><div class=\"prose\"><ul><li><b>Milk as a draw.</b> Shoppers know what milk costs. A discount chain may sell it near or below cost to bring people in, and rivals nearby have to follow. The cheapest cities in the table are places where stores fight over it.</li><li><b>Store costs.</b> Rent, wages and power for coolers cost more in big coastal cities.</li><li><b>State rules.</b> Some states set minimum prices. Pennsylvania is the best known, and Philadelphia and Pittsburgh are both in the top four of the table.</li><li><b>Freight.</b> Milk is heavy, about 8.6 lb a gallon, and has to stay cold. Moving it far adds cents to every jug.</li></ul></div><div class=\"prose\"><p>If you want the lowest price, compare a warehouse club, a discount grocer and a supermarket in the same week. The store you choose usually matters more than the brand.</p></div>"
+    },
+    {
+      "id": "farm-share",
+      "title": "How much of a gallon goes to the dairy farmer?",
+      "html": "<div class=\"prose\"><p>Farmers are paid by the hundredweight, or 100 lb. A gallon weighs about 8.6 lb, so <a href=\"https://agproud.com/topics/management/how-much-does-the-farmer-get-when-a-consumer-buys-milk\" target=\"_blank\" rel=\"noopener\">100 lb is roughly 11.63 gallons</a>. Divide a farm price by 11.63 to see it per gallon.</p></div><div class=\"tbl\"><table><thead><tr><th>Farm-level price</th><th>Per 100 lb</th><th>Per gallon</th></tr></thead><tbody><tr><td>Class I base, milk for drinking, Nov 2026</td><td>$20.27</td><td>$1.74</td></tr><tr><td>Average of all farm milk, Oct 2026</td><td>$20.00</td><td>$1.72</td></tr><tr><td>Class III, milk for cheese, Nov 2026</td><td>$17.75</td><td>$1.53</td></tr></tbody></table></div><div class=\"prose\"><p>The <a href=\"https://www.agproud.com/articles/64528-milk-prices-climb-in-november-class-reports\" target=\"_blank\" rel=\"noopener\">Class I base price</a> is the starting point for milk that ends up in jugs. At $1.74 a gallon it was about 42 percent of the $4.19 shelf price. Plants pay a local premium on top, so the real share is a bit higher. The rest covers hauling, processing, the jug, delivery and the store.</p><p>The all-milk figure of $20.00 comes from <a href=\"https://agsist.com/milk-prices\" target=\"_blank\" rel=\"noopener\">USDA data for October</a>. It is an average over every use, from drinking milk to butter. A farm with 200 cows, each giving 24,000 lb a year, ships 48,000 hundredweight. One dollar per hundredweight is then $48,000 a year, which is why dairies watch prices so closely.</p></div>"
+    },
+    {
+      "id": "lag",
+      "title": "Why the store price does not follow the farm price",
+      "html": "<div class=\"prose\"><p>Farm prices jump around. <a href=\"https://cheesereporter.com/prices/milk/\" target=\"_blank\" rel=\"noopener\">Class III milk</a> went from $14.59 in January 2026 to $17.75 in November, a swing of 22 percent. Over the same months the shelf price moved between $4.03 and $4.32, about 7 percent.</p><p>Part of the reason is that the farm price is less than half of the total, so a 10 percent change on the farm is only 4 percent at the store. Stores also dislike changing the price of a product people check every week. They absorb small rises and are slow to pass on drops.</p><p>The price for November drinking milk was set in October, from cheese, butter and powder prices in the weeks before. Our guide to the <a href=\"/learn/cattle-prices/class-3-milk-price/\">Class 3 milk price</a> shows the formula.</p></div>"
+    },
+    {
+      "id": "next",
+      "title": "Will milk prices go up or down in 2027?",
+      "html": "<div class=\"prose\"><p>Nobody can say for sure, and we did not find a USDA forecast for the price of a gallon. These are the things to look at:</p></div><div class=\"prose\"><ul><li><b>The Class I base price.</b> USDA announces it each month before it applies. November's was $1.39 per hundredweight above October's, or 12 cents a gallon.</li><li><b>Feed.</b> Corn and hay are a dairy's largest bills. USDA expects corn to average $4.60 a bushel this season, as our <a href=\"/learn/grain-prices/corn-price-forecast/\">corn price forecast</a> explains.</li><li><b>Cow numbers.</b> High beef prices tempt dairies to sell cows and breed for beef calves, which trims milk supply over time.</li><li><b>Butter and cheese demand,</b> at home and abroad, since both feed into the formulas.</li></ul></div>"
+    },
+    {
+      "id": "save",
+      "title": "Ways to pay less per gallon",
+      "html": "<div class=\"prose\"><ul><li>Buy the gallon, not two half gallons. The larger jug nearly always costs less per ounce.</li><li>Freeze it when it is on sale. Pour off a cup first, because milk expands. Thaw it in the refrigerator and shake well.</li><li>Check the date at the back of the shelf. Newer jugs are often behind older ones.</li><li>Try the store brand. Milk of the same fat level meets the same federal standards whatever the label.</li><li>Compare per ounce. A gallon is 128 oz, so $4.19 works out to 3.3 cents an ounce. A 12 oz bottle at $2 is 16.7 cents.</li></ul></div><div class=\"prose\"><p>Curious about the cows behind the jug? Read <a href=\"/learn/cattle-prices/do-dairy-cows-produce-milk-without-having-a-calf/\">whether dairy cows give milk without a calf</a> and <a href=\"/learn/cattle-prices/what-happens-to-dairy-cows-calves/\">what happens to their calves</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How much is a gallon of milk right now?",
+      "The US city average was $4.19 for whole milk in November 2026. Expect anything from under $3 at a discount store in the Midwest or South to more than $5 in some big cities."
+    ],
+    [
+      "What was the highest price on record?",
+      "We checked the monthly figures from 2021 to November 2026, and the top was $4.32 in June 2026. These prices are not adjusted for inflation."
+    ],
+    [
+      "How many gallons are in 100 pounds of milk?",
+      "About 11.6. Milk weighs close to 8.6 lb a gallon, with whole milk and skim differing slightly."
+    ],
+    [
+      "Which city has the cheapest milk?",
+      "Among the 30 cities USDA surveys, Louisville had the lowest average for January to September 2026, at $2.54 a gallon for whole milk."
+    ],
+    [
+      "Do farmers earn more when milk prices rise at the store?",
+      "Not directly. Farm prices are set by federal formulas based on cheese, butter, powder and whey. The store price can rise while the farm price falls."
+    ]
+  ],
+  "faqTitle": "Questions about milk prices",
+  "sources": [
+    {
+      "name": "BLS average price of whole milk, via FRED",
+      "url": "https://fred.stlouisfed.org/data/APU0000709112",
+      "note": "monthly US city average, 2000 to 2026"
+    },
+    {
+      "name": "USDA AMS, Retail Milk Prices (September 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/ams_3356.pdf",
+      "note": "prices in 30 cities, January to September averages"
+    },
+    {
+      "name": "Progressive Dairy, November class prices (December 2026)",
+      "url": "https://www.agproud.com/articles/64528-milk-prices-climb-in-november-class-reports",
+      "note": "Class I base price"
+    },
+    {
+      "name": "Cheese Reporter, milk price history",
+      "url": "https://cheesereporter.com/prices/milk/",
+      "note": "monthly Class III prices"
+    },
+    {
+      "name": "AgSist, milk prices",
+      "url": "https://agsist.com/milk-prices",
+      "note": "USDA all-milk price for October 2026"
+    },
+    {
+      "name": "Progressive Dairy, how much the farmer gets",
+      "url": "https://agproud.com/topics/management/how-much-does-the-farmer-get-when-a-consumer-buys-milk",
+      "note": "gallon weight and gallons per hundredweight"
+    }
+  ],
+  "images": [
+    "milk-gallons-store",
+    "holstein-dairy-cows",
+    "dairy-cows-milking"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

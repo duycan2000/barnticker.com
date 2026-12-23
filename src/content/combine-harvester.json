@@ -1,0 +1,136 @@
+{
+  "path": "/learn/grain-prices/what-is-a-combine-harvester/",
+  "kind": "article",
+  "kw": "combine harvester",
+  "title": "What Is a Combine Harvester? Parts, Cost, How It Works",
+  "desc": "A combine harvester cuts, threshes and cleans grain in one pass. See each part and what it does, header types, size classes, and what a new one costs to run.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "What is a combine harvester",
+      "/learn/grain-prices/what-is-a-combine-harvester/"
+    ]
+  ],
+  "kick": "HARVEST GUIDE",
+  "h1": "What is a combine harvester?",
+  "em": "parts, types and cost",
+  "h1plain": "What is a combine harvester? parts, types and cost",
+  "lede": "A combine harvester is a machine that cuts a grain crop, knocks the grain loose and cleans it, all in one trip across the field. The name comes from combining three jobs that used to be done apart: reaping, threshing and winnowing. The same machine can harvest corn, soybeans, wheat, rice and dozens of other crops by changing the front end and a few settings.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Costs from 2025 and 2026 surveys",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "title": "What does a combine harvester do?",
+      "html": "<div class=\"prose\"><p>Before the combine, a wheat crop meant weeks of work. People cut the stalks, tied them in bundles, hauled them to a threshing machine and then blew the chaff away. A combine does all of it while rolling.</p><p>Whole plants go in at the front. Clean grain goes up into a tank behind the cab. Straw, husks and cobs come out at the back, spread over the ground. When the tank is full, an arm called an unloading auger swings out and pours the grain into a cart or truck, often while the machine keeps cutting.</p></div><div class=\"tbl\"><table><thead><tr><th>Job</th><th>Old way</th><th>In the combine</th></tr></thead><tbody><tr><td>Reaping</td><td>Scythe, sickle or binder</td><td>Header</td></tr><tr><td>Threshing</td><td>Flail or threshing machine</td><td>Rotor or cylinder, and concave</td></tr><tr><td>Winnowing</td><td>Tossing grain in the wind</td><td>Fan and sieves</td></tr><tr><td>Hauling</td><td>Sacks and wagons</td><td>Grain tank and auger</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "parts",
+      "title": "Combine harvester parts and how each works",
+      "html": "<div class=\"prose\"><p>Follow the crop from front to back. <a href=\"https://www.agweb.com/news/crops/harvest/how-combines-work\" target=\"_blank\" rel=\"noopener\">AgWeb describes the main stages</a> this way:</p></div><div class=\"prose\"><ol><li><b>Header.</b> The wide front unit that cuts or strips the crop. A reel on a grain header pulls stalks over the knife. Feeding evenly matters, since bunches cause losses later.</li><li><b>Feeder house.</b> A sloped tunnel with a chain conveyor. It flattens the crop into a mat and carries it up into the machine.</li><li><b>Rotor or cylinder, and concave.</b> The threshing part. A spinning drum rubs the crop against a curved grate and the kernels break loose. Too tight or too fast cracks grain. Too open leaves it on the cob or in the head.</li><li><b>Separator.</b> Grain still mixed with straw is shaken or spun out.</li><li><b>Cleaning shoe.</b> A fan blows chaff off while grain drops through an upper and a lower sieve.</li><li><b>Clean grain elevator and tank.</b> Paddles lift the grain to the tank. Sensors here measure yield and moisture for the yield map.</li><li><b>Chopper and spreader.</b> Cuts the straw and throws it evenly behind the machine, which helps the next crop come up evenly.</li><li><b>Unloading auger.</b> Moves grain from the tank to a cart.</li></ol></div>"
+    },
+    {
+      "id": "types",
+      "title": "Types of combine harvester",
+      "html": "<div class=\"prose\"><p>Combines differ mostly in how they thresh.</p><p><b>Conventional.</b> A cylinder lies across the machine and straw walkers shake the last grain out. It is gentle on straw, which suits farms that bale it.</p><p><b>Rotary.</b> One or two long rotors thresh and separate by spinning the crop around several times. Sperry-New Holland brought out the design in 1975. It is common on US corn and soybean farms because it handles volume and cracks less grain.</p><p><b>Hybrid.</b> A cylinder threshes and rotors separate.</p><p>Some machines are built for one job. Hillside combines keep the body level on slopes. Peanut combines pick up dug vines in place of cutting a standing crop. See <a href=\"/learn/grain-prices/how-are-peanuts-harvested/\">how peanuts are harvested</a>.</p></div>"
+    },
+    {
+      "id": "headers",
+      "title": "Combine headers for each crop",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Header</th><th>Crops</th><th>How it works</th></tr></thead><tbody><tr><td>Corn head</td><td>Corn</td><td>Snouts guide stalks between rollers that pull them down. Ears snap off and only ears go in</td></tr><tr><td>Auger platform</td><td>Wheat, barley, oats</td><td>Knife, reel and a cross auger</td></tr><tr><td>Flex platform</td><td>Soybeans, peas</td><td>Knife bends with the ground to cut low pods</td></tr><tr><td>Draper</td><td>Wheat, canola, soybeans</td><td>Rubber belts carry the crop to the center</td></tr><tr><td>Pickup</td><td>Crops dried in windrows</td><td>Belts with fingers lift the row</td></tr><tr><td>Stripper</td><td>Rice, wheat</td><td>Spinning teeth pull off heads and leave straw standing</td></tr></tbody></table></div><div class=\"prose\"><p>The header is separate from the combine and is usually bought or rented on its own. Our guides show them in use on <a href=\"/learn/grain-prices/how-is-wheat-harvested/\">wheat</a>, <a href=\"/learn/grain-prices/how-is-rice-harvested/\">rice</a> and <a href=\"/learn/grain-prices/when-to-harvest-corn/\">corn</a>.</p></div>"
+    },
+    {
+      "id": "size",
+      "title": "Combine sizes and classes",
+      "html": "<div class=\"prose\"><p>Makers sort combines by engine power. <a href=\"https://en.wikipedia.org/wiki/Combine_harvester\" target=\"_blank\" rel=\"noopener\">The classes</a> below are in metric horsepower, which is nearly the same as US horsepower.</p></div><div class=\"tbl\"><table><thead><tr><th>Class</th><th>Engine power, about</th></tr></thead><tbody><tr><td>5</td><td>Under 280</td></tr><tr><td>6</td><td>280 to 360</td></tr><tr><td>7</td><td>360 to 500</td></tr><tr><td>8</td><td>500 to 600</td></tr><tr><td>9</td><td>600 to 680</td></tr><tr><td>10</td><td>Over 680</td></tr></tbody></table></div><div class=\"prose\"><p>The biggest machines now approach 800 horsepower and can take headers up to 60 feet wide. Bigger is not always better. A large combine waits when trucks, carts or the dryer cannot keep up.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "How much does a combine harvester cost?",
+      "html": "<div class=\"prose\"><p>The University of Illinois lists new machines in its <a href=\"https://farmdoc.illinois.edu/assets/management/machinery-costs/harvest_operations_2025.pdf\" target=\"_blank\" rel=\"noopener\">2025 machinery cost estimates</a>. Prices are for the combine alone, with no header.</p></div><div class=\"tbl\"><table><thead><tr><th>Engine</th><th>List price, new</th><th>Corn, cost per acre</th><th>Soybeans, cost per acre</th></tr></thead><tbody><tr><td>330 hp</td><td>$645,700</td><td>$58.70 with an 8 row head</td><td>$51.30 with a 30 ft platform</td></tr><tr><td>470 hp</td><td>$784,500</td><td>$54.40 with a 12 row head</td><td>$47.60 with a 35 ft platform</td></tr><tr><td>540 hp</td><td>$818,200</td><td>$47.20 with a 16 row head</td><td>$46.90 with a 40 ft draper</td></tr></tbody></table></div><div class=\"prose\"><p>Cost per acre counts depreciation, interest, repairs, fuel and labor, spread over the acres a machine that size should cover. Buyers often pay less than list, and used combines cost a fraction of these prices.</p><p>Hiring the job out is the other choice. Iowa State's <a href=\"https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf\" target=\"_blank\" rel=\"noopener\">2026 custom rate survey</a> found these averages, fuel and driver included:</p></div><div class=\"tbl\"><table><thead><tr><th>Custom combining</th><th>Average per acre</th><th>Range</th></tr></thead><tbody><tr><td>Corn</td><td>$46.05</td><td>$25 to $80</td></tr><tr><td>Soybeans</td><td>$43.05</td><td>$24 to $70</td></tr><tr><td>Small grains</td><td>$47.00</td><td>$35 to $65</td></tr></tbody></table></div><div class=\"prose\"><p>Put the two together. On 300 acres of corn, custom work costs about $13,800 a year. Interest alone on a $645,700 combine, at 8 percent, is over $51,000. A small farm nearly always does better hiring, sharing or buying used.</p></div>"
+    },
+    {
+      "id": "losses",
+      "title": "How much grain does a combine lose?",
+      "html": "<div class=\"prose\"><p>Every combine leaves some behind. The aim is to keep it to a bushel or so an acre in corn. Two kernels on each square foot of ground equal about one bushel an acre, so you can check on your knees.</p><p>Most corn loss happens at the header, as ears bounce out or stalks fall over. In soybeans the cutter bar shatters pods. Slowing down and starting before the crop is too dry fix more than any setting inside the machine.</p><p>At Iowa's average of {{iaCorn}} on {{iaGrainDate}}, each lost bushel per acre on 1,000 acres is 1,000 bushels. <a href=\"/grain-prices/corn/\">Corn prices by state</a> show what that is worth near you.</p></div>"
+    },
+    {
+      "id": "history",
+      "title": "Who invented the combine harvester?",
+      "html": "<div class=\"prose\"><p>Hiram Moore built the first American combine in Michigan in the 1830s. By 1839 one had harvested more than 50 acres, pulled by 20 horses. The idea took hold in the dry wheat country of California, where big teams pulled machines across open fields.</p><p>Holt, of California, sold a self-propelled harvester in 1911. The Baldwin brothers of Kansas brought out the Gleaner in 1923. In the late 1930s Thomas Carroll at Massey-Harris in Canada developed the self-propelled combine that made the layout standard. Rotary threshing followed in 1975 and yield monitors in the 1990s.</p></div>"
+    },
+    {
+      "id": "safety",
+      "title": "Safety around combines",
+      "html": "<div class=\"prose\"><ul><li>Shut off the engine and take the key before clearing a plugged header. Rollers pull in stalks faster than a person can let go.</li><li>Clean dust and chaff off the engine every day. Dry residue on hot parts starts most combine fires. Carry two extinguishers.</li><li>Never enter the grain tank while the auger is running.</li><li>Watch for power lines when the auger or tank top is up.</li><li>On the road, use lights and an escort. Drivers misjudge how slow and wide the machine is.</li></ul></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Why is it called a combine?",
+      "Because it combines reaping, threshing and winnowing in one machine. The full name is combine harvester, and US farmers just say combine, with the stress on the first syllable."
+    ],
+    [
+      "What crops can a combine harvest?",
+      "Corn, soybeans, wheat, barley, oats, rice, sorghum, canola, sunflowers, peas and many seed crops. Each needs the right header and settings."
+    ],
+    [
+      "How fast can a combine harvest?",
+      "Illinois budgets work out to roughly 6 to 13 acres of corn an hour, from a 330 hp machine with 8 rows to a 540 hp machine with 16."
+    ],
+    [
+      "How much is a new combine?",
+      "University of Illinois estimates for 2025 list $645,700 to $818,200 without a header."
+    ],
+    [
+      "What is the difference between a harvester and a combine?",
+      "A harvester is any machine that gathers a crop, such as a potato or cotton harvester. A combine is the kind that also threshes and cleans grain."
+    ]
+  ],
+  "faqTitle": "Combine harvester questions",
+  "sources": [
+    {
+      "name": "AgWeb, How combines work",
+      "url": "https://www.agweb.com/news/crops/harvest/how-combines-work",
+      "note": "stages inside the machine"
+    },
+    {
+      "name": "University of Illinois farmdoc, Harvest operations 2025",
+      "url": "https://farmdoc.illinois.edu/assets/management/machinery-costs/harvest_operations_2025.pdf",
+      "note": "list prices and cost per acre"
+    },
+    {
+      "name": "Iowa State Extension, 2026 Iowa Farm Custom Rate Survey",
+      "url": "https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf",
+      "note": "custom combining rates"
+    },
+    {
+      "name": "Wikipedia, Combine harvester",
+      "url": "https://en.wikipedia.org/wiki/Combine_harvester",
+      "note": "history dates and size classes"
+    }
+  ],
+  "images": [
+    "combine-cutting-wheat",
+    "soybean-harvest-combine",
+    "combine-unloading-corn",
+    "combine-corn-head"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

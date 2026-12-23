@@ -1,0 +1,130 @@
+{
+  "path": "/learn/grain-prices/fertilizer-prices/",
+  "kind": "article",
+  "kw": "fertilizer prices",
+  "title": "Fertilizer Prices per Ton in 2026: Urea, DAP, Potash",
+  "desc": "Fertilizer prices in late 2026: urea $637 to $770 a ton, anhydrous ammonia $948 to $1,013, DAP near $940 and potash near $510. Compare the cost per pound of N.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Fertilizer prices",
+      "/learn/grain-prices/fertilizer-prices/"
+    ]
+  ],
+  "kick": "CROP INPUTS GUIDE",
+  "h1": "Fertilizer prices",
+  "em": "per ton, per pound and per acre",
+  "h1plain": "Fertilizer prices per ton, per pound and per acre",
+  "lede": "Fertilizer prices ended 2026 higher than they started it. In mid December, dealers across the country were asking about $637 a ton for urea, $1,013 for anhydrous ammonia, $943 for DAP and $508 for potash. This page lists USDA and trade prices per ton, turns them into a cost per pound of nutrient and per acre, and explains why they rose.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Prices from Oct to Dec 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "now",
+      "title": "Current fertilizer prices per ton",
+      "html": "<div class=\"prose\"><p>Trade publisher DTN surveys retailers every week. Its <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher\" target=\"_blank\" rel=\"noopener\">survey for December 7 to 11, 2026</a> is the newest national set we found.</p></div><div class=\"tbl\"><table><thead><tr><th>Product</th><th>Dec 2026</th><th>A month earlier</th><th>A year earlier</th><th>Change in a year</th></tr></thead><tbody><tr><td>Urea</td><td>$637</td><td>$657</td><td>$584</td><td>+9%</td></tr><tr><td>Anhydrous ammonia</td><td>$1,013</td><td>$997</td><td>$867</td><td>+17%</td></tr><tr><td>UAN 28%</td><td>$431</td><td>$427</td><td>$410</td><td>+5%</td></tr><tr><td>UAN 32%</td><td>$486</td><td>$483</td><td>$464</td><td>+5%</td></tr><tr><td>DAP</td><td>$943</td><td>$947</td><td>$910</td><td>+4%</td></tr><tr><td>MAP</td><td>$1,005</td><td>$995</td><td>$917</td><td>+10%</td></tr><tr><td>Potash</td><td>$508</td><td>$504</td><td>$489</td><td>+4%</td></tr><tr><td>10-34-0 starter</td><td>$703</td><td>$704</td><td>$671</td><td>+5%</td></tr></tbody></table></div><div class=\"prose\"><p>Anhydrous ammonia is up the most, 17 percent in a year. Urea was the only product in the list to fall much over the last month. Potash has been the calm one all year.</p></div>"
+    },
+    {
+      "id": "usda",
+      "title": "USDA fertilizer prices in Illinois",
+      "html": "<div class=\"prose\"><p>USDA Market News also reports dealer prices for Illinois. We compared its <a href=\"https://www.ams.usda.gov/mnreports/ams_3195.pdf\" target=\"_blank\" rel=\"noopener\">report of October 16, 2026</a> with <a href=\"https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3195/2025-12-22/1294247/ams_3195_00155.pdf\" target=\"_blank\" rel=\"noopener\">the one from late December 2025</a>.</p></div><div class=\"tbl\"><table><thead><tr><th>Product</th><th>Range, Oct 2026</th><th>Average, Oct 2026</th><th>Average, Dec 2025</th></tr></thead><tbody><tr><td>Anhydrous ammonia (82-0-0)</td><td>$835 to $1,040</td><td>$948</td><td>$844</td></tr><tr><td>Urea (46-0-0)</td><td>$650 to $890</td><td>$770</td><td>$599</td></tr><tr><td>UAN 28% liquid</td><td>$400 to $550</td><td>$468</td><td>$437</td></tr><tr><td>UAN 32% liquid</td><td>$540</td><td>$540</td><td>$442</td></tr><tr><td>DAP (18-46-0)</td><td>$840 to $995</td><td>$929</td><td>$861</td></tr><tr><td>MAP (11-52-0)</td><td>$840 to $985</td><td>$948</td><td>$873</td></tr><tr><td>Potash (0-0-60)</td><td>$480 to $550</td><td>$515</td><td>$496</td></tr></tbody></table></div><div class=\"prose\"><p>Look at the range before the average. Urea went from $650 to $890 a ton in the same state in the same two weeks. On a 20 ton order that spread is $4,800, which is a good reason to call three dealers.</p><p>The October urea average of $770 is far above DTN's $637 in December. Part of that is the calendar, since urea slipped after fall, and part is that one covers a state and the other the country.</p></div>"
+    },
+    {
+      "id": "per-pound",
+      "title": "Fertilizer prices per pound of nitrogen",
+      "html": "<div class=\"prose\"><p>A ton of urea and a ton of ammonia do not hold the same amount of plant food. Divide the price by the pounds of nutrient in a ton:</p><p><b>Cost per pound = price per ton ÷ (2,000 × nutrient share)</b></p><p>Urea is 46 percent nitrogen, so a ton holds 920 lb. At $770 that is 84 cents a pound. With USDA's October averages:</p></div><div class=\"tbl\"><table><thead><tr><th>Source</th><th>Pounds of N per ton</th><th>Cost per lb of N</th><th>Cost for 150 lb of N per acre</th></tr></thead><tbody><tr><td>Anhydrous ammonia</td><td>1,640</td><td>$0.58</td><td>$87</td></tr><tr><td>UAN 28%</td><td>560</td><td>$0.84</td><td>$125</td></tr><tr><td>Urea</td><td>920</td><td>$0.84</td><td>$126</td></tr><tr><td>UAN 32%</td><td>640</td><td>$0.84</td><td>$127</td></tr></tbody></table></div><div class=\"prose\"><p>Ammonia is about 26 cents a pound cheaper than urea. It also needs pressurized tanks, a tool bar and training. The <a href=\"https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf\" target=\"_blank\" rel=\"noopener\">2026 Iowa custom rate survey</a> puts anhydrous injection at $15.55 an acre against $8.15 to spread dry fertilizer. That $7.40 takes back only part of a $39 gap.</p><p>For potash, 60 percent of the ton is K₂O. At $515 the cost is 43 cents a pound. DAP and MAP carry both nitrogen and phosphate, so credit the nitrogen first, then see what the phosphate costs.</p></div>"
+    },
+    {
+      "id": "why",
+      "title": "Why fertilizer prices rose in 2026",
+      "html": "<div class=\"prose\"><p>The University of Illinois <a href=\"https://farmdocdaily.illinois.edu/2026/08/fertilizer-and-fuel-prices-higher-heading-into-fall-2026.html\" target=\"_blank\" rel=\"noopener\">reviewed the year in August</a>. It put most of the spring jump down to the war with Iran, the disruption of shipping through the Strait of Hormuz and damage to plants in the region. A lot of the world's urea and ammonia leaves through that strait.</p><p>Anhydrous ammonia in Illinois averaged about $840 a ton through February, then passed $1,100 from early April to mid June, right at planting and sidedress time. By August 7 it was back to $915.50, still 16 percent above a year before. DAP was $912, up 7 percent.</p></div><div class=\"prose\"><ul><li><b>Natural gas.</b> Ammonia is made from it, and urea and UAN are made from ammonia. When gas is dear, so is nitrogen.</li><li><b>Trade.</b> The US imports most of its potash and a good part of its nitrogen and phosphate, so tariffs, freight and other countries' export limits all reach the farm gate.</li><li><b>Season.</b> Demand peaks in spring and again after harvest. Prices for the same product can differ by $100 a ton or more between those rushes and a quiet month.</li></ul></div>"
+    },
+    {
+      "id": "budget",
+      "title": "What fertilizer costs per acre of corn",
+      "html": "<div class=\"prose\"><p>Here is an example with October Illinois prices. A field gets 150 lb of nitrogen as ammonia, 150 lb of DAP and 100 lb of potash per acre.</p></div><div class=\"tbl\"><table><thead><tr><th>Item</th><th>Math</th><th>Per acre</th></tr></thead><tbody><tr><td>Anhydrous for 123 lb of N</td><td>123 × $0.58</td><td>$71</td></tr><tr><td>DAP, 150 lb (also gives 27 lb of N)</td><td>150 × $929 ÷ 2,000</td><td>$70</td></tr><tr><td>Potash, 100 lb</td><td>100 × $515 ÷ 2,000</td><td>$26</td></tr><tr><td>Total product</td><td></td><td>$167</td></tr></tbody></table></div><div class=\"prose\"><p>At a corn price of $4.60, the bill equals about 36 bushels an acre before anyone drives across the field. Iowa elevators averaged {{iaCorn}} on {{iaGrainDate}}, and you can check your own state on <a href=\"/grain-prices/corn/\">corn prices</a>.</p><p>Your rates will differ. A soil test and your university's nitrogen calculator should set them. The point is the method: price each nutrient per pound, then buy only the pounds the field needs. See <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a> for realistic yield goals.</p></div>"
+    },
+    {
+      "id": "hay",
+      "title": "Fertilizer on hay and pasture",
+      "html": "<div class=\"prose\"><p>Cattle and hay producers feel these prices too. A rule many extension offices use is about 50 lb of nitrogen per ton of expected grass hay. At 84 cents a pound for urea N, that is $42 of nitrogen in every ton of hay.</p><p>Compare it with what hay brings on <a href=\"/hay-prices/\">our hay price pages</a>. If local grass hay sells for $120 a ton, nitrogen alone takes more than a third of it. Clover or alfalfa in the stand makes its own nitrogen, which is worth more when fertilizer is dear.</p></div>"
+    },
+    {
+      "id": "save",
+      "title": "How to spend less on fertilizer",
+      "html": "<div class=\"prose\"><ol><li>Learn to read the grade. The three numbers on a bag or ticket are percent nitrogen, phosphate and potash. A ton of 18-46-0 holds 360 lb of nitrogen and 920 lb of phosphate. A cheaper ton with a lower grade may cost more per pound.</li><li>Test the soil. Fields with a history of manure or steady potash often need less than habit says.</li><li>Ask for a price per ton and work out the price per pound of nutrient yourself.</li><li>Get quotes from at least three dealers, with delivery and spreading listed apart.</li><li>Split the purchase. Buy some after harvest and some in winter, so one bad week does not set the whole bill.</li><li>Protect what you buy. Surface urea can lose a good part of its nitrogen in warm weather, as our guide to <a href=\"/learn/grain-prices/urea-fertilizer/\">urea fertilizer</a> shows.</li><li>Price manure from a neighbor's barn. Test it, and count the hauling.</li></ol></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How much is a ton of fertilizer in 2026?",
+      "It depends on the product. DTN's December survey ran from about $431 a ton for UAN 28% to $1,013 for anhydrous ammonia, with urea at $637 and potash at $508."
+    ],
+    [
+      "What is the price of urea per ton?",
+      "Nationally about $637 in the second week of December 2026. USDA's Illinois average was higher in mid October, at $770, with quotes from $650 to $890."
+    ],
+    [
+      "Are fertilizer prices going down?",
+      "Urea eased about $20 a ton between November and December 2026, but every product in the survey still cost more than a year earlier. Shipping through the Middle East and natural gas are the main things to watch."
+    ],
+    [
+      "What is the cheapest source of nitrogen?",
+      "Anhydrous ammonia, at about 58 cents a pound of N in October 2026 against 84 cents for urea. It costs more to apply and needs special equipment."
+    ],
+    [
+      "How often does USDA report fertilizer prices?",
+      "USDA Market News puts out its Illinois Production Cost Report regularly through the year. The issue we used is dated October 16, 2026."
+    ]
+  ],
+  "faqTitle": "Fertilizer prices questions",
+  "sources": [
+    {
+      "name": "DTN, retail fertilizer trends (December 16, 2026)",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+      "note": "national retail prices and comparisons"
+    },
+    {
+      "name": "USDA AMS, Illinois Production Cost Report (October 16, 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/ams_3195.pdf",
+      "note": "dealer price ranges and averages"
+    },
+    {
+      "name": "USDA AMS, Illinois Production Cost Report (December 2025)",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3195/2025-12-22/1294247/ams_3195_00155.pdf",
+      "note": "year-end 2025 averages"
+    },
+    {
+      "name": "farmdoc daily, fertilizer and fuel prices heading into fall 2026",
+      "url": "https://farmdocdaily.illinois.edu/2026/08/fertilizer-and-fuel-prices-higher-heading-into-fall-2026.html",
+      "note": "price path and reasons for the rise"
+    },
+    {
+      "name": "Iowa State Extension, 2026 Iowa Farm Custom Rate Survey",
+      "url": "https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf",
+      "note": "application costs per acre"
+    }
+  ],
+  "images": [
+    "tractor-fertilizer-tanks",
+    "ammonia-storage-tank",
+    "nitrogen-fertilizer-granules"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

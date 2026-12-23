@@ -1,0 +1,140 @@
+{
+  "path": "/learn/grain-prices/growing-degree-days-calculator/",
+  "kind": "article",
+  "kw": "growing degree days calculator",
+  "title": "Growing Degree Days Calculator and GDD Formula",
+  "desc": "Growing degree days calculator for corn, wheat, sorghum, cotton and alfalfa. Enter the high and low to get GDD, then see the formula and corn stages by heat.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Growing degree days calculator",
+      "/learn/grain-prices/growing-degree-days-calculator/"
+    ]
+  ],
+  "kick": "CROP CALCULATOR",
+  "h1": "Growing degree days calculator",
+  "em": "GDD formula and corn stages",
+  "h1plain": "Growing degree days calculator GDD formula and corn stages",
+  "lede": "Use this growing degree days calculator to turn a day's high and low into heat units for corn, wheat, sorghum, cotton, sunflower or alfalfa. Growing degree days, or GDD, measure how much useful warmth a crop has had. Corn does not count calendar days. It moves from one stage to the next when enough GDD have added up.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Method from Purdue, K-State and Ohio State",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "calculator",
+      "title": "Growing degree days calculator",
+      "html": "<div class=\"calc\"><form class=\"cform\" id=\"gdcalc\" action=\"#calculator\" onsubmit=\"return false\"><div class=\"full\"><label for=\"g-crop\">CROP</label><select id=\"g-crop\" name=\"g-crop\"><option value=\"50|86\">Corn (50 / 86°F)</option><option value=\"46|100\">Sorghum (46 / 100°F)</option><option value=\"32|79\">Winter wheat (32 / 79°F)</option><option value=\"60|95\">Cotton (60 / 95°F)</option><option value=\"46|86\">Sunflower (46 / 86°F)</option><option value=\"32|86\">Alfalfa (32 / 86°F)</option></select><p class=\"hint\">The two numbers are the lowest and highest temperatures that count.</p></div><div><label for=\"g-hi\">HIGH, °F</label><input id=\"g-hi\" name=\"g-hi\" type=\"number\" inputmode=\"decimal\" value=\"84\" min=\"-40\" max=\"130\" step=\"1\"></div><div><label for=\"g-lo\">LOW, °F</label><input id=\"g-lo\" name=\"g-lo\" type=\"number\" inputmode=\"decimal\" value=\"61\" min=\"-60\" max=\"110\" step=\"1\"></div><div><label for=\"g-days\">NUMBER OF DAYS</label><input id=\"g-days\" name=\"g-days\" type=\"number\" inputmode=\"decimal\" value=\"7\" min=\"1\" max=\"250\" step=\"1\"><p class=\"hint\">For several days, use the average high and low.</p></div><div><label for=\"g-goal\">GDD NEEDED</label><input id=\"g-goal\" name=\"g-goal\" type=\"number\" inputmode=\"decimal\" value=\"120\" min=\"0\" step=\"10\"><p class=\"hint\">120 is about what corn needs to come up.</p></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">HEAT UNITS · ESTIMATE</p><dl><dt>High used</dt><dd id=\"g-uh\">–</dd><dt>Low used</dt><dd id=\"g-ul\">–</dd><dt>GDD per day</dt><dd id=\"g-day\">–</dd><dt>Days to reach your goal</dt><dd id=\"g-need\">–</dd><dt class=\"tot\">Total GDD</dt><dd class=\"tot\" id=\"g-out\">–</dd></dl></div></div><div class=\"prose\"><p>Averages over a week or more hide some very hot and very cold days, so a daily total is more exact. For a whole season, add up each day or use a weather service that does it.</p></div>"
+    },
+    {
+      "id": "what",
+      "title": "What is GDD?",
+      "html": "<div class=\"prose\"><p>GDD stands for growing degree days. You will also see GDU, for growing degree units, and heat units. In US corn country they all mean the same thing.</p><p>Plants speed up as it gets warmer, within limits. Corn barely grows below 50°F, and above 86°F it gains nothing more. GDD add up only the warmth between those two points. A cool week in May may bring 60 of them, and a hot week in July 160 or more.</p><p>That makes GDD a better clock than the calendar. A 110 day hybrid does not take 110 days. The label is a rating against other hybrids. The number of GDD it needs is far steadier from year to year.</p></div>"
+    },
+    {
+      "id": "formula",
+      "title": "Growing degree days formula",
+      "html": "<div class=\"prose\"><p><b>GDD = (high + low) ÷ 2 − base temperature</b></p><p>First adjust the readings. If the high is over the upper limit, use the limit. If the low is under the base, use the base. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/heat-unit-concepts-related-to-corn-development\" target=\"_blank\" rel=\"noopener\">Purdue</a> and <a href=\"https://ohioline.osu.edu/factsheet/agf-101\" target=\"_blank\" rel=\"noopener\">Ohio State</a> both teach this version, often called the 86/50 method for corn. Here is a week worked out for corn:</p></div><div class=\"tbl\"><table><thead><tr><th>Day</th><th>High</th><th>Low</th><th>High used</th><th>Low used</th><th>GDD</th><th>Running total</th></tr></thead><tbody><tr><td>Monday</td><td>78°F</td><td>54°F</td><td>78</td><td>54</td><td>16</td><td>16</td></tr><tr><td>Tuesday</td><td>84°F</td><td>61°F</td><td>84</td><td>61</td><td>22.5</td><td>38.5</td></tr><tr><td>Wednesday</td><td>91°F</td><td>68°F</td><td>86</td><td>68</td><td>27</td><td>65.5</td></tr><tr><td>Thursday</td><td>88°F</td><td>70°F</td><td>86</td><td>70</td><td>28</td><td>93.5</td></tr><tr><td>Friday</td><td>72°F</td><td>48°F</td><td>72</td><td>50</td><td>11</td><td>104.5</td></tr><tr><td>Saturday</td><td>64°F</td><td>42°F</td><td>64</td><td>50</td><td>7</td><td>111.5</td></tr><tr><td>Sunday</td><td>75°F</td><td>52°F</td><td>75</td><td>52</td><td>13.5</td><td>125</td></tr></tbody></table></div><div class=\"prose\"><p>Wednesday hit 91 but counts as 86. Saturday's low of 42 counts as 50. The week added 125 GDD.</p><p>Watch out for a common mistake. Some calculators average first and adjust later. On a day with a high of 70 and a low of 40, that gives 5 GDD in place of 10. K-State shows both, and says to know which one a chart was built on before you compare.</p></div>"
+    },
+    {
+      "id": "crops",
+      "title": "Base temperature for GDD by crop",
+      "html": "<div class=\"prose\"><p>These limits come from <a href=\"https://bookstore.ksre.ksu.edu/download/understanding-growing-degree-days_MF3740\" target=\"_blank\" rel=\"noopener\">K-State Research and Extension</a>.</p></div><div class=\"tbl\"><table><thead><tr><th>Crop</th><th>Base</th><th>Upper limit</th></tr></thead><tbody><tr><td>Corn</td><td>50°F</td><td>86°F</td></tr><tr><td>Sorghum</td><td>46°F</td><td>100°F</td></tr><tr><td>Winter wheat</td><td>32°F</td><td>79°F</td></tr><tr><td>Cotton</td><td>60°F</td><td>95°F</td></tr><tr><td>Sunflower</td><td>46°F</td><td>86°F</td></tr><tr><td>Alfalfa</td><td>32°F</td><td>86°F</td></tr></tbody></table></div><div class=\"prose\"><p>Insects have base temperatures too, which is how extension offices predict when to scout for pests such as alfalfa weevil. Use the base given with each pest model, since they differ.</p></div>"
+    },
+    {
+      "id": "corn",
+      "title": "Corn growth stages by GDD",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Stage</th><th>GDD after planting</th><th>Source</th></tr></thead><tbody><tr><td>Emergence</td><td>90 to 120 in good soil, up to 200</td><td>Nebraska, K-State</td></tr><tr><td>Each new leaf collar, up to 10 leaves</td><td>82 to 85 more</td><td>Bayer</td></tr><tr><td>Each leaf after that</td><td>About 50 more</td><td>Bayer</td></tr><tr><td>Silking</td><td>1,400 to 1,830</td><td>K-State</td></tr><tr><td>Black layer, mid season hybrid</td><td>2,650 to 2,700</td><td>K-State</td></tr><tr><td>Black layer, full season hybrid</td><td>2,900 to 3,200</td><td>K-State</td></tr></tbody></table></div><div class=\"prose\"><p>If 120 GDD have gone by and nothing is up, <a href=\"https://cropwatch.unl.edu/growing-degree-units-and-corn-emergence/\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> says to dig and check the seed. Planting deeper than 2 inches adds about 15 GDD for each extra inch. Dry seed zones, crusts and fine soils add about 30 each or more. Late planting into warm soil cuts the need.</p><p><a href=\"https://www.cropscience.bayer.us/articles/bayer/corn-growth-stages-and-gdu-requirements\" target=\"_blank\" rel=\"noopener\">Bayer</a> gives a handy example. A field has had 380 GDD since planting. Take off 115 for emergence and 265 are left. Divide by about 84 per leaf and the corn is just past three collars, or V3.</p></div>"
+    },
+    {
+      "id": "use",
+      "title": "Four ways to use growing degree days",
+      "html": "<div class=\"prose\"><ol><li><b>Pick a hybrid.</b> Purdue puts a normal season in central Indiana at about 2,800 GDD from late April to late September. A hybrid that needs 2,700 fits. One that needs 3,000 may meet frost first.</li><li><b>Judge late planting.</b> Each week lost in late April and early May costs about 70 GDD there. A week lost in late July would be worth about 160.</li><li><b>Time sprays and sidedress.</b> Labels and rate limits go by leaf stage. GDD tell you which day the field will reach it.</li><li><b>Plan harvest.</b> Find the date the crop should reach black layer, then add drying time in the field.</li></ol></div><div class=\"prose\"><p>Our guide on <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> covers soil temperature and frost dates, and <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a> picks up at black layer.</p></div>"
+    },
+    {
+      "id": "days",
+      "title": "How many days a given GDD total takes",
+      "html": "<div class=\"prose\"><p>Farmers often want the answer in days. Divide the GDD you need by what a normal day brings. In central Indiana that is about 10 in late April and early May and about 23 in late July, says Purdue.</p></div><div class=\"tbl\"><table><thead><tr><th>GDD per day</th><th>Days to emerge (120 GDD)</th><th>Days per leaf (84 GDD)</th><th>Days to silking (1,400 GDD)</th></tr></thead><tbody><tr><td>8</td><td>15</td><td>11</td><td>175</td></tr><tr><td>10</td><td>12</td><td>9</td><td>140</td></tr><tr><td>15</td><td>8</td><td>6</td><td>94</td></tr><tr><td>20</td><td>6</td><td>5</td><td>70</td></tr><tr><td>23</td><td>6</td><td>4</td><td>61</td></tr></tbody></table></div><div class=\"prose\"><p>The silking column is only a guide, since no field sees the same heat every day for two months. Corn planted on May 1 in a place that averages 20 a day through May and June would silk around July 10. At 17 a day it would be closer to July 22.</p></div>"
+    },
+    {
+      "id": "start",
+      "title": "When to start counting",
+      "html": "<div class=\"prose\"><p>Start the day after planting. Ohio State notes that some seed companies count from emergence. If yours does, add 100 to 150 GDD to the rating to compare it with a total from planting.</p><p>Until corn has about six leaves its growing point is below ground. Purdue advises using soil temperature in that stage if you can get it, because soil and air can be far apart in spring.</p><p>Use a weather station close to the field. A thermometer in the shade, about five feet up and away from buildings, works if you write down the high and low each day. Ten miles and a river valley can mean several degrees at night, and that adds up over a month.</p></div>"
+    },
+    {
+      "id": "limits",
+      "title": "What GDD cannot tell you",
+      "html": "<div class=\"prose\"><ul><li><b>Water.</b> Dry corn may roll its leaves and stall while GDD keep adding up.</li><li><b>Late planting.</b> Corn planted in late May usually needs fewer GDD to finish than the same hybrid planted in April.</li><li><b>Extreme heat.</b> A 100 degree day counts the same as an 86 degree one, but it can hurt pollination.</li><li><b>Yield.</b> GDD say when, not how much. For that, count ears with the <a href=\"/learn/grain-prices/corn-yield-calculator/\">corn yield calculator</a>.</li></ul></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How do you calculate growing degree days?",
+      "Add the day's high and low, divide by two and subtract the base temperature. For corn, count any high above 86°F as 86 and any low under 50°F as 50. A day of 80 and 60 gives 20 GDD."
+    ],
+    [
+      "What does GDD mean in farming?",
+      "Growing degree days. It is a running total of useful warmth, used to predict crop stages, pest timing and maturity."
+    ],
+    [
+      "How many GDD does corn need?",
+      "About 2,650 to 2,700 for a mid season hybrid to reach black layer, and 2,900 to 3,200 for a full season one, counted from planting."
+    ],
+    [
+      "Can growing degree days be negative?",
+      "No. When the temperature stays below the base all day the total is zero. Cold does not undo growth that has already happened."
+    ],
+    [
+      "Is GDU the same as GDD?",
+      "Yes, for corn in the US. Seed companies often write GDU and universities write GDD. Canada's corn heat units (CHU) use another formula and are not interchangeable."
+    ]
+  ],
+  "faqTitle": "Growing degree days calculator questions",
+  "sources": [
+    {
+      "name": "Purdue Extension, Heat unit concepts related to corn development",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/heat-unit-concepts-related-to-corn-development",
+      "note": "formula, daily examples and Indiana totals"
+    },
+    {
+      "name": "K-State Research and Extension MF3740",
+      "url": "https://bookstore.ksre.ksu.edu/download/understanding-growing-degree-days_MF3740",
+      "note": "base temperatures by crop and corn stage totals"
+    },
+    {
+      "name": "Ohio State University Extension AGF-101",
+      "url": "https://ohioline.osu.edu/factsheet/agf-101",
+      "note": "when to start counting and hybrid ratings"
+    },
+    {
+      "name": "Nebraska Extension, GDU and corn emergence",
+      "url": "https://cropwatch.unl.edu/growing-degree-units-and-corn-emergence/",
+      "note": "emergence needs and adjustments"
+    },
+    {
+      "name": "Bayer Crop Science, corn growth stages",
+      "url": "https://www.cropscience.bayer.us/articles/bayer/corn-growth-stages-and-gdu-requirements",
+      "note": "GDD per leaf and staging example"
+    }
+  ],
+  "images": [
+    "corn-belt-contour-rows",
+    "corn-planter-in-field",
+    "sprayer-young-crop-rows"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

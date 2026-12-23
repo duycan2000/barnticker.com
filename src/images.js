@@ -39,6 +39,8 @@ const FIXED = {
   hub_hay: ["baling-round-hay-bales", "small-square-hay-bales", "hay-field-round-bales"],
   hub_alfalfa: ["alfalfa-hay-windrows", "swathing-alfalfa-hay", "alfalfa-field-cutting"],
   hub_goat: ["boer-goats-pasture", "meat-goats-grazing", "sheep-grazing-montana"],
+  hub_goats: ["boer-goat-doe", "pygmy-goat", "meat-goats-grazing"],
+  hub_sheep: ["dorper-sheep-pasture", "sheep-flock-idaho", "sheep-grazing-montana"],
   hub_states: ["beef-heifers-rangeland", "feeder-calves-at-auction", "loading-small-square-bales"],
   hub_grain: ["grain-elevator-nebraska", "corn-belt-contour-rows", "soybeans-close-up"],
   hub_corn: ["corn-field-fertilizer", "farm-grain-bins", "corn-belt-contour-rows"],

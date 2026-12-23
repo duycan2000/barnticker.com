@@ -358,6 +358,14 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - Token giá ngũ cốc (Iowa, Illinois, Kansas) lấy từ metadata trang bang, xem `docs/agent-team/tokens.md`.
 - Bảng năng suất theo bang dùng dự báo USDA tháng 11/2026. **Sau báo cáo Crop Production tháng 1/2027 cần cập nhật** `corn-bushels-per-acre.json` và `soybean-bushels-per-acre.json` bằng số cuối vụ.
 
+### 8.9 Giá dê, giá cừu và 5 bài mới (23/12/2026)
+
+- `/goat-prices/` và `/sheep-prices/` do `src/sheepgoat.js` dựng, không gọi thêm báo cáo nào. Số lấy từ trường `sgr` trong metadata của 8 trang chợ dê cừu, nên hai trang chỉ xuất hiện sau khi ít nhất một trang chợ được dựng lại với code mới. Trung bình tính theo đầu con, chỉ dùng phiên trong 21 ngày gần nhất.
+- Bài mới: `/learn/sheep-goat-prices/` có giá một con dê và giá thịt cừu theo phần thịt; `/learn/grain-prices/` có thu hoạch lúa gạo, thu hoạch lạc và dự báo giá ngô.
+- Máy tính trên trang dê cừu không trừ beef checkoff nữa (`calcBlock(..., true)`).
+- **Cần cập nhật:** `corn-forecast.json` sau WASDE tháng 1/2027 và báo cáo Prospective Plantings cuối tháng 3; `rice-harvest.json`, `peanut-harvest.json` khi có số cuối vụ tháng 1/2027.
+- Sau merge: `UPDATE pages SET dirty=1` cho 8 trang chợ dê cừu, rồi kiểm hai trang mới sau lượt cron kế tiếp.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

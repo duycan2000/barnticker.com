@@ -1127,5 +1127,317 @@ export const IMG = {
 "lic": "Public domain",
 "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
 "src": "https://commons.wikimedia.org/wiki/File:TRANSPORTATION_(20120106-OC-AMW-0789).jpg"
+},
+"rice-harvest-combine": {
+"alt": "Combine cutting a strip of ripe rice, seen from directly above",
+"cap": "Rice harvest near El Campo, Texas, in July 2020",
+"topic": "grain_guide",
+"lg": [
+"rice-harvest-combine-1000.webp",
+1000,
+667
+],
+"sm": [
+"rice-harvest-combine-800.webp",
+800,
+533
+],
+"og": [
+"rice-harvest-combine-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Lance Cheung",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Agriculture_Scenics_(20200724-NRCS-LSC-0532).jpg"
+},
+"rice-field-harvest-aerial": {
+"alt": "Lone combine working across a half-cut rice field from the air",
+"cap": "Rice field partly cut ahead of a hurricane in Colorado County, Texas",
+"topic": "grain_guide",
+"lg": [
+"rice-field-harvest-aerial-1000.webp",
+1000,
+667
+],
+"sm": [
+"rice-field-harvest-aerial-800.webp",
+800,
+533
+],
+"og": [
+"rice-field-harvest-aerial-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS / Lance Cheung",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0499_(50169115077).jpg"
+},
+"peanut-combine-tractor": {
+"alt": "Tractor pulling a green peanut combine across a field",
+"cap": "Peanut combine on a Georgia demonstration plot",
+"topic": "grain_guide",
+"lg": [
+"peanut-combine-tractor-1200.webp",
+1200,
+800
+],
+"sm": [
+"peanut-combine-tractor-800.webp",
+800,
+533
+],
+"og": [
+"peanut-combine-tractor-og.webp",
+1200,
+630
+],
+"by": "Georgia Peanut Commission",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:2013_11_11_gpcbldg_combining_01s.jpg"
+},
+"peanut-combine-windrow": {
+"alt": "Combine pickup reel lifting dried peanut vines off the ground",
+"cap": "Pickup reel feeding a dry peanut windrow into the combine",
+"topic": "grain_guide",
+"lg": [
+"peanut-combine-windrow-1200.webp",
+1200,
+800
+],
+"sm": [
+"peanut-combine-windrow-800.webp",
+800,
+533
+],
+"og": [
+"peanut-combine-windrow-og.webp",
+1200,
+630
+],
+"by": "Georgia Peanut Commission",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:2013_11_11_gpcbldg_combining_05s.jpg"
+},
+"peanuts-in-shell": {
+"alt": "Peanuts in the shell in several sizes on a blue background",
+"cap": "Dry peanuts in the shell",
+"topic": "grain_guide",
+"lg": [
+"peanuts-in-shell-1200.webp",
+1200,
+800
+],
+"sm": [
+"peanuts-in-shell-800.webp",
+800,
+533
+],
+"og": [
+"peanuts-in-shell-og.webp",
+1200,
+630
+],
+"by": "USDA ARS / Jack Dykinga",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:ARS_peanuts.jpg"
+},
+"boer-goat-doe": {
+"alt": "White Boer doe with a tan head standing in straw at a county fair",
+"cap": "Boer doe at the Clark County fair",
+"topic": "sg_guide",
+"lg": [
+"boer-goat-doe-1200.webp",
+1200,
+703
+],
+"sm": [
+"boer-goat-doe-800.webp",
+800,
+469
+],
+"og": [
+"boer-goat-doe-og.webp",
+1200,
+630
+],
+"by": "Steven Walling",
+"lic": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Boer_goat_doe_Clark_County.JPG"
+},
+"nigerian-dwarf-goat": {
+"alt": "Gray and white Nigerian Dwarf goat with short legs and curved horns",
+"cap": "Nigerian Dwarf goat",
+"topic": "sg_guide",
+"lg": [
+"nigerian-dwarf-goat-1200.webp",
+1200,
+900
+],
+"sm": [
+"nigerian-dwarf-goat-800.webp",
+800,
+600
+],
+"og": [
+"nigerian-dwarf-goat-og.webp",
+1200,
+630
+],
+"by": "Trisha M Shears",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Nigerian_Dwarf_Goat_001.jpg"
+},
+"pygmy-goat": {
+"alt": "Gray pygmy goat with a black face and long horns",
+"cap": "African pygmy goat",
+"topic": "sg_guide",
+"lg": [
+"pygmy-goat-1200.webp",
+1200,
+900
+],
+"sm": [
+"pygmy-goat-800.webp",
+800,
+600
+],
+"og": [
+"pygmy-goat-og.webp",
+1200,
+630
+],
+"by": "Trisha M Shears",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:African_Pygmy_Goat_003.jpg"
+},
+"dorper-sheep-pasture": {
+"alt": "Black-headed Dorper hair sheep grazing a green coastal pasture",
+"cap": "Dorper sheep, a hair breed, on California pasture",
+"topic": "sg_guide",
+"lg": [
+"dorper-sheep-pasture-1200.webp",
+1200,
+628
+],
+"sm": [
+"dorper-sheep-pasture-800.webp",
+800,
+419
+],
+"og": [
+"dorper-sheep-pasture-og.webp",
+1200,
+630
+],
+"by": "Teddy Llovet",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Point_Buchon_Trail_sheep.jpg"
+},
+"sheep-flock-idaho": {
+"alt": "Large flock of wool sheep moved over sagebrush range by a rider and dog",
+"cap": "USDA sheep station flock near Dubois, Idaho",
+"topic": "sg_guide",
+"lg": [
+"sheep-flock-idaho-1200.webp",
+1200,
+750
+],
+"sm": [
+"sheep-flock-idaho-800.webp",
+800,
+500
+],
+"og": [
+"sheep-flock-idaho-og.webp",
+1200,
+630
+],
+"by": "USDA ARS / Stephen Ausmus",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Grazing_Idaho_sheep.jpg"
+},
+"lamb-loin-chops": {
+"alt": "Raw lamb loin chops with rosemary and garlic in a grill pan",
+"cap": "Lamb loin chops ready to cook",
+"topic": "sg_guide",
+"lg": [
+"lamb-loin-chops-1200.webp",
+1200,
+800
+],
+"sm": [
+"lamb-loin-chops-800.webp",
+800,
+533
+],
+"og": [
+"lamb-loin-chops-og.webp",
+1200,
+630
+],
+"by": "Naotake Murayama",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Grilled_Lamb_Loin_Chops-01.jpg"
+},
+"leg-of-lamb": {
+"alt": "Roasted bone-in leg of lamb with herbs on a wooden board",
+"cap": "Bone-in leg of lamb after roasting",
+"topic": "sg_guide",
+"lg": [
+"leg-of-lamb-1200.webp",
+1200,
+673
+],
+"sm": [
+"leg-of-lamb-800.webp",
+800,
+449
+],
+"og": [
+"leg-of-lamb-og.webp",
+1200,
+630
+],
+"by": "Ryan Snyder",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Leg_of_Lamb_(13621599753).png"
+},
+"lamb-rib-chops": {
+"alt": "Four lamb rib chops with cleaned bones stacked on a white plate",
+"cap": "Rib chops cut from a rack of lamb",
+"topic": "sg_guide",
+"lg": [
+"lamb-rib-chops-1200.webp",
+1200,
+900
+],
+"sm": [
+"lamb-rib-chops-800.webp",
+800,
+600
+],
+"og": [
+"lamb-rib-chops-og.webp",
+1200,
+630
+],
+"by": "Tim P",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Lambp.jpg"
 }
 };

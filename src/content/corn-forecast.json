@@ -1,0 +1,150 @@
+{
+  "path": "/learn/grain-prices/corn-price-forecast/",
+  "kind": "article",
+  "kw": "corn price forecast",
+  "title": "Corn Price Forecast for 2027: USDA Outlook and Risks",
+  "desc": "Corn price forecast: USDA projects $4.60 a bushel for the 2026/27 crop, and early 2027/28 outlooks run from $4.70 to $4.96. What could move it, with live bids.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Corn price forecast",
+      "/learn/grain-prices/corn-price-forecast/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "Corn price forecast",
+  "em": "2026/27 and a first look at 2027/28",
+  "h1plain": "Corn price forecast 2026/27 and a first look at 2027/28",
+  "lede": "USDA's corn price forecast for the 2026/27 marketing year is $4.60 a bushel at the farm, unchanged in December 2026 and up from $4.16 the year before. For the crop to be planted in spring 2027, two early USDA projections sit at $4.70 and $4.96. This page explains those numbers, compares them with today's cash bids, and lists the reports most likely to change them.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Based on the USDA report of Dec 10, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "Corn price forecast at a glance",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Who</th><th>For which crop</th><th>Price per bushel</th><th>Date</th></tr></thead><tbody><tr><td>USDA WASDE</td><td>2026/27, being sold now</td><td>$4.60</td><td>Dec 10, 2026</td></tr><tr><td>USDA ERS futures model</td><td>2026/27</td><td>$4.62</td><td>Mid Dec 2026</td></tr><tr><td>USDA long-term baseline</td><td>2027/28, planted spring 2027</td><td>$4.70</td><td>Nov 9, 2026</td></tr><tr><td>USDA ERS futures model</td><td>2027/28</td><td>$4.96</td><td>Mid Dec 2026</td></tr></tbody></table></div><div class=\"prose\"><p>All four are season averages for the whole country, weighted by how much farmers sell each month. None of them is a price for a given day or for your elevator. The <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt\" target=\"_blank\" rel=\"noopener\">WASDE</a> is USDA's official monthly forecast. The futures model, <a href=\"https://www.rfdtv.com/early-2027-price-forecasts-favor-corn-over-soybeans\" target=\"_blank\" rel=\"noopener\">reported by RFD-TV</a>, turns futures prices into a farm price, so it moves with the market.</p><p>For comparison, elevators in our Iowa report averaged {{iaCorn}} on {{iaGrainDate}}, and Illinois averaged {{ilCorn}} on {{ilGrainDate}}. Those are live USDA figures and will change.</p></div>"
+    },
+    {
+      "id": "balance",
+      "title": "The supply and demand numbers behind $4.60",
+      "html": "<div class=\"prose\"><p>The forecast rests on a balance sheet. Corn left over at the end of the year, compared with a year's use, tells you how tight the market is.</p></div><div class=\"tbl\"><table><thead><tr><th>Million bushels</th><th>2024/25</th><th>2025/26</th><th>2026/27 (Dec)</th></tr></thead><tbody><tr><td>Acres planted (millions)</td><td>90.9</td><td>98.7</td><td>96.8</td></tr><tr><td>Yield, bushels per acre</td><td>179.3</td><td>186.5</td><td>179.6</td></tr><tr><td>Production</td><td>14,892</td><td>16,964</td><td>15,893</td></tr><tr><td>Feed and residual</td><td>5,435</td><td>6,118</td><td>5,975</td></tr><tr><td>Ethanol</td><td>5,437</td><td>5,548</td><td>5,650</td></tr><tr><td>Exports</td><td>2,873</td><td>3,429</td><td>3,175</td></tr><tr><td>Total use</td><td>15,126</td><td>16,451</td><td>16,155</td></tr><tr><td>Ending stocks</td><td>1,551</td><td>2,095</td><td>1,858</td></tr><tr><td>Stocks as a share of use</td><td>10.3%</td><td>12.7%</td><td>11.5%</td></tr><tr><td>Farm price</td><td>$4.24</td><td>$4.16</td><td>$4.60</td></tr></tbody></table></div><div class=\"prose\"><p>We worked out the stocks share: 1,858 ÷ 16,155 = 11.5 percent. The 2026 crop was about 1.07 billion bushels smaller than the one before it, and stocks are shrinking. That is why USDA has the price 44 cents higher than last season.</p><p>In December USDA cut exports by 100 million bushels and added the same amount to stocks. It left the price alone.</p></div>"
+    },
+    {
+      "id": "path",
+      "title": "Where corn prices have been",
+      "html": "<div class=\"prose\"><p>USDA's <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.txt\" target=\"_blank\" rel=\"noopener\">monthly prices received by farmers</a> show the last two years. October 2026 is the latest month out.</p></div><div class=\"tbl\"><table><thead><tr><th>Month</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>January</td><td>$4.29</td><td>$4.12</td><td>−17¢</td></tr><tr><td>February</td><td>$4.58</td><td>$4.12</td><td>−46¢</td></tr><tr><td>March</td><td>$4.57</td><td>$4.27</td><td>−30¢</td></tr><tr><td>April</td><td>$4.62</td><td>$4.31</td><td>−31¢</td></tr><tr><td>May</td><td>$4.64</td><td>$4.48</td><td>−16¢</td></tr><tr><td>June</td><td>$4.47</td><td>$4.28</td><td>−19¢</td></tr><tr><td>July</td><td>$4.29</td><td>$4.26</td><td>−3¢</td></tr><tr><td>August</td><td>$3.96</td><td>$4.45</td><td>+49¢</td></tr><tr><td>September</td><td>$4.00</td><td>$4.81</td><td>+81¢</td></tr><tr><td>October</td><td>$3.93</td><td>$4.47</td><td>+54¢</td></tr><tr><td>November</td><td>$3.98</td><td>Not out yet</td><td>–</td></tr><tr><td>December</td><td>$4.10</td><td>Not out yet</td><td>–</td></tr></tbody></table></div><div class=\"prose\"><p>September 2026 reached $4.81 and October fell back to $4.47. Their plain average is $4.64. For the season to finish at $4.60, the remaining ten months need to average close to $4.60 as well. The forecast is saying corn stays about where it is, not that a rally is coming.</p></div>"
+    },
+    {
+      "id": "next-crop",
+      "title": "Corn price forecast for 2027/28",
+      "html": "<div class=\"prose\"><p>USDA's baseline, released November 9, uses <a href=\"https://www.farmprogress.com/marketing/2027-grain-outlook-fewer-bushels-fewer-bucks-lots-of-questions\" target=\"_blank\" rel=\"noopener\">$4.70 a bushel with a 184 bushel yield</a> and about 600,000 fewer corn acres than in 2026. The futures-based model is higher at $4.96. A gap of 26 cents between two USDA products is a fair picture of how uncertain this is.</p><p>Bids for next fall are less cheerful. The University of Illinois found cash bids for fall 2027 delivery in central Illinois at <a href=\"https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html\" target=\"_blank\" rel=\"noopener\">about $4.60</a>, against $5.00 used in its August budgets, and projected negative returns for both corn and soybeans at those prices.</p></div><div class=\"prose\"><p>What does 40 cents mean on a farm? On a 200 bushel yield it is $80 an acre. See <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">average corn yields by state</a> to run it with your own number.</p></div>"
+    },
+    {
+      "id": "up",
+      "title": "What could push corn prices up",
+      "html": "<div class=\"prose\"><ul><li><b>A smaller final crop.</b> USDA's January report settles 2026 yield and acres. Each bushel of yield on 88.5 million harvested acres is 88.5 million bushels, close to 5 percent of ending stocks.</li><li><b>Brazil's second crop.</b> It is planted after soybeans in January to March and supplies a large share of world exports in the second half of the year. A dry fall there sends buyers to the US.</li><li><b>Ethanol.</b> USDA already expects 5.65 billion bushels, up from 5.55 billion. More would tighten stocks quickly.</li><li><b>Fewer acres.</b> High fertilizer costs could turn more fields to soybeans in spring 2027.</li></ul></div>"
+    },
+    {
+      "id": "down",
+      "title": "What could push corn prices down",
+      "html": "<div class=\"prose\"><ul><li><b>Slow exports.</b> USDA has cut its export figure, and <a href=\"https://ers.usda.gov/media/30511/fds-26l.pdf\" target=\"_blank\" rel=\"noopener\">the December feed outlook</a> is built on that weaker pace.</li><li><b>A good South American season.</b> Another large crop would keep world buyers comfortable.</li><li><b>Big spring acreage.</b> If corn still pencils out better than soybeans, planting could beat the baseline.</li><li><b>Weaker livestock feeding.</b> Feed is the largest use of corn. With cattle numbers low, there are fewer mouths to feed.</li></ul></div>"
+    },
+    {
+      "id": "accuracy",
+      "title": "How far off can a corn forecast be?",
+      "html": "<div class=\"prose\"><p>Price forecasts depend on yield, and yield is hard to call early. A University of Illinois review of 1993 to 2014 found USDA's <a href=\"https://farmdocdaily.illinois.edu/2015/04/understanding-and-evaluating-waob-usda-corn.html\" target=\"_blank\" rel=\"noopener\">May yield forecasts missed the final figure by 5.98 percent on average</a>. On a 180 bushel crop that is nearly 11 bushels an acre, or roughly a billion bushels across the country. That is more than half of this year's ending stocks.</p><p>So treat a spring forecast as the middle of a wide range. By December the crop is in the bin and the range is narrower, but weather in South America and trade news still move prices by 20 or 30 cents in a few weeks.</p></div>"
+    },
+    {
+      "id": "use",
+      "title": "How to use a forecast when you sell or buy",
+      "html": "<div class=\"prose\"><ol><li>Start with your local bid, not the national average. Check <a href=\"/grain-prices/corn/\">corn prices by state</a> and your own elevator.</li><li>Work out your basis, the gap between that bid and futures. Our <a href=\"/learn/grain-prices/\">grain price guide</a> shows how.</li><li>Compare the bid with your cost per bushel. If it covers costs, selling part of the crop is a sound choice whatever the forecast says.</li><li>Spread sales over several dates. Nobody picks the top on purpose.</li><li>If you feed cattle, run the same steps from the buyer's side and lock in some feed when it fits your budget.</li></ol></div><div class=\"prose\"><p>Corn is also one of the reasons feeder cattle bring what they do. See the <a href=\"/learn/cattle-prices/cattle-price-forecast-2026/\">cattle price forecast</a> for that side. This page is general information, not advice to trade.</p></div>"
+    },
+    {
+      "id": "calendar",
+      "title": "USDA reports to watch",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>When</th><th>Report</th><th>Why it matters</th></tr></thead><tbody><tr><td>January 2027</td><td>Crop Production annual summary, Grain Stocks and WASDE</td><td>Final 2026 yield and acres</td></tr><tr><td>January 14, 2027</td><td>ERS Feed Outlook</td><td>Explains the WASDE changes</td></tr><tr><td>Late March</td><td>Prospective Plantings</td><td>First survey of 2027 corn acres</td></tr><tr><td>May</td><td>WASDE</td><td>First official 2027/28 forecast</td></tr><tr><td>Late June</td><td>Acreage</td><td>What farmers really planted</td></tr></tbody></table></div><div class=\"prose\"><p>We review this page after the January WASDE.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Will corn prices go up in 2027?",
+      "USDA's early projections for the 2027/28 crop, $4.70 and $4.96, are above its $4.60 for 2026/27. Fall 2027 cash bids in central Illinois were nearer $4.60 in December 2026, so the market was less sure."
+    ],
+    [
+      "What will corn be worth in 2026/27?",
+      "USDA projects a season average of $4.60 a bushel, up from $4.16 in 2025/26. The marketing year runs from September 1, 2026 to August 31, 2027."
+    ],
+    [
+      "Can corn go back to $6 or $7?",
+      "It has before, in 2022 for example, when supplies were short. No USDA projection we found expects it for 2026/27 or 2027/28. It would probably take a serious crop failure in the US or Brazil."
+    ],
+    [
+      "What is the corn price today?",
+      "The Iowa elevator average was {{iaCorn}} a bushel on {{iaGrainDate}}. Our corn price page has the latest for each state."
+    ],
+    [
+      "When does USDA update its corn price forecast?",
+      "Every month in the WASDE report. The first forecast for a new crop comes out in May."
+    ]
+  ],
+  "faqTitle": "Corn price forecast questions",
+  "sources": [
+    {
+      "name": "USDA, World Agricultural Supply and Demand Estimates (December 10, 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt",
+      "note": "corn balance sheet and farm price"
+    },
+    {
+      "name": "USDA ERS, Feed Outlook (December 14, 2026)",
+      "url": "https://ers.usda.gov/media/30511/fds-26l.pdf",
+      "note": "export and price commentary"
+    },
+    {
+      "name": "RFD-TV, early 2027 price forecasts (December 17, 2026)",
+      "url": "https://www.rfdtv.com/early-2027-price-forecasts-favor-corn-over-soybeans",
+      "note": "ERS futures-based prices for 2026/27 and 2027/28"
+    },
+    {
+      "name": "Farm Futures, 2027 grain outlook (November 16, 2026)",
+      "url": "https://www.farmprogress.com/marketing/2027-grain-outlook-fewer-bushels-fewer-bucks-lots-of-questions",
+      "note": "USDA baseline price, yield and acres"
+    },
+    {
+      "name": "farmdoc daily, relative corn and soybean returns for 2027 (December 8, 2026)",
+      "url": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
+      "note": "fall 2027 cash bids and returns"
+    },
+    {
+      "name": "USDA NASS, Agricultural Prices (November 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.txt",
+      "note": "monthly prices received by farmers"
+    },
+    {
+      "name": "farmdoc daily, evaluating USDA corn yield forecasts (April 2015)",
+      "url": "https://farmdocdaily.illinois.edu/2015/04/understanding-and-evaluating-waob-usda-corn.html",
+      "note": "forecast error, 1993 to 2014"
+    }
+  ],
+  "images": [
+    "combine-unloading-corn",
+    "farm-grain-bins",
+    "ripe-corn-ear"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

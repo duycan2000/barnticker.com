@@ -19,19 +19,24 @@ const HAY = [
   [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
 ];
 const GRAIN = [
-  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/"],
-  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/"],
+  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/"],
+  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/"],
   [C + "what-is-cattle-feeding/", C + "what-to-feed-calves-to-gain-weight/", C + "why-are-cattle-prices-so-high/"],
 ];
-const SHEEP = [[S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/"], [H + "can-goats-eat-alfalfa-hay/"]];
+const SHEEP = [[S + "how-much-does-a-goat-cost/", S + "lamb-price-per-pound/"], [S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/", H + "can-goats-eat-alfalfa-hay/"]];
 
 // Hand-picked next reads for each guide, by subject.
 const NEXT = {
-  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/"],
+  [G + "how-is-rice-harvested/"]: [G + "how-are-peanuts-harvested/", G + "how-is-wheat-harvested/", G + "what-is-a-grain-elevator/"],
+  [G + "how-are-peanuts-harvested/"]: [G + "how-is-rice-harvested/", G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/"],
+  [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-plant-corn/", C + "cattle-price-forecast-2026/"],
+  [S + "how-much-does-a-goat-cost/"]: [S + "lamb-vs-goat-meat-price/", H + "can-goats-eat-alfalfa-hay/", S + "what-is-sheep-grazing/"],
+  [S + "lamb-price-per-pound/"]: [S + "lamb-vs-goat-meat-price/", S + "how-much-does-a-goat-cost/", S + "what-is-sheep-grazing/"],
+  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "corn-price-forecast/"],
   [G + "when-to-harvest-corn/"]: [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "how-is-wheat-harvested/"],
-  [G + "how-many-bushels-of-corn-per-acre/"]: [G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", H + "how-many-bales-of-hay-per-acre/"],
+  [G + "how-many-bushels-of-corn-per-acre/"]: [G + "corn-price-forecast/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/"],
   [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-grain-elevator/", G + "when-to-harvest-corn/"],
-  [G + "how-is-wheat-harvested/"]: [G + "what-is-a-grain-elevator/", H + "difference-between-hay-and-straw/", G + "when-to-harvest-corn/"],
+  [G + "how-is-wheat-harvested/"]: [G + "how-is-rice-harvested/", H + "difference-between-hay-and-straw/", G + "how-are-peanuts-harvested/"],
   [G + "what-is-a-grain-elevator/"]: [G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/", A + "how-do-cattle-auctions-work/"],
   [C + "are-longhorn-cattle-good-for-beef/"]: [C + "what-type-of-cattle-is-used-for-beef/", C + "how-are-kobe-beef-cattle-raised/", C + "how-to-start-a-beef-cattle-business/"],
   [C + "cattle-price-calculator/"]: [C + "why-are-cattle-prices-so-high/", C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/"],
@@ -59,7 +64,7 @@ const NEXT = {
   [C + "why-are-cattle-prices-so-high/"]: [C + "cattle-price-forecast-2026/", S + "lamb-vs-goat-meat-price/", C + "cattle-price-calculator/"],
   [H + "alfalfa-hay-vs-pellets/"]: [H + "does-alfalfa-hay-cause-bloat/", H + "is-alfalfa-hay-good-for-horses/", H + "what-does-alfalfa-hay-look-like/"],
   [H + "alfalfa-vs-timothy-hay/"]: [H + "alfalfa-hay-vs-pellets/", H + "is-alfalfa-hay-good-for-horses/", H + "what-does-alfalfa-hay-look-like/"],
-  [H + "can-goats-eat-alfalfa-hay/"]: [H + "does-alfalfa-hay-cause-bloat/", H + "alfalfa-hay-vs-pellets/", S + "what-is-sheep-grazing/"],
+  [H + "can-goats-eat-alfalfa-hay/"]: [H + "does-alfalfa-hay-cause-bloat/", H + "alfalfa-hay-vs-pellets/", S + "how-much-does-a-goat-cost/"],
   [H + "difference-between-hay-and-straw/"]: [H + "what-are-hay-bales-used-for/", H + "how-to-make-hay/", H + "what-does-alfalfa-hay-look-like/"],
   [H + "do-cows-eat-hay/"]: [H + "when-to-stop-feeding-hay-to-cattle/", H + "how-many-bales-of-hay-per-cow-for-winter/", H + "does-alfalfa-hay-cause-bloat/"],
   [H + "does-alfalfa-hay-cause-bloat/"]: [H + "when-to-cut-alfalfa-for-hay/", H + "what-does-alfalfa-hay-look-like/", C + "what-is-grazing-cattle/"],
@@ -84,8 +89,8 @@ const NEXT = {
   [H + "why-are-hay-bales-wrapped-in-plastic/"]: [H + "how-to-make-hay/", H + "how-to-stack-bales-of-hay/", H + "what-are-hay-bales-used-for/"],
   [H + "why-do-hay-bales-catch-fire-when-wet/"]: [H + "how-to-stack-bales-of-hay/", H + "when-to-cut-alfalfa-for-hay/", H + "why-are-hay-bales-wrapped-in-plastic/"],
   [A + "how-do-cattle-auctions-work/"]: [C + "how-to-read-cattle-market-report/", C + "cattle-price-calculator/", S + "lamb-vs-goat-meat-price/"],
-  [S + "lamb-vs-goat-meat-price/"]: [S + "what-is-sheep-grazing/", H + "can-goats-eat-alfalfa-hay/", C + "what-type-of-cattle-is-used-for-beef/"],
-  [S + "what-is-sheep-grazing/"]: [S + "lamb-vs-goat-meat-price/", C + "how-many-acres-per-cow-for-grazing/", H + "does-alfalfa-hay-cause-bloat/"],
+  [S + "lamb-vs-goat-meat-price/"]: [S + "lamb-price-per-pound/", S + "how-much-does-a-goat-cost/", H + "can-goats-eat-alfalfa-hay/"],
+  [S + "what-is-sheep-grazing/"]: [S + "how-much-does-a-goat-cost/", C + "how-many-acres-per-cow-for-grazing/", H + "does-alfalfa-hay-cause-bloat/"],
 };
 
 const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };

@@ -12,6 +12,7 @@ import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
+import { SG_HUBS, sgRows, renderSgHub } from "./sheepgoat.js";
 
 const MAX_PAGES_PER_RUN = 60;
 export const STATES = { AL: "Alabama", AR: "Arkansas", AZ: "Arizona", CA: "California", CO: "Colorado", FL: "Florida", GA: "Georgia", IA: "Iowa", ID: "Idaho", IL: "Illinois", IN: "Indiana", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", MN: "Minnesota", MO: "Missouri", MS: "Mississippi", MT: "Montana", NC: "North Carolina", ND: "North Dakota", NE: "Nebraska", NM: "New Mexico", NV: "Nevada", NY: "New York", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VA: "Virginia", WA: "Washington", WI: "Wisconsin", WV: "West Virginia", WY: "Wyoming" };
@@ -29,6 +30,7 @@ const HUBS = {
   "/livestock-auctions/alabama/": "hub_astate",
   "/livestock-auctions/south-carolina/": "hub_astate",
   ...GRAIN_HUBS,
+  ...SG_HUBS,
 };
 // State livestock auction pages (slug -> state code).
 const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC" };
@@ -239,7 +241,7 @@ export async function renderPages(env, changed) {
     for (const [path, kind] of Object.entries(HUBS)) {
       try {
         const out = await renderHub(env, path, kind);
-        if (!out) continue; // grain hubs wait for the first state report
+        if (!out) continue; // grain, goat and sheep hubs wait for the first page with data
         await env.DB.prepare(
           `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,?,?,?,0)
            ON CONFLICT(path) DO UPDATE SET html=excluded.html, meta=excluded.meta, kind=excluded.kind, updated_at=excluded.updated_at, dirty=0`
@@ -696,7 +698,7 @@ async function renderBarn(env, path, sources, strip) {
     ["specials", "Special sales in the USDA reports", specialsBlock(main.ss), "Lines from the reporter's comments that mention a special, weaned, bred or replacement sale, newest first.", "Quoted from USDA reports. Ask the barn for its own special sale dates."],
     ["schedule", "Sale days", salesBlock(sd, "reports"), "Worked out from the dates of USDA reports for this barn.", "Sale days can change; the barn's own site has the final word."],
     ["nearby", `Other ${esc(stateName)} sale barns`, nearHtml, `Other barns we track in ${esc(stateName)}, from their latest USDA report.`],
-    ["value", `What your ${stock} would bring`, calcBlock(calcOpts), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your ${stock}.`],
+    ["value", `What your ${stock} would bring`, calcBlock(calcOpts, 20, sg), `Starts from this barn's ${fmtD(latest.date)} averages. Change any number to fit your ${stock}.`],
     ["read", "How to read this report", sg ? HOW_GOAT : HOW_CATTLE],
     ["faq", "Questions", faq(qs)],
     ["sources", "Sources and method", `<div class="prose"><p>Prices, head counts and the reporter's comments come from the USDA AMS Market News report${series.length > 1 ? "s" : ""} for this barn: ${reportLinks(series.map((s) => [s.src.slug_id, s.title]))}. Averages are weighted by head count.</p><p>Sale days are worked out from the dates of USDA reports. We do not copy prices, schedules or photos from the barn's own website.</p></div>`],
@@ -710,7 +712,7 @@ async function renderBarn(env, path, sources, strip) {
     desc: fit160([`${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`, `${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts and sale days.`, `${ksent(kw)} report from USDA: ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts.`]),
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
   });
-  return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), sg: sgPrice(latest.rows, prevSale && prevSale.rows), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };
+  return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), sg: sgPrice(latest.rows, prevSale && prevSale.rows), sgr: sgRows(series.map((s) => s.ss.at(-1))), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };
 }
 
 // ---------- state cattle ----------
@@ -1102,6 +1104,7 @@ export async function renderHub(env, path, kind) {
   const { results } = await env.DB.prepare("SELECT path, meta FROM pages WHERE meta IS NOT NULL AND kind IS NOT NULL").all();
   const all = results.map((o) => ({ path: o.path, m: JSON.parse(o.meta) })).filter((o) => o.m.kind);
   if (GRAIN_HUBS[path]) return renderGrainHub(path, kind, all, strip);
+  if (SG_HUBS[path]) return renderSgHub(path, kind, all, strip);
   const barns = all.filter((o) => o.m.kind === "barn").sort((a, b) => (b.m.last > a.m.last ? 1 : -1));
   const states = all.filter((o) => o.m.kind === "state_cattle").sort((a, b) => (b.m.bench?.v || 0) - (a.m.bench?.v || 0));
   const hayS = all.filter((o) => o.m.kind === "state_hay");
@@ -1292,6 +1295,7 @@ export async function renderHub(env, path, kind) {
     factsHtml = facts([["BARNS", String(g.length), "selling sheep or goats", true], ["NEWEST REPORT", g[0] ? fmtD(g[0].m.last) : "–", g[0] ? esc(g[0].m.name) : "", false]]);
     blocks = [
       ["barns", "Sheep and goat prices by sale barn", tbl(["SALE BARN", "LAST SALE", "HEAD, ALL CLASSES", "KIDS OR LAMBS $/CWT", "CHANGE"], g.map(sgRow), { foot: "Goat kids where the barn reports them per cwt, else slaughter lambs. A dash means the report gave no per-cwt price for either. Weighted average, $/cwt." }), "Newest report first. Each barn page has the full sheep and goat report."],
+      ["more", "Prices by class and weight", '<ul class="rel"><li><a href="/goat-prices/">Goat prices this week</a><small>Kids, does, bucks and pygmies, per head and per pound</small></li><li><a href="/sheep-prices/">Sheep and lamb prices this week</a><small>Hair and wool lambs by weight, ewes and rams</small></li></ul>'],
       ["read", "How sheep and goats are priced", HOW_GOAT],
       ["sources", "Sources and method", `<div class="prose"><p>From the sheep and goat sections of each barn's report in <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>.</p></div>`],
     ];

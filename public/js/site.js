@@ -60,8 +60,8 @@
  const cf=$('calc');
  if(cf){const cc=$('c-class');
   const calc=()=>{const h=Math.round(num('c-head',0)),w=num('c-wt',0),pr=num('c-pr',0),sh=Math.min(num('c-sh',0),10),cm=Math.min(num('c-cm',0),10);
-   const pw=w*(1-sh/100),ph=pw*pr/100,g=ph*h,c=g*cm/100,k=h,net=g-c-k;
-   $('o-pw').textContent=int(pw)+' lb';$('o-ph').textContent=usd(ph);$('o-gross').textContent=usd(g);$('o-cm').textContent='−'+usd(c);$('o-ck').textContent='−'+usd(k);$('o-net').textContent=usd(net);
+   const pw=w*(1-sh/100),ph=pw*pr/100,g=ph*h,c=g*cm/100,k=$('o-ck')?h:0,net=g-c-k;
+   $('o-pw').textContent=int(pw)+' lb';$('o-ph').textContent=usd(ph);$('o-gross').textContent=usd(g);$('o-cm').textContent='−'+usd(c);if($('o-ck'))$('o-ck').textContent='−'+usd(k);$('o-net').textContent=usd(net);
    const sl=$('o-slide');if(sl){const more=(pw+100)*Math.max(pr-10,0)/100-ph;sl.hidden=w>1000;sl.innerHTML='Heavier is not always better. Add 100 lb at a typical $10/cwt price slide and each head brings about <b>$'+int(more)+'</b> more, not $'+int(pr)+'.';}};
   if(cc)cc.addEventListener('change',()=>{const [p,w]=cc.value.split('|');$('c-pr').value=p;$('c-wt').value=w;calc();});
   cf.addEventListener('input',calc);noSubmit(cf);calc();}

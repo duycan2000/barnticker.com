@@ -1,0 +1,130 @@
+{
+  "path": "/learn/cattle-prices/cattle-on-feed-report/",
+  "kind": "article",
+  "kw": "cattle on feed report",
+  "title": "Cattle on Feed Report: December 2026 Numbers Explained",
+  "desc": "The latest Cattle on Feed report shows 11.5 million head on December 1, 2026, down 2%. See placements, marketings, state numbers and what they mean for prices.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Cattle prices",
+      "/learn/cattle-prices/"
+    ],
+    [
+      "Cattle on Feed report",
+      "/learn/cattle-prices/cattle-on-feed-report/"
+    ]
+  ],
+  "kick": "CATTLE PRICES GUIDE",
+  "h1": "Cattle on Feed report",
+  "em": "latest numbers and how to read them",
+  "h1plain": "Cattle on Feed report latest numbers and how to read them",
+  "lede": "The latest Cattle on Feed report counted 11.53 million cattle in US feedlots on December 1, 2026, 2 percent fewer than a year earlier. November placements fell 5 percent to 1.51 million head, the fewest for any November since the series began in 1996. Here are the numbers by state and weight, what each term means, and how to use the report when you sell calves.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Based on the USDA report of Dec 18, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "latest",
+      "title": "Cattle on Feed report: the main numbers",
+      "html": "<div class=\"prose\"><p>USDA's National Agricultural Statistics Service <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796195/cofd1226.pdf\" target=\"_blank\" rel=\"noopener\">released this report on December 18, 2026</a>. It covers feedlots that can hold 1,000 head or more.</p></div><div class=\"tbl\"><table><thead><tr><th>Item</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>On feed November 1</td><td>11,706,000</td><td>11,590,000</td><td>−1.0%</td></tr><tr><td>Placed in November</td><td>1,594,000</td><td>1,509,000</td><td>−5.3%</td></tr><tr><td>Marketed in November</td><td>1,520,000</td><td>1,512,000</td><td>−0.5%</td></tr><tr><td>Other disappearance in November</td><td>53,000</td><td>59,000</td><td>+11%</td></tr><tr><td>On feed December 1</td><td>11,727,000</td><td>11,528,000</td><td>−1.7%</td></tr></tbody></table></div><div class=\"prose\"><p>The numbers tie together. Start with 11,590,000, add 1,509,000 placed, take off 1,512,000 marketed and 59,000 that left for other reasons. The answer is 11,528,000. If you can follow that line you can read the whole report.</p></div>"
+    },
+    {
+      "id": "expected",
+      "title": "How it compared with what traders expected",
+      "html": "<div class=\"prose\"><p>Markets react to surprises, not to the headline. <a href=\"https://www.dtnpf.com/agriculture/web/ag/news/article/2026/12/18/dec-1-cattle-feed-2-year-ago-5\" target=\"_blank\" rel=\"noopener\">DTN listed the average guesses</a> before the report, as a percent of last year:</p></div><div class=\"tbl\"><table><thead><tr><th>Item</th><th>Average guess</th><th>Range of guesses</th><th>USDA</th></tr></thead><tbody><tr><td>On feed December 1</td><td>99.5%</td><td>98.4% to 100.7%</td><td>98%</td></tr><tr><td>Placed in November</td><td>102.9%</td><td>94.0% to 109.8%</td><td>95%</td></tr><tr><td>Marketed in November</td><td>99.2%</td><td>96.0% to 99.7%</td><td>99%</td></tr></tbody></table></div><div class=\"prose\"><p>Analysts thought placements would rise. They fell. <a href=\"https://www.drovers.com/news/800-000-head-supply-hole-why-usdas-bullish-december-cattle-feed-report-sets-q1-surge\" target=\"_blank\" rel=\"noopener\">Drovers</a> put the gap at about 135,000 head and quoted CattleFax analyst Patrick Linnell: “It’s bullish for sure.” November was the seventh month in a row with fewer placements than the year before.</p><p>Linnell pointed to smaller calf crops, heifers kept for breeding, and cattle still grazing winter pasture. Some of those cattle will reach feedyards in March through May, so part of the drop is a delay.</p></div>"
+    },
+    {
+      "id": "states",
+      "title": "Cattle on feed by state",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>State</th><th>December 1, 2025</th><th>December 1, 2026</th><th>Change</th></tr></thead><tbody><tr><td>Texas</td><td>2,610,000</td><td>2,590,000</td><td>−0.8%</td></tr><tr><td>Nebraska</td><td>2,670,000</td><td>2,580,000</td><td>−3.4%</td></tr><tr><td>Kansas</td><td>2,440,000</td><td>2,360,000</td><td>−3.3%</td></tr><tr><td>Colorado</td><td>910,000</td><td>885,000</td><td>−2.7%</td></tr><tr><td>Iowa</td><td>700,000</td><td>680,000</td><td>−2.9%</td></tr><tr><td>California</td><td>495,000</td><td>495,000</td><td>No change</td></tr><tr><td>Oklahoma</td><td>340,000</td><td>355,000</td><td>+4.4%</td></tr><tr><td>Idaho</td><td>345,000</td><td>330,000</td><td>−4.3%</td></tr><tr><td>Washington</td><td>295,000</td><td>295,000</td><td>No change</td></tr><tr><td>South Dakota</td><td>255,000</td><td>245,000</td><td>−3.9%</td></tr><tr><td>Arizona</td><td>212,000</td><td>228,000</td><td>+7.5%</td></tr><tr><td>Other states</td><td>455,000</td><td>485,000</td><td>+6.6%</td></tr><tr><td>United States</td><td>11,727,000</td><td>11,528,000</td><td>−1.7%</td></tr></tbody></table></div><div class=\"prose\"><p>Texas, Nebraska and Kansas hold 65 percent of the total. Texas is ahead of Nebraska by just 10,000 head, after trailing it a year ago. Oklahoma and Arizona were the only listed states to grow.</p><p>See feeder prices close to those yards on <a href=\"/cattle-prices/\">cattle prices by state</a>, for example <a href=\"/cattle-prices/texas/\">Texas</a>, <a href=\"/cattle-prices/nebraska/\">Nebraska</a> and <a href=\"/cattle-prices/kansas/\">Kansas</a>.</p></div>"
+    },
+    {
+      "id": "weights",
+      "title": "Placements by weight",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Weight at placement</th><th>Head, November 2026</th><th>Share</th></tr></thead><tbody><tr><td>Under 600 lb</td><td>415,000</td><td>28%</td></tr><tr><td>600 to 699 lb</td><td>355,000</td><td>24%</td></tr><tr><td>700 to 799 lb</td><td>310,000</td><td>21%</td></tr><tr><td>800 to 899 lb</td><td>234,000</td><td>16%</td></tr><tr><td>900 to 999 lb</td><td>120,000</td><td>8%</td></tr><tr><td>1,000 lb and over</td><td>75,000</td><td>5%</td></tr></tbody></table></div><div class=\"prose\"><p>Weight tells you when the cattle will be sold. In November 51 percent weighed less than 700 lb, which is normal for fall, when spring calves are weaned. Most of those will be ready in summer 2027.</p><p>Here is how that works out if cattle went on feed in the middle of November. The gains and finished weights are our own round numbers, and real pens vary by a month or more.</p></div><div class=\"tbl\"><table><thead><tr><th>Start weight</th><th>Finished weight</th><th>Gain per day</th><th>Days on feed</th><th>Ready about</th></tr></thead><tbody><tr><td>550 lb</td><td>1,450 lb</td><td>3.2 lb</td><td>281</td><td>Late August 2027</td></tr><tr><td>650 lb</td><td>1,475 lb</td><td>3.4 lb</td><td>243</td><td>Mid July 2027</td></tr><tr><td>750 lb</td><td>1,500 lb</td><td>3.6 lb</td><td>208</td><td>Mid June 2027</td></tr><tr><td>850 lb</td><td>1,525 lb</td><td>3.8 lb</td><td>178</td><td>Early May 2027</td></tr><tr><td>950 lb</td><td>1,550 lb</td><td>3.9 lb</td><td>154</td><td>Mid April 2027</td></tr></tbody></table></div><div class=\"prose\"><p>So a drop in light placements this fall points to fewer finished cattle next summer, not next month. That is also why the futures months far out can move more than the nearby ones after the report.</p></div>"
+    },
+    {
+      "id": "terms",
+      "title": "What the terms in the report mean",
+      "html": "<div class=\"prose\"><ul><li><b>Cattle on feed.</b> Steers and heifers eating a grain ration and headed for slaughter, expected to grade Select or better. Calves being backgrounded for later sale do not count.</li><li><b>Placements.</b> Cattle put into a feedlot during the month.</li><li><b>Marketings.</b> Cattle shipped to a packer during the month.</li><li><b>Other disappearance.</b> Deaths, and cattle moved back to pasture or to another feedlot.</li><li><b>Net placements.</b> Placements minus other disappearance. For November that was 1.45 million.</li></ul></div><div class=\"prose\"><p>Reports compare each month with the same month last year. Numbers swing with the seasons, so November against October tells you little.</p></div>"
+    },
+    {
+      "id": "read",
+      "title": "How to read the report in five minutes",
+      "html": "<div class=\"prose\"><p><a href=\"https://extensionpubs.unl.edu/publication/ec850/na/pdf/view\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> has a good handout on this. The short version:</p></div><div class=\"prose\"><ol><li>Look at all three percentages next to the average guess.</li><li>Fewer placements or cattle on feed than expected is good for prices. More is bad.</li><li>More marketings than expected is good for nearby prices, because yards are staying current.</li><li>Check the weight groups to see which months the change will hit.</li><li>Divide marketings by the number of cattle on feed. In November it was 1,512 ÷ 11,590 = 13 percent. A falling rate over several months means cattle are backing up and getting heavier.</li></ol></div>"
+    },
+    {
+      "id": "sell",
+      "title": "What the report means if you sell feeder calves",
+      "html": "<div class=\"prose\"><p>Feedlots with empty pens bid harder for calves. Fewer placements for seven months means more empty pens, which is one reason calves have sold so well.</p><p>The other side is margin. Drovers reports that yards are losing money on finished cattle. A feeder who loses money on every head cannot raise bids for ever, however short the supply.</p><p>So use the report for direction and the sale barn for price. Check a recent sale near you on <a href=\"/livestock-auctions/\">our auction pages</a>, learn the columns in <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a>, and see the bigger picture in <a href=\"/learn/cattle-prices/cattle-price-forecast-2026/\">the cattle price forecast</a> and <a href=\"/learn/cattle-prices/why-are-cattle-prices-so-high/\">why cattle prices are so high</a>.</p></div>"
+    },
+    {
+      "id": "when",
+      "title": "When does the next report come out?",
+      "html": "<div class=\"prose\"><p>Once a month, usually on the third or fourth Friday, at 3 p.m. Eastern. That is after the futures market closes for the week, so traders have the weekend to think. The next one is due in January 2027 and will show cattle on feed on January 1.</p><p>USDA often revises the month before by a few thousand head. The January, April, July and October issues also show how many heifers are on feed. That share is a good early clue to whether ranchers are rebuilding herds.</p><p>Smaller feedlots are not in the monthly count. USDA covers them in its Cattle inventory report at the end of January, along with beef cows and heifers held for breeding. Read the two together. The inventory tells you how many calves will be born, and the monthly count tells you how many have already gone on feed.</p><p>If you want one habit to keep, write down three figures each month: the total on feed, placements and marketings, each as a percent of last year. After six months the trend is easier to see than in any headline.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How many cattle are on feed right now?",
+      "USDA counted 11.528 million head on December 1, 2026, in feedlots with room for 1,000 or more. That is 2 percent below December 1, 2025."
+    ],
+    [
+      "Was the December 2026 report bullish?",
+      "Most analysts read it that way. Placements came in at 95 percent of last year, against an average guess of about 103 percent."
+    ],
+    [
+      "Which state has the most cattle on feed?",
+      "Texas, with 2.59 million on December 1, 2026. Nebraska had 2.58 million and Kansas 2.36 million."
+    ],
+    [
+      "What time does USDA release it?",
+      "At 3 p.m. Eastern, 2 p.m. Central, on a Friday in the second half of the month."
+    ],
+    [
+      "Does the report include dairy cows?",
+      "No. It counts steers and heifers being fed for slaughter. Dairy steers in a feedlot do count."
+    ]
+  ],
+  "faqTitle": "Questions about cattle on feed",
+  "sources": [
+    {
+      "name": "USDA NASS, Cattle on Feed (December 18, 2026)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796195/cofd1226.pdf",
+      "note": "inventory, placements, marketings and state numbers"
+    },
+    {
+      "name": "DTN, December 1 Cattle on Feed report",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/12/18/dec-1-cattle-feed-2-year-ago-5",
+      "note": "analyst estimates and series record"
+    },
+    {
+      "name": "Drovers, December Cattle on Feed analysis",
+      "url": "https://www.drovers.com/news/800-000-head-supply-hole-why-usdas-bullish-december-cattle-feed-report-sets-q1-surge",
+      "note": "placement streak and analyst comments"
+    },
+    {
+      "name": "Nebraska Extension EC850",
+      "url": "https://extensionpubs.unl.edu/publication/ec850/na/pdf/view",
+      "note": "how to read and use the report"
+    }
+  ],
+  "images": [
+    "cattle-feedlot-pens",
+    "feeder-cattle-feedlot-texas",
+    "beef-cattle-feedlot"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

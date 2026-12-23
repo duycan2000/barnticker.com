@@ -64,3 +64,12 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | lamb-loin-chops-1200.webp | https://commons.wikimedia.org/wiki/File:Grilled_Lamb_Loin_Chops-01.jpg | Naotake Murayama | CC BY 2.0 |
 | leg-of-lamb-1200.webp | https://commons.wikimedia.org/wiki/File:Leg_of_Lamb_(13621599753).png | Ryan Snyder | CC BY 2.0 |
 | lamb-rib-chops-1200.webp | https://commons.wikimedia.org/wiki/File:Lambp.jpg | Tim P | CC BY 2.0 |
+| milk-gallons-store-1200.webp | https://commons.wikimedia.org/wiki/File:Whole_milk_aisle_(17132962560).jpg | Mike Mozart | CC BY 2.0 |
+| holstein-dairy-cows-1200.webp | https://commons.wikimedia.org/wiki/File:Holstein_dairy_cows.jpg | USDA ARS / Scott Bauer | Public domain |
+| dairy-cows-milking-1200.webp | https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3959_(9736712536).jpg | USDA / Bob Nichols | Public domain |
+| cattle-feedlot-pens-1100.webp | https://commons.wikimedia.org/wiki/File:Cattle_feedlot_south_of_Portales,_New_Mexico.jpg | Quintin Soloviev | CC BY 4.0 |
+| tractor-fertilizer-tanks-1200.webp | https://commons.wikimedia.org/wiki/File:Modern_John_Deere_Tractor_IMG_0401.JPG | Elcajonfarms | CC BY 3.0 |
+| ammonia-storage-tank-1200.webp | https://commons.wikimedia.org/wiki/File:Meth_ammonia_tank_Otley_iowa.JPG | Bill Whittaker | Public domain |
+| nitrogen-fertilizer-granules-1200.webp | https://commons.wikimedia.org/wiki/File:Calcium_Ammonium_Nitrate_Pellets.png | Dawid3030 | CC0 |
+| sprayer-young-crop-rows-1000.webp | https://commons.wikimedia.org/wiki/File:Farm_fertilizer.jpg | Wikideas1 | CC0 |
+| corn-kernels-close-up-1200.webp | https://commons.wikimedia.org/wiki/File:Corn_Kernels_4151_(1576648135).jpg | James Emery | CC BY 2.0 |

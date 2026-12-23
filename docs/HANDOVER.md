@@ -366,6 +366,16 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - **Cần cập nhật:** `corn-forecast.json` sau WASDE tháng 1/2027 và báo cáo Prospective Plantings cuối tháng 3; `rice-harvest.json`, `peanut-harvest.json` khi có số cuối vụ tháng 1/2027.
 - Sau merge: `UPDATE pages SET dirty=1` cho 8 trang chợ dê cừu, rồi kiểm hai trang mới sau lượt cron kế tiếp.
 
+### 8.10 Đợt từ khóa thứ ba: sữa, phân bón, máy tính cây trồng (23/12/2026)
+
+- 8 bài mới. `/learn/cattle-prices/`: giá một gallon sữa, giá sữa Class III, báo cáo Cattle on Feed. `/learn/grain-prices/`: giá phân bón, phân urê, máy tính năng suất ngô (kèm đậu nành), máy tính GDD, máy gặt đập.
+- Ba máy tính chạy trong `public/js/site.js` theo id form: `ycalc` (ngô), `sycalc` (đậu nành), `gdcalc` (GDD). Markup nằm thẳng trong JSON của bài.
+- Số liệu trong các bài này là số tĩnh có ghi ngày, không lấy từ D1. Không dùng giá futures.
+- **Cần cập nhật định kỳ:** `class-3-milk-price.json` đầu mỗi tháng (thông báo giá của USDA AMS); `cattle-on-feed.json` sau mỗi báo cáo, thường thứ Sáu thứ ba hoặc thứ tư của tháng; `milk-gallon-price.json` khi BLS ra số tháng mới; `fertilizer-prices.json` mỗi quý và trước vụ xuân.
+- Sau merge không cần lệnh D1 nào.
+
+---
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

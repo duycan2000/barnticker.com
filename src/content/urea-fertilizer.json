@@ -1,0 +1,140 @@
+{
+  "path": "/learn/grain-prices/urea-fertilizer/",
+  "kind": "article",
+  "kw": "urea fertilizer",
+  "title": "Urea Fertilizer: What It Is, How to Use It, Rates",
+  "desc": "Urea fertilizer is 46% nitrogen. Learn how urea is made, how much to spread on lawns, corn and hay, and how to stop losing nitrogen to the air after spreading.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Urea fertilizer",
+      "/learn/grain-prices/urea-fertilizer/"
+    ]
+  ],
+  "kick": "CROP INPUTS GUIDE",
+  "h1": "Urea fertilizer",
+  "em": "what it is, how it is made and how to use it",
+  "h1plain": "Urea fertilizer what it is, how it is made and how to use it",
+  "lede": "Urea fertilizer is a white, dry nitrogen fertilizer with the grade 46-0-0. It holds 46 percent nitrogen, more than any other common solid, so it is cheap to ship and easy to spread. It has one weakness: left on top of warm soil, part of it turns to ammonia gas and blows away. This guide covers how it is made, how much to use, and how to keep it in the ground.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "From extension and EPA sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "title": "What is urea fertilizer?",
+      "html": "<div class=\"prose\"><p>Urea is a simple compound of nitrogen, hydrogen, carbon and oxygen, CO(NH₂)₂. As a fertilizer it comes in small white prills or granules. <a href=\"https://extension.umn.edu/nitrogen/fertilizer-urea\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a> lists the grade as 46-0-0: 46 percent nitrogen, no phosphate and no potash.</p><p>A 50 lb bag therefore holds 23 lb of nitrogen, and a ton holds 920 lb. It does not burn or explode in normal storage, which is why it has replaced ammonium nitrate on many farms.</p><p>Plants use little of it as urea. An enzyme in soil and crop residue, called urease, breaks it down to ammonium, usually in two to four days. Bacteria then turn the ammonium into nitrate. Roots take up both.</p></div>"
+    },
+    {
+      "id": "made",
+      "title": "How is urea made?",
+      "html": "<div class=\"prose\"><p>Urea is made from ammonia and carbon dioxide. <a href=\"https://gaftp.epa.gov/ap42/ch08/s02/final/c08s02_jan1995.pdf\" target=\"_blank\" rel=\"noopener\">EPA describes the process</a> like this:</p></div><div class=\"prose\"><ol><li>Ammonia is made first, from nitrogen in the air and hydrogen, which mostly comes from natural gas. That step also gives off carbon dioxide.</li><li>Ammonia and carbon dioxide are put together at about 180 to 200°C (roughly 360 to 390°F) and 140 to 250 times normal air pressure. They form ammonium carbamate.</li><li>The carbamate loses water and becomes urea, in a solution of 70 to 77 percent.</li><li>The solution is concentrated to a melt.</li><li>The melt is sprayed down a tower to form prills, or built up in layers to form granules. Granules are harder and spread farther.</li></ol></div><div class=\"prose\"><p>Both raw materials trace back to natural gas, so the price of urea tends to follow gas. EPA's figures, from 1991, had about 85 percent of US urea going to fertilizer, 3 percent to cattle feed and 12 percent to plastics and other products.</p></div>"
+    },
+    {
+      "id": "lose",
+      "title": "Why urea on the surface loses nitrogen",
+      "html": "<div class=\"prose\"><p>When urease works on urea at the soil surface, some of the ammonia escapes before the soil can hold it. Warm soil, high pH, crop residue and no rain all make it worse. Minnesota's tables show how much nitrogen was gone after ten days on the surface:</p></div><div class=\"tbl\"><table><thead><tr><th>Soil temperature</th><th>N lost in 10 days</th></tr></thead><tbody><tr><td>45°F</td><td>6%</td></tr><tr><td>60°F</td><td>10%</td></tr><tr><td>75°F</td><td>14%</td></tr><tr><td>90°F</td><td>20%</td></tr></tbody></table></div><div class=\"tbl\"><table><thead><tr><th>Soil pH</th><th>N lost in 10 days</th></tr></thead><tbody><tr><td>5.0</td><td>8%</td></tr><tr><td>6.0</td><td>13%</td></tr><tr><td>6.5</td><td>22%</td></tr><tr><td>7.0</td><td>40%</td></tr><tr><td>7.5</td><td>44%</td></tr></tbody></table></div><div class=\"prose\"><p>Those are lab-type conditions with one factor changed at a time. In the field, <a href=\"https://extension.msstate.edu/sites/default/files/publications/P2678_web.pdf\" target=\"_blank\" rel=\"noopener\">Mississippi State</a> gives typical losses of 10 to 40 percent, with up to 30 percent possible in the first 72 hours. <a href=\"https://extension.usu.edu/yardandgarden/research/urea-a-low-cost-nitrogen-fertilizer-with-special-management-requirements\" target=\"_blank\" rel=\"noopener\">Utah State</a> warns of 50 to 90 percent in bad cases on its high pH soils.</p><p>In money: at $770 a ton, urea nitrogen costs 84 cents a pound. Spread 100 lb of N, lose 25 percent, and $21 an acre is gone.</p></div>"
+    },
+    {
+      "id": "how",
+      "title": "How to use urea fertilizer without wasting it",
+      "html": "<div class=\"prose\"><ol><li><b>Get it into the soil.</b> Work it in the same day with a field cultivator, or band it below the surface.</li><li><b>Or let water do it.</b> Minnesota says a quarter inch of rain is enough to carry urea in. Mississippi State wants rain or irrigation within two to three days. Spread just before a soaking rain, not a storm that will wash it off.</li><li><b>Pick cool days.</b> Early spring and late fall losses are far lower than in June.</li><li><b>Use an inhibitor if you must leave it.</b> Products with NBPT slow the enzyme. In a Georgia trial on bermudagrass, one cut losses by 63 percent and raised yield 11 percent.</li><li><b>Keep it off the seed.</b> Minnesota says never to place urea in the row with corn seed. Band it at least two inches away. For small grains the limit is about 10 lb of N in dry soil and 20 in moist soil.</li><li><b>Check your spreader.</b> Urea is light, and Minnesota advises keeping the spread width to 50 feet or less for an even job.</li></ol></div>"
+    },
+    {
+      "id": "lawn",
+      "title": "How much urea fertilizer for a lawn",
+      "html": "<div class=\"prose\"><p>The usual single dose is 1 lb of actual nitrogen per 1,000 square feet. <a href=\"https://ncagr.gov/soil-fertility-note-11-applying-nitrogen/download\" target=\"_blank\" rel=\"noopener\">North Carolina’s agronomists</a> give the math: 100 ÷ 46 = 2.2 lb of urea. For other areas:</p></div><div class=\"tbl\"><table><thead><tr><th>Lawn size</th><th>Urea for 1 lb N per 1,000 sq ft</th><th>Urea for ½ lb N</th></tr></thead><tbody><tr><td>1,000 sq ft</td><td>2.2 lb</td><td>1.1 lb</td></tr><tr><td>2,500 sq ft</td><td>5.4 lb</td><td>2.7 lb</td></tr><tr><td>5,000 sq ft</td><td>10.9 lb</td><td>5.4 lb</td></tr><tr><td>10,000 sq ft</td><td>21.7 lb</td><td>10.9 lb</td></tr><tr><td>1 acre (43,560 sq ft)</td><td>95 lb</td><td>47 lb</td></tr></tbody></table></div><div class=\"prose\"><p><a href=\"https://extensionpubs.unl.edu/publication/g1941/2009/html/view\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a> suggests 1 to 3 lb of nitrogen a year for most cool season home lawns, split over several dates. It advises against quick release products such as urea in May and June and on very sandy soil. Late fall is the better time.</p><p>Urea burns grass if you overdo it. Spread it on dry leaves, in two passes at half rate, then water it in right away. Sweep any grains off the driveway. Do not add phosphate or potash unless a soil test asks for it.</p></div>"
+    },
+    {
+      "id": "farm",
+      "title": "Urea rates for corn, wheat and hay",
+      "html": "<div class=\"prose\"><p>Divide the nitrogen you need by 0.46 to get pounds of urea.</p></div><div class=\"tbl\"><table><thead><tr><th>Nitrogen wanted per acre</th><th>Urea per acre</th><th>Cost at $770 a ton</th><th>Cost at $637 a ton</th></tr></thead><tbody><tr><td>30 lb</td><td>65 lb</td><td>$25</td><td>$21</td></tr><tr><td>50 lb</td><td>109 lb</td><td>$42</td><td>$35</td></tr><tr><td>100 lb</td><td>217 lb</td><td>$84</td><td>$69</td></tr><tr><td>150 lb</td><td>326 lb</td><td>$126</td><td>$104</td></tr><tr><td>180 lb</td><td>391 lb</td><td>$151</td><td>$125</td></tr></tbody></table></div><div class=\"prose\"><p>The two prices are USDA's Illinois average in October 2026 and DTN's national average in December. Our page on <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer prices</a> compares urea with ammonia and liquid nitrogen.</p><p>Timing counts for corn. Over 24 years at Lamberton, Minnesota, corn yielded 97 bushels with fall urea, 102 with a spring topdress and 103 when it was sidedressed. Nitrogen put on near the time the crop needs it has less chance to leave.</p><p>On hay and pasture you cannot work it in, so aim for a cool, damp spell and rain in the forecast. <a href=\"/learn/hay-prices/how-to-grow-hay/\">Our hay growing guide</a> covers the rest of the season.</p></div>"
+    },
+    {
+      "id": "mix",
+      "title": "Mixing and storing urea",
+      "html": "<div class=\"prose\"><ul><li>Urea blends well with MAP and DAP.</li><li>Never store or mix it with ammonium nitrate. Together they pull water from the air at about 18 percent humidity, against 75 percent for urea alone, and turn to slush.</li><li>Keep bags closed and off damp floors. Damp urea cakes and will not spread evenly.</li><li>It dissolves easily, about 1 lb in 1 lb of water, and the solution turns cold as it mixes.</li><li>For spraying on leaves, use urea with 0.25 percent biuret or less. Biuret is a by-product that harms leaves. Ordinary US urea has about 0.3 percent.</li><li>Keep it away from livestock. Cattle can be poisoned by eating spilled fertilizer.</li></ul></div>"
+    },
+    {
+      "id": "compare",
+      "title": "Urea compared with other nitrogen fertilizers",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Product</th><th>Nitrogen</th><th>Form</th><th>Main drawback</th></tr></thead><tbody><tr><td>Urea</td><td>46%</td><td>Dry granules</td><td>Loses ammonia on the surface</td></tr><tr><td>Anhydrous ammonia</td><td>82%</td><td>Gas under pressure</td><td>Dangerous to handle, must be injected</td></tr><tr><td>UAN</td><td>28% or 32%</td><td>Liquid</td><td>Heavy to haul, part of it is urea</td></tr><tr><td>Ammonium nitrate</td><td>34%</td><td>Dry granules</td><td>Security rules, hard to find</td></tr><tr><td>Ammonium sulfate</td><td>21%</td><td>Dry crystals</td><td>Low N, acidifies soil faster</td></tr></tbody></table></div><div class=\"prose\"><p>Choose ammonia when you have the equipment and large acreage. Choose urea when you need something any spreader can handle. Choose UAN when you want to carry herbicide or sidedress through a sprayer.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is urea fertilizer used for?",
+      "It supplies nitrogen, which crops need most of. Farmers use it on corn, wheat, rice, grass hay and pasture. Homeowners use it to green up lawns."
+    ],
+    [
+      "How long does urea take to work?",
+      "It usually changes to ammonium in two to four days, and grass often greens within a week or so when the soil is warm and moist."
+    ],
+    [
+      "Do you have to water in urea?",
+      "Yes, if you do not work it into the soil. About a quarter inch of rain or irrigation within two or three days carries it down."
+    ],
+    [
+      "Is urea fertilizer the same as urine?",
+      "The compound is the same one found in animal urine, but fertilizer urea is made in a plant from ammonia and carbon dioxide."
+    ],
+    [
+      "How much urea do I need per acre?",
+      "Divide the pounds of nitrogen by 0.46. For 100 lb of nitrogen, spread about 217 lb of urea."
+    ]
+  ],
+  "faqTitle": "Urea fertilizer questions",
+  "sources": [
+    {
+      "name": "University of Minnesota Extension, Fertilizer urea",
+      "url": "https://extension.umn.edu/nitrogen/fertilizer-urea",
+      "note": "grade, loss tables, placement, storage and yield trial"
+    },
+    {
+      "name": "EPA, AP-42 section 8.2, Urea",
+      "url": "https://gaftp.epa.gov/ap42/ch08/s02/final/c08s02_jan1995.pdf",
+      "note": "how urea is made and used"
+    },
+    {
+      "name": "Mississippi State Extension P2678",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P2678_web.pdf",
+      "note": "field losses, rain and inhibitors"
+    },
+    {
+      "name": "Utah State University Extension, Urea",
+      "url": "https://extension.usu.edu/yardandgarden/research/urea-a-low-cost-nitrogen-fertilizer-with-special-management-requirements",
+      "note": "losses on unprotected surface urea"
+    },
+    {
+      "name": "Nebraska Extension G1941",
+      "url": "https://extensionpubs.unl.edu/publication/g1941/2009/html/view",
+      "note": "lawn nitrogen rates and timing"
+    },
+    {
+      "name": "North Carolina Department of Agriculture, Soil Fertility Note 11",
+      "url": "https://ncagr.gov/soil-fertility-note-11-applying-nitrogen/download",
+      "note": "pounds of urea per 1,000 square feet"
+    }
+  ],
+  "images": [
+    "corn-field-fertilizer",
+    "nitrogen-fertilizer-granules",
+    "sprayer-young-crop-rows"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

@@ -1439,5 +1439,221 @@ export const IMG = {
 "lic": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Lambp.jpg"
+},
+"milk-gallons-store": {
+"alt": "Store shelf of whole milk jugs with a tag for the gallon of milk price",
+"cap": "Gallon jugs of whole milk in a store cooler",
+"topic": "cattle_guide",
+"lg": [
+"milk-gallons-store-1200.webp",
+1200,
+800
+],
+"sm": [
+"milk-gallons-store-800.webp",
+800,
+533
+],
+"og": [
+"milk-gallons-store-og.webp",
+1200,
+630
+],
+"by": "Mike Mozart",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Whole_milk_aisle_(17132962560).jpg"
+},
+"holstein-dairy-cows": {
+"alt": "Black and white Holstein dairy cows eating hay from a green feed bunk",
+"cap": "Holstein dairy cows at the feed bunk",
+"topic": "cattle_guide",
+"lg": [
+"holstein-dairy-cows-1200.webp",
+1200,
+821
+],
+"sm": [
+"holstein-dairy-cows-800.webp",
+800,
+548
+],
+"og": [
+"holstein-dairy-cows-og.webp",
+1200,
+630
+],
+"by": "USDA ARS / Scott Bauer",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Holstein_dairy_cows.jpg"
+},
+"dairy-cows-milking": {
+"alt": "Farm manager attaching a milking machine to a dairy cow in a parlor",
+"cap": "Milking time at a small creamery farm in Easton, Maryland",
+"topic": "cattle_guide",
+"lg": [
+"dairy-cows-milking-1200.webp",
+1200,
+797
+],
+"sm": [
+"dairy-cows-milking-800.webp",
+800,
+531
+],
+"og": [
+"dairy-cows-milking-og.webp",
+1200,
+630
+],
+"by": "USDA / Bob Nichols",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3959_(9736712536).jpg"
+},
+"cattle-feedlot-pens": {
+"alt": "Cattle on feed in dirt pens along a feed alley, seen from the air",
+"cap": "Feedlot south of Portales, New Mexico",
+"topic": "cattle_guide",
+"lg": [
+"cattle-feedlot-pens-1100.webp",
+1100,
+763
+],
+"sm": [
+"cattle-feedlot-pens-800.webp",
+800,
+555
+],
+"og": [
+"cattle-feedlot-pens-og.webp",
+1200,
+630
+],
+"by": "Quintin Soloviev",
+"lic": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cattle_feedlot_south_of_Portales,_New_Mexico.jpg"
+},
+"tractor-fertilizer-tanks": {
+"alt": "Green tractor pulling a planter and white fertilizer tanks across a stubble field",
+"cap": "Tillage, planting and fertilizer in one pass",
+"topic": "grain_guide",
+"lg": [
+"tractor-fertilizer-tanks-1200.webp",
+1200,
+800
+],
+"sm": [
+"tractor-fertilizer-tanks-800.webp",
+800,
+533
+],
+"og": [
+"tractor-fertilizer-tanks-og.webp",
+1200,
+630
+],
+"by": "Elcajonfarms",
+"lic": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Modern_John_Deere_Tractor_IMG_0401.JPG"
+},
+"ammonia-storage-tank": {
+"alt": "Large white anhydrous ammonia storage tanks at a farm supply site in Iowa",
+"cap": "Ammonia storage at Otley, Iowa",
+"topic": "grain_guide",
+"lg": [
+"ammonia-storage-tank-1200.webp",
+1200,
+800
+],
+"sm": [
+"ammonia-storage-tank-800.webp",
+800,
+533
+],
+"og": [
+"ammonia-storage-tank-og.webp",
+1200,
+630
+],
+"by": "Bill Whittaker",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Meth_ammonia_tank_Otley_iowa.JPG"
+},
+"nitrogen-fertilizer-granules": {
+"alt": "Small round nitrogen fertilizer granules in a loose pile",
+"cap": "Nitrogen fertilizer granules. These are calcium ammonium nitrate; urea is whiter",
+"topic": "grain_guide",
+"lg": [
+"nitrogen-fertilizer-granules-1200.webp",
+1200,
+866
+],
+"sm": [
+"nitrogen-fertilizer-granules-800.webp",
+800,
+578
+],
+"og": [
+"nitrogen-fertilizer-granules-og.webp",
+1200,
+630
+],
+"by": "Dawid3030",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Calcium_Ammonium_Nitrate_Pellets.png"
+},
+"sprayer-young-crop-rows": {
+"alt": "Self-propelled sprayer with wide booms over rows of a young crop, from the air",
+"cap": "Sprayer working over young crop rows",
+"topic": "grain_guide",
+"lg": [
+"sprayer-young-crop-rows-1000.webp",
+1000,
+666
+],
+"sm": [
+"sprayer-young-crop-rows-800.webp",
+800,
+533
+],
+"og": [
+"sprayer-young-crop-rows-og.webp",
+1200,
+630
+],
+"by": "Wikideas1",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Farm_fertilizer.jpg"
+},
+"corn-kernels-close-up": {
+"alt": "Close view of dry yellow dent corn kernels",
+"cap": "Shelled dent corn. Kernel size decides how many fill a bushel",
+"topic": "grain_guide",
+"lg": [
+"corn-kernels-close-up-1200.webp",
+1200,
+800
+],
+"sm": [
+"corn-kernels-close-up-800.webp",
+800,
+533
+],
+"og": [
+"corn-kernels-close-up-og.webp",
+1200,
+630
+],
+"by": "James Emery",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Corn_Kernels_4151_(1576648135).jpg"
 }
 };

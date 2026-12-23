@@ -214,7 +214,7 @@
  .tocbtn span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .tocbtn::after{content:"▾";font-family:var(--mono);color:var(--hot);transition:transform .15s}
  .toc.open .tocbtn::after{transform:rotate(180deg)}
- .toc ol{display:none;position:absolute;left:0;right:0;top:100%;max-height:calc(100dvh - 130px);overflow:auto;background:var(--bg);border-bottom:1px solid var(--line2);padding:6px 20px 14px;box-shadow:0 14px 24px rgba(0,0,0,.18)}
+ .toc ol{display:none;position:absolute;left:0;right:0;top:100%;max-height:calc(100dvh - 130px);overflow:auto;overscroll-behavior:contain;background:var(--bg);border-bottom:1px solid var(--line2);padding:6px 20px 14px;box-shadow:0 14px 24px rgba(0,0,0,.18)}
  .toc.open ol{display:block}
  .toc a{min-height:46px;align-items:center}
  .toc .totop{display:none}

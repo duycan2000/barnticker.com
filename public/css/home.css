@@ -59,7 +59,8 @@ svg{display:block;max-width:100%}
 .mfoot{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:auto;padding-top:16px;border-top:1px dashed var(--line2)}
 .mfoot a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--soft)}
 .mfoot p{flex-basis:100%;margin:4px 0 0}
-html.menu-open,html.menu-open body{overflow:hidden}
+/* lock scrolling on html only: on body too, body becomes the scroll box and the sticky header and menu jump off screen */
+html.menu-open{overflow:hidden}
 
 /* hero */
 .hero{padding:52px 0 44px}

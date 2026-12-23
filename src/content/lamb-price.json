@@ -1,0 +1,140 @@
+{
+  "path": "/learn/sheep-goat-prices/lamb-price-per-pound/",
+  "kind": "article",
+  "kw": "lamb price per pound",
+  "title": "Lamb Price per Pound: Chops, Leg, Rack and Whole Lamb",
+  "desc": "Lamb price per pound by cut from USDA reports: loin chops near $11 on sale, farm-raised leg about $17.50, rack about $26, and whole lamb around $8.70 hanging.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Sheep and goat prices",
+      "/learn/sheep-goat-prices/"
+    ],
+    [
+      "Lamb price per pound",
+      "/learn/sheep-goat-prices/lamb-price-per-pound/"
+    ]
+  ],
+  "kick": "SHEEP AND GOAT GUIDE",
+  "h1": "Lamb price per pound",
+  "em": "By cut, from store ad to whole carcass",
+  "h1plain": "Lamb price per pound By cut, from store ad to whole carcass",
+  "lede": "The lamb price per pound depends on the cut and on who sells it. Late in 2026, stores advertised loin chops at about $11 and farms selling direct charged about $17.50 for a bone-in leg and $26 for a rack. A whole lamb from a farm averaged $8.70 a pound hanging weight. This guide lists each cut with its USDA source and shows how to compare a whole lamb with buying by the piece.",
+  "upd": [
+    "Updated <b>Dec 23, 2026</b>",
+    "Prices from USDA Market News, fall 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "by-cut",
+      "title": "Lamb price per pound by cut",
+      "html": "<div class=\"prose\"><p>USDA surveys farms that sell grass-fed lamb straight to customers. The <a href=\"https://www.ams.usda.gov/mnreports/lsmngflambgoat.pdf\" target=\"_blank\" rel=\"noopener\">third quarter 2026 report</a>, dated September 25, covers 75 lamb and goat producers. The low and high show how far apart farms are.</p></div><div class=\"tbl\"><table><thead><tr><th>Cut</th><th>Low</th><th>High</th><th>Average</th></tr></thead><tbody><tr><td>Ground lamb</td><td>$9.99</td><td>$27.00</td><td>$16.23</td></tr><tr><td>Shank</td><td>$8.00</td><td>$24.30</td><td>$14.73</td></tr><tr><td>Shoulder roast</td><td>$11.00</td><td>$23.13</td><td>$17.05</td></tr><tr><td>Stew meat</td><td>$7.99</td><td>$32.40</td><td>$17.41</td></tr><tr><td>Leg, bone-in</td><td>$11.00</td><td>$24.99</td><td>$17.53</td></tr><tr><td>Shoulder chop</td><td>$11.25</td><td>$27.00</td><td>$17.84</td></tr><tr><td>Leg, boneless</td><td>$13.99</td><td>$30.00</td><td>$20.13</td></tr><tr><td>Rib chop</td><td>$13.00</td><td>$40.50</td><td>$24.24</td></tr><tr><td>Loin chop</td><td>$12.00</td><td>$40.50</td><td>$24.69</td></tr><tr><td>Rack</td><td>$15.00</td><td>$48.95</td><td>$26.31</td></tr></tbody></table></div><div class=\"prose\"><p>Rack and loin cost the most because there is so little of them. Shank, ground and shoulder are the budget end, and they are also the cuts that suit slow cooking.</p></div>"
+    },
+    {
+      "id": "stores",
+      "title": "What lamb costs at the grocery store",
+      "html": "<div class=\"prose\"><p>Stores sell mostly larger volumes, much of it imported, and their sale prices sit well under farm prices. These are advertised specials from USDA's <a href=\"https://www.ams.usda.gov/mnreports/ams_3229.pdf\" target=\"_blank\" rel=\"noopener\">retail lamb ad report</a> for the middle of October 2026:</p></div><div class=\"tbl\"><table><thead><tr><th>Cut</th><th>Advertised price per lb</th><th>Stores running the ad</th></tr></thead><tbody><tr><td>Loin chops</td><td>$11.07</td><td>2,777</td></tr><tr><td>Rib rack</td><td>$9.99</td><td>2,458</td></tr><tr><td>Shoulder blade chops, grass-fed</td><td>$7.99</td><td>1,432</td></tr><tr><td>Loin chops, grass-fed</td><td>$24.99</td><td>13</td></tr><tr><td>Leg, boneless</td><td>$14.99</td><td>37</td></tr><tr><td>Rib chops</td><td>$29.99</td><td>38</td></tr></tbody></table></div><div class=\"prose\"><p>Watch the store count. A rack at $9.99 in 2,458 stores tells you what a chain special looks like. Rib chops at $29.99 in 38 stores tells you about a few upscale markets. An ad price is also lower than the everyday shelf price, so if your store wants $15 for loin chops in a week with no sale, that is not out of line.</p></div>"
+    },
+    {
+      "id": "leg",
+      "title": "Leg of lamb price",
+      "html": "<div class=\"prose\"><p>A leg is the cut most people price before a holiday. From a farm, bone-in averaged $17.53 a pound and boneless $20.13. A 7 lb bone-in leg at $17.53 is about $123.</p><p>Bone-in looks cheaper per pound, but you pay for the bone. If a leg is about 20 percent bone, $17.53 bone-in works out to $21.91 per pound of meat, more than the boneless average. Compare the two that way before you choose, and ask the butcher for the bone.</p></div>"
+    },
+    {
+      "id": "wholesale",
+      "title": "The wholesale price behind the shelf",
+      "html": "<div class=\"prose\"><p>USDA also reports what importers charge for chilled Australian lamb by the box. On <a href=\"https://www.ams.usda.gov/mnreports/AMS_2650.pdf\" target=\"_blank\" rel=\"noopener\">December 21, 2026</a>:</p></div><div class=\"tbl\"><table><thead><tr><th>Australian cut, fresh</th><th>Per cwt</th><th>Per lb</th></tr></thead><tbody><tr><td>Shoulder, square-cut</td><td>$474.04</td><td>$4.74</td></tr><tr><td>Foreshank</td><td>$554.85</td><td>$5.55</td></tr><tr><td>Leg, long</td><td>$611.27</td><td>$6.11</td></tr><tr><td>Leg, boneless</td><td>$691.89</td><td>$6.92</td></tr><tr><td>Shortloin</td><td>$773.31</td><td>$7.73</td></tr><tr><td>Tenderloin</td><td>$1,687.48</td><td>$16.87</td></tr><tr><td>Rack, 24 to 28 oz</td><td>$1,729.60</td><td>$17.30</td></tr></tbody></table></div><div class=\"prose\"><p>Set that beside the store ads and one thing stands out: a rack advertised at $9.99 is far below the $17.30 wholesale price for a trimmed Australian rack. The two are probably not the same product. A store rack may carry more fat and backbone than a trimmed export rack. Check the trim before you decide a rack is a bargain.</p></div>"
+    },
+    {
+      "id": "whole",
+      "title": "What a whole or half lamb costs",
+      "html": "<div class=\"prose\"><p>Farms sell whole lambs by hanging weight, which is the carcass before it is cut. The third quarter average was $8.70 a pound for a whole carcass and $9.31 for a half, with processing not included. The low was $6.00 and the high $15.00.</p><p>What do you take home? <a href=\"https://livestock.extension.wisc.edu/articles/how-much-meat-should-a-lamb-yield\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> gives a 130 lb lamb a 70 lb hot carcass and about 48 lb of bone-in cuts. So:</p></div><div class=\"prose\"><ol><li>Carcass: 70 lb × $8.70 = $609.</li><li>Meat in the freezer: about 48 lb.</li><li>Cost per pound of cuts: $609 ÷ 48 = $12.69, plus the butcher's fee.</li></ol></div><div class=\"prose\"><p>Add the processing quote and divide by 48 again. If the plant charges $150, for example, the total is $759 and the meat costs $15.81 a pound. That is less than the farm average for every cut in the first table except shank, and you get chops and rack in the mix.</p></div>"
+    },
+    {
+      "id": "goat",
+      "title": "How goat meat compares, cut for cut",
+      "html": "<div class=\"prose\"><p>The same USDA farm survey prices goat. The averages are close, and which meat costs more depends on the cut:</p></div><div class=\"tbl\"><table><thead><tr><th>Cut</th><th>Lamb average</th><th>Goat average</th><th>Difference</th></tr></thead><tbody><tr><td>Leg, bone-in</td><td>$17.53</td><td>$21.02</td><td>Goat $3.49 more</td></tr><tr><td>Shoulder chop</td><td>$17.84</td><td>$19.18</td><td>Goat $1.34 more</td></tr><tr><td>Shank</td><td>$14.73</td><td>$15.73</td><td>Goat $1.00 more</td></tr><tr><td>Ground</td><td>$16.23</td><td>$16.10</td><td>Lamb $0.13 more</td></tr><tr><td>Loin chop</td><td>$24.69</td><td>$22.78</td><td>Lamb $1.91 more</td></tr><tr><td>Whole carcass, hanging</td><td>$8.70</td><td>$10.73</td><td>Goat $2.03 more</td></tr></tbody></table></div><div class=\"prose\"><p>Goats are leaner and lighter than lambs, so a butcher's bill is spread over fewer pounds. That is one reason a whole goat costs more per hanging pound than a whole lamb.</p></div>"
+    },
+    {
+      "id": "yield",
+      "title": "How much of a lamb is each cut?",
+      "html": "<div class=\"prose\"><p>Wisconsin's figures split a carcass like this. The pounds are for the 70 lb carcass above, before trimming and bone loss.</p></div><div class=\"tbl\"><table><thead><tr><th>Primal</th><th>Share of carcass</th><th>Pounds from 70 lb</th></tr></thead><tbody><tr><td>Leg</td><td>33%</td><td>23.1</td></tr><tr><td>Shoulder</td><td>23%</td><td>16.1</td></tr><tr><td>Rack</td><td>15%</td><td>10.5</td></tr><tr><td>Loin</td><td>12%</td><td>8.4</td></tr><tr><td>Foreshank and breast</td><td>12%</td><td>8.4</td></tr></tbody></table></div><div class=\"prose\"><p>Rack and loin together are 27 percent of the carcass. That is why a half lamb means a lot of leg and shoulder. If you only cook chops, buying by the cut may suit you better.</p></div>"
+    },
+    {
+      "id": "live",
+      "title": "From the sale barn to the plate",
+      "html": "<div class=\"prose\"><p>A live lamb is the start of all these prices. USDA's Economic Research Service expects slaughter lambs to average <a href=\"https://ers.usda.gov/media/30538/ldp-m-390.pdf\" target=\"_blank\" rel=\"noopener\">$277 per cwt in the fourth quarter of 2026</a>. A 130 lb lamb at that price is $360. Spread over 48 lb of cuts, the animal alone is $7.50 a pound before anyone has slaughtered, cut, packed, shipped or sold it.</p><p>Lighter lambs for the ethnic and holiday trade bring more per pound. See this week's figures on the <a href=\"/sheep-prices/\">sheep and lamb prices page</a>. If you are choosing between meats, we compare <a href=\"/learn/sheep-goat-prices/lamb-vs-goat-meat-price/\">lamb and goat prices</a> at the same stages.</p></div>"
+    },
+    {
+      "id": "save",
+      "title": "How to pay less for lamb",
+      "html": "<div class=\"prose\"><ul><li><b>Buy shoulder.</b> Blade chops at $7.99 came from the same lamb as $11 loin chops, and braise better.</li><li><b>Shop the holidays.</b> More stores advertise lamb before Easter and Christmas, so freeze a leg when it is on special.</li><li><b>Ask for a half.</b> A half was only 61 cents a pound more than a whole at the farm average.</li><li><b>Compare per pound of meat.</b> Bone, fat cap and trim change the real price more than a dollar on the sticker.</li><li><b>Look at grind.</b> Ground lamb was the second cheapest cut on the farm list, and it wastes nothing.</li></ul></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How much is lamb per pound at the store?",
+      "Loin chops were advertised at about $11.07 a pound and grass-fed shoulder blade chops at $7.99 in mid October 2026. Everyday shelf prices are usually higher than ad prices."
+    ],
+    [
+      "Why is lamb so expensive?",
+      "A lamb is small and yields little meat. About 48 lb of cuts come from a 130 lb animal, so slaughter and cutting costs are spread over few pounds. The US flock is also small, and much of the lamb sold here is imported."
+    ],
+    [
+      "How much does a whole lamb cost?",
+      "At the USDA farm average of $8.70 a pound hanging weight, a 70 lb carcass is about $609 before processing."
+    ],
+    [
+      "What is the cheapest cut of lamb?",
+      "Shank had the lowest farm average at $14.73 a pound, then ground lamb at $16.23. In store ads, shoulder chops were the cheapest at $7.99."
+    ],
+    [
+      "How much is a rack of lamb?",
+      "Farms averaged $26.31 a pound. Stores advertised rib racks at an average of $9.99 in mid October 2026."
+    ]
+  ],
+  "faqTitle": "Lamb price questions",
+  "sources": [
+    {
+      "name": "USDA AMS, grass-fed lamb and goat direct-to-consumer report (September 25, 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/lsmngflambgoat.pdf",
+      "note": "farm prices by cut, whole and half carcass"
+    },
+    {
+      "name": "USDA AMS, National Retail Report, Lamb (October 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/ams_3229.pdf",
+      "note": "advertised store prices and store counts"
+    },
+    {
+      "name": "USDA AMS, Imported Lamb Cuts, LM_XL552 (December 21, 2026)",
+      "url": "https://www.ams.usda.gov/mnreports/AMS_2650.pdf",
+      "note": "wholesale prices for Australian lamb"
+    },
+    {
+      "name": "University of Wisconsin Extension, How Much Meat Should a Lamb Yield?",
+      "url": "https://livestock.extension.wisc.edu/articles/how-much-meat-should-a-lamb-yield",
+      "note": "carcass weight, cut weight and shares"
+    },
+    {
+      "name": "USDA ERS, Livestock, Dairy, and Poultry Outlook (December 16, 2026)",
+      "url": "https://ers.usda.gov/media/30538/ldp-m-390.pdf",
+      "note": "slaughter lamb price forecast"
+    }
+  ],
+  "images": [
+    "lamb-loin-chops",
+    "leg-of-lamb",
+    "lamb-rib-chops"
+  ],
+  "schema": "Article",
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+}

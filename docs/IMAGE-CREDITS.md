@@ -51,3 +51,16 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | wheat-field-combine-indiana-1200.webp | https://commons.wikimedia.org/wiki/File:Indiana_Wheat_Harvest_(20210628-NRCS-CSW-004).jpg | USDA NRCS / Carly Whitmore | Public domain |
 | combine-cutting-wheat-1200.webp | https://commons.wikimedia.org/wiki/File:Harvest_(20190828-NRCS-LSC-1109).jpg | USDA NRCS / Lance Cheung | Public domain |
 | truck-unloading-grain-elevator-1200.webp | https://commons.wikimedia.org/wiki/File:TRANSPORTATION_(20120106-OC-AMW-0789).jpg | USDA / Bill Tarpenning | Public domain |
+| rice-harvest-combine-1000.webp | https://commons.wikimedia.org/wiki/File:Agriculture_Scenics_(20200724-NRCS-LSC-0532).jpg | USDA NRCS / Lance Cheung | Public domain |
+| rice-field-harvest-aerial-1000.webp | https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0499_(50169115077).jpg | USDA NRCS / Lance Cheung | Public domain |
+| peanut-combine-tractor-1200.webp | https://commons.wikimedia.org/wiki/File:2013_11_11_gpcbldg_combining_01s.jpg | Georgia Peanut Commission | CC BY 2.0 |
+| peanut-combine-windrow-1200.webp | https://commons.wikimedia.org/wiki/File:2013_11_11_gpcbldg_combining_05s.jpg | Georgia Peanut Commission | CC BY 2.0 |
+| peanuts-in-shell-1200.webp | https://commons.wikimedia.org/wiki/File:ARS_peanuts.jpg | USDA ARS / Jack Dykinga | Public domain |
+| boer-goat-doe-1200.webp | https://commons.wikimedia.org/wiki/File:Boer_goat_doe_Clark_County.JPG | Steven Walling | CC BY 3.0 |
+| nigerian-dwarf-goat-1200.webp | https://commons.wikimedia.org/wiki/File:Nigerian_Dwarf_Goat_001.jpg | Trisha M Shears | Public domain |
+| pygmy-goat-1200.webp | https://commons.wikimedia.org/wiki/File:African_Pygmy_Goat_003.jpg | Trisha M Shears | Public domain |
+| dorper-sheep-pasture-1200.webp | https://commons.wikimedia.org/wiki/File:Point_Buchon_Trail_sheep.jpg | Teddy Llovet | CC BY 2.0 |
+| sheep-flock-idaho-1200.webp | https://commons.wikimedia.org/wiki/File:Grazing_Idaho_sheep.jpg | USDA ARS / Stephen Ausmus | Public domain |
+| lamb-loin-chops-1200.webp | https://commons.wikimedia.org/wiki/File:Grilled_Lamb_Loin_Chops-01.jpg | Naotake Murayama | CC BY 2.0 |
+| leg-of-lamb-1200.webp | https://commons.wikimedia.org/wiki/File:Leg_of_Lamb_(13621599753).png | Ryan Snyder | CC BY 2.0 |
+| lamb-rib-chops-1200.webp | https://commons.wikimedia.org/wiki/File:Lambp.jpg | Tim P | CC BY 2.0 |

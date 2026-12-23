@@ -199,7 +199,8 @@ export function tabs(id, panels) {
   return t + p;
 }
 
-export function calcBlock(options, head = 20) {
+// small: sheep and goats, so no beef checkoff line, no cattle price slide and lighter weights.
+export function calcBlock(options, head = 20, small = false) {
   if (!options.length) return "";
   const opts = options.map(([n, p, w]) => `<option value="${p}|${w}">${n} · $${p}</option>`).join("");
   const [, p0, w0] = options[0];
@@ -207,15 +208,15 @@ export function calcBlock(options, head = 20) {
    <form class="cform" id="calc" action="#value" onsubmit="return false">
     <div class="full"><label for="c-class">CLASS</label><select id="c-class" name="class">${opts}</select></div>
     <div><label for="c-head">HEAD</label><input id="c-head" name="head" type="number" inputmode="numeric" min="1" max="2000" value="${head}"></div>
-    <div><label for="c-wt">AVG WEIGHT, LB</label><input id="c-wt" name="weight" type="number" inputmode="numeric" min="100" max="2500" step="5" value="${w0}"></div>
+    <div><label for="c-wt">AVG WEIGHT, LB</label><input id="c-wt" name="weight" type="number" inputmode="numeric" min="${small ? 10 : 100}" max="2500" step="${small ? 1 : 5}" value="${w0}"></div>
     <div><label for="c-pr">PRICE, $/CWT</label><input id="c-pr" name="price" type="number" inputmode="decimal" min="0" step="0.25" value="${p0}"></div>
     <div><label for="c-sh">SHRINK, %</label><input id="c-sh" name="shrink" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="0"><p class="hint">Use 0 at the sale barn. Direct sales often take 2–3%.</p></div>
     <div class="full"><label for="c-cm">BARN COMMISSION, %</label><input id="c-cm" name="commission" type="number" inputmode="decimal" min="0" max="10" step="0.25" value="2.5"><p class="hint">Rates differ by barn and by class. Yardage and trucking are not included.</p></div>
    </form>
    <div class="panel sheet" aria-live="polite">
     <p class="kick">SALE SHEET · ESTIMATE</p>
-    <dl><dt>Pay weight</dt><dd id="o-pw">–</dd><dt>Per head</dt><dd id="o-ph">–</dd><dt>Lot, before costs</dt><dd id="o-gross">–</dd><dt>Commission</dt><dd id="o-cm">–</dd><dt>Beef checkoff, $1/head</dt><dd id="o-ck">–</dd><dt class="tot">Net to you</dt><dd class="tot" id="o-net">–</dd></dl>
-    <p class="slide" id="o-slide"></p>
+    <dl><dt>Pay weight</dt><dd id="o-pw">–</dd><dt>Per head</dt><dd id="o-ph">–</dd><dt>Lot, before costs</dt><dd id="o-gross">–</dd><dt>Commission</dt><dd id="o-cm">–</dd>${small ? "" : `<dt>Beef checkoff, $1/head</dt><dd id="o-ck">–</dd>`}<dt class="tot">Net to you</dt><dd class="tot" id="o-net">–</dd></dl>
+    ${small ? "" : '<p class="slide" id="o-slide"></p>'}
    </div>
   </div>`;
 }

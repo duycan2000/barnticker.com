@@ -81,7 +81,7 @@
     {
       "id": "next",
       "title": "Related crops and prices",
-      "html": "<div class=\"prose\"><p>Many peanut farms rotate with corn and cotton. See <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a>, <a href=\"/learn/grain-prices/how-is-rice-harvested/\">how rice is harvested</a> and live <a href=\"/grain-prices/\">grain prices by state</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Many peanut farms rotate with corn and cotton. See <a href=\"/learn/grain-prices/when-is-cotton-harvested/\">when cotton is harvested</a>, <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a>, <a href=\"/learn/grain-prices/how-is-rice-harvested/\">how rice is harvested</a> and live <a href=\"/grain-prices/\">grain prices by state</a>.</p></div>"
     }
   ],
   "faq": [
@@ -151,5 +151,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-23",
-  "modified": "2026-12-23"
+  "modified": "2026-12-24"
 }

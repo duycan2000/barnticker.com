@@ -1,0 +1,139 @@
+{
+  "path": "/learn/soil-weather/average-rainfall-by-state/",
+  "kind": "article",
+  "kw": "average rainfall by state",
+  "title": "Average Rainfall by State: Inches per Year, Ranked",
+  "desc": "Average rainfall by state in inches a year, ranked from NOAA data for 1991 to 2020, with growing season rain, 2025 totals, and the wettest and driest years.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Soil and weather",
+      "/learn/soil-weather/"
+    ],
+    [
+      "Average rainfall by state",
+      "/learn/soil-weather/average-rainfall-by-state/"
+    ]
+  ],
+  "kick": "SOIL AND WEATHER GUIDE",
+  "h1": "Average rainfall by state",
+  "em": "All ranked, with growing season totals",
+  "h1plain": "Average rainfall by state: All ranked, with growing season totals",
+  "lede": "Average rainfall by state runs from 59.7 inches a year in Louisiana to 10.2 in Nevada, among the 49 states in NOAA's statewide record. The figure for the lower 48 as a whole is 31.3 inches. We worked these out from NOAA's monthly data for 1991 to 2020, the current 30-year normal period, and added two columns farmers ask for: rain from April to September, and what fell in 2025.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "NOAA data released December 7, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "table",
+      "title": "Average rainfall by state, in inches",
+      "html": "<div class=\"prose\"><p>Rain and melted snow, averaged over the whole state. April to September is most of the growing season for corn, soybeans and hay.</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Year</th><th>Apr–Sep</th><th>2025</th></tr></thead><tbody><tr><td>Louisiana</td><td>59.7</td><td>30.4</td><td>53.2</td></tr><tr><td>Mississippi</td><td>58.5</td><td>28.4</td><td>52.2</td></tr><tr><td>Alabama</td><td>56.9</td><td>27.8</td><td>51.7</td></tr><tr><td>Tennessee</td><td>55.1</td><td>27.1</td><td>53.4</td></tr><tr><td>Florida</td><td>54.4</td><td>35.8</td><td>44.6</td></tr><tr><td>Arkansas</td><td>52.5</td><td>26.0</td><td>51.6</td></tr><tr><td>North Carolina</td><td>50.8</td><td>28.2</td><td>44.5</td></tr><tr><td>Georgia</td><td>50.4</td><td>26.1</td><td>44.1</td></tr><tr><td>Kentucky</td><td>50.4</td><td>26.6</td><td>57.5</td></tr><tr><td>Rhode Island</td><td>49.1</td><td>23.2</td><td>44.8</td></tr><tr><td>Connecticut</td><td>48.7</td><td>24.9</td><td>42.0</td></tr><tr><td>Massachusetts</td><td>48.6</td><td>24.2</td><td>42.9</td></tr><tr><td>South Carolina</td><td>48.3</td><td>26.4</td><td>43.1</td></tr><tr><td>New Hampshire</td><td>47.9</td><td>24.9</td><td>40.0</td></tr><tr><td>New Jersey</td><td>47.6</td><td>25.2</td><td>38.8</td></tr><tr><td>West Virginia</td><td>47.0</td><td>26.1</td><td>45.1</td></tr><tr><td>Vermont</td><td>46.0</td><td>25.2</td><td>42.0</td></tr><tr><td>Delaware</td><td>45.9</td><td>24.5</td><td>40.2</td></tr><tr><td>Virginia</td><td>45.8</td><td>25.4</td><td>43.4</td></tr><tr><td>Maine</td><td>45.5</td><td>23.2</td><td>38.8</td></tr><tr><td>Maryland</td><td>45.2</td><td>24.7</td><td>38.3</td></tr><tr><td>Pennsylvania</td><td>45.0</td><td>25.0</td><td>40.3</td></tr><tr><td>Indiana</td><td>43.6</td><td>25.1</td><td>39.9</td></tr><tr><td>New York</td><td>43.5</td><td>23.7</td><td>40.2</td></tr><tr><td>Missouri</td><td>43.5</td><td>26.6</td><td>38.1</td></tr><tr><td>Washington</td><td>43.2</td><td>11.1</td><td>39.2</td></tr><tr><td>Ohio</td><td>41.1</td><td>23.5</td><td>39.2</td></tr><tr><td>Illinois</td><td>40.7</td><td>24.6</td><td>33.0</td></tr><tr><td>Alaska</td><td>37.6</td><td>19.4</td><td>39.0</td></tr><tr><td>Oklahoma</td><td>36.4</td><td>22.5</td><td>39.5</td></tr><tr><td>Iowa</td><td>35.5</td><td>25.5</td><td>33.6</td></tr><tr><td>Wisconsin</td><td>34.0</td><td>23.4</td><td>30.7</td></tr><tr><td>Michigan</td><td>33.9</td><td>19.9</td><td>32.1</td></tr><tr><td>Oregon</td><td>32.1</td><td>8.6</td><td>29.6</td></tr><tr><td>Kansas</td><td>29.0</td><td>20.8</td><td>29.5</td></tr><tr><td>Texas</td><td>28.6</td><td>16.5</td><td>26.0</td></tr><tr><td>Minnesota</td><td>28.6</td><td>20.9</td><td>26.6</td></tr><tr><td>Nebraska</td><td>24.2</td><td>18.4</td><td>24.4</td></tr><tr><td>Idaho</td><td>23.7</td><td>8.8</td><td>24.9</td></tr><tr><td>California</td><td>22.3</td><td>3.7</td><td>23.5</td></tr><tr><td>South Dakota</td><td>21.2</td><td>16.1</td><td>23.2</td></tr><tr><td>Montana</td><td>18.9</td><td>11.5</td><td>20.9</td></tr><tr><td>North Dakota</td><td>18.9</td><td>14.5</td><td>19.9</td></tr><tr><td>Colorado</td><td>18.0</td><td>10.9</td><td>15.8</td></tr><tr><td>Wyoming</td><td>16.0</td><td>9.4</td><td>16.8</td></tr><tr><td>New Mexico</td><td>13.8</td><td>9.1</td><td>12.4</td></tr><tr><td>Utah</td><td>13.5</td><td>6.3</td><td>10.2</td></tr><tr><td>Arizona</td><td>11.7</td><td>5.7</td><td>9.8</td></tr><tr><td>Nevada</td><td>10.2</td><td>4.1</td><td>9.1</td></tr></tbody></table></div><div class=\"prose\"><p>Our calculation from <a href=\"https://www.ncei.noaa.gov/pub/data/cirs/climdiv/\" target=\"_blank\" rel=\"noopener\">NOAA’s nClimDiv statewide file</a>. Hawaii is not in it. On an older set of averages <a href=\"https://www.currentresults.com/Weather/US/average-annual-state-precipitation.php\" target=\"_blank\" rel=\"noopener\">Hawaii comes out at 63.7 inches</a>, which would put it first.</p></div>"
+    },
+    {
+      "id": "most",
+      "title": "Which state gets the most rain?",
+      "html": "<div class=\"prose\"><p>Hawaii, if you count it, and Louisiana on the mainland. The wettest five in NOAA's file are all in the Southeast:</p></div><div class=\"prose\"><ol><li><b>Louisiana</b>, 59.7 inches</li><li><b>Mississippi</b>, 58.5 inches</li><li><b>Alabama</b>, 56.9 inches</li><li><b>Tennessee</b>, 55.1 inches</li><li><b>Florida</b>, 54.4 inches</li></ol></div><div class=\"prose\"><p>They are on the Gulf or close to it, and it feeds them warm, wet air all year. Winter fronts and summer thunderstorms both bring rain, and a hurricane can add a month's worth in two days. Florida gets two thirds of its rain from April to September.</p><p>State averages hide a lot. Parts of the Olympic Peninsula in Washington get well over 100 inches, while farms east of the Cascades in the same state live on less than ten.</p></div>"
+    },
+    {
+      "id": "least",
+      "title": "Which state gets the least rain?",
+      "html": "<div class=\"prose\"><ol><li><b>Nevada</b>, 10.2 inches</li><li><b>Arizona</b>, 11.7 inches</li><li><b>Utah</b>, 13.5 inches</li><li><b>New Mexico</b>, 13.8 inches</li><li><b>Wyoming</b>, 16.0 inches</li></ol></div><div class=\"prose\"><p>Mountains block the storms coming off the Pacific, and what gets through falls on the peaks. Crops in these states depend on snowmelt and irrigation. Arizona gets its wettest month in August, from the summer monsoon, and California gets almost nothing in summer: 3.7 inches from April to September.</p></div>"
+    },
+    {
+      "id": "season",
+      "title": "Growing season rain matters more than the total",
+      "html": "<div class=\"prose\"><p>Look at Iowa and Oregon. Iowa gets 35.5 inches a year and Oregon 32.1, so they look alike. But 25.5 of Iowa's inches come from April to September, against 8.6 in Oregon. That is why Iowa grows corn without irrigation.</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Apr–Sep share</th><th>Wettest month</th><th>Driest month</th></tr></thead><tbody><tr><td>North Dakota</td><td>77%</td><td>June</td><td>February</td></tr><tr><td>South Dakota</td><td>76%</td><td>June</td><td>January</td></tr><tr><td>Nebraska</td><td>76%</td><td>May</td><td>January</td></tr><tr><td>Iowa</td><td>72%</td><td>June</td><td>January</td></tr><tr><td>Kansas</td><td>72%</td><td>May</td><td>January</td></tr><tr><td>Texas</td><td>58%</td><td>May</td><td>February</td></tr><tr><td>Illinois</td><td>60%</td><td>May</td><td>February</td></tr><tr><td>Georgia</td><td>52%</td><td>July</td><td>October</td></tr><tr><td>Washington</td><td>26%</td><td>December</td><td>July</td></tr><tr><td>California</td><td>17%</td><td>January</td><td>August</td></tr></tbody></table></div><div class=\"prose\"><p>The Plains are dry on paper, yet about three quarters of their rain arrives when crops can use it. How much stays there depends on the ground. <a href=\"/learn/soil-weather/types-of-soil/\">Types of soil</a> explains why a clay loam holds twice what a sand does.</p></div>"
+    },
+    {
+      "id": "summer",
+      "title": "The wettest states from April to September",
+      "html": "<div class=\"prose\"><p>Ranked by growing season rain alone, the list changes. The Pacific Northwest drops out and parts of the Corn Belt move up:</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Apr–Sep</th><th>Whole year</th><th>Rank for the year</th></tr></thead><tbody><tr><td>Florida</td><td>35.8</td><td>54.4</td><td>5</td></tr><tr><td>Louisiana</td><td>30.4</td><td>59.7</td><td>1</td></tr><tr><td>Mississippi</td><td>28.4</td><td>58.5</td><td>2</td></tr><tr><td>North Carolina</td><td>28.2</td><td>50.8</td><td>7</td></tr><tr><td>Alabama</td><td>27.8</td><td>56.9</td><td>3</td></tr><tr><td>Tennessee</td><td>27.1</td><td>55.1</td><td>4</td></tr><tr><td>Kentucky</td><td>26.6</td><td>50.4</td><td>9</td></tr><tr><td>Missouri</td><td>26.6</td><td>43.5</td><td>25</td></tr></tbody></table></div><div class=\"prose\"><p>If you grow hay or corn, this is the ranking to use. Rain that falls in December fills ponds and soaks into the subsoil, but it can't save a crop that is short of water in July.</p></div>"
+    },
+    {
+      "id": "extremes",
+      "title": "The wettest and driest years on record",
+      "html": "<div class=\"prose\"><p>An average is a middle, and few years look like it. These are the records since 1895:</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Wettest year</th><th>Driest year</th></tr></thead><tbody><tr><td>Texas</td><td>41.2 in. (2015)</td><td>14.1 in. (1917)</td></tr><tr><td>California</td><td>42.5 in. (1983)</td><td>7.9 in. (2013)</td></tr><tr><td>Iowa</td><td>47.9 in. (1993)</td><td>20.2 in. (1910)</td></tr><tr><td>Illinois</td><td>51.2 in. (1993)</td><td>25.5 in. (1901)</td></tr><tr><td>Kansas</td><td>40.6 in. (1951)</td><td>15.3 in. (1956)</td></tr><tr><td>Nebraska</td><td>35.5 in. (1915)</td><td>13.4 in. (2012)</td></tr><tr><td>Missouri</td><td>57.1 in. (1973)</td><td>25.1 in. (1953)</td></tr><tr><td>Oklahoma</td><td>53.7 in. (2015)</td><td>20.3 in. (1910)</td></tr><tr><td>Florida</td><td>72.9 in. (1947)</td><td>40.3 in. (2000)</td></tr><tr><td>Georgia</td><td>70.5 in. (1964)</td><td>31.1 in. (1954)</td></tr></tbody></table></div><div class=\"prose\"><p>In most of these states the wettest year had at least twice the rain of the driest. California's gap is the widest, at more than five times. If you are pricing land or planning a herd, plan for the low end too. <a href=\"/learn/soil-weather/what-is-a-drought/\">What a drought is</a> shows how dry years are ranked.</p></div>"
+    },
+    {
+      "id": "year2025",
+      "title": "How 2025 compared",
+      "html": "<div class=\"prose\"><p>The lower 48 got 29.4 inches in 2025, about 2 inches under the average. 38 of the 49 states came in below their normal.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Biggest gaps in 2025</th><th>Inches</th><th>Against normal</th></tr></thead><tbody><tr><td>Florida</td><td>44.6</td><td>-9.8</td></tr><tr><td>New Jersey</td><td>38.8</td><td>-8.8</td></tr><tr><td>New Hampshire</td><td>40.0</td><td>-7.8</td></tr><tr><td>Illinois</td><td>33.0</td><td>-7.8</td></tr><tr><td>South Dakota</td><td>23.2</td><td>+2.0</td></tr><tr><td>Oklahoma</td><td>39.5</td><td>+3.1</td></tr><tr><td>Kentucky</td><td>57.5</td><td>+7.1</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "own",
+      "title": "Find the average for your own farm",
+      "html": "<div class=\"prose\"><p>A state figure can be far off for your county. In Kansas the southeast corner gets more than twice what the western edge does.</p></div><div class=\"prose\"><ul><li><b>For a map:</b> <a href=\"https://prism.oregonstate.edu/graphics/gallery.php\" target=\"_blank\" rel=\"noopener\">Oregon State’s PRISM maps</a> show the 1991 to 2020 average for every few miles in each state.</li><li><b>For your nearest station:</b> NOAA's <a href=\"https://www.climate.gov/news-features/featured-images/new-maps-annual-average-temperature-and-precipitation-us-climate\" target=\"_blank\" rel=\"noopener\">climate normals</a> list monthly figures for thousands of places.</li><li><b>For your field:</b> a $40 gauge beats both after a few years. See <a href=\"/learn/soil-weather/how-to-measure-rainfall/\">how to measure rainfall</a>, which also turns inches into gallons.</li></ul></div><div class=\"prose\"><p>One inch on one acre is 27,154 gallons. A state average of 35 inches puts about 950,000 gallons on every acre in a year.</p></div>"
+    },
+    {
+      "id": "uses",
+      "title": "What the number is good for",
+      "html": "<div class=\"tbl fit\"><table><thead><tr><th>Rain in a normal year</th><th>What usually grows without irrigation</th></tr></thead><tbody><tr><td>Under 15 inches</td><td>Range grass, some wheat with a fallow year</td></tr><tr><td>15 to 25 inches</td><td>Winter wheat, sorghum, native pasture</td></tr><tr><td>25 to 35 inches</td><td>Corn and soybeans, more if it falls in summer</td></tr><tr><td>Over 35 inches</td><td>Most crops. Drainage can matter more than drought</td></tr></tbody></table></div><div class=\"prose\"><p>These are rough bands of ours, not a rule. Heat, soil and timing move them a lot. For stocking, see <a href=\"/learn/cattle-prices/how-many-acres-per-cow-for-grazing/\">how many acres a cow needs</a>, since rain is the biggest reason it takes 2 acres in one state and 30 in another. For local prices, open <a href=\"/hay-prices/\">hay prices by state</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is the average rainfall in the United States?",
+      "About 31.3 inches a year for the lower 48 states, using NOAA data for 1991 to 2020. May and June are the wettest months, with about 3.1 inches each."
+    ],
+    [
+      "What is California's average rainfall?",
+      "About 22 inches a year across the state. The record is 42.5 in 1983, and only 7.9 fell in 2013. The north coast gets far more than the deserts."
+    ],
+    [
+      "What is the average annual rainfall in Florida?",
+      "54.4 inches. June is the wettest month and November the driest."
+    ],
+    [
+      "What is the average annual rainfall in Illinois?",
+      "40.7 inches, with 24.6 of it from April to September."
+    ],
+    [
+      "Does average rainfall include snow?",
+      "Yes. Snow is melted and counted as water. Ten inches of snow is very roughly one inch of water, but it varies."
+    ],
+    [
+      "Is half an inch of rain a lot?",
+      "It is a useful rain. On dry ground in summer it wets the top few inches and is used up in two or three days."
+    ]
+  ],
+  "faqTitle": "Questions about rainfall by state",
+  "sources": [
+    {
+      "name": "NOAA NCEI, nClimDiv statewide precipitation",
+      "url": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+      "note": "file dated December 7, 2026. Averages are our calculation"
+    },
+    {
+      "name": "NOAA Climate.gov, new U.S. Climate Normals",
+      "url": "https://www.climate.gov/news-features/featured-images/new-maps-annual-average-temperature-and-precipitation-us-climate",
+      "note": "what the 1991 to 2020 normals are"
+    },
+    {
+      "name": "PRISM Climate Group, Oregon State University",
+      "url": "https://prism.oregonstate.edu/graphics/gallery.php",
+      "note": "state maps"
+    },
+    {
+      "name": "Current Results",
+      "url": "https://www.currentresults.com/Weather/US/average-annual-state-precipitation.php",
+      "note": "Hawaii figure"
+    }
+  ],
+  "images": [
+    "rain-clouds-over-grassland",
+    "supercell-storm-kansas",
+    "cow-rain-puddles-montana"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

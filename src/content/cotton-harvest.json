@@ -1,0 +1,145 @@
+{
+  "path": "/learn/grain-prices/when-is-cotton-harvested/",
+  "kind": "article",
+  "kw": "when is cotton harvested",
+  "title": "When Is Cotton Harvested? Dates by State and How It Works",
+  "desc": "When is cotton harvested? From August in south Texas to January on the High Plains, with USDA dates for 17 states, how it is picked, and what happens next.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "When is cotton harvested",
+      "/learn/grain-prices/when-is-cotton-harvested/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "When is cotton harvested?",
+  "em": "Dates by state, and how it is done",
+  "h1plain": "When is cotton harvested? Dates by state, and how it is done",
+  "lede": "When is cotton harvested? In most of the US, from late September to November. South Texas starts in summer, and the Texas High Plains can still be at it in January. Machines do all of it. This page has USDA's usual dates for 17 states, how growers decide a field is ready, how pickers and strippers work, and where the cotton goes after it leaves the field.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Ginning figures through December 1, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "dates",
+      "title": "When is cotton harvested in each state?",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>State</th><th>Busiest weeks</th><th>Starts</th><th>Ends</th></tr></thead><tbody><tr><td>Texas</td><td>Sep 13 – Dec 21</td><td>Aug 10</td><td>Jan 11</td></tr><tr><td>Louisiana</td><td>Sep 23 – Oct 23</td><td>Sep 14</td><td>Nov 6</td></tr><tr><td>Alabama</td><td>Sep 20 – Oct 20</td><td>Sep 5</td><td>Dec 1</td></tr><tr><td>Mississippi</td><td>Sep 27 – Oct 29</td><td>Sep 15</td><td>Nov 12</td></tr><tr><td>Missouri</td><td>Sep 27 – Nov 9</td><td>Sep 17</td><td>Nov 24</td></tr><tr><td>Arkansas</td><td>Sep 29 – Nov 6</td><td>Sep 20</td><td>Nov 20</td></tr><tr><td>Tennessee</td><td>Sep 30 – Nov 10</td><td>Sep 20</td><td>Nov 25</td></tr><tr><td>Florida</td><td>Oct 1 – Nov 20</td><td>Sep 20</td><td>Dec 15</td></tr><tr><td>Virginia</td><td>Oct 8 – Nov 20</td><td>Sep 30</td><td>Nov 27</td></tr><tr><td>Georgia</td><td>Oct 10 – Dec 2</td><td>Sep 23</td><td>Dec 18</td></tr><tr><td>North Carolina</td><td>Oct 10 – Nov 15</td><td>Sep 30</td><td>Dec 15</td></tr><tr><td>California</td><td>Oct 10 – Nov 1</td><td>Oct 5</td><td>Nov 20</td></tr><tr><td>Arizona</td><td>Oct 10 – Nov 10</td><td>Sep 15</td><td>Dec 25</td></tr><tr><td>South Carolina</td><td>Oct 15 – Nov 13</td><td>Sep 23</td><td>Dec 5</td></tr><tr><td>Oklahoma</td><td>Oct 15 – Dec 9</td><td>Oct 4</td><td>Dec 24</td></tr><tr><td>Kansas</td><td>Oct 25 – Dec 15</td><td>Oct 15</td><td>Dec 30</td></tr><tr><td>New Mexico</td><td>Oct 25 – Nov 30</td><td>Oct 10</td><td>Dec 20</td></tr></tbody></table></div><div class=\"prose\"><p>These are <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/vm40xr56k/dv13zw65p/z603r1055/planting-10-29-2010.txt\" target=\"_blank\" rel=\"noopener\">USDA’s usual dates</a>, last published in 2010. Single years move a week or two either way. The start is when about 5 percent is in and the end when about 95 percent is.</p><p>Texas has the longest season because it is really several regions. The Rio Grande Valley and the coast plant in March and <a href=\"https://tabletop.texasfarmbureau.org/2020/11/how-is-cotton-harvested/\" target=\"_blank\" rel=\"noopener\">pick from about July</a>, before hurricanes. The Plains around Lubbock plant in May and June and wait for fall.</p></div>"
+    },
+    {
+      "id": "planting",
+      "title": "From planting to harvest: how long it takes",
+      "html": "<div class=\"prose\"><p>Cotton takes about five to six months. In USDA's table, Georgia plants mostly from May 2 to May 31 and harvests mostly from October 10 to December 2. Mississippi plants a week earlier and finishes a month sooner.</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Planted, busiest weeks</th><th>Harvested, busiest weeks</th></tr></thead><tbody><tr><td>Texas</td><td>Apr 8 – Jun 7</td><td>Sep 13 – Dec 21</td></tr><tr><td>Mississippi</td><td>Apr 27 – May 19</td><td>Sep 27 – Oct 29</td></tr><tr><td>Arkansas</td><td>Apr 30 – May 23</td><td>Sep 29 – Nov 6</td></tr><tr><td>Georgia</td><td>May 2 – May 31</td><td>Oct 10 – Dec 2</td></tr><tr><td>California</td><td>Apr 10 – May 5</td><td>Oct 10 – Nov 1</td></tr></tbody></table></div><div class=\"prose\"><p>It needs warm soil to come up and a long hot summer to fill the bolls, which is why it is a southern crop. Growers track that heat with degree days, the same way as for corn. See <a href=\"/learn/soil-weather/growing-degree-days-calculator/\">the growing degree days calculator</a>, but use a base of 60°F for cotton.</p></div>"
+    },
+    {
+      "id": "ready",
+      "title": "How growers know it is ready",
+      "html": "<div class=\"prose\"><p>White fields look ready weeks before they are. Bolls open from the bottom of the plant to the top, so the top ones are always behind. Growers check in three ways:</p></div><div class=\"prose\"><ul><li><b>Count open bolls.</b> At <a href=\"https://www.aces.edu/wp-content/uploads/2020/09/ANR-2688-Cotton-Defoliation_091420L-A.pdf\" target=\"_blank\" rel=\"noopener\">about 60 percent open</a> it is usually safe to take the leaves off. Count in ten spots and not from the truck.</li><li><b>Count nodes.</b> Find the highest cracked boll close to the stem and count up to the last boll worth picking. <a href=\"https://site.extension.uga.edu/tiftcoag/?p=1167\" target=\"_blank\" rel=\"noopener\">Four nodes or fewer</a> means go, at around three days a node.</li><li><b>Cut a boll.</b> If it is hard to slice, the lint strings out and the seed coat has gone tan or brown, it is mature.</li></ul></div><div class=\"prose\"><p>Then comes defoliation. The crop is sprayed so the leaves drop, because green leaves stain the lint and hold moisture. It works best on warm sunny days and poorly below 60°F. The harvester follows when the leaves are off and the rest of the bolls have opened, often around two weeks later.</p></div>"
+    },
+    {
+      "id": "how",
+      "title": "How is cotton harvested today?",
+      "html": "<div class=\"prose\"><p>By machine, one driver to a rig. There are two kinds.</p></div><div class=\"tbl\"><table><thead><tr><th></th><th>Spindle picker</th><th>Stripper</th></tr></thead><tbody><tr><td>How it works</td><td>Spinning barbed spindles pull lint out of the open boll</td><td>Brushes and bats pull the whole boll off the plant</td></tr><tr><td>What comes with it</td><td>Little trash</td><td>Burs, sticks and some leaf</td></tr><tr><td>Where</td><td>Southeast, Delta, West, parts of the Texas coast</td><td>Texas High Plains, Rolling Plains, Oklahoma, Kansas</td></tr><tr><td>Suits</td><td>Tall, high-yield cotton</td><td>Short, storm-proof cotton in dry country</td></tr></tbody></table></div><div class=\"prose\"><p>The newest machines wrap the cotton into round bales as they drive and drop them in the field, so no one has to stop and unload. <a href=\"https://tabletop.texasfarmbureau.org/2020/11/how-is-cotton-harvested/\" target=\"_blank\" rel=\"noopener\">Older setups</a> dump into a boll buggy, which feeds a module builder. A module is a packed loaf about 32 feet long that weighs around 22,000 pounds.</p></div><div class=\"prose\"><p>Before machines took over in the middle of the last century, people picked it by hand, and it could take until Christmas to clear a field. In many countries they still do.</p></div>"
+    },
+    {
+      "id": "weather",
+      "title": "Why timing matters",
+      "html": "<div class=\"prose\"><ul><li><b>Rain</b> on open bolls strings the lint out, turns it gray and can knock it to the ground.</li><li><b>Hurricanes</b> hit the Gulf and the Southeast right when bolls are open.</li><li><b>Dew.</b> Damp cotton clogs spindles and heats up in the module. Crews often start late in the morning and run into the night, until the dew comes back.</li><li><b>A freeze</b> isn't always bad. On the High Plains it helps by killing the leaves, so some growers wait for one and save the spray.</li></ul></div><div class=\"prose\"><p><a href=\"https://ipm.ucanr.edu/agriculture/cotton/scheduling-defoliation\" target=\"_blank\" rel=\"noopener\">University of California advice</a> is to harvest as early as you can once enough bolls are open, since every week in the field costs quality.</p></div>"
+    },
+    {
+      "id": "after",
+      "title": "What happens after harvest",
+      "html": "<div class=\"prose\"><ol><li><b>Trucks haul modules to the gin.</b> They can sit in the yard for weeks under a wrap or tarp.</li><li><b>The gin dries and cleans the cotton</b> and pulls lint from seed.</li><li><b>Lint is pressed into bales</b> of about 480 pounds.</li><li><b>A sample goes to USDA</b> to be graded for color, length, strength and thickness.</li><li><b>Bales go to a warehouse</b> and then to a mill, usually overseas.</li></ol></div><div class=\"prose\"><p>The seed is worth money as well. It is crushed for oil or fed whole to dairy cows, and it often pays for the ginning. There is more seed than lint in a load, by weight.</p></div>"
+    },
+    {
+      "id": "season2026",
+      "title": "The 2026 cotton harvest",
+      "html": "<div class=\"prose\"><p>USDA's December forecast is <a href=\"https://usda.gov/oce/commodity/wasde/wasde1226.txt\" target=\"_blank\" rel=\"noopener\">12.65 million bales</a> from 8.16 million harvested acres. That works out to 743 pounds an acre, or about a bale and a half. In 2025 it was 852 pounds. On a 100 acre field, this year’s average is about 155 bales, against 178 last year.</p></div><div class=\"tbl fit\"><table><thead><tr><th>State</th><th>Bales ginned by Dec 1, 2026</th><th>Same date 2025</th></tr></thead><tbody><tr><td>Texas</td><td>2,167,500</td><td>3,125,400</td></tr><tr><td>Arkansas</td><td>1,272,200</td><td>1,110,600</td></tr><tr><td>Georgia</td><td>935,050</td><td>961,300</td></tr><tr><td>Mississippi</td><td>726,200</td><td>687,400</td></tr><tr><td>Missouri</td><td>540,450</td><td>522,300</td></tr><tr><td>North Carolina</td><td>539,000</td><td>460,300</td></tr><tr><td>United States</td><td>8,038,050</td><td>8,601,400</td></tr></tbody></table></div><div class=\"prose\"><p>From <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796183/ctgn5026.pdf\" target=\"_blank\" rel=\"noopener\">USDA’s ginning report</a>. Texas was nearly a third behind the year before, and most other states were ahead.</p></div>"
+    },
+    {
+      "id": "other",
+      "title": "How it fits with other harvests",
+      "html": "<div class=\"prose\"><p>Cotton comes in after corn and peanuts and overlaps with soybeans. In Georgia many farms dig peanuts first and then switch to cotton. See <a href=\"/learn/grain-prices/how-are-peanuts-harvested/\">how peanuts are harvested</a>, <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a> and <a href=\"/learn/grain-prices/how-is-rice-harvested/\">how rice is harvested</a>. We don't track cotton prices, but we do carry daily <a href=\"/grain-prices/\">grain prices</a> for the crops grown beside it.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What month is cotton harvested?",
+      "October is the main month in most states. Texas runs from August into January, depending on the region."
+    ],
+    [
+      "When is cotton harvested in Georgia?",
+      "Mostly from October 10 to December 2. The first fields go in late September."
+    ],
+    [
+      "When is cotton harvested in Texas?",
+      "From July or August near the coast and in the Rio Grande Valley, and from October to December on the High Plains."
+    ],
+    [
+      "Is cotton harvested once or twice a year?",
+      "Once. It is planted in spring and killed off after harvest. Some fields get a second pass to pick up late bolls, but that is the same crop."
+    ],
+    [
+      "How much cotton does an acre make?",
+      "Around 740 to 890 pounds of lint on average in the last three seasons, or about one and a half to two bales. Irrigated fields can make three or more."
+    ]
+  ],
+  "faqTitle": "Questions about cotton harvest",
+  "sources": [
+    {
+      "name": "USDA NASS, Usual Planting and Harvesting Dates",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/vm40xr56k/dv13zw65p/z603r1055/planting-10-29-2010.txt",
+      "note": "cotton dates by state"
+    },
+    {
+      "name": "Alabama Extension ANR-2688",
+      "url": "https://www.aces.edu/wp-content/uploads/2020/09/ANR-2688-Cotton-Defoliation_091420L-A.pdf",
+      "note": "defoliation timing and weather"
+    },
+    {
+      "name": "University of Georgia Extension",
+      "url": "https://site.extension.uga.edu/tiftcoag/?p=1167",
+      "note": "nodes and boll checks"
+    },
+    {
+      "name": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/cotton/scheduling-defoliation",
+      "note": "scheduling defoliation"
+    },
+    {
+      "name": "Texas Farm Bureau",
+      "url": "https://tabletop.texasfarmbureau.org/2020/11/how-is-cotton-harvested/",
+      "note": "pickers, strippers, modules"
+    },
+    {
+      "name": "USDA NASS, Cotton Ginnings",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796183/ctgn5026.pdf",
+      "note": "bales ginned by December 1, 2026"
+    },
+    {
+      "name": "USDA WASDE, December 2026",
+      "url": "https://usda.gov/oce/commodity/wasde/wasde1226.txt",
+      "note": "acres, yield and production"
+    }
+  ],
+  "images": [
+    "cotton-stripper-harvest",
+    "cotton-picker-front",
+    "cotton-module-builder"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

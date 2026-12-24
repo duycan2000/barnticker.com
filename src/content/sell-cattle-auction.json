@@ -1,0 +1,145 @@
+{
+  "path": "/learn/livestock-auctions/how-to-sell-cattle-at-auction/",
+  "kind": "article",
+  "kw": "how to sell cattle at auction",
+  "title": "How to Sell Cattle at Auction: Checklist and Net Price",
+  "desc": "How to sell cattle at auction and keep more of the check: pick the barn, prepare calves, tags and papers to bring, plus a calculator to compare two markets.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Livestock auctions",
+      "/learn/livestock-auctions/"
+    ],
+    [
+      "How to sell cattle at auction",
+      "/learn/livestock-auctions/how-to-sell-cattle-at-auction/"
+    ]
+  ],
+  "kick": "LIVESTOCK AUCTIONS GUIDE",
+  "h1": "How to sell cattle at auction",
+  "em": "A seller’s checklist from pasture to paycheck",
+  "h1plain": "How to sell cattle at auction: A seller’s checklist from pasture to paycheck",
+  "lede": "Learning how to sell cattle at auction is mostly about what you do before sale day. By the time your calves walk into the ring, the price is close to settled by their health, sex, horns, fill and how many match. This checklist goes in order, from two months out to the day after the sale, with the price effect of each step and a calculator that compares two barns after shrink, fees and trucking.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "With a two-market calculator",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "timeline",
+      "title": "How to sell cattle at auction: the timeline",
+      "html": "<div class=\"tbl fit\"><table><thead><tr><th>When</th><th>What to do</th></tr></thead><tbody><tr><td>60 days or more before</td><td>Choose the market and sale. Ask about special calf sales and their rules</td></tr><tr><td>45 days or more before</td><td>Wean, start on a feed bunk, give the first vaccines the sale asks for</td></tr><tr><td>2 to 3 weeks before</td><td>Finish boosters. Sort by sex, size and color. Get tags and papers ready</td></tr><tr><td>1 week before</td><td>Call the barn with head count and description so it can tell buyers</td></tr><tr><td>Sale day</td><td>Load quietly, drive smoothly, unload early enough to settle</td></tr><tr><td>Next business day</td><td>Check the sales report, weights and deductions</td></tr></tbody></table></div><div class=\"prose\"><p>Selling this week? Skip to <a href=\"#papers\">the papers</a> and <a href=\"#haul\">hauling</a>. Those still make a difference.</p></div>"
+    },
+    {
+      "id": "barn",
+      "title": "Pick the right barn",
+      "html": "<div class=\"prose\"><p>Barns are not the same. In 2010, the best and the worst of 14 Arkansas auctions were <a href=\"https://edis.ifas.ufl.edu/publication/AN278/pdf\" target=\"_blank\" rel=\"noopener\">$13.35 per cwt apart</a>. Barns with bigger volume tended to pay more, because they had more buyers. Prices kept rising until a sale had about 15 to 17 of them.</p></div><div class=\"prose\"><p>Ask each barn:</p></div><div class=\"prose\"><ul><li>What day do you sell feeders, and what day do you sell cows?</li><li>How many order buyers were there last week?</li><li>What do I pay in commission, yardage, feed and insurance?</li><li>When can I deliver, and will the calves have water?</li><li>Do you run a weaned or preconditioned calf sale, and what does it require?</li></ul></div><div class=\"prose\"><p>Then look at what they report. <a href=\"/livestock-auctions/\">Our auction pages</a> show the latest USDA report for each barn, with head count and price by weight.</p></div>"
+    },
+    {
+      "id": "compare",
+      "title": "Compare two markets",
+      "html": "<div class=\"prose\"><p>A higher bid farther away is not always more money. Put in both and see what reaches your bank.</p></div><div class=\"calc\"><form class=\"cform\" id=\"aucalc\" action=\"#compare\" onsubmit=\"return false\"><div><label for=\"a-wt\">WEIGHT AT HOME, LB/HEAD</label><input id=\"a-wt\" name=\"a-wt\" type=\"number\" inputmode=\"decimal\" value=\"550\" min=\"0\" step=\"any\"></div><div><label for=\"a-hd\">HEAD</label><input id=\"a-hd\" name=\"a-hd\" type=\"number\" inputmode=\"decimal\" value=\"20\" min=\"0\" step=\"1\"></div><div><label for=\"a-p1\">BARN A PRICE, $/CWT</label><input id=\"a-p1\" name=\"a-p1\" type=\"number\" inputmode=\"decimal\" value=\"380\" min=\"0\" step=\"any\"></div><div><label for=\"a-p2\">BARN B PRICE, $/CWT</label><input id=\"a-p2\" name=\"a-p2\" type=\"number\" inputmode=\"decimal\" value=\"390\" min=\"0\" step=\"any\"></div><div><label for=\"a-s1\">BARN A SHRINK, %</label><input id=\"a-s1\" name=\"a-s1\" type=\"number\" inputmode=\"decimal\" value=\"3\" min=\"0\" max=\"15\" step=\"any\"></div><div><label for=\"a-s2\">BARN B SHRINK, %</label><input id=\"a-s2\" name=\"a-s2\" type=\"number\" inputmode=\"decimal\" value=\"6\" min=\"0\" max=\"15\" step=\"any\"></div><div><label for=\"a-f1\">BARN A FEES, $/HEAD</label><input id=\"a-f1\" name=\"a-f1\" type=\"number\" inputmode=\"decimal\" value=\"35\" min=\"0\" step=\"any\"><p class=\"hint\">Commission, yardage, checkoff</p></div><div><label for=\"a-f2\">BARN B FEES, $/HEAD</label><input id=\"a-f2\" name=\"a-f2\" type=\"number\" inputmode=\"decimal\" value=\"35\" min=\"0\" step=\"any\"></div><div><label for=\"a-t1\">BARN A TRUCKING, $ TOTAL</label><input id=\"a-t1\" name=\"a-t1\" type=\"number\" inputmode=\"decimal\" value=\"100\" min=\"0\" step=\"any\"></div><div><label for=\"a-t2\">BARN B TRUCKING, $ TOTAL</label><input id=\"a-t2\" name=\"a-t2\" type=\"number\" inputmode=\"decimal\" value=\"400\" min=\"0\" step=\"any\"></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">WHAT REACHES YOU</p><dl><dt>Barn A, per head</dt><dd id=\"a-n1\">–</dd><dt>Barn B, per head</dt><dd id=\"a-n2\">–</dd><dt>Barn B price to match A</dt><dd id=\"a-be\">–</dd><dt class=\"tot\">Better per head</dt><dd class=\"tot\" id=\"a-out\">–</dd></dl></div></div><div class=\"prose\"><p>With the example filled in, barn B bids $10 more and still loses. Its extra 3 percent shrink takes 16.5 lb off each calf, and the longer haul costs $15 a head more. The prices are only examples. Use this week's from your own area.</p></div><div class=\"prose\"><p>Shrink is the number people leave out. <a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State</a> says calves can lose up to 10 percent overnight. <a href=\"https://www.wyoextension.org/publications/html/B1303\" target=\"_blank\" rel=\"noopener\">Wyoming’s worked example</a> found 5.5 percent on a 200-mile trip. Water and feed at the barn put about 2 percent back on.</p></div>"
+    },
+    {
+      "id": "prepare",
+      "title": "What buyers pay for, and what they dock",
+      "html": "<div class=\"prose\"><p>Buyers look for reasons to pay less. The figures below come from Arkansas auctions and large video sales, collected by <a href=\"https://edis.ifas.ufl.edu/publication/AN278/pdf\" target=\"_blank\" rel=\"noopener\">the University of Florida</a>. They are from years when cattle were cheaper, so read them as a guide to size and not as today's amounts.</p></div><div class=\"tbl fit\"><table><thead><tr><th>What the buyer sees</th><th>Price effect, per cwt</th></tr></thead><tbody><tr><td>Sick or lame</td><td>-$10 to -$46</td></tr><tr><td>Too full of feed and water</td><td>-$3 to -$24</td></tr><tr><td>Muscle score 2</td><td>about -$9</td></tr><tr><td>Small frame</td><td>about -$22</td></tr><tr><td>Horns</td><td>-$3.70 to -$8.03</td></tr><tr><td>Light fill, not gaunt from illness</td><td>+$3 to +$8</td></tr></tbody></table></div><div class=\"prose\"><p>Bulls are the easiest money left behind. A 2005 survey <a href=\"https://extension.msstate.edu/sites/default/files/publications/P2578_web.pdf\" target=\"_blank\" rel=\"noopener\">put the discount at $6.27 per cwt</a> against steers, and it grows as they get heavier. On a 550 lb calf that was $34. Castrate early, when it is easier on you and the calf. Dehorn young too, so that it has healed by sale day.</p></div><div class=\"prose\"><p>Bunk-broke calves weaned at least 45 days bring the most at special sales. See <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> for how, and work out whether the extra feed pays before you start.</p></div>"
+    },
+    {
+      "id": "group",
+      "title": "Sort them into groups that match",
+      "html": "<div class=\"prose\"><p>Order buyers fill trucks. A buyer who needs 80 even steers would rather buy five groups than 80 singles. Selling prices in the studies above went up with group size, and peaked at lots of about 60.</p></div><div class=\"prose\"><ul><li>Sort steers from heifers. Never mix them in one lot.</li><li>Keep weights within about 100 lb.</li><li>Pull out the odd color, the horned one and the poor doer, and sell them on their own.</li><li>Only have eight? Ask the barn if it will put them with matching calves from other owners in a pooled or graded sale.</li></ul></div>"
+    },
+    {
+      "id": "papers",
+      "title": "Tags, brands and papers",
+      "html": "<div class=\"prose\"><p>Call the barn or your state vet's office for local rules. These are the common ones:</p></div><div class=\"prose\"><ul><li><b>Official ID.</b> Since November 5, 2024, <a href=\"https://extension.arizona.edu/publication/animal-disease-traceability-rule-affecting-cattle\" target=\"_blank\" rel=\"noopener\">federal rules</a> want electronic tags on cattle that cross a state line, if they are intact and 18 months or older, dairy cattle of any age, or used for rodeo or show. Most feeder calves are not covered.</li><li><b>Brand inspection</b> in many western states, before cattle leave the ranch or at the barn.</li><li><b>Health certificate</b> if the cattle go to another state.</li><li><b>Vaccine records</b> with product and date for a preconditioned sale. Keep the receipts.</li><li><b>Withdrawal times.</b> Don't sell an animal that has had medicine until the days on the label have passed. This matters most for cull cows, which may go straight to slaughter.</li><li><b>Your details.</b> Name for the check, address, phone, and the lender if there is a lien on the cattle.</li></ul></div>"
+    },
+    {
+      "id": "haul",
+      "title": "Load and haul without losing weight",
+      "html": "<div class=\"prose\"><p>Weight lost on the road is money. <a href=\"https://www.wlj.net/preparing-calves-for-the-auction/\" target=\"_blank\" rel=\"noopener\">Kansas State specialists</a> give this advice:</p></div><div class=\"prose\"><ul><li>Move cattle slowly and quietly. Stressed calves empty out in the alley.</li><li>If calves are weaned and on feed, hold back the feed that morning.</li><li>Drive like you have eggs in the trailer. How the driver takes corners and stops makes a measurable difference.</li><li>Post a picture and a line online or tell buyers you know that they are coming.</li></ul></div><div class=\"prose\"><p>Don't try to fill cattle up with salt or feed before the sale. Buyers see it, and the table above shows what it costs you.</p></div>"
+    },
+    {
+      "id": "day",
+      "title": "Sale day and the check",
+      "html": "<div class=\"prose\"><ol><li>Stay and watch your cattle sell. You may be able to turn down the bid and take them home. Ask how to do that, and what it costs, before the sale starts.</li><li>Tell the auctioneer or yard manager anything that helps: weaned 60 days, one owner, bunk broke, two rounds of shots. They can say it from the block.</li><li>Listen for the price and note the weight on the board.</li><li>Pick up your check, or wait for the mail.</li></ol></div><div class=\"prose\"><p>The barn has to send your money and a sales report <a href=\"https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency\" target=\"_blank\" rel=\"noopener\">by the next business day</a>. Match the head count, weights and price with your notes. Then look at each deduction. If a weight looks wrong, ask for the ticket the same day.</p><p>If you are not sure <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how the auction itself runs</a>, or can't follow <a href=\"/learn/livestock-auctions/cattle-auctioneer/\">the auctioneer</a>, go and watch a sale the week before. If you have a full truckload, also look at <a href=\"/learn/livestock-auctions/online-cattle-auctions/\">selling by video</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Do I need a minimum number of cattle?",
+      "No. You can sell one cow. A single animal usually brings less per pound than the same animal in a matched group."
+    ],
+    [
+      "How much does it cost to sell cattle at auction?",
+      "Ask for the fee sheet. Commission, yardage, feed, insurance, brand inspection and the beef checkoff come off the check. In Wyoming’s October example they came to about $23 a head before trucking."
+    ],
+    [
+      "Can I set a minimum price?",
+      "At most barns you can refuse the last bid, called a no-sale. You still owe some fees and you have to haul them home."
+    ],
+    [
+      "What is the best month to sell calves?",
+      "In most areas prices for light calves are highest in spring and lowest in fall, when most calves are weaned. Our auction guide has the monthly pattern by region."
+    ],
+    [
+      "Should I sell cattle at auction or to a neighbor?",
+      "A private sale saves commission and hauling. But you have to know the price, collect the money yourself and send in the $1 checkoff."
+    ]
+  ],
+  "faqTitle": "Questions about selling cattle at auction",
+  "sources": [
+    {
+      "name": "University of Florida IFAS, AN278",
+      "url": "https://edis.ifas.ufl.edu/publication/AN278/pdf",
+      "note": "price effects, buyer numbers, lot size. Reviewed November 2024"
+    },
+    {
+      "name": "Mississippi State Extension P2578",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P2578_web.pdf",
+      "note": "weaning, bulls, horns"
+    },
+    {
+      "name": "Kansas State specialists in Western Livestock Journal",
+      "url": "https://www.wlj.net/preparing-calves-for-the-auction/",
+      "note": "shrink, vaccines and hauling"
+    },
+    {
+      "name": "University of Arizona Extension az2091",
+      "url": "https://extension.arizona.edu/publication/animal-disease-traceability-rule-affecting-cattle",
+      "note": "electronic ID rule"
+    },
+    {
+      "name": "University of Wyoming Extension B-1303",
+      "url": "https://www.wyoextension.org/publications/html/B1303",
+      "note": "fees and shrink example"
+    },
+    {
+      "name": "Mississippi State Extension P2552",
+      "url": "https://extension.msstate.edu/publications/marketing-feeder-calves",
+      "note": "marketing choices and shrink"
+    },
+    {
+      "name": "USDA AMS, Market agency rules",
+      "url": "https://www.ams.usda.gov/rules-regulations/packers-and-stockyards-act/regulated-entities/market-agency",
+      "note": "payment and reports"
+    }
+  ],
+  "images": [
+    "rancher-with-cattle-oklahoma",
+    "sale-barn-cattle-pens",
+    "feeder-calves-at-auction"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

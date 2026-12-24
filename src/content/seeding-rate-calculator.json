@@ -1,0 +1,160 @@
+{
+  "path": "/learn/grain-prices/seeding-rate-calculator/",
+  "kind": "article",
+  "kw": "seeding rate calculator",
+  "title": "Seeding Rate Calculator: Corn, Soybeans, Wheat, Oats",
+  "desc": "Seeding rate calculator for corn, soybeans, wheat and oats. Get seeds and pounds per acre from your stand goal, seed size and germination, with rate charts.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Seeding rate calculator",
+      "/learn/grain-prices/seeding-rate-calculator/"
+    ]
+  ],
+  "kick": "GRAIN PRICES GUIDE",
+  "h1": "Seeding rate calculator",
+  "em": "Seeds and pounds per acre for corn, beans, wheat and oats",
+  "h1plain": "Seeding rate calculator: Seeds and pounds per acre for corn, beans, wheat and oats",
+  "lede": "This seeding rate calculator turns the stand you want into seeds per acre, pounds per acre and seed cost. Pick a crop to load typical numbers, then type in the seed count and germination from your own tag. Below it are the rates universities recommend for corn, soybeans, wheat and oats, and why planting by the bushel can leave you far off.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Illinois corn and soybean rates from 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "calculator",
+      "title": "Seeding rate calculator",
+      "html": "<div class=\"calc\"><form class=\"cform\" id=\"sdcalc\" action=\"#calculator\" onsubmit=\"return false\"><div class=\"full\"><label for=\"d-crop\">CROP</label><select id=\"d-crop\" name=\"d-crop\"><option value=\"34100|1200|95|100|3.75|56\">Corn</option><option value=\"110100|2800|85|100|0.64|60\">Soybeans</option><option value=\"1000000|15000|85|95|0|60|s\">Winter wheat</option><option value=\"1300000|14000|85|95|0|60|s\">Spring wheat</option><option value=\"1250000|14000|85|95|0|32|s\">Oats</option></select><p class=\"hint\">Loads typical values. Change any of them.</p></div><div><label for=\"d-st\">PLANTS WANTED PER ACRE</label><input id=\"d-st\" name=\"d-st\" type=\"number\" inputmode=\"decimal\" value=\"34100\" min=\"0\" step=\"any\"></div><div><label for=\"d-lb\">SEEDS PER POUND</label><input id=\"d-lb\" name=\"d-lb\" type=\"number\" inputmode=\"decimal\" value=\"1200\" min=\"0\" step=\"any\"><p class=\"hint\">On the seed tag</p></div><div><label for=\"d-em\">SEEDS THAT BECOME PLANTS, %</label><input id=\"d-em\" name=\"d-em\" type=\"number\" inputmode=\"decimal\" value=\"95\" min=\"1\" max=\"100\" step=\"any\"></div><div><label for=\"d-ge\">GERMINATION, %</label><input id=\"d-ge\" name=\"d-ge\" type=\"number\" inputmode=\"decimal\" value=\"100\" min=\"1\" max=\"100\" step=\"any\"><p class=\"hint\">Use 100 if the line above includes it</p></div><div class=\"full\"><label for=\"d-pr\">SEED PRICE, $ PER 1,000 SEEDS</label><input id=\"d-pr\" name=\"d-pr\" type=\"number\" inputmode=\"decimal\" value=\"3.75\" min=\"0\" step=\"any\"></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">PER ACRE</p><dl><dt>Pounds of seed</dt><dd id=\"d-lbs\">–</dd><dt>Bushels of seed</dt><dd id=\"d-bu\">–</dd><dt>Seeds to count</dt><dd id=\"d-ft\">–</dd><dt>Seed cost</dt><dd id=\"d-cost\">–</dd><dt class=\"tot\">Seeds to plant</dt><dd class=\"tot\" id=\"d-out\">–</dd></dl></div></div><div class=\"prose\"><p>The sum is short: plants wanted ÷ share that become plants ÷ germination = seeds to plant. Divide that by seeds per pound to get pounds. The corn price filled in equals a $300 bag of 80,000. For small grains sold by the pound, leave the price at zero.</p></div>"
+    },
+    {
+      "id": "chart",
+      "title": "Seeding rates per acre by crop",
+      "html": "<div class=\"tbl fit\"><table><thead><tr><th>Crop</th><th>Seeds per acre</th><th>Pounds per acre</th></tr></thead><tbody><tr><td>Corn, good soil</td><td>34,000 to 37,000</td><td>about 30</td></tr><tr><td>Corn, dry western Plains</td><td>15,000 to 21,000</td><td>13 to 18</td></tr><tr><td>Soybeans</td><td>110,000 to 145,000</td><td>40 to 52</td></tr><tr><td>Winter wheat, 20 in. rain or less</td><td>0.6 to 0.9 million</td><td>40 to 60</td></tr><tr><td>Winter wheat, 30 in. rain or more</td><td>0.9 to 1.1 million</td><td>60 to 75</td></tr><tr><td>Spring wheat</td><td>1.5 to 1.6 million</td><td>100 to 115</td></tr><tr><td>Oats</td><td>1.5 million</td><td>64 to 110</td></tr></tbody></table></div><div class=\"prose\"><p>Put together from <a href=\"https://bookstore.ksre.ksu.edu/download/kansas-crop-planting-guide_L818\" target=\"_blank\" rel=\"noopener\">Kansas State</a>, Illinois, Minnesota and Iowa State. The pounds assume average seed, so use them to order seed and the calculator to set the drill.</p></div>"
+    },
+    {
+      "id": "spacing",
+      "title": "Seeds per foot of row at each row width",
+      "html": "<div class=\"prose\"><p>The planter monitor shows seeds per acre, but on your knees in the field you count seeds per foot. This table joins the two. It is plain arithmetic: seeds per acre × row width in feet ÷ 43,560.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Seeds per acre</th><th>15 in. rows</th><th>30 in. rows</th><th>Gap in 30 in. rows</th></tr></thead><tbody><tr><td>24,000</td><td>0.7</td><td>1.4</td><td>8.7 in.</td></tr><tr><td>30,000</td><td>0.9</td><td>1.7</td><td>7.0 in.</td></tr><tr><td>34,000</td><td>1.0</td><td>2.0</td><td>6.1 in.</td></tr><tr><td>36,000</td><td>1.0</td><td>2.1</td><td>5.8 in.</td></tr><tr><td>100,000</td><td>2.9</td><td>5.7</td><td>2.1 in.</td></tr><tr><td>130,000</td><td>3.7</td><td>7.5</td><td>1.6 in.</td></tr><tr><td>140,000</td><td>4.0</td><td>8.0</td><td>1.5 in.</td></tr></tbody></table></div><div class=\"prose\"><p>The first four lines are corn rates and the last three are for soybeans. Narrow rows spread the same number of seeds over twice the row, so each plant gets more room to itself. Change the row width without changing the plates or the drive ratio and you change the rate, so check again after any swap.</p></div>"
+    },
+    {
+      "id": "corn",
+      "title": "How much corn seed per acre?",
+      "html": "<div class=\"prose\"><p>Around 36,000 seeds on good Midwest ground. <a href=\"https://extension.illinois.edu/sites/default/files/2026-02/accessibledocuments/corn-seeding-rate-illinois.pdf\" target=\"_blank\" rel=\"noopener\">University of Illinois trials</a> at 23 sites found that profit peaks at a stand a little below the one with the highest yield. The best stand depends on what seed costs and what corn sells for:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Bag of 80,000</th><th>Corn at $4.00</th><th>Corn at $5.00</th></tr></thead><tbody><tr><td>$200</td><td>35,400 plants</td><td>36,000 plants</td></tr><tr><td>$250</td><td>34,800</td><td>35,400</td></tr><tr><td>$300</td><td>34,100</td><td>34,900</td></tr><tr><td>$350</td><td>33,400</td><td>34,300</td></tr><tr><td>$400</td><td>32,700</td><td>33,800</td></tr></tbody></table></div><div class=\"prose\"><p>About 95 percent of seeds make a plant in good conditions, so 34,100 plants takes about 35,900 seeds. That is just under half a bag per acre. Going higher seldom hurts yield with modern hybrids, but it doesn't pay for itself.</p><p>Dry ground is different. In northwest Kansas the target without irrigation is 13,000 to 18,000 plants. Timing is covered in <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a>.</p></div>"
+    },
+    {
+      "id": "soybeans",
+      "title": "How many pounds of soybeans to plant per acre?",
+      "html": "<div class=\"prose\"><p>About 45 to 50 pounds with average seed. <a href=\"https://extension.illinois.edu/sites/default/files/2026-02/accessibledocuments/soybean-seeding-rate-illinois.pdf\" target=\"_blank\" rel=\"noopener\">Illinois</a> puts the best stand near 110,000 plants with $11 beans and a $90 bag. With 85 percent of seeds making it, that is 129,500 seeds. <a href=\"https://ipm.missouri.edu/croppest/2008/11/Soybean-Seed-Size-Does-Not-Affect-Yield-Performance/index.cfm\" target=\"_blank\" rel=\"noopener\">The University of Missouri</a> calls 2,800 seeds per pound about average, so it comes to 46 pounds.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Seeds per pound</th><th>Pounds for 129,500 seeds</th></tr></thead><tbody><tr><td>2,400</td><td>54</td></tr><tr><td>2,800</td><td>46</td></tr><tr><td>3,200</td><td>40</td></tr></tbody></table></div><div class=\"prose\"><p>Soybeans forgive a thin stand by growing more branches. Fields with 80,000 even plants can yield like fields with 125,000. Many growers plant one 140,000-seed unit to the acre, or slightly less, and leave it there. Go higher in cold, wet or crusting soil.</p></div>"
+    },
+    {
+      "id": "wheat",
+      "title": "How much wheat to plant per acre?",
+      "html": "<div class=\"prose\"><p>Usually 60 to 120 pounds, which is one to two bushels. Seed size is the reason for the wide range. <a href=\"https://extensionpubs.unl.edu/publication/g2056/na/html/view\" target=\"_blank\" rel=\"noopener\">Nebraska variety trials</a> had wheat from 10,500 seeds per pound up to 22,300. Drill both at 60 pounds and one field gets twice the plants of the other.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Seeds per pound</th><th>For 900,000 plants</th><th>For 1.3 million plants</th></tr></thead><tbody><tr><td>11,000</td><td>101 lb</td><td>146 lb</td></tr><tr><td>13,000</td><td>86 lb</td><td>124 lb</td></tr><tr><td>15,000</td><td>74 lb</td><td>107 lb</td></tr><tr><td>17,000</td><td>66 lb</td><td>95 lb</td></tr></tbody></table></div><div class=\"prose\"><p>This assumes 95 percent germination and 15 percent loss, the same as <a href=\"https://extension.umn.edu/planting-small-grains/seeding-rate-small-grains\" target=\"_blank\" rel=\"noopener\">the Minnesota table</a>. Winter wheat needs about 900,000 to 1 million plants because it tillers more. Spring wheat needs 1.3 to 1.4 million. Add 1 percent for each day spring planting is late, up to 1.6 million seeds.</p><p>Planting wheat late in the fall also calls for more. <a href=\"https://extension.msstate.edu/sites/default/files/publications/P2401_web.pdf\" target=\"_blank\" rel=\"noopener\">Mississippi State</a> suggests 10 to 25 percent.</p></div>"
+    },
+    {
+      "id": "oats",
+      "title": "How many pounds of oats to plant per acre?",
+      "html": "<div class=\"prose\"><p>Two to three bushels, or 64 to 96 pounds, is the old habit. <a href=\"https://crops.extension.iastate.edu/cropnews/2016/03/fine-tune-oat-seeding-rate-spring\" target=\"_blank\" rel=\"noopener\">Iowa State</a> would rather have you count. Oat seed runs from 12,000 to 17,000 per pound, and the goal is 1.0 to 1.3 million plants at harvest. With 14,000 seeds per pound, 1.25 million plants comes to about 111 pounds, nearly three and a half bushels.</p><p>For a cover crop or for grazing you can plant less than for grain.</p></div>"
+    },
+    {
+      "id": "count",
+      "title": "How to find seeds per pound",
+      "html": "<div class=\"prose\"><ol><li>Look at the tag. Corn and soybean bags nearly always show it.</li><li>No tag? Weigh out one ounce on a kitchen scale.</li><li>Count the seeds and multiply by 16.</li><li>Do it three times and take the average.</li></ol></div><div class=\"prose\"><p>Bin-run seed needs a germination test too. Roll 100 seeds in a damp paper towel, keep it warm and moist for a week, and count how many sprout.</p></div>"
+    },
+    {
+      "id": "check",
+      "title": "Check the drill or planter",
+      "html": "<div class=\"prose\"><p>A setting on the machine is a starting point. For a row crop, 1/1,000 of an acre is 17 feet 5 inches of 30-inch row. Dig up that much and count seeds. You should find 36 if you set it for 36,000.</p></div><div class=\"prose\"><ul><li><b>Drill:</b> jack it up or catch seed from a few tubes over a measured distance, then weigh it.</li><li><b>After it comes up:</b> count plants in the same length. If you are short by more than 10 percent, find out why before next year.</li><li><b>Cold soil</b> is the usual reason for a poor corn stand. See <a href=\"/learn/soil-weather/soil-temperature-for-planting/\">soil temperature for planting</a>.</li></ul></div>"
+    },
+    {
+      "id": "cost",
+      "title": "What the seed costs",
+      "html": "<div class=\"prose\"><p>University of Illinois budgets for 2027 have corn seed at $132 to $137 an acre and soybean seed at $78 to $87. For corn it is the second biggest input after fertilizer. See <a href=\"/learn/farm-costs/cost-to-plant-an-acre-of-corn/\">what it costs to plant an acre of corn</a> for the rest of the bill, and <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">bushels per acre by state</a> for what comes back.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How do you calculate seeding rate?",
+      "Divide the plants you want per acre by the share of seeds that will make a plant, and by the germination rate. Divide again by seeds per pound to get pounds per acre."
+    ],
+    [
+      "How many acres does a bag of corn plant?",
+      "About 2.2 acres. A bag has 80,000 seeds, and at 36,000 seeds an acre it runs out at 2.2."
+    ],
+    [
+      "How many acres does a bag of soybeans plant?",
+      "About one. The common unit is 140,000 seeds."
+    ],
+    [
+      "How many pounds of wheat are in a bushel?",
+      "60 pounds. Oats are 32, corn is 56 and soybeans are 60."
+    ],
+    [
+      "Does a higher seeding rate mean more yield?",
+      "Up to a point. After that yield levels off and you are only paying for more seed. In the Illinois corn trials the most profitable stand gave up just 1.7 bushels an acre against the maximum."
+    ]
+  ],
+  "faqTitle": "Questions about seeding rates",
+  "sources": [
+    {
+      "name": "University of Illinois Extension, corn seeding rate",
+      "url": "https://extension.illinois.edu/sites/default/files/2026-02/accessibledocuments/corn-seeding-rate-illinois.pdf",
+      "note": "optimum stand table, 2026"
+    },
+    {
+      "name": "University of Illinois Extension, soybean seeding rate",
+      "url": "https://extension.illinois.edu/sites/default/files/2026-02/accessibledocuments/soybean-seeding-rate-illinois.pdf",
+      "note": "optimum stand, 2026"
+    },
+    {
+      "name": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/planting-small-grains/seeding-rate-small-grains",
+      "note": "small grain stands and formula"
+    },
+    {
+      "name": "Kansas State L-818",
+      "url": "https://bookstore.ksre.ksu.edu/download/kansas-crop-planting-guide_L818",
+      "note": "rates by rainfall zone, seeds per pound"
+    },
+    {
+      "name": "University of Nebraska G2056",
+      "url": "https://extensionpubs.unl.edu/publication/g2056/na/html/view",
+      "note": "wheat seed size"
+    },
+    {
+      "name": "Iowa State University",
+      "url": "https://crops.extension.iastate.edu/cropnews/2016/03/fine-tune-oat-seeding-rate-spring",
+      "note": "oats"
+    },
+    {
+      "name": "University of Missouri",
+      "url": "https://ipm.missouri.edu/croppest/2008/11/Soybean-Seed-Size-Does-Not-Affect-Yield-Performance/index.cfm",
+      "note": "soybean seed size"
+    },
+    {
+      "name": "Mississippi State P2401",
+      "url": "https://extension.msstate.edu/sites/default/files/publications/P2401_web.pdf",
+      "note": "late-planted small grains"
+    }
+  ],
+  "images": [
+    "soybean-planter-no-till",
+    "corn-planter-in-field",
+    "soybeans-close-up"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

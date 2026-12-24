@@ -313,3 +313,4 @@
 /* wide tables in guides and trust pages scroll inside their box on phones, not the whole page */
 div.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
 div.tbl>table{min-width:max(100%,540px)}
+div.tbl.fit>table{min-width:100%}

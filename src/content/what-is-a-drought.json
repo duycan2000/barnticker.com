@@ -1,0 +1,175 @@
+{
+  "path": "/learn/soil-weather/what-is-a-drought/",
+  "kind": "article",
+  "kw": "what is a drought",
+  "title": "What Is a Drought? Causes, Types and D0 to D4 Levels",
+  "desc": "What is a drought, what causes it and how is it measured? Types of drought, what D0 to D4 mean, how long they last, and what one does to crops and cattle.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Soil and weather",
+      "/learn/soil-weather/"
+    ],
+    [
+      "What is a drought",
+      "/learn/soil-weather/what-is-a-drought/"
+    ]
+  ],
+  "kick": "SOIL AND WEATHER GUIDE",
+  "h1": "What is a drought?",
+  "em": "Causes, types and the D0 to D4 scale",
+  "h1plain": "What is a drought? Causes, types and the D0 to D4 scale",
+  "lede": "What is a drought? It is a long stretch with much less rain or snow than a place normally gets, long enough that water runs short for crops, livestock, rivers or people. The word “normally” matters. Four dry weeks in Iowa in July is serious, and the same four weeks in Arizona is just June. This page covers the causes, the types, how the weekly US drought map works, and what farmers and ranchers do when the map turns red.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Drought Monitor conditions as of December 22, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "title": "What is a drought, exactly?",
+      "html": "<div class=\"prose\"><p>There is no single line that a dry spell crosses. In the early 1980s researchers had already counted <a href=\"https://www.drought.gov/what-is-drought/drought-basics\" target=\"_blank\" rel=\"noopener\">more than 150 published definitions</a>. The one the government's drought site uses is a lack of precipitation “over an extended period of time (usually a season or more), resulting in a water shortage.”</p></div><div class=\"prose\"><p>That is why two neighbors can disagree. A lawn can be brown while the reservoir is full. A river can be low while last week's rain has the corn looking fine. People who study drought split it into types.</p></div>"
+    },
+    {
+      "id": "types",
+      "title": "Types of drought",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Type</th><th>What runs short</th><th>Who notices first</th></tr></thead><tbody><tr><td>Meteorological</td><td>Rain and snow, against normal</td><td>Weather offices</td></tr><tr><td>Agricultural</td><td>Water in the soil where roots are</td><td>Farmers and ranchers</td></tr><tr><td>Hydrological</td><td>Streams, lakes, snowpack, groundwater</td><td>Cities, irrigators, barges</td></tr><tr><td>Socioeconomic</td><td>Supply of goods that need water</td><td>Shoppers and businesses</td></tr><tr><td>Ecological</td><td>Water for wildlife and forests</td><td>Land managers</td></tr></tbody></table></div><div class=\"prose\"><p>They usually come in that order, but on different clocks. <a href=\"https://www.ncei.noaa.gov/news/making-drought-map\" target=\"_blank\" rel=\"noopener\">NOAA scientists</a> note that farm drought can build very fast when no rain and high heat come together, while rivers and wells take longer to fall. They also take longer to recover, so the map can still show drought after the grass has greened up.</p></div><div class=\"prose\"><p>A <a href=\"https://www.drought.gov/what-is-drought/flash-drought\" target=\"_blank\" rel=\"noopener\">flash drought</a> is one that comes on in weeks. Heat, wind and sun pull water out of the soil faster than usual. It happens mostly in the warm season in the central states, and the damage from the 2012 one was put at over $30 billion in the central Great Plains alone.</p></div>"
+    },
+    {
+      "id": "causes",
+      "title": "What causes a drought?",
+      "html": "<div class=\"prose\"><p>The direct cause is sinking air. Under a stubborn area of high pressure, <a href=\"https://disaster.unl.edu/understanding-drought/drought-prediction/\" target=\"_blank\" rel=\"noopener\">air sinks, warms and dries out</a>, so clouds don't form and storms go around. A week of that is nice weather. When the pattern stays for months, it is a drought. What holds it there is the harder question:</p></div><div class=\"prose\"><ul><li><b>Ocean temperatures.</b> Warm and cool patches in the Pacific and Atlantic shift the storm track. La Niña is often tied to dry weather in the southern and central US.</li><li><b>Dry soil feeding on itself.</b> With no moisture to evaporate, the ground heats up, the air dries more and <a href=\"https://www.fjc.gov/content/376593/water-and-law-what-causes-drought\" target=\"_blank\" rel=\"noopener\">fewer clouds form</a>. That is one reason droughts last.</li><li><b>Heat.</b> Hotter air takes more water from soil and plants. The same rain goes less far in a hot year.</li><li><b>Too little snow.</b> Much of the West lives on snowmelt. A warm winter that brings rain in place of snow leaves less for summer.</li><li><b>People.</b> Pumping and heavy use can turn a dry spell into a shortage.</li></ul></div><div class=\"prose\"><p>It is almost never just one of these. That is also why nobody can forecast droughts well more than a month or so ahead in most of the country.</p></div>"
+    },
+    {
+      "id": "levels",
+      "title": "How are droughts measured? D0 to D4 explained",
+      "html": "<div class=\"prose\"><p>In the US the reference is the Drought Monitor, a map published every Thursday by the National Drought Mitigation Center, USDA, NOAA and NASA. Authors compare dozens of measures with the record for the same place and time of year, and <a href=\"https://droughtmonitor.unl.edu/About/AbouttheData/DroughtClassification.aspx\" target=\"_blank\" rel=\"noopener\">rank them by how rare they are</a>.</p></div><div class=\"tbl\"><table><thead><tr><th>Level</th><th>Name</th><th>How rare</th></tr></thead><tbody><tr><td>D0</td><td>Abnormally dry. Not yet a drought</td><td>Drier than 70 to 80% of the record</td></tr><tr><td>D1</td><td>Moderate drought</td><td>Drier than 80 to 90%</td></tr><tr><td>D2</td><td>Severe drought</td><td>Drier than 90 to 95%</td></tr><tr><td>D3</td><td>Extreme drought</td><td>Drier than 95 to 98%</td></tr><tr><td>D4</td><td>Exceptional drought</td><td>Driest 2%, about once in 50 years</td></tr></tbody></table></div><div class=\"prose\"><p>The map also carries letters. S means short-term, under about six months, which hits crops and pasture. L means long-term, which hits water supplies. It is <a href=\"https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx\" target=\"_blank\" rel=\"noopener\">not a forecast</a>. It uses data up to Tuesday morning, so Wednesday's rain waits until next week.</p></div><div class=\"prose\"><p>To keep an eye on your own place between maps, a gauge and a soil probe tell you more than any website. See <a href=\"/learn/soil-weather/how-to-measure-rainfall/\">how to measure rainfall</a> and <a href=\"/learn/soil-weather/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
+    },
+    {
+      "id": "now",
+      "title": "Where is the US in drought now?",
+      "html": "<div class=\"prose\"><p>As of <a href=\"https://droughtmonitor.unl.edu/Summary.aspx\" target=\"_blank\" rel=\"noopener\">the map for December 22, 2026</a>, drought covers much less ground than it did in the fall. It peaked at nearly 60 percent of the lower 48 states in late September. A strong El Niño has since brought relief to the Southwest, the southern Plains and parts of the East.</p></div><div class=\"prose\"><ul><li><b>Still bad:</b> Arkansas and the lower Mississippi Valley, with areas from D2 up to D4. Parts of Colorado and Wyoming also have D4.</li><li><b>Getting worse:</b> northeast Texas and Hawaii.</li><li><b>Improving:</b> western Oregon and Washington, New England, southwest Florida.</li></ul><p>This changes weekly. The link above always opens the newest summary.</p></div>"
+    },
+    {
+      "id": "history",
+      "title": "The worst droughts in US history",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Drought</th><th>Dates</th><th>At its peak</th></tr></thead><tbody><tr><td>Dust Bowl</td><td>July 1928 to May 1942</td><td>60% or more of the lower 48</td></tr><tr><td>1950s drought</td><td>July 1949 to September 1957</td><td>60% or more</td></tr><tr><td>Early 2000s drought</td><td>June 1998 to December 2014</td><td>60% or more, with 2012 the worst year</td></tr></tbody></table></div><div class=\"prose\"><p>Those are <a href=\"https://www.drought.gov/what-is-drought/historical-drought\" target=\"_blank\" rel=\"noopener\">the three longest since 1900</a>. The 1930s are still the benchmark for size, length and heat. In an average year between 1895 and 2010, about 14 percent of the country was in severe to extreme drought, so some place always is.</p></div>"
+    },
+    {
+      "id": "last",
+      "title": "How long does a drought last?",
+      "html": "<div class=\"prose\"><p>Anywhere from a few weeks to more than ten years. A flash drought in June can end with one wet August. Long ones end slowly, and it usually takes more than one or two rains. The soil has to fill before water reaches streams and wells.</p><p>What counts as a lot of rain also depends on where you are. <a href=\"/learn/soil-weather/average-rainfall-by-state/\">Average rainfall by state</a> runs from about 10 inches a year in Nevada to 60 in Louisiana.</p></div>"
+    },
+    {
+      "id": "crops",
+      "title": "What drought does to crops",
+      "html": "<div class=\"prose\"><p>Timing matters more than the total. For corn, <a href=\"https://extensionpubs.unl.edu/publication/g1865/2012/html/view\" target=\"_blank\" rel=\"noopener\">University of Nebraska figures</a> show it clearly:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Four days of severe wilting</th><th>Yield loss</th></tr></thead><tbody><tr><td>While leaves are growing</td><td>5 to 10%</td></tr><tr><td>At silking and pollination</td><td>40 to 50%</td></tr></tbody></table></div><div class=\"prose\"><p>If a field fails, cattle may still use it. Kansas State's rule is to <a href=\"https://www.k-state.edu/news/beef-tips/articles/2018/07/considerations-for-use-of-drought-stressed-corn-for-cattle.html\" target=\"_blank\" rel=\"noopener\">chop or graze corn that will make under 25 bushels</a> and combine it above 50. Test for nitrates first, because stunted corn can hold enough to kill a cow. Making silage cuts nitrate by 30 to 60 percent, and baling it as dry hay does not. Call your crop insurance adjuster before you cut anything.</p></div><div class=\"prose\"><p>More on the safety net in <a href=\"/learn/farm-costs/what-is-crop-insurance/\">what crop insurance covers</a>.</p></div>"
+    },
+    {
+      "id": "cattle",
+      "title": "What it does to pasture, hay and cattle prices",
+      "html": "<div class=\"prose\"><p>Ranchers run out of grass first, then stock water, then money for hay. The usual steps are to wean calves early, sell open and old cows, and buy hay before everyone else does. When many herds do that at once, more cows go to auction and prices for them slip. A few years later there are fewer calves, and prices go up.</p></div><div class=\"prose\"><p>You can follow both on our pages for <a href=\"/hay-prices/\">hay prices by state</a> and <a href=\"/cattle-prices/\">cattle prices by state</a>. <a href=\"/learn/cattle-prices/why-are-cattle-prices-so-high/\">Why cattle prices are so high</a> covers how drought shrank the herd.</p></div><div class=\"prose\"><p>The map also decides who gets help. The <a href=\"https://www.fsa.usda.gov/resources/disaster-recovery/livestock-forage-disaster-program-lfp\" target=\"_blank\" rel=\"noopener\">Livestock Forage Disaster Program</a> pays for lost grazing by the Drought Monitor level in your county during the grazing season:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Level in the county</th><th>Monthly payments</th></tr></thead><tbody><tr><td>D2 for 4 weeks in a row</td><td>1</td></tr><tr><td>D2 for 7 of 8 weeks</td><td>2</td></tr><tr><td>D3 at any time</td><td>3</td></tr><tr><td>D3 for 4 weeks, or D4 at any time</td><td>4</td></tr><tr><td>D4 for 4 weeks</td><td>5</td></tr></tbody></table></div><div class=\"prose\"><p>The rule was eased in 2025. Before that, D2 had to last eight weeks in a row. You still have to apply at your county Farm Service Agency office.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is a drought in simple words?",
+      "A long time with a lot less rain than usual, so that there isn't enough water for plants, animals and people."
+    ],
+    [
+      "What is the main cause of drought?",
+      "High pressure that stays over an area for weeks or months and keeps rain away. Ocean temperatures, dry soil and heat help keep it there."
+    ],
+    [
+      "How many days without rain is a drought?",
+      "No set number. It depends on the place, the season and how much water the soil held to start with."
+    ],
+    [
+      "What is the difference between a drought and a heat wave?",
+      "A heat wave is days of unusual heat. A drought is a shortage of water. Each makes the other worse, and they often come together."
+    ],
+    [
+      "What does D4 mean on the drought map?",
+      "Exceptional drought, the highest level. It is meant to happen in a place about 2 percent of the time."
+    ]
+  ],
+  "faqTitle": "Questions about drought",
+  "sources": [
+    {
+      "name": "Drought.gov, Drought basics",
+      "url": "https://www.drought.gov/what-is-drought/drought-basics",
+      "note": "definitions and types"
+    },
+    {
+      "name": "NOAA NCEI, Making a drought map",
+      "url": "https://www.ncei.noaa.gov/news/making-drought-map",
+      "note": "how categories are set"
+    },
+    {
+      "name": "U.S. Drought Monitor, classification",
+      "url": "https://droughtmonitor.unl.edu/About/AbouttheData/DroughtClassification.aspx",
+      "note": "percentiles for D0 to D4"
+    },
+    {
+      "name": "U.S. Drought Monitor, weekly summary",
+      "url": "https://droughtmonitor.unl.edu/Summary.aspx",
+      "note": "conditions on December 22, 2026"
+    },
+    {
+      "name": "U.S. Drought Monitor, What is the USDM",
+      "url": "https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx",
+      "note": "timing and use of the map"
+    },
+    {
+      "name": "Drought.gov, Historical drought",
+      "url": "https://www.drought.gov/what-is-drought/historical-drought",
+      "note": "longest droughts"
+    },
+    {
+      "name": "Drought.gov, Flash drought",
+      "url": "https://www.drought.gov/what-is-drought/flash-drought",
+      "note": "flash drought causes and 2012 losses"
+    },
+    {
+      "name": "University of Nebraska, Drought prediction",
+      "url": "https://disaster.unl.edu/understanding-drought/drought-prediction/",
+      "note": "high pressure and forecasting"
+    },
+    {
+      "name": "Federal Judicial Center, What causes drought",
+      "url": "https://www.fjc.gov/content/376593/water-and-law-what-causes-drought",
+      "note": "soil and ocean feedbacks"
+    },
+    {
+      "name": "University of Nebraska G1865",
+      "url": "https://extensionpubs.unl.edu/publication/g1865/2012/html/view",
+      "note": "corn yield loss"
+    },
+    {
+      "name": "Kansas State University",
+      "url": "https://www.k-state.edu/news/beef-tips/articles/2018/07/considerations-for-use-of-drought-stressed-corn-for-cattle.html",
+      "note": "using drought-stressed corn"
+    },
+    {
+      "name": "USDA FSA, Livestock Forage Disaster Program",
+      "url": "https://www.fsa.usda.gov/resources/disaster-recovery/livestock-forage-disaster-program-lfp",
+      "note": "payment triggers"
+    }
+  ],
+  "images": [
+    "drought-cracked-soil",
+    "drought-stressed-corn",
+    "dry-stock-pond-ranch"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

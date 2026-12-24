@@ -66,7 +66,7 @@
     {
       "id": "spacing",
       "title": "How far apart to plant corn, and how many plants per acre",
-      "html": "<div class=\"prose\"><p>Minnesota's planting rate for field corn is 34,000 to 36,000 seeds an acre, with a final stand about 5 percent lower. The table turns seeds per acre into inches between seeds.</p></div><div class=\"tbl\"><table><thead><tr><th>Seeds per acre</th><th>30 inch rows</th><th>20 inch rows</th><th>Final stand at 95%</th></tr></thead><tbody><tr><td>28,000</td><td>7.5 in</td><td>11.2 in</td><td>26,600</td></tr><tr><td>30,000</td><td>7.0 in</td><td>10.5 in</td><td>28,500</td></tr><tr><td>32,000</td><td>6.5 in</td><td>9.8 in</td><td>30,400</td></tr><tr><td>34,000</td><td>6.1 in</td><td>9.2 in</td><td>32,300</td></tr><tr><td>36,000</td><td>5.8 in</td><td>8.7 in</td><td>34,200</td></tr></tbody></table></div><div class=\"prose\"><p>The math: an acre is 43,560 square feet. With 30 inch rows there are 17,424 feet of row in it. Divide by the seeding rate and multiply by 12 for inches. Dry ground without irrigation is usually planted thinner, so check your seed company's rate for your yield level.</p></div>"
+      "html": "<div class=\"prose\"><p>Minnesota's planting rate for field corn is 34,000 to 36,000 seeds an acre, with a final stand about 5 percent lower. The table turns seeds per acre into inches between seeds.</p></div><div class=\"tbl\"><table><thead><tr><th>Seeds per acre</th><th>30 inch rows</th><th>20 inch rows</th><th>Final stand at 95%</th></tr></thead><tbody><tr><td>28,000</td><td>7.5 in</td><td>11.2 in</td><td>26,600</td></tr><tr><td>30,000</td><td>7.0 in</td><td>10.5 in</td><td>28,500</td></tr><tr><td>32,000</td><td>6.5 in</td><td>9.8 in</td><td>30,400</td></tr><tr><td>34,000</td><td>6.1 in</td><td>9.2 in</td><td>32,300</td></tr><tr><td>36,000</td><td>5.8 in</td><td>8.7 in</td><td>34,200</td></tr></tbody></table></div><div class=\"prose\"><p>The math: an acre is 43,560 square feet. With 30 inch rows there are 17,424 feet of row in it. Divide by the seeding rate and multiply by 12 for inches. The <a href=\"/learn/grain-prices/seeding-rate-calculator/\">seeding rate calculator</a> gives seeds, pounds and cost per acre. Dry ground without irrigation is usually planted thinner, so check your seed company's rate for your yield level.</p></div>"
     },
     {
       "id": "garden",
@@ -141,5 +141,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-22",
-  "modified": "2026-12-22"
+  "modified": "2026-12-24"
 }

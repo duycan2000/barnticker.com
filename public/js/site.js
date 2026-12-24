@@ -109,6 +109,24 @@
  if(ci){const f=()=>{const hp=num('c-hp',0),b=num('c-aph',0)*Number($('c-lev').value),g=b*Math.max(num('c-pp',0),hp),r=num('c-y',0)*hp;
    $('c-g').textContent='$'+g.toFixed(2);$('c-r').textContent='$'+r.toFixed(2);$('c-t').textContent=hp>0?(g/hp).toFixed(1)+' bu':'–';$('c-out').textContent='$'+Math.max(g-r,0).toFixed(2);};
   ci.addEventListener('input',f);noSubmit(ci);f();}
+ /* two auctions compared after shrink, fees and trucking */
+ const au=$('aucalc');
+ if(au){const f=()=>{const cw=num('a-wt',0)/100,hd=num('a-hd',0),keep=i=>1-Math.min(num('a-s'+i,0),100)/100,cost=i=>num('a-f'+i,0)+num('a-t'+i,0)/hd,net=i=>cw*keep(i)*num('a-p'+i,0)-cost(i),ok=hd>0&&cw>0,m=n=>(n<0?'-$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+   const a=ok?net(1):0,b=ok?net(2):0,d=a-b;$('a-n1').textContent=ok?m(a):'–';$('a-n2').textContent=ok?m(b):'–';$('a-be').textContent=ok&&keep(2)>0?m((a+cost(2))/(cw*keep(2)))+'/cwt':'–';
+   $('a-out').textContent=!ok?'–':Math.abs(d)<.005?'Same':(d>0?'A':'B')+' by '+m(Math.abs(d));};
+  au.addEventListener('input',f);noSubmit(au);f();}
+ /* seeding rate: seeds, pounds and bushels per acre */
+ const sd=$('sdcalc');
+ if(sd){const pick=()=>$('d-crop').value.split('|'),f=()=>{const live=num('d-em',0)/100*num('d-ge',0)/100,[,,,,,bu,small]=pick(),lb=num('d-lb',0),pr=num('d-pr',0),ok=live>0,s=ok?num('d-st',0)/live:0;
+   $('d-lbs').textContent=ok&&lb>0?(s/lb).toLocaleString('en-US',{maximumFractionDigits:1})+' lb':'–';$('d-bu').textContent=ok&&lb>0?(s/lb/Number(bu)).toFixed(2)+' bu':'–';
+   $('d-ft').textContent=!ok?'–':small?(s/43560).toFixed(0)+' per sq ft':(s/17424).toFixed(1)+' per ft of 30 in. row';$('d-cost').textContent=ok&&pr>0?'$'+(s/1000*pr).toFixed(2):'–';$('d-out').textContent=ok?int(s):'–';};
+  $('d-crop').addEventListener('change',()=>{const v=pick();['d-st','d-lb','d-em','d-ge','d-pr'].forEach((id,i)=>{$(id).value=v[i];});f();});
+  sd.addEventListener('input',f);noSubmit(sd);f();}
+ /* cost and profit on an acre of corn */
+ const cc=$('cccalc');
+ if(cc){const f=()=>{const t=['k-fe','k-se','k-pe','k-ot','k-la'].reduce((n,id)=>n+num(id,0),0),y=num('k-yi',0),p=num('k-pr',0),d=Math.round(y*p-t);
+   $('k-tc').textContent='$'+int(t);$('k-re').textContent='$'+int(y*p);$('k-bp').textContent=y>0?'$'+(t/y).toFixed(2)+'/bu':'–';$('k-by').textContent=p>0?int(t/p)+' bu':'–';$('k-out').textContent=(d<0?'-$':'$')+int(Math.abs(d));};
+  cc.addEventListener('input',f);noSubmit(cc);f();}
  /* demo forms */
  $$('form[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Template only: nothing was sent.';}));
 })();

@@ -390,6 +390,15 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - `src/related.js`: `TOPIC` nối mỗi bài với trang trụ bài viết và trang giá của cụm; `HUB_GUIDES` là danh sách bài trên từng trang trụ giá. Thêm bài mới: thêm vào `NEXT`, nhóm phù hợp, và `HUB_GUIDES` nếu bài không nằm trong nhóm nào.
 - Từ khóa: `how-much-hay-bales-cost` giữ "how much does a bale of hay cost", trang trụ cỏ khô dùng "hay price guide". `cattle-price-forecast-2026` giữ số dự báo theo quý, `when-will-cattle-prices-go-down` giữ nguyên nhân, chu kỳ đàn và 5 tín hiệu. Khi cập nhật hàng tháng, sửa bảng dự báo ở trang forecast.
 
+### 8.13 Đợt từ khóa thứ năm: chợ đấu giá, hạn hán, lượng mưa, gieo trồng (24/12/2026)
+
+- Cụm `/learn/livestock-auctions/` tăng từ 1 lên 4 bài: online-cattle-auctions, cattle-auctioneer, how-to-sell-cattle-at-auction. Bài khác: what-is-a-drought và average-rainfall-by-state (`/learn/soil-weather/`), cost-to-plant-an-acre-of-corn (`/learn/farm-costs/`), seeding-rate-calculator và when-is-cotton-harvested (`/learn/grain-prices/`).
+- Ba máy tính mới trong `public/js/site.js`: `aucalc` (so hai chợ sau hao cân, phí, cước), `sdcalc` (lượng hạt giống mỗi mẫu), `cccalc` (lãi và hòa vốn một mẫu ngô).
+- `average-rainfall-by-state.json`: số tự tính từ file nClimDiv của NOAA (bình quân 1991 đến 2020, 48 bang lục địa và Alaska, không có Hawaii).
+- CSS `div.tbl.fit`: bảng ngắn vừa khít màn hình điện thoại, không phải vuốt ngang.
+- **Cần cập nhật định kỳ:** `corn-cost-per-acre.json` khi farmdoc sửa dự toán (thường tháng 8 và đầu năm); `cotton-harvest.json` sau báo cáo USDA tháng 1; mục "Where is the US in drought now" trong `what-is-a-drought.json` mỗi quý; `cattle-auctioneer.json` mỗi tháng 6 (nhà vô địch WLAC); cột 2025 của `average-rainfall-by-state.json` đầu tháng 1/2027.
+- Sau merge không cần lệnh D1 nào.
+
 ---
 
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)

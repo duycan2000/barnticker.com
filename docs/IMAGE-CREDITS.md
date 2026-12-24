@@ -89,3 +89,17 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | corn-plant-flooded-river-1200.webp | https://commons.wikimedia.org/wiki/File:Missouri_River_Flooding_in_Iowa_(20190623-OSEC-LSC-0171).jpg | USDA | Public domain |
 | houses-on-iowa-farmland-1200.webp | https://commons.wikimedia.org/wiki/File:NRCSIA00016_-_Iowa_(2235)(NRCS_Photo_Gallery).jpg | Lynn Betts / USDA NRCS | Public domain |
 | potash-mine-saskatchewan-1200.webp | https://commons.wikimedia.org/wiki/File:Nutrien_Lanigan_Potash.jpg | Quintin Soloviev | CC BY 4.0 |
+| rancher-moving-cattle-1200.webp | https://commons.wikimedia.org/wiki/File:Rancher_Moving_Cattle_(8120018344).jpg | USDA NRCS South Dakota | Public domain |
+| cattle-auctioneer-block-1200.webp | https://commons.wikimedia.org/wiki/File:Auction_of_calves_at_Chamberllain_Sales_Ring._Chamberlain,_South_Dakota._-_NARA_-_285301.jpg | National Archives (NARA 285301) | Public domain |
+| rancher-with-cattle-oklahoma-1200.webp | https://commons.wikimedia.org/wiki/File:20181107-FPAC-PJK-3059_TONED_(45813151492).jpg | Preston Keres / USDA | Public domain |
+| drought-cracked-soil-1200.webp | https://commons.wikimedia.org/wiki/File:Drought_conditions_have_hurt_the_playa_lakes_area_in_Anson,_Texas._(24483677363).jpg | USDA NRCS Texas | Public domain |
+| drought-stressed-corn-1200.webp | https://commons.wikimedia.org/wiki/File:Corn_shows_the_effect_of_drought.jpg | Bob Nichols / USDA | Public domain |
+| dry-stock-pond-ranch-1200.webp | https://commons.wikimedia.org/wiki/File:Drought_Mitigation_-_Solar_Powered_Cattle_Watering_(20150416-NRCS-LSC-0270).jpg | Lance Cheung / USDA | Public domain |
+| rain-clouds-over-grassland-1200.webp | https://commons.wikimedia.org/wiki/File:Prairie_storm_brewing_in_the_distance_at_Cimarron_National_Grassland_(e3aeebd4cbba43cfa1e44f0a09815166).JPG | National Park Service | Public domain |
+| supercell-storm-kansas-1200.webp | https://commons.wikimedia.org/wiki/File:Supercell-thunderstorm-in-Kansas.jpg | Mike Coniglio / NOAA NSSL | Public domain |
+| cow-rain-puddles-montana-1200.webp | https://commons.wikimedia.org/wiki/File:20220523-FPAC-PJK-4660_TONED.jpg | Preston Keres / USDA | Public domain |
+| soybean-planter-no-till-1200.webp | https://commons.wikimedia.org/wiki/File:Indiana_Soybean_Planting_2021_(20210513-NRCS-BJOC-0006).jpg | Brandon O’Connor / USDA NRCS | Public domain |
+| tractor-corn-planter-road-1200.webp | https://commons.wikimedia.org/wiki/File:-Plant2020_(20200429-FPAC-Planting-107).jpg | Preston Keres / USDA | Public domain |
+| cotton-stripper-harvest-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._A_cotton_stripper_is_pulling_the_cotton_bolls_and_leaves_off_the_cottons_stalk._(24749605389).jpg | USDA NRCS Texas | Public domain |
+| cotton-picker-front-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_Harvest_at_Schirmer_Farms,_TX_(20200823-NRCS-LSC-1047).jpg | Lance Cheung / USDA | Public domain |
+| cotton-module-builder-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._Harvested_cotton_is_being_dumped_into_a_module_builder._(24821626880).jpg | USDA NRCS Texas | Public domain |

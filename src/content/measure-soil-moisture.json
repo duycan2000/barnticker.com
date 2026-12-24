@@ -1,0 +1,145 @@
+{
+  "path": "/learn/grain-prices/how-to-measure-soil-moisture/",
+  "kind": "article",
+  "kw": "how to measure soil moisture",
+  "title": "How to Measure Soil Moisture: 4 Methods and Calculator",
+  "desc": "How to measure soil moisture by hand, with an oven, a sensor or a tensiometer. With the moisture content formula, a calculator and levels by soil type.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "How to measure soil moisture",
+      "/learn/grain-prices/how-to-measure-soil-moisture/"
+    ]
+  ],
+  "kick": "SOIL GUIDE",
+  "h1": "How to measure soil moisture",
+  "em": "four methods, one formula",
+  "h1plain": "How to measure soil moisture four methods, one formula",
+  "lede": "How to measure soil moisture depends on how exact you need to be. Squeezing a handful of soil is free and good enough for deciding whether to till or plant. Weighing a sample before and after drying gives a true percentage. Sensors and tensiometers follow the change every day, which is what irrigation needs. All four methods are below, with the moisture content formula and a calculator.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Methods from Minnesota, Kansas State and FAO",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "compare",
+      "title": "Four ways to measure soil moisture",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Method</th><th>Cost</th><th>Good for</th></tr></thead><tbody><tr><td>Feel and appearance</td><td>Free</td><td>Tillage, planting, quick checks</td></tr><tr><td>Weigh and oven-dry</td><td>A scale and an oven</td><td>A true percentage, checking sensors</td></tr><tr><td>Tensiometer</td><td>About $80 each</td><td>Irrigation on sandy and loam soils</td></tr><tr><td>Electronic sensor</td><td>$40 to $350 each, plus a reader</td><td>Daily tracking at several depths</td></tr></tbody></table></div><div class=\"prose\"><p>Prices are from the <a href=\"https://extension.umn.edu/irrigation/soil-moisture-sensors-irrigation-scheduling\" target=\"_blank\" rel=\"noopener\">University of Minnesota Extension</a>. A cheap garden meter with a metal prong is not on the list. It mostly measures how well the soil conducts electricity, which changes with salt and fertilizer as well as with water.</p></div>"
+    },
+    {
+      "id": "feel",
+      "title": "How to measure soil moisture by hand",
+      "html": "<div class=\"prose\"><p>Take soil from where the roots are, not from the surface. Use a probe or spade, and check several depths and several places. Squeeze a handful hard, open your hand, then try to push it into a ribbon between thumb and finger.</p></div><div class=\"tbl\"><table><thead><tr><th>What you see (loam)</th><th>How short of water</th></tr></thead><tbody><tr><td>Leaves a wet outline on your hand, looks very dark</td><td>Full, at field capacity</td></tr><tr><td>Forms a firm ball, slicks under the thumb</td><td>About 0.2 to 0.6 inch per foot</td></tr><tr><td>Makes a ball, but pale and hard</td><td>About 0.8 to 1.0 inch per foot</td></tr><tr><td>Powdery, thin crust that breaks easily</td><td>About 1.8 inches per foot, plants wilt</td></tr></tbody></table></div><div class=\"prose\"><p>This is a short version of <a href=\"https://extension.umn.edu/irrigation/estimating-soil-moisture-feel-and-appearance-method\" target=\"_blank\" rel=\"noopener\">Minnesota’s feel and appearance table</a>, which covers four soil textures. Sand runs out sooner. It is loose and dry when only about 1.2 inches per foot are gone. Clay loam can lose 2 inches before it is baked and cracked.</p><p>It takes practice. Do it next to an oven sample a few times and your hand learns quickly.</p></div>"
+    },
+    {
+      "id": "formula",
+      "title": "Soil moisture content formula",
+      "html": "<div class=\"prose\"><p>The standard method compares the weight of the water with the weight of the dry soil:</p><p><b>Moisture content (%) = (wet weight − dry weight) ÷ dry weight × 100</b></p><p>The <a href=\"https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/NEW_Field_exercises/P06b-gravimetric-soil-water-EN-1-2.pdf\" target=\"_blank\" rel=\"noopener\">UN Food and Agriculture Organization</a> describes the steps used by soil labs:</p></div><div class=\"prose\"><ol><li>Take a sample from the depth you care about and seal it in a dry zip bag so it cannot lose water.</li><li>Weigh about 50 g of it in a container, and note the weight without the container.</li><li>Dry it at 105°C (221°F) for 24 to 48 hours, until the weight stops falling.</li><li>Weigh it again and use the formula.</li></ol></div><div class=\"prose\"><p>No lab oven? FAO also allows a microwave: 5 minute bursts at half power in a paper container, for 20 to 25 minutes in all. Weigh between bursts, and stop when two weights match. Do not use an oven you cook in for soil that may hold manure or chemicals.</p><p>Example: 90 g wet and 76 g dry. The water is 14 g, and 14 ÷ 76 × 100 = 18.4 percent. A common slip is to divide by the wet weight. That is how grain moisture is worked out, but not soil.</p></div>"
+    },
+    {
+      "id": "calculator",
+      "title": "Soil moisture calculator",
+      "html": "<div class=\"prose\"><p>Enter the two weights. Pick your soil so that the calculator can turn weight into inches of water per foot of depth.</p></div><div class=\"calc\"><form class=\"cform\" id=\"smcalc\" action=\"#calculator\" onsubmit=\"return false\"><div><label for=\"m-wet\">WET SOIL, GRAMS</label><input id=\"m-wet\" name=\"m-wet\" type=\"number\" inputmode=\"decimal\" value=\"90\" min=\"0\" step=\"any\"></div><div><label for=\"m-dry\">DRY SOIL, GRAMS</label><input id=\"m-dry\" name=\"m-dry\" type=\"number\" inputmode=\"decimal\" value=\"76\" min=\"0\" step=\"any\"></div><div class=\"full\"><label for=\"m-tex\">SOIL TEXTURE</label><select id=\"m-tex\" name=\"m-tex\"><option value=\"1.55|.35|.16\">Loam</option><option value=\"1.7|.12|.05\">Sand</option><option value=\"1.65|.22|.09\">Sandy loam</option><option value=\"1.5|.4|.19\">Silt loam</option><option value=\"1.45|.4|.21\">Silty clay loam</option><option value=\"1.5|.39|.24\">Clay loam</option><option value=\"1.35|.39|.28\">Clay</option></select></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">SOIL MOISTURE</p><dl><dt>By volume</dt><dd id=\"m-vol\">–</dd><dt>Total water per foot</dt><dd id=\"m-in\">–</dd><dt>Of usable water left</dt><dd id=\"m-av\">–</dd><dt class=\"tot\">Moisture by weight</dt><dd class=\"tot\" id=\"m-out\">–</dd></dl></div></div><div class=\"prose\"><p>By volume means the share of the space filled with water. It equals moisture by weight times bulk density, the weight of dry soil in grams per cubic centimeter. The calculator uses typical <a href=\"https://bookstore.ksre.ksu.edu/pubs/L904.pdf\" target=\"_blank\" rel=\"noopener\">Kansas State University</a> figures for each texture. Your field may differ, so treat the last two lines as estimates.</p></div>"
+    },
+    {
+      "id": "levels",
+      "title": "What is a good soil moisture level?",
+      "html": "<div class=\"prose\"><p>Two numbers set the range. <b>Field capacity</b> is what soil holds a day or so after a soaking, once the extra has drained. <b>Wilting point</b> is where roots can get no more. The water between the two is what a crop can use.</p></div><div class=\"tbl\"><table><thead><tr><th>Soil</th><th>Field capacity</th><th>Wilting point</th><th>Usable, in/ft</th></tr></thead><tbody><tr><td>Silt loam</td><td>40%</td><td>19%</td><td>2.5</td></tr><tr><td>Loam</td><td>35%</td><td>16%</td><td>2.3</td></tr><tr><td>Silty clay loam</td><td>40%</td><td>21%</td><td>2.3</td></tr><tr><td>Clay loam</td><td>39%</td><td>24%</td><td>1.8</td></tr><tr><td>Sandy loam</td><td>22%</td><td>9%</td><td>1.6</td></tr><tr><td>Clay</td><td>39%</td><td>28%</td><td>1.3</td></tr><tr><td>Sand</td><td>12%</td><td>5%</td><td>0.8</td></tr></tbody></table></div><div class=\"prose\"><p>Percentages are by volume, from the same Kansas State tables. The same reading means different things on different ground. At 25 percent, a sandy loam is full, a loam is half used and a clay is past wilting point.</p><p>For most field crops, plan to water before half of the usable amount is gone. <a href=\"https://ucanr.edu/node/112737\" target=\"_blank\" rel=\"noopener\">University of California</a> calls 50 percent or less “low” and 75 percent or more “excellent.” Corn is touchiest around tassel, when it uses <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/\" target=\"_blank\" rel=\"noopener\">about 1.6 inches a week</a>.</p></div>"
+    },
+    {
+      "id": "sensors",
+      "title": "Using a soil moisture sensor or tensiometer",
+      "html": "<div class=\"prose\"><p><b>Volumetric sensors</b> send a small electric signal through the soil and report percent water. They react quickly and can feed a phone app. They need good contact with the soil and a check against an oven sample in clay or salty ground.</p><p><b>Tensiometers</b> are water-filled tubes with a porous tip. As soil dries it pulls water out through the tip, and a gauge shows the pull in centibars. Zero is saturated. <a href=\"https://ucanr.edu/sites/default/files/2025-10/Tensiometer%20Factsheet.pdf\" target=\"_blank\" rel=\"noopener\">University of California</a> says readings above about 85 are outside what the tool can measure. They must be kept from freezing.</p><p><b>Granular blocks</b> also read in centibars, cost $40 to $50 and go up to about 220, so they suit heavier soils.</p></div><div class=\"prose\"><p>On coarse soils, Minnesota says half of the usable water is gone at about 25 to 45 centibars, so start watering before that. Heavier soils can go to higher readings.</p><p>Placement matters more than brand:</p><ul><li>Put sensors in pairs, at one third and two thirds of root depth.</li><li>Use at least two spots in the field, on typical soil, not on a knob or in a pothole.</li><li>Place them in the row between healthy plants, out of the wheel tracks.</li><li>Press soil firmly around the probe. An air gap gives a false dry reading.</li><li>Watch the trend, not one number. A steady fall tells you when the next watering is due.</li></ul></div>"
+    },
+    {
+      "id": "retain",
+      "title": "How to retain soil moisture",
+      "html": "<div class=\"prose\"><ul><li><b>Leave residue on top.</b> Stalks and stubble shade the ground and slow the wind.</li><li><b>Till less in spring.</b> Each pass dries the layer it turns.</li><li><b>Kill cover crops on time.</b> In a dry spring, a tall rye crop drinks the water your corn needs.</li><li><b>Build organic matter.</b> It works like a sponge, most of all in sand.</li><li><b>Control weeds early.</b> They use the same water.</li></ul></div><div class=\"prose\"><p>How much there is to save depends on the ground. Our guide to <a href=\"/learn/grain-prices/types-of-soil/\">types of soil</a> lists what each texture holds. To track what comes in, see <a href=\"/learn/grain-prices/how-to-measure-rainfall/\">how to measure rainfall</a>.</p></div>"
+    },
+    {
+      "id": "fieldwork",
+      "title": "Is the soil too wet to work?",
+      "html": "<div class=\"prose\"><p>Take a handful from the depth you plan to till or plant. Squeeze it into a ball and push it with your thumb. If it crumbles, go. If it dents or forms a ribbon, wait. Planting into wet clay smears the sides of the seed slot, and roots struggle to get out of it.</p><p>Moisture and warmth go together in spring, because wet soil warms slowly. Check both before you start, using the steps in <a href=\"/learn/grain-prices/soil-temperature-for-planting/\">soil temperature for planting</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How do you calculate soil moisture content?",
+      "Subtract the dry weight from the wet weight, divide by the dry weight and multiply by 100. For 90 g wet and 76 g dry, the answer is 18.4 percent."
+    ],
+    [
+      "What tool measures soil moisture?",
+      "A soil probe and scale, a tensiometer, a granular block or an electronic sensor. Irrigators mostly use the last three."
+    ],
+    [
+      "How deep should I check soil moisture?",
+      "As deep as the roots. For corn at tassel that is about 3 feet. For planting, check the top 2 to 4 inches."
+    ],
+    [
+      "What is 100 percent soil moisture?",
+      "It depends on the scale. On a scale of usable water, 100 percent is field capacity. By volume, soil cannot reach 100 percent, because about half of it is solid."
+    ],
+    [
+      "Can I use my phone to check soil moisture?",
+      "Only with a sensor in the ground that sends data to it. Online maps give estimates for wide areas, not for one field."
+    ]
+  ],
+  "faqTitle": "Questions about soil moisture",
+  "sources": [
+    {
+      "name": "University of Minnesota Extension, feel and appearance method",
+      "url": "https://extension.umn.edu/irrigation/estimating-soil-moisture-feel-and-appearance-method",
+      "note": "what soil looks like at each deficit"
+    },
+    {
+      "name": "University of Minnesota Extension, soil moisture sensors",
+      "url": "https://extension.umn.edu/irrigation/soil-moisture-sensors-irrigation-scheduling",
+      "note": "types, prices, placement and thresholds"
+    },
+    {
+      "name": "FAO, gravimetric soil water content",
+      "url": "https://www.fao.org/fileadmin/user_upload/GSP/GSDP/Field_exercises/NEW_Field_exercises/P06b-gravimetric-soil-water-EN-1-2.pdf",
+      "note": "steps, drying time and formula"
+    },
+    {
+      "name": "Kansas State University, L904",
+      "url": "https://bookstore.ksre.ksu.edu/pubs/L904.pdf",
+      "note": "field capacity, wilting point and bulk density"
+    },
+    {
+      "name": "University of California, tensiometer factsheet",
+      "url": "https://ucanr.edu/sites/default/files/2025-10/Tensiometer%20Factsheet.pdf",
+      "note": "how to read a tensiometer"
+    },
+    {
+      "name": "University of California, soil water",
+      "url": "https://ucanr.edu/node/112737",
+      "note": "moisture levels"
+    },
+    {
+      "name": "Purdue Extension, corn water needs",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/",
+      "note": "weekly water use and root depth"
+    }
+  ],
+  "images": [
+    "soil-clods-in-hand",
+    "soil-moisture-sensor",
+    "soil-moisture-data-phone"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

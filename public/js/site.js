@@ -95,6 +95,20 @@
    $('g-uh').textContent=ok?one(h)+'°F':'–';$('g-ul').textContent=ok?one(l)+'°F':'–';$('g-day').textContent=ok?one(g):'–';
    $('g-need').textContent=g>0?int(Math.ceil(num('g-goal',0)/g)):'–';$('g-out').textContent=ok?one(g*Math.round(num('g-days',0))):'–';};
   gd.addEventListener('input',f);noSubmit(gd);f();}
+ /* rainfall to gallons */
+ const rn=$('rncalc');
+ if(rn){const f=()=>{const cf=num('r-in',0)/12*num('r-area',0)*Number($('r-unit').value);$('r-cf').textContent=int(cf);$('r-ton').textContent=(cf*62.43/2000).toLocaleString('en-US',{maximumFractionDigits:1});$('r-gal').textContent=int(cf*7.48052);};
+  rn.addEventListener('input',f);noSubmit(rn);f();}
+ /* soil moisture from wet and dry weight */
+ const sm=$('smcalc');
+ if(sm){const f=()=>{const w=num('m-wet',0),d=num('m-dry',0),[bd,fc,wp]=$('m-tex').value.split('|').map(Number),ok=d>0&&w>=d,g=ok?(w-d)/d:0,v=g*bd;
+   $('m-vol').textContent=ok?(v*100).toFixed(1)+'%':'–';$('m-in').textContent=ok?(v*12).toFixed(1)+' in':'–';$('m-av').textContent=ok?int(Math.min(Math.max((v-wp)/(fc-wp),0),1)*100)+'%':'–';$('m-out').textContent=ok?(g*100).toFixed(1)+'%':'–';};
+  sm.addEventListener('input',f);noSubmit(sm);f();}
+ /* crop insurance: revenue protection payment */
+ const ci=$('cicalc');
+ if(ci){const f=()=>{const hp=num('c-hp',0),b=num('c-aph',0)*Number($('c-lev').value),g=b*Math.max(num('c-pp',0),hp),r=num('c-y',0)*hp;
+   $('c-g').textContent='$'+g.toFixed(2);$('c-r').textContent='$'+r.toFixed(2);$('c-t').textContent=hp>0?(g/hp).toFixed(1)+' bu':'–';$('c-out').textContent='$'+Math.max(g-r,0).toFixed(2);};
+  ci.addEventListener('input',f);noSubmit(ci);f();}
  /* demo forms */
  $$('form[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Template only: nothing was sent.';}));
 })();

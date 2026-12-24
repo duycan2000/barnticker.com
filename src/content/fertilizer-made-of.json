@@ -1,0 +1,144 @@
+{
+  "path": "/learn/grain-prices/what-is-fertilizer-made-of/",
+  "kind": "article",
+  "kw": "what is fertilizer made of",
+  "title": "What Is Fertilizer Made Of? N, P and K From Start to Bag",
+  "desc": "What is fertilizer made of? Nitrogen from air and natural gas, phosphate from mined rock, potash from old seabeds. See how each is made and where it comes from.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "What is fertilizer made of",
+      "/learn/grain-prices/what-is-fertilizer-made-of/"
+    ]
+  ],
+  "kick": "FERTILIZER GUIDE",
+  "h1": "What is fertilizer made of?",
+  "em": "Air, gas, rock and salt",
+  "h1plain": "What is fertilizer made of? Air, gas, rock and salt",
+  "lede": "What is fertilizer made of? Most of it comes from four raw materials: nitrogen from the air, natural gas, phosphate rock and potash salt. Factories turn them into the three nutrients on the bag, which are nitrogen, phosphorus and potassium. Organic fertilizers supply the same nutrients from manure, bone, blood and plants. Here is how each kind is made, where the materials come from, and how to read the label.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Production figures from USGS, 2026 edition",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "short",
+      "title": "What is fertilizer made of? The short version",
+      "html": "<div class=\"prose\"><p>Every bag has three numbers, such as 10-10-10. They are the percentages by weight of nitrogen (N), phosphate (P2O5) and potash (K2O). Each of the three has its own raw material and its own factory.</p></div><div class=\"tbl\"><table><thead><tr><th>Nutrient</th><th>Raw material</th><th>Common products</th></tr></thead><tbody><tr><td>Nitrogen (N)</td><td>Air and natural gas</td><td>Anhydrous ammonia, urea, UAN</td></tr><tr><td>Phosphorus (P)</td><td>Phosphate rock, sulfuric acid</td><td>DAP, MAP, triple superphosphate</td></tr><tr><td>Potassium (K)</td><td>Potash salt</td><td>Muriate of potash (0-0-60)</td></tr><tr><td>Sulfur (S)</td><td>Gas and oil refining, gypsum</td><td>Ammonium sulfate</td></tr></tbody></table></div><div class=\"prose\"><p>The numbers never add up to 100, and people often ask about the rest. It is not junk. In urea, 46-0-0, the other 54 percent is the carbon, oxygen and hydrogen that the nitrogen is bound to. Pure nitrogen is a gas, so it has to be tied to something before you can spread it. Low-grade blends such as 10-10-10 also contain some filler, often ground limestone, so that they spread evenly.</p></div>"
+    },
+    {
+      "id": "nitrogen",
+      "title": "How nitrogen fertilizer is made",
+      "html": "<div class=\"prose\"><p>Air is 78 percent nitrogen, but crops cannot use it in that form. Factories have to split it and join it to hydrogen. The method is over 100 years old and is named Haber-Bosch after the two Germans who built it. The <a href=\"https://www.fertilizer.org/?p=71402\" target=\"_blank\" rel=\"noopener\">International Fertilizer Association</a> describes the steps:</p></div><div class=\"prose\"><ol><li>Natural gas is heated with steam to free its hydrogen. In some countries, coal is used instead of gas.</li><li>Nitrogen is taken from the air.</li><li>The two gases are pressed together at high heat and pressure over an iron catalyst. They form ammonia, NH3, which is 82 percent nitrogen.</li><li>The ammonia is cooled to a liquid and stored, sold as it is, or made into something else.</li></ol></div><div class=\"prose\"><p>What comes next depends on the product. For urea, <a href=\"https://fertilizer.org.au/fertiliser-industry/fertilizer-production\" target=\"_blank\" rel=\"noopener\">ammonia is combined with carbon dioxide</a> left over from the first step. For ammonium nitrate, ammonia reacts with nitric acid. Mix urea and ammonium nitrate in water and you have UAN, the liquid many farms spray.</p><p>Natural gas is both the ingredient and the fuel. That is why nitrogen prices jump when gas does. The US has plenty of gas, so it makes most of its own: the <a href=\"https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf\" target=\"_blank\" rel=\"noopener\">US Geological Survey</a> counts 38 ammonia plants run by 18 companies in 19 states. They made about 14 million metric tons in 2025, with net imports covering only 5 percent of use.</p></div>"
+    },
+    {
+      "id": "phosphate",
+      "title": "How phosphate fertilizer is made",
+      "html": "<div class=\"prose\"><p>Phosphorus comes out of the ground. Most phosphate rock is the remains of sea life that settled on ancient ocean floors. The rock itself dissolves too slowly to feed a crop, so it goes through acid.</p></div><div class=\"prose\"><ol><li>Draglines or loaders strip the soil and dig the rock from open pits.</li><li>The ore is washed and ground, and sand and clay are removed.</li><li>Sulfuric acid is added. It makes phosphoric acid and leaves gypsum behind.</li><li>The acid is mixed with ammonia to make DAP (18-46-0) or MAP (11-52-0). Mixed with more rock, it makes triple superphosphate (0-46-0).</li><li>The slurry is rolled into granules, dried and screened.</li></ol></div><div class=\"prose\"><p>The US mined about 20 million metric tons of rock in 2025, from <a href=\"https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf\" target=\"_blank\" rel=\"noopener\">10 mines in Florida, Idaho, North Carolina and Utah</a>. More than 95 percent of it went to making phosphoric acid, mostly for fertilizer. China is the largest producer at 110 million tons. Morocco holds the most by far, with roughly two thirds of known reserves.</p><p>Because DAP and MAP contain nitrogen, their price moves with ammonia as well as with rock and sulfur.</p></div>"
+    },
+    {
+      "id": "potash",
+      "title": "How potash is made",
+      "html": "<div class=\"prose\"><p>Potash is the simplest of the three. It is a natural salt left when ancient seas dried up. The main mineral is potassium chloride, a close relative of table salt.</p><p>Miners cut it from beds deep underground, or pump hot water down and bring the salt up dissolved. In Utah, some of it comes from the brine of the Great Salt Lake. The plant separates the potash from ordinary salt, dries it, and sorts it into red or white granules. No chemical change is needed, which is why it is often cheaper per ton than the other two.</p><p>Here the US relies on its neighbor. It <a href=\"https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf\" target=\"_blank\" rel=\"noopener\">imported 92 percent of the potash it used in 2025</a>, and 79 percent of imports in 2021 to 2024 came from Canada.</p></div>"
+    },
+    {
+      "id": "where",
+      "title": "Where the raw materials come from",
+      "html": "<div class=\"prose\"><p>World output in 2025, from the USGS estimates, in million metric tons. The columns measure different things, so read down each one, not across.</p></div><div class=\"tbl\"><table><thead><tr><th>Country</th><th>Ammonia (as N)</th><th>Phosphate rock</th><th>Potash (as K2O)</th></tr></thead><tbody><tr><td>China</td><td>49</td><td>110</td><td>6.3</td></tr><tr><td>Russia</td><td>15</td><td>14</td><td>10</td></tr><tr><td>India</td><td>15</td><td>–</td><td>–</td></tr><tr><td>United States</td><td>14</td><td>20</td><td>0.5</td></tr><tr><td>Canada</td><td>–</td><td>–</td><td>15</td></tr><tr><td>Morocco</td><td>–</td><td>36</td><td>–</td></tr><tr><td>Belarus</td><td>–</td><td>–</td><td>6</td></tr><tr><td>World total</td><td>160</td><td>250</td><td>49</td></tr></tbody></table></div><div class=\"prose\"><p>A dash means the country is not among the main producers we list. The table explains a lot of price news. Trouble in Russia or Belarus hits potash, a Chinese export ban hits phosphate, and a gas price spike hits nitrogen first.</p></div><div class=\"prose\"><p>See what that does at the dealer on our <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer prices page</a>, updated from USDA and DTN reports.</p></div>"
+    },
+    {
+      "id": "organic",
+      "title": "What organic fertilizer is made of",
+      "html": "<div class=\"prose\"><p>Organic fertilizers start with something that was once alive or came out of an animal. Soil microbes have to break them down first, so they feed more slowly. Typical grades:</p></div><div class=\"tbl\"><table><thead><tr><th>Material</th><th>Typical N-P-K</th><th>Speed</th></tr></thead><tbody><tr><td>Blood meal</td><td>12-0-0</td><td>Fast</td></tr><tr><td>Feather meal</td><td>12-0-0</td><td>Slow</td></tr><tr><td>Bone meal</td><td>3-15-0</td><td>Slow</td></tr><tr><td>Fish emulsion</td><td>5-1-1</td><td>Fast</td></tr><tr><td>Poultry litter</td><td>3-3-2</td><td>Medium</td></tr><tr><td>Cattle manure, fresh</td><td>0.5-0.2-0.4</td><td>Slow</td></tr></tbody></table></div><div class=\"prose\"><p>Those are rounded and vary from batch to batch, so test manure before you rely on it. The low numbers mean you haul much more weight. To supply 100 lb of nitrogen you need about 217 lb of urea, or some 20,000 lb of fresh cattle manure, and not all of the manure nitrogen is ready in the first year. Manure also adds organic matter, which no bag of urea does.</p><p>To a corn root, nitrate from manure and nitrate from urea are the same thing. The differences are in speed, cost, weight and what else comes along.</p></div>"
+    },
+    {
+      "id": "label",
+      "title": "How to read a fertilizer label",
+      "html": "<div class=\"prose\"><p>Multiply the bag weight by each number. A 50 lb bag of 10-10-10 has 5 lb each of nitrogen, phosphate and potash. A 50 lb bag of urea has 23 lb of nitrogen and nothing else.</p></div><div class=\"prose\"><ul><li><b>Buy nutrients, not weight.</b> Divide the price by the pounds of nutrient. A cheap bag with low numbers is often the dear one.</li><li><b>Test the soil first.</b> Many fields already have enough phosphorus or potassium.</li><li><b>Look for “slow release.”</b> It means the granules are coated or treated so that nitrogen comes out over weeks.</li><li><b>Check for sulfur and zinc.</b> They are listed after the three main numbers.</li></ul></div><div class=\"prose\"><p>For the two most common nitrogen products, read <a href=\"/learn/grain-prices/urea-fertilizer/\">urea fertilizer</a> and <a href=\"/learn/grain-prices/anhydrous-ammonia/\">anhydrous ammonia</a>. Their figures for losses and safety differ a lot.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is fertilizer made of in simple terms?",
+      "Nitrogen, phosphorus and potassium. They are made from air and natural gas, phosphate rock, and potash salt."
+    ],
+    [
+      "Is fertilizer made from oil?",
+      "Not from crude oil. Nitrogen fertilizer uses natural gas as its source of hydrogen. Sulfur, a by-product of oil and gas refining, is used to make phosphate."
+    ],
+    [
+      "Is fertilizer made from animal poop?",
+      "Some is. Manure and poultry litter are the oldest fertilizers. Most of what row crop farms buy is mineral, made from gas, rock and salt."
+    ],
+    [
+      "Is human waste used in fertilizer?",
+      "Treated sewage sludge, called biosolids, is spread on some US farmland under federal and state rules. It is not allowed on certified organic crops."
+    ],
+    [
+      "When was chemical fertilizer invented?",
+      "Superphosphate was sold in England from the 1840s. The process that takes nitrogen from the air was shown in 1909 and ran in a factory by 1913."
+    ],
+    [
+      "Who makes the most fertilizer?",
+      "China leads in ammonia and phosphate rock. Canada leads in potash, with about 15 of the world’s 49 million metric tons in 2025."
+    ]
+  ],
+  "faqTitle": "Questions about what fertilizer is made of",
+  "sources": [
+    {
+      "name": "International Fertilizer Association, how fertilizers are made",
+      "url": "https://www.fertilizer.org/?p=71402",
+      "note": "the three production routes"
+    },
+    {
+      "name": "USGS, nitrogen (2026)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "note": "ammonia plants, output and imports"
+    },
+    {
+      "name": "USGS, phosphate rock (2026)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "note": "mines, output and reserves"
+    },
+    {
+      "name": "USGS, potash (2026)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "note": "imports and world output"
+    },
+    {
+      "name": "USGS Fact Sheet 155-99",
+      "url": "https://pubs.usgs.gov/fs/fs155-99/fs155-99.html",
+      "note": "minerals used for each nutrient"
+    },
+    {
+      "name": "Fertilizer Australia, fertilizer production",
+      "url": "https://fertilizer.org.au/fertiliser-industry/fertilizer-production",
+      "note": "urea, ammonium nitrate and phosphoric acid"
+    },
+    {
+      "name": "Yara, production of fertilizer",
+      "url": "https://www.yara.com/crop-nutrition/why-fertilizer/production-of-fertillizer/",
+      "note": "granulation and quality checks"
+    }
+  ],
+  "images": [
+    "nitrogen-fertilizer-granules",
+    "potash-mine-saskatchewan",
+    "ammonia-storage-tank"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

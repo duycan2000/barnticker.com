@@ -19,7 +19,7 @@
   "h1plain": "Cattle and hay price guides",
   "lede": "Our cattle and hay price guides answer the questions buyers and sellers ask at the sale barn: what a bale weighs, what it costs, and how to read a USDA market report. Every auction price in them comes from a USDA report and updates when a new one comes in.",
   "upd": [
-    "Updated <b>Dec 23, 2026</b>",
+    "Updated <b>Dec 24, 2026</b>",
     "<b>{{reports}}</b> USDA reports since {{firstReport}}"
   ],
   "sections": [
@@ -32,7 +32,7 @@
       "id": "topics",
       "title": "Guide topics",
       "sub": "Hay, cattle, grain, livestock auction, and sheep and goat guides, each built on USDA reports.",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, how big it is, how many an acre makes, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>26 guides</span><span>Live auction numbers</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>What feeder cattle are, how they are graded and priced by the hundredweight, plus calving, weaning and cull cow guides.</p><p class=\"meta\"><span>27 guides</span><span>Sale barn math</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>Livestock auction guides</h3><p>What a sale barn owes sellers, ring, video and private treaty sales, how USDA reports a sale, and how to read our {{barns}} barn pages.</p><p class=\"meta\"><span>1 guide</span><span>Sale barns</span></p></a></li><li><a class=\"card\" href=\"/learn/sheep-goat-prices/\"><p class=\"kick\">SHEEP AND GOAT PRICES</p><h3>Sheep and goat price guides</h3><p>Per cwt or per head, kid and lamb classes, spring and holiday demand, and where the USDA sheep and goat reports come from.</p><p class=\"meta\"><span>4 guides</span><span>Live goat and lamb prices</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/\"><p class=\"kick\">GRAIN PRICES</p><h3>Grain price guides</h3><p>How to read an elevator bid and work out basis, when to plant and harvest corn, and how many bushels an acre makes.</p><p class=\"meta\"><span>14 guides</span><span>Live corn, soybean and wheat prices</span></p></a></li></ul>"
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/hay-prices/\"><p class=\"kick\">HAY PRICES</p><h3>Hay price guides</h3><p>What a bale costs, what it weighs, how big it is, how many an acre makes, and how to compare $/ton prices from {{hayAuctions}} hay auctions and {{hayStates}} state reports.</p><p class=\"meta\"><span>26 guides</span><span>Live auction numbers</span></p></a></li><li><a class=\"card\" href=\"/learn/cattle-prices/\"><p class=\"kick\">CATTLE PRICES</p><h3>Cattle price guides</h3><p>What feeder cattle are, how they are graded and priced by the hundredweight, plus calving, weaning and cull cow guides.</p><p class=\"meta\"><span>27 guides</span><span>Sale barn math</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>Livestock auction guides</h3><p>What a sale barn owes sellers, ring, video and private treaty sales, how USDA reports a sale, and how to read our {{barns}} barn pages.</p><p class=\"meta\"><span>1 guide</span><span>Sale barns</span></p></a></li><li><a class=\"card\" href=\"/learn/sheep-goat-prices/\"><p class=\"kick\">SHEEP AND GOAT PRICES</p><h3>Sheep and goat price guides</h3><p>Per cwt or per head, kid and lamb classes, spring and holiday demand, and where the USDA sheep and goat reports come from.</p><p class=\"meta\"><span>4 guides</span><span>Live goat and lamb prices</span></p></a></li><li><a class=\"card\" href=\"/learn/grain-prices/\"><p class=\"kick\">GRAIN PRICES</p><h3>Grain price guides</h3><p>How to read an elevator bid and work out basis, when to plant and harvest corn, and how many bushels an acre makes.</p><p class=\"meta\"><span>22 guides</span><span>Live corn, soybean and wheat prices</span></p></a></li></ul>"
     },
     {
       "id": "three-numbers",
@@ -93,7 +93,7 @@
   ],
   "schema": "CollectionPage",
   "published": "2026-12-13",
-  "modified": "2026-12-23",
+  "modified": "2026-12-24",
   "list": [
     "/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/",
     "/learn/hay-prices/difference-between-hay-and-straw/",
@@ -126,6 +126,14 @@
     "/learn/grain-prices/growing-degree-days-calculator/",
     "/learn/grain-prices/fertilizer-prices/",
     "/learn/grain-prices/urea-fertilizer/",
-    "/learn/grain-prices/what-is-a-combine-harvester/"
+    "/learn/grain-prices/what-is-a-combine-harvester/",
+    "/learn/grain-prices/types-of-soil/",
+    "/learn/grain-prices/how-to-measure-soil-moisture/",
+    "/learn/grain-prices/soil-temperature-for-planting/",
+    "/learn/grain-prices/how-to-measure-rainfall/",
+    "/learn/grain-prices/anhydrous-ammonia/",
+    "/learn/grain-prices/what-is-fertilizer-made-of/",
+    "/learn/grain-prices/what-is-crop-insurance/",
+    "/learn/grain-prices/farmland-prices-per-acre/"
   ]
 }

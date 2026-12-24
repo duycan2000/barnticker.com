@@ -1,0 +1,150 @@
+{
+  "path": "/learn/grain-prices/how-to-measure-rainfall/",
+  "kind": "article",
+  "kw": "how to measure rainfall",
+  "title": "How to Measure Rainfall, and How Much Rain Is a Lot",
+  "desc": "How to measure rainfall with a gauge, a jar or a bucket, where to put it, and how to read it. Plus what counts as heavy rain and how many gallons an inch adds.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "How to measure rainfall",
+      "/learn/grain-prices/how-to-measure-rainfall/"
+    ]
+  ],
+  "kick": "WEATHER GUIDE",
+  "h1": "How to measure rainfall",
+  "em": "gauges, gallons, and how much is a lot",
+  "h1plain": "How to measure rainfall gauges, gallons, and how much is a lot",
+  "lede": "Here is how to measure rainfall: set a straight-sided gauge level in the open, read the bottom of the curve in the water to the nearest hundredth of an inch, write it down and empty it at the same time each morning. One inch of rain is a layer of water one inch deep over the whole area. On one acre that is 27,154 gallons. Below are the steps, a rain calculator and what the totals mean for a field.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Methods from the National Weather Service",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "steps",
+      "title": "How to measure rainfall with a rain gauge",
+      "html": "<div class=\"prose\"><ol><li>Pick a gauge with straight sides or a proper funnel and inner tube. The 4 inch wide plastic type used by weather volunteers is a good buy.</li><li>Fix it to a post, level, with the rim above the top of the post.</li><li>Check it at the same time every day. Volunteers aim for 7 a.m.</li><li>Bring your eye level with the water. The surface curves up at the edges. Read the bottom of the curve.</li><li>Write it to two decimals, such as 0.27 inch. If only a drop or two landed, write T for trace. Write zeros too.</li><li>Empty the gauge and put it back.</li></ol></div><div class=\"prose\"><p>The standard volunteer gauge has an inner tube that holds exactly 1.00 inch. More than that spills into the outer cylinder, which brings the total to 11 inches. After a big storm, read the full tube, empty it, pour the overflow back in through the funnel, and add up the readings. The <a href=\"https://www.weather.gov/media/epz/mesonet/CoCoRaHS-MeasuringRain.pdf\" target=\"_blank\" rel=\"noopener\">National Weather Service training sheet</a> gives an example: 1.00 + 0.97 + 0.88 + 0.92 = 3.77 inches.</p><p>Official weather stations use a larger metal gauge with an <a href=\"https://www.weather.gov/iwx/coop_8inch\" target=\"_blank\" rel=\"noopener\">8 inch funnel</a>. The funnel has ten times the area of the tube below it, so one inch of rain stands ten inches deep. That makes a hundredth of an inch easy to see.</p></div>"
+    },
+    {
+      "id": "calculator",
+      "title": "Rainfall calculator: inches to gallons",
+      "html": "<div class=\"prose\"><p>Enter the rain and the area. Use acres for a field and square feet for a roof or garden.</p></div><div class=\"calc\"><form class=\"cform\" id=\"rncalc\" action=\"#calculator\" onsubmit=\"return false\"><div><label for=\"r-in\">RAINFALL, INCHES</label><input id=\"r-in\" name=\"r-in\" type=\"number\" inputmode=\"decimal\" value=\"0.5\" min=\"0\" max=\"40\" step=\"0.01\"></div><div><label for=\"r-area\">AREA</label><input id=\"r-area\" name=\"r-area\" type=\"number\" inputmode=\"decimal\" value=\"1\" min=\"0\" step=\"any\"></div><div class=\"full\"><label for=\"r-unit\">AREA IS IN</label><select id=\"r-unit\" name=\"r-unit\"><option value=\"43560\">Acres</option><option value=\"1\">Square feet</option></select></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">RAIN ON YOUR GROUND</p><dl><dt>Cubic feet</dt><dd id=\"r-cf\">–</dd><dt>Weight, tons</dt><dd id=\"r-ton\">–</dd><dt class=\"tot\">Gallons</dt><dd class=\"tot\" id=\"r-gal\">–</dd></dl></div></div><div class=\"prose\"><p>The math is simple. A cubic foot of water is 7.48 gallons, and an acre is 43,560 square feet. <a href=\"https://ndsu.edu/agriculture/sites/default/files/2022-10/Weight_of_Water_per_Ac_Inch_of_Rain2004.pdf\" target=\"_blank\" rel=\"noopener\">North Dakota State University</a> puts one inch on one acre at 27,154 gallons, or about 113 tons.</p></div><div class=\"tbl\"><table><thead><tr><th>Rainfall</th><th>Gallons per acre</th><th>On a 2,000 sq ft roof</th></tr></thead><tbody><tr><td>0.1 inch</td><td>2,715</td><td>125 gal</td></tr><tr><td>0.25 inch</td><td>6,789</td><td>312 gal</td></tr><tr><td>0.5 inch</td><td>13,577</td><td>623 gal</td></tr><tr><td>1 inch</td><td>27,154</td><td>1,247 gal</td></tr><tr><td>2 inches</td><td>54,309</td><td>2,494 gal</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "where",
+      "title": "Where to put the gauge",
+      "html": "<div class=\"prose\"><p>Most bad readings come from a bad spot, not a bad gauge. <a href=\"https://www.weather.gov/media/aly/COCORAHS/SettingUpYourGauge.pdf\" target=\"_blank\" rel=\"noopener\">The setup guide for volunteers</a> gives these rules:</p></div><div class=\"prose\"><ul><li>Stay away from trees and buildings by at least twice their height. A 20 foot shed means 40 feet.</li><li>Mount it 2 to 5 feet off the ground, on the side of a post whose top is slanted or pointed, so drops do not splash in.</li><li>Keep it out of reach of sprinklers and pivots.</li><li>Avoid rooftops and bare hilltops. Wind carries drops over the opening, and the gauge reads low.</li><li>Take the inner tube indoors in freezing weather. Ice cracks it.</li></ul></div><div class=\"prose\"><p>On a large farm, put one at each group of fields. Summer storms are narrow. It is common for one farm to get an inch while a neighbor two miles away gets a few drops.</p></div>"
+    },
+    {
+      "id": "without",
+      "title": "How to measure rainfall without a gauge",
+      "html": "<div class=\"prose\"><p>Any container with straight sides and a flat bottom works, such as a soup can, a straight jar or a bucket. Set it in the open and level. After the rain, stand a ruler in it. The depth of the water is the rainfall, whatever the width of the opening.</p><p>A bucket that is wider at the top than at the bottom reads too high. To correct it, find the volume instead. Pour the water into a measuring cup, then divide by the area of the opening:</p></div><div class=\"prose\"><ul><li>Rain in inches = volume in cubic inches ÷ area of the opening in square inches.</li><li>One US cup is 14.4 cubic inches.</li><li>An opening 10 inches across has an area of 78.5 square inches. Two cups in it means 28.9 ÷ 78.5, or 0.37 inch.</li></ul></div><div class=\"prose\"><p>A tipping bucket gauge on a home weather station counts tiny tips and sends them to your phone. It is handy, but it tends to run low in a downpour, and spiders and dust stop it. Check it against a plain gauge a few times a year. Radar totals online are estimates for a square of ground, good for a field you cannot visit.</p></div>"
+    },
+    {
+      "id": "heavy",
+      "title": "How much rainfall is a lot?",
+      "html": "<div class=\"prose\"><p>It depends on how fast it falls. The <a href=\"https://glossary.ametsoc.org/w/index.php?curid=4721\" target=\"_blank\" rel=\"noopener\">American Meteorological Society</a> sorts rain by the hourly rate:</p></div><div class=\"tbl\"><table><thead><tr><th>Type</th><th>Inches per hour</th></tr></thead><tbody><tr><td>Light</td><td>Up to 0.10</td></tr><tr><td>Moderate</td><td>0.11 to 0.30</td></tr><tr><td>Heavy</td><td>More than 0.30</td></tr></tbody></table></div><div class=\"prose\"><p><b>Is half an inch of rainfall a lot?</b> Over a whole day, no. It is a useful, gentle rain, 13,577 gallons on each acre. In a dry loam it wets roughly the top 3 or 4 inches. If the same half inch falls in 30 minutes, the rate is 1 inch an hour. That is heavy, and on slopes or bare clay much of it runs off.</p><p><b>Is 1 inch of rain a lot?</b> In a day it is a good soaking, about what a garden needs in a week. In an hour it can flood streets and small creeks.</p><p><b>Is 2 inches of rain a lot?</b> Yes, in nearly every part of the country. Expect ponding in low spots and a few days before fields can carry a tractor.</p><p>For scale, the lower 48 states average <a href=\"https://www.usgs.gov/special-topics/water-science-school/science/rain-and-precipitation\" target=\"_blank\" rel=\"noopener\">about 30 inches a year</a>. That is a little over half an inch a week.</p></div>"
+    },
+    {
+      "id": "crops",
+      "title": "How much rain do crops need?",
+      "html": "<div class=\"prose\"><p>Corn is the thirsty one. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/\" target=\"_blank\" rel=\"noopener\">Purdue Extension</a> puts its use at about 0.23 inch a day from tassel through the three weeks after, or 1.6 inches a week. A cool, cloudy week needs 1.4 and a hot, dry one up to 2. Part of that comes from water already stored in the soil.</p><p>So a week with 0.6 inch in July leaves corn about an inch short. A deep loam can cover the gap from storage for a while. Sand cannot, which is why irrigated sand needs watching every few days.</p></div><div class=\"prose\"><p>Rain figures matter for more than yield:</p><ul><li><b>Spraying and spreading.</b> Labels give the hours without rain that a product needs. Urea needs a quarter to a half inch to wash it in.</li><li><b>Hay.</b> Look for three or four dry days before you cut.</li><li><b>Grain marketing.</b> Rain in the Corn Belt in July is among the biggest drivers of corn prices.</li><li><b>Insurance and disaster claims.</b> A dated log of daily totals is good supporting evidence.</li></ul></div><div class=\"prose\"><p>To see what the rain did below the surface, read <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
+    },
+    {
+      "id": "snow",
+      "title": "How to measure rainfall when it falls as snow",
+      "html": "<div class=\"prose\"><p>Snow counts as precipitation once it is melted. Take the funnel and inner tube off, and let the snow fall into the outer cylinder. Bring it inside, melt it, pour it into the tube and read it. If you add warm water to speed it up, measure that water first and subtract it.</p><p>As a rough guide, 10 inches of snow holds about 1 inch of water. Wet spring snow can take 5 inches and dry powder 15 or more, so melting beats guessing.</p></div>"
+    },
+    {
+      "id": "log",
+      "title": "Keep a record that is worth something",
+      "html": "<div class=\"prose\"><p>One reading tells you little. A few years of them show how your farm differs from the nearest airport. Write down the date, amount and field, and total each month from April to September. Set the totals beside your <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields</a> and patterns show up quickly.</p><p>You can also share the numbers. CoCoRaHS is a national network of volunteers who report rain every morning. Forecasters, the drought map and crop reporters all use it. You need its type of gauge and a few minutes of training.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What does 1 inch of rain mean?",
+      "It means enough rain fell to cover level ground one inch deep if none soaked in or ran off. It equals about 0.62 gallon on each square foot, or 27,154 gallons on an acre."
+    ],
+    [
+      "What instrument is used to measure rainfall?",
+      "A rain gauge. The common types are the plastic funnel and tube, the 8 inch metal gauge, the tipping bucket and the weighing gauge."
+    ],
+    [
+      "How accurate is a rain gauge?",
+      "A good manual gauge reads to 0.01 inch. Wind is the largest source of error, followed by a poor location."
+    ],
+    [
+      "What time of day should I read the gauge?",
+      "Around 7 a.m. every day. A fixed time means each figure covers a full 24 hours and matches your neighbors’ figures."
+    ],
+    [
+      "How do you measure rain in a bucket?",
+      "Stand a ruler in it if the sides are straight. If they slope, measure the volume of water and divide by the area of the opening."
+    ]
+  ],
+  "faqTitle": "Questions about measuring rainfall",
+  "sources": [
+    {
+      "name": "National Weather Service, 8 inch rain gauge",
+      "url": "https://www.weather.gov/iwx/coop_8inch",
+      "note": "how the standard gauge works, siting"
+    },
+    {
+      "name": "National Weather Service and CoCoRaHS, measuring rain",
+      "url": "https://www.weather.gov/media/epz/mesonet/CoCoRaHS-MeasuringRain.pdf",
+      "note": "how to read the gauge and handle overflow"
+    },
+    {
+      "name": "National Weather Service and CoCoRaHS, setting up your gauge",
+      "url": "https://www.weather.gov/media/aly/COCORAHS/SettingUpYourGauge.pdf",
+      "note": "height and distance from obstacles"
+    },
+    {
+      "name": "National Weather Service Lincoln, Illinois",
+      "url": "https://weather.gov/ilx/swop-rainfall",
+      "note": "gauge capacity, winter care"
+    },
+    {
+      "name": "American Meteorological Society, Glossary: rain",
+      "url": "https://glossary.ametsoc.org/w/index.php?curid=4721",
+      "note": "light, moderate and heavy rates"
+    },
+    {
+      "name": "North Dakota State University, weight of rain",
+      "url": "https://ndsu.edu/agriculture/sites/default/files/2022-10/Weight_of_Water_per_Ac_Inch_of_Rain2004.pdf",
+      "note": "gallons and tons per acre-inch"
+    },
+    {
+      "name": "USGS Water Science School",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/rain-and-precipitation",
+      "note": "average US rainfall"
+    },
+    {
+      "name": "Purdue Extension, corn water needs",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/",
+      "note": "daily water use of corn"
+    }
+  ],
+  "images": [
+    "home-rain-gauge",
+    "rancher-rain-gauge",
+    "tipping-bucket-rain-gauge"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

@@ -383,6 +383,13 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - Bảng giá thuê đất bỏ trống Kansas: số trong nguồn báo ($234) cao bất thường so với giá đất, chưa đối chiếu được với USDA.
 - Sau merge không cần lệnh D1 nào.
 
+
+### 8.12 Topic cluster (24/12/2026)
+
+- Thêm 2 cụm bài: `/learn/soil-weather/` (5 bài đất, thời tiết) và `/learn/farm-costs/` (6 bài phân bón, giá đất, bảo hiểm), tách từ `/learn/grain-prices/`. URL cũ trả 301 (bảng `MOVED` trong `src/content.js`), sitemap bỏ URL cũ.
+- `src/related.js`: `TOPIC` nối mỗi bài với trang trụ bài viết và trang giá của cụm; `HUB_GUIDES` là danh sách bài trên từng trang trụ giá. Thêm bài mới: thêm vào `NEXT`, nhóm phù hợp, và `HUB_GUIDES` nếu bài không nằm trong nhóm nào.
+- Từ khóa: `how-much-hay-bales-cost` giữ "how much does a bale of hay cost", trang trụ cỏ khô dùng "hay price guide". `cattle-price-forecast-2026` giữ số dự báo theo quý, `when-will-cattle-prices-go-down` giữ nguyên nhân, chu kỳ đàn và 5 tín hiệu. Khi cập nhật hàng tháng, sửa bảng dự báo ở trang forecast.
+
 ---
 
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)

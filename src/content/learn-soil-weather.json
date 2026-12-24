@@ -1,0 +1,119 @@
+{
+  "path": "/learn/soil-weather/",
+  "kind": "blog_category",
+  "kw": "soil and weather guide",
+  "title": "Soil and Weather Guide: 5 Field Checks Before You Plant",
+  "desc": "Soil and weather guide for farm ground: soil type, moisture, soil temperature, rainfall and growing degree days, with charts, calculators and sources.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Soil and weather",
+      "/learn/soil-weather/"
+    ]
+  ],
+  "kick": "SOIL AND WEATHER GUIDES",
+  "h1": "Soil and weather guide",
+  "em": "Five checks for your own field",
+  "h1plain": "Soil and weather guide: five checks for your own field",
+  "lede": "This soil and weather guide covers the five things that decide when you can work a field and what it can grow: soil type, moisture, soil temperature, rainfall and heat. Each check takes a few minutes and needs little gear. The key numbers are below, with a full guide or calculator for each.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "From USDA, NOAA and extension sources",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "checks",
+      "title": "Soil and weather guide: the five checks",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Check</th><th>Tool</th><th>Number to know</th><th>Guide</th></tr></thead><tbody><tr><td>Soil type</td><td>Your hand, or a jar of water</td><td>A ribbon over 2 inches means clay</td><td><a href=\"/learn/soil-weather/types-of-soil/\">Types of soil</a></td></tr><tr><td>Moisture</td><td>A handful from root depth</td><td>Water before half the usable amount is gone</td><td><a href=\"/learn/soil-weather/how-to-measure-soil-moisture/\">Measure soil moisture</a></td></tr><tr><td>Soil temperature</td><td>Probe thermometer</td><td>50 to 55°F for corn</td><td><a href=\"/learn/soil-weather/soil-temperature-for-planting/\">Soil temperature chart</a></td></tr><tr><td>Rainfall</td><td>Straight-sided gauge</td><td>1 inch = 27,154 gallons an acre</td><td><a href=\"/learn/soil-weather/how-to-measure-rainfall/\">Measure rainfall</a></td></tr><tr><td>Heat</td><td>Daily high and low</td><td>Corn counts heat between 50 and 86°F</td><td><a href=\"/learn/soil-weather/growing-degree-days-calculator/\">GDD calculator</a></td></tr></tbody></table></div><div class=\"prose\"><p>Soil type changes slowly, so you test it once. Moisture and temperature change by the day. Rain and heat are running totals, so they are only useful if you write them down from the start of the season.</p></div>"
+    },
+    {
+      "id": "order",
+      "title": "Which check comes first?",
+      "html": "<ol class=\"steps\"><li><b>Winter: know the ground</b><span>Look up each field in the free <a href=\"https://websoilsurvey.nrcs.usda.gov/app/\" target=\"_blank\" rel=\"noopener\">USDA Web Soil Survey</a>, then dig a few holes to confirm the map.</span></li><li><b>Two weeks before planting: temperature</b><span>Read it at planting depth, at the same time each day, and average three days.</span></li><li><b>The morning you want to start: moisture</b><span>Squeeze a handful and push it with your thumb. If it crumbles, go. If it dents or ribbons, wait.</span></li><li><b>From planting on: rain and heat</b><span>Log both every day. Together they tell you how far along the crop is and how much water it has had.</span></li></ol>"
+    },
+    {
+      "id": "water",
+      "title": "How soil type and rain work together",
+      "html": "<div class=\"prose\"><p>The same storm does different things on different ground. <a href=\"https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> lists how much water a crop can use from each foot of soil. The last column is our own math, for roots 3 feet deep.</p></div><div class=\"tbl\"><table><thead><tr><th>Soil texture</th><th>Usable water per foot</th><th>In 3 feet of roots</th></tr></thead><tbody><tr><td>Silt loam</td><td>2.00 to 2.50 in</td><td>6.0 to 7.5 in</td></tr><tr><td>Silty clay loam</td><td>1.80 to 2.00 in</td><td>5.4 to 6.0 in</td></tr><tr><td>Clay</td><td>1.20 to 1.50 in</td><td>3.6 to 4.5 in</td></tr><tr><td>Sandy loam</td><td>1.20 to 1.40 in</td><td>3.6 to 4.2 in</td></tr><tr><td>Coarse sand</td><td>0.25 to 0.75 in</td><td>0.75 to 2.25 in</td></tr></tbody></table></div><div class=\"prose\"><p>Corn in July uses <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/\" target=\"_blank\" rel=\"noopener\">about 1.6 inches a week</a>. A silt loam that starts full can carry it for about a month without rain. Coarse sand runs short in a little over a week. That is why two farms with the same rain gauge total can end the year with very different yields.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Soil and weather guides",
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/soil-weather/growing-degree-days-calculator/\"><p class=\"kick\">CALCULATOR</p><h3>Growing degree days calculator</h3><p>Heat units for six crops from the day's high and low, with corn stages by GDD.</p><p class=\"meta\"><span>GDD</span><span>Corn stages</span></p></a></li><li><a class=\"card\" href=\"/learn/soil-weather/types-of-soil/\"><p class=\"kick\">SOIL</p><h3>Types of soil</h3><p>Sand, silt, clay and loam, the 12 US soil orders, and which ground holds water and grows the best crops.</p><p class=\"meta\"><span>Soil</span><span>Home tests</span></p></a></li><li><a class=\"card\" href=\"/learn/soil-weather/how-to-measure-soil-moisture/\"><p class=\"kick\">SOIL</p><h3>How to measure soil moisture</h3><p>By hand, oven, sensor or tensiometer, with the moisture content formula and a calculator.</p><p class=\"meta\"><span>Soil</span><span>Calculator</span></p></a></li><li><a class=\"card\" href=\"/learn/soil-weather/soil-temperature-for-planting/\"><p class=\"kick\">SOIL</p><h3>Soil temperature for planting</h3><p>Minimum temperatures for 27 crops, how to take a reading, and why the air misleads you.</p><p class=\"meta\"><span>Planting</span><span>Chart</span></p></a></li><li><a class=\"card\" href=\"/learn/soil-weather/how-to-measure-rainfall/\"><p class=\"kick\">WEATHER</p><h3>How to measure rainfall</h3><p>Gauge placement and reading, inches to gallons, and how much rain counts as heavy.</p><p class=\"meta\"><span>Weather</span><span>Calculator</span></p></a></li></ul>"
+    },
+    {
+      "id": "use",
+      "title": "From the field to the price",
+      "html": "<div class=\"prose\"><p>Weather in the Corn Belt moves grain prices as well as yields, above all rain in July. Check <a href=\"/grain-prices/\">cash grain prices</a> and <a href=\"/grain-prices/corn/\">corn prices by state</a> to see how the market has taken the latest forecast.</p><p>For what to do with these readings, see <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>. Hay growers can use the same rain and moisture checks with <a href=\"/learn/hay-prices/how-to-grow-hay/\">how to grow hay</a>. Costs are in our <a href=\"/learn/farm-costs/\">farm costs guides</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What soil temperature do I need to plant?",
+      "It depends on the crop. Nebraska Extension lists 37°F for spring wheat, 45°F for alfalfa, 55°F for field corn and 59°F for soybeans, averaged over several days."
+    ],
+    [
+      "How do I know if soil is too wet to work?",
+      "Squeeze a handful into a ball and push it with your thumb. If it crumbles, the field is ready. If it dents or forms a ribbon, wait."
+    ],
+    [
+      "How much water is one inch of rain?",
+      "27,154 gallons on one acre, or about 113 tons, according to North Dakota State University."
+    ],
+    [
+      "What are growing degree days?",
+      "A running count of the heat a crop can use. For corn, each day counts the average of the high and low, less 50, with the high capped at 86°F and the low raised to 50°F."
+    ]
+  ],
+  "faqTitle": "Soil and weather questions",
+  "sources": [
+    {
+      "name": "University of Wisconsin Extension, soil texture and water",
+      "url": "https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water",
+      "note": "usable water and infiltration by texture"
+    },
+    {
+      "name": "Nebraska Extension G2122",
+      "url": "https://extensionpubs.unl.edu/publication/g2122/na/html/view",
+      "note": "minimum planting temperatures by crop"
+    },
+    {
+      "name": "North Dakota State University, weight of rain",
+      "url": "https://ndsu.edu/agriculture/sites/default/files/2022-10/Weight_of_Water_per_Ac_Inch_of_Rain2004.pdf",
+      "note": "gallons and tons per acre-inch"
+    },
+    {
+      "name": "Purdue Extension, corn water needs",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/",
+      "note": "daily water use of corn"
+    },
+    {
+      "name": "University of Minnesota Extension, feel and appearance method",
+      "url": "https://extension.umn.edu/irrigation/estimating-soil-moisture-feel-and-appearance-method",
+      "note": "what soil looks like at each deficit"
+    }
+  ],
+  "images": [
+    "soil-in-hands",
+    "soil-temperature-probe",
+    "rancher-rain-gauge"
+  ],
+  "schema": "CollectionPage",
+  "published": "2026-12-24",
+  "modified": "2026-12-24",
+  "list": [
+    "/learn/soil-weather/types-of-soil/",
+    "/learn/soil-weather/how-to-measure-soil-moisture/",
+    "/learn/soil-weather/soil-temperature-for-planting/",
+    "/learn/soil-weather/how-to-measure-rainfall/",
+    "/learn/soil-weather/growing-degree-days-calculator/"
+  ]
+}

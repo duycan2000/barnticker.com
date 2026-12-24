@@ -1,9 +1,9 @@
 {
   "path": "/learn/hay-prices/how-much-hay-bales-cost/",
   "kind": "article",
-  "kw": "how much hay bales cost",
-  "title": "How Much Hay Bales Cost: Round, Square and Per Ton Prices",
-  "desc": "How much hay bales cost now: live USDA auction prices per ton turned into per-bale prices for 880, 1,100 and 1,584 lb rounds, plus small square bale math.",
+  "kw": "how much does a bale of hay cost",
+  "title": "How Much Does a Bale of Hay Cost? Round, Square, per Ton",
+  "desc": "How much does a bale of hay cost? Live USDA auction prices turned into per-bale prices for 880, 1,100 and 1,584 lb rounds, plus small square bale math.",
   "crumbs": [
     [
       "Home",
@@ -23,18 +23,18 @@
     ]
   ],
   "kick": "HAY PRICES GUIDE",
-  "h1": "How much do hay bales cost?",
-  "h1plain": "How much do hay bales cost?",
-  "lede": "How much hay bales cost depends on the weight and the price per ton. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton, so a 1,100 lb bale came to about {{rvAlfBale1100}} and a grass bale to about {{rvGrassBale1100}}. Below are live per-bale prices from three USDA-reported hay auctions, the per-ton conversion, small square math, and what pushes a bale's price up or down.",
+  "h1": "How much does a bale of hay cost?",
+  "h1plain": "How much does a bale of hay cost?",
+  "lede": "How much does a bale of hay cost? It depends on the weight and the price per ton. At {{rvName}} on {{rvDate}}, large round alfalfa averaged {{rvAlfRound}} a ton, so a 1,100 lb bale came to about {{rvAlfBale1100}} and a grass bale to about {{rvGrassBale1100}}. Below are live per-bale prices from three USDA-reported hay auctions, the per-ton conversion, small square math, and what pushes a bale's price up or down.",
   "upd": [
-    "Updated <b>Dec 14, 2026</b>",
+    "Updated <b>Dec 24, 2026</b>",
     "Prices from USDA AMS reports",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
   "sections": [
     {
       "id": "prices-now",
-      "title": "How much hay bales cost at auction right now",
+      "title": "How much does a bale of hay cost at auction right now?",
       "sub": "Large round bales, latest USDA AMS Market News reports",
       "src": "Source: USDA AMS Market News hay auction reports",
       "html": "<div class=\"prose\"><p>The three hay auctions BarnTicker tracks sell large round bales by the ton. To get a price per bale, multiply the per-ton price by the bale weight and divide by 2,000. The table does that for three common round bale weights: 880 lb (a typical 4x5), 1,100 lb (5x5) and 1,584 lb (5x6), the weights Texas A&amp;M AgriLife uses in its <a href=\"https://foragefax.tamu.edu/publications/bale-weight-how-important-is-it/\" target=\"_blank\" rel=\"noopener\">FORAGEFAX bale weight paper</a>.</p><div class=\"tbl\"><table><thead><tr><th>Auction (report date)</th><th>Hay</th><th>Avg $/ton (range)</th><th>880 lb bale</th><th>1,100 lb bale</th><th>1,584 lb bale</th></tr></thead><tbody><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>Alfalfa</td><td>{{rvAlfRound}} ({{rvAlfRoundLo}} to {{rvAlfRoundHi}})</td><td>{{rvAlfBale880}}</td><td>{{rvAlfBale1100}}</td><td>{{rvAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/rock-valley-ia/\">Rock Valley, IA</a> ({{rvDate}})</td><td>Grass</td><td>{{rvGrassRound}} ({{rvGrassRoundLo}} to {{rvGrassRoundHi}})</td><td>{{rvGrassBale880}}</td><td>{{rvGrassBale1100}}</td><td>{{rvGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>Alfalfa</td><td>{{dkAlfRound}} ({{dkAlfRoundLo}} to {{dkAlfRoundHi}})</td><td>{{dkAlfBale880}}</td><td>{{dkAlfBale1100}}</td><td>{{dkAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/dakota-corsica-sd/\">Dakota, Corsica SD</a> ({{dkDate}})</td><td>Grass</td><td>{{dkGrassRound}} ({{dkGrassRoundLo}} to {{dkGrassRoundHi}})</td><td>{{dkGrassBale880}}</td><td>{{dkGrassBale1100}}</td><td>{{dkGrassBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>Alfalfa</td><td>{{psAlfRound}} ({{psAlfRoundLo}} to {{psAlfRoundHi}})</td><td>{{psAlfBale880}}</td><td>{{psAlfBale1100}}</td><td>{{psAlfBale1584}}</td></tr><tr><td><a href=\"/hay-auctions/pipestone-mn/\">Pipestone, MN</a> ({{psDate}})</td><td>Grass</td><td>{{psGrassRound}} ({{psGrassRoundLo}} to {{psGrassRoundHi}})</td><td>{{psGrassBale880}}</td><td>{{psGrassBale1100}}</td><td>{{psGrassBale1584}}</td></tr></tbody></table></div><p class=\"note\">Averages are the simple average of the large round bale lots on each auction's latest report. The range is the lowest and highest lot. Per-bale figures use the average price, so a single lot can land well above or below them.</p><p>Read the range column before the average. At {{rvName}} alfalfa lots ran from {{rvAlfRoundLo}} to {{rvAlfRoundHi}} a ton on one sale day. On a 1,100 lb bale, that spread is the difference between the cheapest and dearest lot, and on the latest reports it is wider than the gap between the three auctions' averages. For every report and state, see the live <a href=\"/hay-prices/\">hay prices</a> page and the <a href=\"/hay-prices/alfalfa/\">alfalfa hay prices</a> page.</p><p>These are F.O.B. sale-barn prices: no trucking, no loading, no delivery. A bale delivered to your yard costs the auction price plus freight, which is covered further down.</p></div>"
@@ -153,5 +153,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-14",
-  "modified": "2026-12-14"
+  "modified": "2026-12-24"
 }

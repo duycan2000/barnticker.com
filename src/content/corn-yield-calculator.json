@@ -76,7 +76,7 @@
     {
       "id": "next",
       "title": "What to do with your yield estimate",
-      "html": "<div class=\"prose\"><p>USDA's November 2026 forecast was 179.6 bushels an acre for the US and 219 for Iowa. See <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields for each state</a> to judge yours.</p><p>Iowa elevators averaged {{iaCorn}} on {{iaGrainDate}}, so a 200 bushel acre there grossed {{iaCornAcre200}}. Check bids near you on <a href=\"/grain-prices/corn/\">corn prices by state</a>, and read <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a> before you send the first load. Heat controls how fast the crop gets there, and the <a href=\"/learn/grain-prices/growing-degree-days-calculator/\">growing degree days calculator</a> tracks it.</p></div>"
+      "html": "<div class=\"prose\"><p>USDA's November 2026 forecast was 179.6 bushels an acre for the US and 219 for Iowa. See <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields for each state</a> to judge yours.</p><p>Iowa elevators averaged {{iaCorn}} on {{iaGrainDate}}, so a 200 bushel acre there grossed {{iaCornAcre200}}. Check bids near you on <a href=\"/grain-prices/corn/\">corn prices by state</a>, and read <a href=\"/learn/grain-prices/when-to-harvest-corn/\">when to harvest corn</a> before you send the first load. Heat controls how fast the crop gets there, and the <a href=\"/learn/soil-weather/growing-degree-days-calculator/\">growing degree days calculator</a> tracks it.</p></div>"
     }
   ],
   "faq": [

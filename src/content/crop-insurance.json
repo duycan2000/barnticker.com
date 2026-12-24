@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/what-is-crop-insurance/",
+  "path": "/learn/farm-costs/what-is-crop-insurance/",
   "kind": "article",
   "kw": "what is crop insurance",
   "title": "What Is Crop Insurance? How It Works, Cost and Payouts",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Farm costs",
+      "/learn/farm-costs/"
     ],
     [
       "What is crop insurance",
-      "/learn/grain-prices/what-is-crop-insurance/"
+      "/learn/farm-costs/what-is-crop-insurance/"
     ]
   ],
   "kick": "FARM BUSINESS GUIDE",
@@ -66,7 +66,7 @@
     {
       "id": "planting",
       "title": "Planting dates and prevented planting",
-      "html": "<div class=\"prose\"><p>Every county has a final planting date. In Iowa it is <a href=\"https://www.iowafarmbureau.com/Article/Crop-Insurance-Planting-Dates-Iowa\" target=\"_blank\" rel=\"noopener\">May 31 for corn and June 15 for soybeans</a>. Plant later and the guarantee drops 1 percent a day. After the late period it falls to 55 percent for corn and 60 percent for soybeans.</p><p>If wet ground keeps you from planting at all, you can claim prevented planting. It pays the same 55 or 60 percent of the guarantee and you leave the field idle. Plant too early, before April 10 for corn in Iowa, and you lose the replant payment if the stand dies.</p></div><div class=\"prose\"><p>That is why some growers hold off even when the ground is fit. See <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/soil-temperature-for-planting/\">soil temperature by crop</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Every county has a final planting date. In Iowa it is <a href=\"https://www.iowafarmbureau.com/Article/Crop-Insurance-Planting-Dates-Iowa\" target=\"_blank\" rel=\"noopener\">May 31 for corn and June 15 for soybeans</a>. Plant later and the guarantee drops 1 percent a day. After the late period it falls to 55 percent for corn and 60 percent for soybeans.</p><p>If wet ground keeps you from planting at all, you can claim prevented planting. It pays the same 55 or 60 percent of the guarantee and you leave the field idle. Plant too early, before April 10 for corn in Iowa, and you lose the replant payment if the stand dies.</p></div><div class=\"prose\"><p>That is why some growers hold off even when the ground is fit. See <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/soil-weather/soil-temperature-for-planting/\">soil temperature by crop</a>.</p></div>"
     },
     {
       "id": "dates",

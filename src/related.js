@@ -5,7 +5,7 @@
 import { CONTENT } from "./content.js";
 import { esc } from "./html.js";
 
-const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/", G = "/learn/grain-prices/";
+const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/", G = "/learn/grain-prices/", W = "/learn/soil-weather/", F = "/learn/farm-costs/";
 
 // Guides that fit each kind of data page. A page shows three of its pool.
 const CATTLE = [
@@ -19,36 +19,36 @@ const HAY = [
   [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
 ];
 const GRAIN = [
-  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", G + "fertilizer-prices/", G + "farmland-prices-per-acre/", G + "what-is-crop-insurance/"],
-  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", G + "corn-yield-calculator/", G + "growing-degree-days-calculator/", G + "what-is-a-combine-harvester/", G + "urea-fertilizer/", G + "types-of-soil/", G + "soil-temperature-for-planting/", G + "how-to-measure-soil-moisture/", G + "how-to-measure-rainfall/", G + "anhydrous-ammonia/", G + "what-is-fertilizer-made-of/"],
+  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", F + "fertilizer-prices/", F + "farmland-prices-per-acre/", F + "what-is-crop-insurance/"],
+  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", G + "corn-yield-calculator/", W + "growing-degree-days-calculator/", G + "what-is-a-combine-harvester/", F + "urea-fertilizer/", W + "types-of-soil/", W + "soil-temperature-for-planting/", W + "how-to-measure-soil-moisture/", W + "how-to-measure-rainfall/", F + "anhydrous-ammonia/", F + "what-is-fertilizer-made-of/"],
   [C + "what-is-cattle-feeding/", C + "what-to-feed-calves-to-gain-weight/", C + "why-are-cattle-prices-so-high/"],
 ];
 const SHEEP = [[S + "how-much-does-a-goat-cost/", S + "lamb-price-per-pound/"], [S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/", H + "can-goats-eat-alfalfa-hay/"]];
 
 // Hand-picked next reads for each guide, by subject.
 const NEXT = {
-  [G + "types-of-soil/"]: [G + "how-to-measure-soil-moisture/", G + "farmland-prices-per-acre/", G + "soil-temperature-for-planting/"],
-  [G + "how-to-measure-soil-moisture/"]: [G + "types-of-soil/", G + "how-to-measure-rainfall/", G + "soil-temperature-for-planting/"],
-  [G + "soil-temperature-for-planting/"]: [G + "when-to-plant-corn/", G + "growing-degree-days-calculator/", G + "how-to-measure-soil-moisture/"],
-  [G + "how-to-measure-rainfall/"]: [G + "how-to-measure-soil-moisture/", G + "growing-degree-days-calculator/", G + "what-is-crop-insurance/"],
-  [G + "anhydrous-ammonia/"]: [G + "fertilizer-prices/", G + "urea-fertilizer/", G + "what-is-fertilizer-made-of/"],
-  [G + "what-is-fertilizer-made-of/"]: [G + "urea-fertilizer/", G + "anhydrous-ammonia/", G + "fertilizer-prices/"],
-  [G + "what-is-crop-insurance/"]: [G + "farmland-prices-per-acre/", G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/"],
-  [G + "farmland-prices-per-acre/"]: [G + "types-of-soil/", G + "what-is-crop-insurance/", G + "how-many-bushels-of-corn-per-acre/"],
+  [W + "types-of-soil/"]: [W + "how-to-measure-soil-moisture/", F + "farmland-prices-per-acre/", W + "soil-temperature-for-planting/"],
+  [W + "how-to-measure-soil-moisture/"]: [W + "types-of-soil/", W + "how-to-measure-rainfall/", W + "soil-temperature-for-planting/"],
+  [W + "soil-temperature-for-planting/"]: [G + "when-to-plant-corn/", W + "growing-degree-days-calculator/", W + "how-to-measure-soil-moisture/"],
+  [W + "how-to-measure-rainfall/"]: [W + "how-to-measure-soil-moisture/", W + "growing-degree-days-calculator/", F + "what-is-crop-insurance/"],
+  [F + "anhydrous-ammonia/"]: [F + "fertilizer-prices/", F + "urea-fertilizer/", F + "what-is-fertilizer-made-of/"],
+  [F + "what-is-fertilizer-made-of/"]: [F + "urea-fertilizer/", F + "anhydrous-ammonia/", F + "fertilizer-prices/"],
+  [F + "what-is-crop-insurance/"]: [F + "farmland-prices-per-acre/", G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/"],
+  [F + "farmland-prices-per-acre/"]: [W + "types-of-soil/", F + "what-is-crop-insurance/", G + "how-many-bushels-of-corn-per-acre/"],
   [C + "gallon-of-milk-price/"]: [C + "class-3-milk-price/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "what-happens-to-dairy-cows-calves/"],
   [C + "class-3-milk-price/"]: [C + "gallon-of-milk-price/", C + "what-is-a-cull-cow/", G + "corn-price-forecast/"],
   [C + "cattle-on-feed-report/"]: [C + "how-to-read-cattle-market-report/", C + "cattle-price-forecast-2026/", C + "what-is-cattle-feeding/"],
-  [G + "fertilizer-prices/"]: [G + "urea-fertilizer/", G + "anhydrous-ammonia/", G + "what-is-fertilizer-made-of/"],
-  [G + "urea-fertilizer/"]: [G + "fertilizer-prices/", G + "growing-degree-days-calculator/", H + "how-to-grow-hay/"],
-  [G + "corn-yield-calculator/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "growing-degree-days-calculator/", G + "when-to-harvest-corn/"],
-  [G + "growing-degree-days-calculator/"]: [G + "when-to-plant-corn/", G + "corn-yield-calculator/", G + "urea-fertilizer/"],
+  [F + "fertilizer-prices/"]: [F + "urea-fertilizer/", F + "anhydrous-ammonia/", F + "what-is-fertilizer-made-of/"],
+  [F + "urea-fertilizer/"]: [F + "fertilizer-prices/", W + "growing-degree-days-calculator/", H + "how-to-grow-hay/"],
+  [G + "corn-yield-calculator/"]: [G + "how-many-bushels-of-corn-per-acre/", W + "growing-degree-days-calculator/", G + "when-to-harvest-corn/"],
+  [W + "growing-degree-days-calculator/"]: [W + "soil-temperature-for-planting/", G + "when-to-plant-corn/", G + "corn-yield-calculator/"],
   [G + "what-is-a-combine-harvester/"]: [G + "how-is-wheat-harvested/", G + "when-to-harvest-corn/", G + "how-is-rice-harvested/"],
   [G + "how-is-rice-harvested/"]: [G + "how-are-peanuts-harvested/", G + "how-is-wheat-harvested/", G + "what-is-a-grain-elevator/"],
   [G + "how-are-peanuts-harvested/"]: [G + "how-is-rice-harvested/", G + "when-to-harvest-corn/", G + "how-is-wheat-harvested/"],
-  [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "fertilizer-prices/", C + "cattle-price-forecast-2026/"],
+  [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", F + "fertilizer-prices/", C + "cattle-price-forecast-2026/"],
   [S + "how-much-does-a-goat-cost/"]: [S + "lamb-vs-goat-meat-price/", H + "can-goats-eat-alfalfa-hay/", S + "what-is-sheep-grazing/"],
   [S + "lamb-price-per-pound/"]: [S + "lamb-vs-goat-meat-price/", S + "how-much-does-a-goat-cost/", S + "what-is-sheep-grazing/"],
-  [G + "when-to-plant-corn/"]: [G + "soil-temperature-for-planting/", G + "how-many-bushels-of-corn-per-acre/", G + "growing-degree-days-calculator/"],
+  [G + "when-to-plant-corn/"]: [W + "soil-temperature-for-planting/", G + "how-many-bushels-of-corn-per-acre/", W + "growing-degree-days-calculator/"],
   [G + "when-to-harvest-corn/"]: [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "how-is-wheat-harvested/"],
   [G + "how-many-bushels-of-corn-per-acre/"]: [G + "corn-price-forecast/", G + "how-many-bushels-of-soybeans-per-acre/", G + "corn-yield-calculator/"],
   [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-combine-harvester/", G + "when-to-harvest-corn/"],
@@ -92,7 +92,7 @@ const NEXT = {
   [H + "how-many-flakes-in-a-bale-of-hay/"]: [H + "is-alfalfa-hay-good-for-horses/", H + "alfalfa-hay-vs-pellets/", H + "how-much-hay-bales-cost/"],
   [H + "how-much-does-a-round-bale-of-hay-weigh/"]: [H + "how-many-bales-of-hay-in-a-ton/", H + "how-much-hay-bales-cost/", H + "why-are-hay-bales-wrapped-in-plastic/"],
   [H + "how-much-hay-bales-cost/"]: [H + "where-buy-hay-bales/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/"],
-  [H + "how-to-grow-hay/"]: [H + "how-to-plant-alfalfa-hay/", H + "when-to-cut-alfalfa-for-hay/", G + "urea-fertilizer/"],
+  [H + "how-to-grow-hay/"]: [H + "how-to-plant-alfalfa-hay/", H + "when-to-cut-alfalfa-for-hay/", F + "urea-fertilizer/"],
   [H + "how-to-make-hay/"]: [H + "when-to-cut-alfalfa-for-hay/", H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/"],
   [H + "how-to-plant-alfalfa-hay/"]: [H + "when-to-cut-alfalfa-for-hay/", H + "what-does-alfalfa-hay-look-like/", H + "does-alfalfa-hay-cause-bloat/"],
   [H + "how-to-stack-bales-of-hay/"]: [H + "what-are-hay-bales-used-for/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "where-buy-hay-bales/"],
@@ -114,9 +114,38 @@ const li = (u, t) => `<li><a href="${u}">${t}</a></li>`;
 const guide = (u) => { const g = CONTENT[u]; return g ? li(u, esc(g.h1.replace(/<[^>]+>/g, ""))) : ""; };
 const list = (items) => `<ul class="rel">${items.join("")}</ul>`;
 
+// Each guide topic: its category page and the price page it supports.
+const TOPIC = {
+  [C]: ["All cattle guides", "/cattle-prices/", "Feeder cattle prices by state"],
+  [H]: ["All hay guides", "/hay-prices/", "Hay prices by state"],
+  [A]: ["All livestock auction guides", "/livestock-auctions/", "Livestock auction reports"],
+  [S]: ["All sheep and goat guides", "/sheep-goat-prices/", "Sheep and goat prices"],
+  [G]: ["All grain guides", "/grain-prices/", "Grain prices by state"],
+  [W]: ["All soil and weather guides", "/grain-prices/", "Grain prices by state"],
+  [F]: ["All farm cost guides", "/grain-prices/", "Grain prices by state"],
+};
+// Guides listed on each price hub, after links to their category pages.
+// Between them they cover the guides that no state or barn page picks.
+const HUB_GUIDES = {
+  hub_cattle: [[C], [C + "when-to-wean-calves/", C + "how-many-calves-can-a-cow-have/", C + "how-much-milk-replacer-to-feed-calves/", C + "do-cows-mourn-their-calves/", C + "how-are-kobe-beef-cattle-raised/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "class-3-milk-price/", C + "gallon-of-milk-price/"]],
+  hub_hay: [[H], [H + "how-much-hay-bales-cost/", H + "how-big-is-a-bale-of-hay/", H + "how-many-bales-of-hay-per-acre/", H + "how-many-flakes-in-a-bale-of-hay/", H + "do-cows-eat-hay/", H + "how-to-make-hay/"]],
+  hub_alfalfa: [[H], [H + "alfalfa-vs-timothy-hay/", H + "when-to-cut-alfalfa-for-hay/", H + "what-does-alfalfa-hay-look-like/"]],
+  hub_auctions: [[A], [A + "how-do-cattle-auctions-work/", C + "how-to-read-cattle-market-report/", C + "what-is-a-cull-cow/"]],
+  hub_near: [[A], [A + "how-do-cattle-auctions-work/", C + "cattle-price-calculator/"]],
+  hub_goat: [[S], [S + "how-much-does-a-goat-cost/", S + "lamb-price-per-pound/", S + "lamb-vs-goat-meat-price/", S + "what-is-sheep-grazing/"]],
+  hub_goats: [[S], [S + "how-much-does-a-goat-cost/", S + "lamb-vs-goat-meat-price/", H + "can-goats-eat-alfalfa-hay/"]],
+  hub_sheep: [[S], [S + "lamb-price-per-pound/", S + "lamb-vs-goat-meat-price/", S + "what-is-sheep-grazing/"]],
+  hub_grain: [[G, W, F], [G + "what-is-a-grain-elevator/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", W + "types-of-soil/", W + "how-to-measure-rainfall/", F + "farmland-prices-per-acre/", F + "what-is-crop-insurance/"]],
+  hub_corn: [[G, F], [G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-yield-calculator/", G + "when-to-harvest-corn/", W + "soil-temperature-for-planting/", F + "anhydrous-ammonia/", F + "fertilizer-prices/"]],
+  hub_soybean: [[G, W], [G + "how-many-bushels-of-soybeans-per-acre/", W + "how-to-measure-soil-moisture/", G + "what-is-a-combine-harvester/"]],
+  hub_wheat: [[G, F], [G + "how-is-wheat-harvested/", F + "what-is-fertilizer-made-of/", F + "urea-fertilizer/"]],
+};
+
 // Related guides at the end of a guide (skipped for hubs and trust pages).
 export function nextGuides(path) {
   const items = (NEXT[path] || []).map(guide).filter(Boolean);
+  const topic = Object.keys(TOPIC).find((t) => path !== t && path.startsWith(t));
+  if (items.length && topic) items.push(li(topic, TOPIC[topic][0]), li(TOPIC[topic][1], TOPIC[topic][2]));
   return items.length ? list(items) : "";
 }
 
@@ -149,6 +178,11 @@ export function relatedBlock({ path, kind, state, slug, paths, sheep, blocks }) 
     if (paths.has(u) && fresh(u)) items.push(li(u, `${esc(state)} ${what}`));
   }
   if (HUB[kind] && fresh(HUB[kind][0])) items.push(li(...HUB[kind]));
+  if (HUB_GUIDES[kind]) {
+    const [cats, guides] = HUB_GUIDES[kind];
+    items.push(...cats.filter(fresh).map((t) => li(t, TOPIC[t][0])), ...guides.filter(fresh).map(guide));
+    return ["related", "Guides that go with these prices", list(items)];
+  }
   const pools = sheep ? SHEEP : /hay/.test(kind) ? HAY : /grain|corn|soybean|wheat/.test(kind) ? GRAIN : CATTLE;
   let h = hash(path);
   for (const pool of pools) {

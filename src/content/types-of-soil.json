@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/types-of-soil/",
+  "path": "/learn/soil-weather/types-of-soil/",
   "kind": "article",
   "kw": "types of soil",
   "title": "Types of Soil: Texture, the 12 Orders and Best for Farming",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Soil and weather",
+      "/learn/soil-weather/"
     ],
     [
       "Types of soil",
-      "/learn/grain-prices/types-of-soil/"
+      "/learn/soil-weather/types-of-soil/"
     ]
   ],
   "kick": "SOIL GUIDE",
@@ -46,7 +46,7 @@
     {
       "id": "water",
       "title": "Which type of soil holds the most water?",
-      "html": "<div class=\"prose\"><p>Clay holds the most water in total, but plants cannot pull all of it out. Silt loam holds the most water that a crop can use. <a href=\"https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> lists the usable water in each foot of depth:</p></div><div class=\"tbl\"><table><thead><tr><th>Soil texture</th><th>Usable water, inches per foot</th></tr></thead><tbody><tr><td>Silt loam</td><td>2.00 to 2.50</td></tr><tr><td>Fine sandy loam</td><td>1.40 to 2.00</td></tr><tr><td>Loam</td><td>1.95</td></tr><tr><td>Silty clay loam</td><td>1.80 to 2.00</td></tr><tr><td>Silty clay</td><td>1.50 to 1.70</td></tr><tr><td>Clay</td><td>1.20 to 1.50</td></tr><tr><td>Sandy loam</td><td>1.20 to 1.40</td></tr><tr><td>Loamy sand</td><td>1.10</td></tr><tr><td>Fine sand</td><td>0.75 to 1.00</td></tr><tr><td>Coarse sand</td><td>0.25 to 0.75</td></tr></tbody></table></div><div class=\"prose\"><p>Think about corn with roots 3 feet down. On silt loam it can draw on 6 to 7.5 inches of stored water. On coarse sand it has about 2 inches at best. Corn in July uses around 1.6 inches a week, so the sand field is in trouble in little more than a week without rain, and the silt loam can go about a month.</p><p>Speed matters too. Coarse sand can take in up to 10 inches of water an hour, and clay less than 0.05 inch. That is why a storm runs off heavy ground and soaks into light ground. To check what your own field holds today, see <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Clay holds the most water in total, but plants cannot pull all of it out. Silt loam holds the most water that a crop can use. <a href=\"https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> lists the usable water in each foot of depth:</p></div><div class=\"tbl\"><table><thead><tr><th>Soil texture</th><th>Usable water, inches per foot</th></tr></thead><tbody><tr><td>Silt loam</td><td>2.00 to 2.50</td></tr><tr><td>Fine sandy loam</td><td>1.40 to 2.00</td></tr><tr><td>Loam</td><td>1.95</td></tr><tr><td>Silty clay loam</td><td>1.80 to 2.00</td></tr><tr><td>Silty clay</td><td>1.50 to 1.70</td></tr><tr><td>Clay</td><td>1.20 to 1.50</td></tr><tr><td>Sandy loam</td><td>1.20 to 1.40</td></tr><tr><td>Loamy sand</td><td>1.10</td></tr><tr><td>Fine sand</td><td>0.75 to 1.00</td></tr><tr><td>Coarse sand</td><td>0.25 to 0.75</td></tr></tbody></table></div><div class=\"prose\"><p>Think about corn with roots 3 feet down. On silt loam it can draw on 6 to 7.5 inches of stored water. On coarse sand it has about 2 inches at best. Corn in July uses around 1.6 inches a week, so the sand field is in trouble in little more than a week without rain, and the silt loam can go about a month.</p><p>Speed matters too. Coarse sand can take in up to 10 inches of water an hour, and clay less than 0.05 inch. That is why a storm runs off heavy ground and soaks into light ground. To check what your own field holds today, see <a href=\"/learn/soil-weather/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
     },
     {
       "id": "orders",
@@ -66,7 +66,7 @@
     {
       "id": "improve",
       "title": "Can you change your soil type?",
-      "html": "<div class=\"prose\"><p>Not the texture. An acre of topsoil 6 to 7 inches deep weighs about 2 million pounds, so hauling in enough sand to change it makes no sense on a farm. Adding sand to clay in a garden often makes it harder, not looser.</p></div><div class=\"prose\"><p>What you can change is how the soil behaves:</p><ul><li><b>Organic matter.</b> Manure, cover crops and crop residue help sand hold water and help clay crumble. Wisconsin cites a study in which silt loam with 4 percent organic matter held more than twice the water of one with 1 percent.</li><li><b>Drainage.</b> Tile lines turn wet clay loam into some of the best corn ground there is.</li><li><b>pH.</b> Lime brings acid soils into range. A soil test tells you how much.</li><li><b>Staying off it wet.</b> One pass with a loaded grain cart on wet clay can pack it for years.</li></ul></div><div class=\"prose\"><p>Soil is also a large part of what land sells for. The gap between states shows up in our table of <a href=\"/learn/grain-prices/farmland-prices-per-acre/\">farmland prices per acre</a>. For what good ground produces, see <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Not the texture. An acre of topsoil 6 to 7 inches deep weighs about 2 million pounds, so hauling in enough sand to change it makes no sense on a farm. Adding sand to clay in a garden often makes it harder, not looser.</p></div><div class=\"prose\"><p>What you can change is how the soil behaves:</p><ul><li><b>Organic matter.</b> Manure, cover crops and crop residue help sand hold water and help clay crumble. Wisconsin cites a study in which silt loam with 4 percent organic matter held more than twice the water of one with 1 percent.</li><li><b>Drainage.</b> Tile lines turn wet clay loam into some of the best corn ground there is.</li><li><b>pH.</b> Lime brings acid soils into range. A soil test tells you how much.</li><li><b>Staying off it wet.</b> One pass with a loaded grain cart on wet clay can pack it for years.</li></ul></div><div class=\"prose\"><p>Soil is also a large part of what land sells for. The gap between states shows up in our table of <a href=\"/learn/farm-costs/farmland-prices-per-acre/\">farmland prices per acre</a>. For what good ground produces, see <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>.</p></div>"
     }
   ],
   "faq": [

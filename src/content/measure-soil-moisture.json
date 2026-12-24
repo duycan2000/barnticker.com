@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/how-to-measure-soil-moisture/",
+  "path": "/learn/soil-weather/how-to-measure-soil-moisture/",
   "kind": "article",
   "kw": "how to measure soil moisture",
   "title": "How to Measure Soil Moisture: 4 Methods and Calculator",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Soil and weather",
+      "/learn/soil-weather/"
     ],
     [
       "How to measure soil moisture",
-      "/learn/grain-prices/how-to-measure-soil-moisture/"
+      "/learn/soil-weather/how-to-measure-soil-moisture/"
     ]
   ],
   "kick": "SOIL GUIDE",
@@ -66,12 +66,12 @@
     {
       "id": "retain",
       "title": "How to retain soil moisture",
-      "html": "<div class=\"prose\"><ul><li><b>Leave residue on top.</b> Stalks and stubble shade the ground and slow the wind.</li><li><b>Till less in spring.</b> Each pass dries the layer it turns.</li><li><b>Kill cover crops on time.</b> In a dry spring, a tall rye crop drinks the water your corn needs.</li><li><b>Build organic matter.</b> It works like a sponge, most of all in sand.</li><li><b>Control weeds early.</b> They use the same water.</li></ul></div><div class=\"prose\"><p>How much there is to save depends on the ground. Our guide to <a href=\"/learn/grain-prices/types-of-soil/\">types of soil</a> lists what each texture holds. To track what comes in, see <a href=\"/learn/grain-prices/how-to-measure-rainfall/\">how to measure rainfall</a>.</p></div>"
+      "html": "<div class=\"prose\"><ul><li><b>Leave residue on top.</b> Stalks and stubble shade the ground and slow the wind.</li><li><b>Till less in spring.</b> Each pass dries the layer it turns.</li><li><b>Kill cover crops on time.</b> In a dry spring, a tall rye crop drinks the water your corn needs.</li><li><b>Build organic matter.</b> It works like a sponge, most of all in sand.</li><li><b>Control weeds early.</b> They use the same water.</li></ul></div><div class=\"prose\"><p>How much there is to save depends on the ground. Our guide to <a href=\"/learn/soil-weather/types-of-soil/\">types of soil</a> lists what each texture holds. To track what comes in, see <a href=\"/learn/soil-weather/how-to-measure-rainfall/\">how to measure rainfall</a>.</p></div>"
     },
     {
       "id": "fieldwork",
       "title": "Is the soil too wet to work?",
-      "html": "<div class=\"prose\"><p>Take a handful from the depth you plan to till or plant. Squeeze it into a ball and push it with your thumb. If it crumbles, go. If it dents or forms a ribbon, wait. Planting into wet clay smears the sides of the seed slot, and roots struggle to get out of it.</p><p>Moisture and warmth go together in spring, because wet soil warms slowly. Check both before you start, using the steps in <a href=\"/learn/grain-prices/soil-temperature-for-planting/\">soil temperature for planting</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Take a handful from the depth you plan to till or plant. Squeeze it into a ball and push it with your thumb. If it crumbles, go. If it dents or forms a ribbon, wait. Planting into wet clay smears the sides of the seed slot, and roots struggle to get out of it.</p><p>Moisture and warmth go together in spring, because wet soil warms slowly. Check both before you start, using the steps in <a href=\"/learn/soil-weather/soil-temperature-for-planting/\">soil temperature for planting</a>.</p></div>"
     }
   ],
   "faq": [

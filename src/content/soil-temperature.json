@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/soil-temperature-for-planting/",
+  "path": "/learn/soil-weather/soil-temperature-for-planting/",
   "kind": "article",
   "kw": "soil temperature",
   "title": "Soil Temperature for Planting: Chart for 27 Crops",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Soil and weather",
+      "/learn/soil-weather/"
     ],
     [
       "Soil temperature for planting",
-      "/learn/grain-prices/soil-temperature-for-planting/"
+      "/learn/soil-weather/soil-temperature-for-planting/"
     ]
   ],
   "kick": "PLANTING GUIDE",
@@ -51,7 +51,7 @@
     {
       "id": "corn",
       "title": "Soil temperature for corn and soybeans",
-      "html": "<div class=\"prose\"><p>The number that matters most is the one in the first day after planting. Seed drinks water within <a href=\"https://cropwatch.unl.edu/early-planting-using-soil-temperature-windows-corn-and-soybean/\" target=\"_blank\" rel=\"noopener\">about 24 hours</a>, and very cold water in that window can damage it. Nebraska advises planting when the soil 2 inches down is at 50°F or above, with 24 to 48 hours of rising temperatures in the forecast. After that first day, seedlings can take soil down to 35 to 40°F for a time.</p></div><div class=\"prose\"><p><a href=\"https://extension.sdstate.edu/soil-temperature-planting-spring-crops\" target=\"_blank\" rel=\"noopener\">South Dakota State</a> looks at a 3 day average because shallow soil can swing more than 15°F in 24 hours. For soybeans it gives 50°F as the point where they can sprout and 77°F as ideal, which few growers wait for.</p><p>Early planting pays only if the stand is good. Dates by state, frost risk and the cost of waiting are in <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a>. Once the crop is up, heat units take over. The <a href=\"/learn/grain-prices/growing-degree-days-calculator/\">growing degree days calculator</a> tracks them.</p></div>"
+      "html": "<div class=\"prose\"><p>The number that matters most is the one in the first day after planting. Seed drinks water within <a href=\"https://cropwatch.unl.edu/early-planting-using-soil-temperature-windows-corn-and-soybean/\" target=\"_blank\" rel=\"noopener\">about 24 hours</a>, and very cold water in that window can damage it. Nebraska advises planting when the soil 2 inches down is at 50°F or above, with 24 to 48 hours of rising temperatures in the forecast. After that first day, seedlings can take soil down to 35 to 40°F for a time.</p></div><div class=\"prose\"><p><a href=\"https://extension.sdstate.edu/soil-temperature-planting-spring-crops\" target=\"_blank\" rel=\"noopener\">South Dakota State</a> looks at a 3 day average because shallow soil can swing more than 15°F in 24 hours. For soybeans it gives 50°F as the point where they can sprout and 77°F as ideal, which few growers wait for.</p><p>Early planting pays only if the stand is good. Dates by state, frost risk and the cost of waiting are in <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a>. Once the crop is up, heat units take over. The <a href=\"/learn/soil-weather/growing-degree-days-calculator/\">growing degree days calculator</a> tracks them.</p></div>"
     },
     {
       "id": "residue",
@@ -66,12 +66,12 @@
     {
       "id": "fall",
       "title": "Fall fieldwork and the 50°F mark",
-      "html": "<div class=\"prose\"><p>The same thermometer guides fall work. Nitrogen put on warm soil turns into nitrate and can wash away before spring. <a href=\"https://mda.state.mn.us/soiltemp\" target=\"_blank\" rel=\"noopener\">Minnesota</a> tells growers to wait until the soil at 6 inches stays below 50°F before they apply <a href=\"/learn/grain-prices/anhydrous-ammonia/\">anhydrous ammonia</a> or urea, and says not to do it at all in the southeast of the state.</p><p>Other fall uses:</p></div><div class=\"prose\"><ul><li><b>Winter wheat</b> sprouts across a wide range, so planting dates are set by insects and winter hardiness more than by temperature.</li><li><b>Alfalfa</b> seeded in late summer needs about six weeks of growth before a hard freeze.</li><li><b>Garlic and bulbs</b> go in when soil at 4 inches is about 50 to 60°F.</li><li><b>Lawn weed control</b> for crabgrass is a spring job, timed to soil near 55°F.</li></ul></div>"
+      "html": "<div class=\"prose\"><p>The same thermometer guides fall work. Nitrogen put on warm soil turns into nitrate and can wash away before spring. <a href=\"https://mda.state.mn.us/soiltemp\" target=\"_blank\" rel=\"noopener\">Minnesota</a> tells growers to wait until the soil at 6 inches stays below 50°F before they apply <a href=\"/learn/farm-costs/anhydrous-ammonia/\">anhydrous ammonia</a> or urea, and says not to do it at all in the southeast of the state.</p><p>Other fall uses:</p></div><div class=\"prose\"><ul><li><b>Winter wheat</b> sprouts across a wide range, so planting dates are set by insects and winter hardiness more than by temperature.</li><li><b>Alfalfa</b> seeded in late summer needs about six weeks of growth before a hard freeze.</li><li><b>Garlic and bulbs</b> go in when soil at 4 inches is about 50 to 60°F.</li><li><b>Lawn weed control</b> for crabgrass is a spring job, timed to soil near 55°F.</li></ul></div>"
     },
     {
       "id": "mistakes",
       "title": "Common mistakes",
-      "html": "<div class=\"prose\"><ul><li>Reading once, at 3 p.m., on a sunny day. It can be 15 degrees above the next morning.</li><li>Measuring in the garden by the house, where walls and pavement warm the ground.</li><li>Going by the number and not by the ground. Soil at 55°F that is too wet still makes a bad seedbed.</li><li>Ignoring the forecast. A cold rain the day after planting does more harm than a cool day before it.</li><li>Waiting too long for a perfect number. By mid-May the cost of delay is usually larger than the risk from a cool morning.</li></ul></div><div class=\"prose\"><p>Wetness is the other half of the decision. The hand test in <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a> takes a minute at the same stop.</p></div>"
+      "html": "<div class=\"prose\"><ul><li>Reading once, at 3 p.m., on a sunny day. It can be 15 degrees above the next morning.</li><li>Measuring in the garden by the house, where walls and pavement warm the ground.</li><li>Going by the number and not by the ground. Soil at 55°F that is too wet still makes a bad seedbed.</li><li>Ignoring the forecast. A cold rain the day after planting does more harm than a cool day before it.</li><li>Waiting too long for a perfect number. By mid-May the cost of delay is usually larger than the risk from a cool morning.</li></ul></div><div class=\"prose\"><p>Wetness is the other half of the decision. The hand test in <a href=\"/learn/soil-weather/how-to-measure-soil-moisture/\">how to measure soil moisture</a> takes a minute at the same stop.</p></div>"
     }
   ],
   "faq": [

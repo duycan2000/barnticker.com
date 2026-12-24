@@ -7,7 +7,7 @@ import {
 } from "./html.js";
 import { renderHome } from "./home.js";
 import { imageSet, imageSitemap } from "./images.js";
-import { CONTENT, contentData, renderContentPath } from "./content.js";
+import { CONTENT, MOVED, contentData, renderContentPath } from "./content.js";
 import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
@@ -49,6 +49,7 @@ export async function servePage(request, env) {
     if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) {
       return Response.redirect(url.origin + path + "/" + url.search, 301);
     }
+    if (Object.hasOwn(MOVED, path)) return Response.redirect(url.origin + MOVED[path] + url.search, 301);
     let row = await env.DB.prepare("SELECT html, updated_at FROM pages WHERE path = ? AND html IS NOT NULL").bind(path).first();
     if (!row && CONTENT[path]) {
       // First request for a guide or trust page: render it once and store it.
@@ -277,7 +278,7 @@ export async function renderPages(env, changed) {
     }
     // Image sitemap from each page's stored photo list (no meta, so hubs skip it).
     const { results: rows } = await env.DB.prepare("SELECT path, meta FROM pages WHERE html IS NOT NULL AND meta IS NOT NULL").all();
-    const entries = rows.map((r) => ({ path: r.path, imgs: (JSON.parse(r.meta).imgs || []) })).filter((e) => e.imgs.length);
+    const entries = rows.filter((r) => !MOVED[r.path]).map((r) => ({ path: r.path, imgs: (JSON.parse(r.meta).imgs || []) })).filter((e) => e.imgs.length);
     await env.DB.prepare(
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
@@ -287,7 +288,7 @@ export async function renderPages(env, changed) {
     await env.DB.prepare(
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
-    ).bind(PAGE_SITEMAP, pageSitemap(all), new Date().toISOString()).run();
+    ).bind(PAGE_SITEMAP, pageSitemap(all.filter((r) => !MOVED[r.path])), new Date().toISOString()).run();
   }
   return done.length ? `rendered ${done.length}: ${done.join(", ")}${pending.n ? ` | ${pending.n} left` : ""}` : "";
 }
@@ -1307,7 +1308,7 @@ export async function renderHub(env, path, kind) {
   if (kind === "hub_astate") {
     const sl = path.split("/")[2];
     addRelated(blocks, { path, kind, state: STATES[AUCTION_STATES[sl]], slug: sl, paths: await statePaths(env, sl) });
-  } else if (kind === "hub_goat") addRelated(blocks, { path, kind, paths: new Set(), sheep: true });
+  } else if (kind !== "hub_states") addRelated(blocks, { path, kind, paths: new Set(), sheep: kind === "hub_goat" });
   const html = page({ title, desc, path, ld: [crumbsLd(cr), placeLd].filter(Boolean), body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
   return { html, meta: { kind, last: newest, imgs: hubImgs.map((i) => i.slug) } };
 }

@@ -1,0 +1,155 @@
+{
+  "path": "/learn/grain-prices/what-is-crop-insurance/",
+  "kind": "article",
+  "kw": "what is crop insurance",
+  "title": "What Is Crop Insurance? How It Works, Cost and Payouts",
+  "desc": "What is crop insurance and how does it work? Coverage levels, what it pays, what farmers pay per acre, 2026 prices for corn and soybeans, and key deadlines.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "What is crop insurance",
+      "/learn/grain-prices/what-is-crop-insurance/"
+    ]
+  ],
+  "kick": "FARM BUSINESS GUIDE",
+  "h1": "What is crop insurance?",
+  "em": "How it works, what it costs, when it pays",
+  "h1plain": "What is crop insurance? How it works, what it costs, when it pays",
+  "lede": "What is crop insurance? It is a policy that pays a farmer when the yield, or the income from the crop, falls below a guaranteed level. In the US nearly all of it comes through one federal program. Private agents sell the policies, USDA sets the rates, and taxpayers cover more than half of the premium. This page explains the main policy types with worked examples, a payment calculator and the 2026 prices.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "2026 harvest prices, 2027 rule changes",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "how",
+      "title": "What is crop insurance and how does it work?",
+      "html": "<div class=\"prose\"><p>A policy covers one crop in one county. The farm proves its normal yield with past records. The farmer then picks how much of that yield to insure, from 50 to 85 percent in steps of 5. If the harvest comes in under the insured amount, the policy pays the difference.</p></div><div class=\"prose\"><ol><li><b>Yield history.</b> The average of 4 to 10 years of records, called the actual production history or APH.</li><li><b>Coverage level.</b> At 80 percent of a 200 bushel APH, the guarantee is 160 bushels. The first 20 percent of any loss is yours, like a deductible.</li><li><b>Price.</b> USDA sets a projected price before planting and a harvest price in fall, each from a month of market averages.</li><li><b>Unit.</b> The land counted together. Insuring all your corn in a county as one “enterprise unit” costs less than insuring each field, because a good field offsets a bad one.</li><li><b>Claim.</b> Report damage quickly, let an adjuster look before you destroy the crop, and prove the final bushels.</li></ol></div><div class=\"prose\"><p>Covered causes include <a href=\"https://extension.msstate.edu/publications/crop-insurance-basics\" target=\"_blank\" rel=\"noopener\">drought, too much rain, hail, wind, frost, insects and disease</a>. Poor farming, theft and fields planted outside the allowed dates are not covered.</p></div>"
+    },
+    {
+      "id": "types",
+      "title": "What types of crop insurance are there?",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Policy</th><th>What it protects</th></tr></thead><tbody><tr><td>Yield Protection (YP)</td><td>Bushels only, valued at the projected price</td></tr><tr><td>Revenue Protection (RP)</td><td>Bushels and price. The guarantee goes up if the harvest price is higher</td></tr><tr><td>RP with Harvest Price Exclusion</td><td>Bushels and price, but the guarantee stays put. Costs less</td></tr><tr><td>Catastrophic (CAT)</td><td>Large losses only. No premium, just a fee</td></tr><tr><td>SCO and ECO</td><td>Add-ons that pay on county results, on top of a policy above</td></tr><tr><td>Crop-hail</td><td>Private, not federal. Hail damage field by field</td></tr></tbody></table></div><div class=\"prose\"><p>Most corn and soybean growers choose Revenue Protection. The reason is a drought year. Yields fall, prices climb, and a farmer who sold grain ahead has to buy bushels back at the higher price. RP pays at that higher price.</p><p>Livestock and forage have federal policies too. Rainfall Index insurance for pasture and hay pays when rain in your area is below normal, with no adjuster involved.</p></div>"
+    },
+    {
+      "id": "calculator",
+      "title": "Crop insurance payment calculator",
+      "html": "<div class=\"prose\"><p>This works out a Revenue Protection payment for one acre. The prices filled in are the 2026 ones for corn.</p></div><div class=\"calc\"><form class=\"cform\" id=\"cicalc\" action=\"#calculator\" onsubmit=\"return false\"><div><label for=\"c-aph\">YOUR APH YIELD, BU/ACRE</label><input id=\"c-aph\" name=\"c-aph\" type=\"number\" inputmode=\"decimal\" value=\"200\" min=\"0\" step=\"any\"></div><div><label for=\"c-lev\">COVERAGE LEVEL</label><select id=\"c-lev\" name=\"c-lev\"><option value=\"0.8\">80%</option><option value=\"0.85\">85%</option><option value=\"0.75\">75%</option><option value=\"0.7\">70%</option><option value=\"0.65\">65%</option><option value=\"0.6\">60%</option><option value=\"0.55\">55%</option><option value=\"0.5\">50%</option></select></div><div><label for=\"c-pp\">PROJECTED PRICE, $/BU</label><input id=\"c-pp\" name=\"c-pp\" type=\"number\" inputmode=\"decimal\" value=\"4.62\" min=\"0\" step=\"0.01\"></div><div><label for=\"c-hp\">HARVEST PRICE, $/BU</label><input id=\"c-hp\" name=\"c-hp\" type=\"number\" inputmode=\"decimal\" value=\"4.75\" min=\"0\" step=\"0.01\"></div><div class=\"full\"><label for=\"c-y\">ACTUAL YIELD, BU/ACRE</label><input id=\"c-y\" name=\"c-y\" type=\"number\" inputmode=\"decimal\" value=\"140\" min=\"0\" step=\"any\"></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">REVENUE PROTECTION · ONE ACRE</p><dl><dt>Guarantee</dt><dd id=\"c-g\">–</dd><dt>Revenue to count</dt><dd id=\"c-r\">–</dd><dt>Pays below this yield</dt><dd id=\"c-t\">–</dd><dt class=\"tot\">Payment per acre</dt><dd class=\"tot\" id=\"c-out\">–</dd></dl></div></div><div class=\"prose\"><p>With the numbers above, the guarantee is 200 × 80% × $4.75 = $760. The crop brings 140 × $4.75 = $665. The policy pays $95 an acre. It is a simple model, without quality losses, the harvest price cap or the premium you owe.</p></div>"
+    },
+    {
+      "id": "prices",
+      "title": "2026 crop insurance prices",
+      "html": "<div class=\"prose\"><p>USDA's Risk Management Agency sets these. They decide what a policy pays and are not an offer to buy grain.</p></div><div class=\"tbl\"><table><thead><tr><th>Crop</th><th>Projected, spring</th><th>Harvest, fall</th><th>Change</th></tr></thead><tbody><tr><td>Corn, 2026</td><td>$4.62</td><td>$4.75</td><td>+2.8%</td></tr><tr><td>Soybeans, 2026</td><td>$11.09</td><td>$12.63</td><td>+13.9%</td></tr></tbody></table></div><div class=\"prose\"><p><a href=\"https://farmdocdaily.illinois.edu/2026/11/2026-crop-insurance-harvest-prices-for-corn-and-soybeans.html\" target=\"_blank\" rel=\"noopener\">The University of Illinois notes</a> that harvest prices came in above projected prices for both crops in 2026, after three down years for corn and four for soybeans. That lifted RP guarantees. A price drop alone will not trigger a payment this year, so claims depend on low yields.</p><p>Its example is a farm with a 220 bushel corn guarantee yield. At 85 percent coverage it is paid below 187 bushels. With a crop of 180 bushels it gets $33.25 an acre, and with 160 bushels, $128.25.</p></div>"
+    },
+    {
+      "id": "cost",
+      "title": "How much does crop insurance cost?",
+      "html": "<div class=\"prose\"><p>It varies by county, crop, history, coverage and unit. The government pays a share, and that share went up from the 2026 crop on:</p></div><div class=\"tbl\"><table><thead><tr><th>Coverage</th><th>Subsidy, field units</th><th>Subsidy, enterprise unit</th></tr></thead><tbody><tr><td>50%</td><td>67%</td><td>80%</td></tr><tr><td>60%</td><td>69%</td><td>80%</td></tr><tr><td>70%</td><td>64%</td><td>80%</td></tr><tr><td>75%</td><td>60%</td><td>80%</td></tr><tr><td>80%</td><td>51%</td><td>71%</td></tr><tr><td>85%</td><td>41%</td><td>56%</td></tr></tbody></table></div><div class=\"prose\"><p>Those rates come from <a href=\"https://www.rma.usda.gov/policy-procedure/bulletins-memos/managers-bulletin/mgr-25-006-one-big-beautiful-bill-act-amendment\" target=\"_blank\" rel=\"noopener\">USDA’s August 2025 bulletin</a>. Field units means basic and optional units.</p><p>In McLean County, Illinois, a strong corn county, a farmer paid <a href=\"https://farmdocdaily.illinois.edu/2026/02/comparing-crop-insurance-scenarios-with-sco-and-eco-for-2026.html\" target=\"_blank\" rel=\"noopener\">$14.59 an acre for 85 percent RP on corn</a> in 2026 and nearly $7 on soybeans. In Logan County, an SCO add-on for corn cost <a href=\"https://farmdocdaily.illinois.edu/2026/02/sco-and-eco-choices-in-2026.html\" target=\"_blank\" rel=\"noopener\">$3.22 an acre</a>, down from $5.64 the year before. Expect to pay more on dryland in the western Plains, where losses are more common.</p><p>Farmers new to the business get an extra subsidy: 10 points for up to ten crop years, plus 5 points in each of the first two years, 3 in the third and 1 in the fourth.</p></div>"
+    },
+    {
+      "id": "pays",
+      "title": "How often does it pay?",
+      "html": "<div class=\"prose\"><p>More often in dry country. These are <a href=\"https://public-rma.fpac.usda.gov/ReportShare//Extranet/SOB/WeeklyReports/20260720/state2025.pdf\" target=\"_blank\" rel=\"noopener\">USDA’s 2025 crop year totals</a> as reported in July 2026. The loss ratio is the money paid out for each dollar of premium, subsidy included.</p></div><div class=\"tbl\"><table><thead><tr><th>Area</th><th>Premium</th><th>Paid to farmers</th><th>Loss ratio</th></tr></thead><tbody><tr><td>Iowa</td><td>$1.15 billion</td><td>$0.40 billion</td><td>0.35</td></tr><tr><td>Kansas</td><td>$1.11 billion</td><td>$0.40 billion</td><td>0.36</td></tr><tr><td>Illinois</td><td>$0.99 billion</td><td>$0.44 billion</td><td>0.45</td></tr><tr><td>Texas</td><td>$1.75 billion</td><td>$1.59 billion</td><td>0.91</td></tr><tr><td>United States</td><td>$16.8 billion</td><td>$11.2 billion</td><td>0.67</td></tr></tbody></table></div><div class=\"prose\"><p>Nationwide, subsidies covered $10.6 billion of that $16.8 billion, or 63 percent. In Iowa, farmers and taxpayers together paid in nearly three dollars for each one that came back. In a drought year such as 2012 it goes the other way.</p></div>"
+    },
+    {
+      "id": "planting",
+      "title": "Planting dates and prevented planting",
+      "html": "<div class=\"prose\"><p>Every county has a final planting date. In Iowa it is <a href=\"https://www.iowafarmbureau.com/Article/Crop-Insurance-Planting-Dates-Iowa\" target=\"_blank\" rel=\"noopener\">May 31 for corn and June 15 for soybeans</a>. Plant later and the guarantee drops 1 percent a day. After the late period it falls to 55 percent for corn and 60 percent for soybeans.</p><p>If wet ground keeps you from planting at all, you can claim prevented planting. It pays the same 55 or 60 percent of the guarantee and you leave the field idle. Plant too early, before April 10 for corn in Iowa, and you lose the replant payment if the stand dies.</p></div><div class=\"prose\"><p>That is why some growers hold off even when the ground is fit. See <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/soil-temperature-for-planting/\">soil temperature by crop</a>.</p></div>"
+    },
+    {
+      "id": "dates",
+      "title": "Crop insurance dates and 2027 changes",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Step</th><th>Usual date, spring crops</th></tr></thead><tbody><tr><td>Buy or change a policy</td><td>March 15 in the Corn Belt</td></tr><tr><td>Projected price set</td><td>During February</td></tr><tr><td>Report acres planted</td><td>July 15</td></tr><tr><td>Harvest price set</td><td>During October</td></tr><tr><td>Winter wheat deadline</td><td>September 30 in most states</td></tr></tbody></table></div><div class=\"prose\"><p>For 2027, <a href=\"https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html\" target=\"_blank\" rel=\"noopener\">SCO goes up to 90 percent coverage</a> from 86, and ECO will cover only the band from 90 to 95. Corn SCO premiums in Illinois are expected to move by 6 percent or so either way, and soybeans by up to 17 percent. The projected prices for 2027 will be set in February.</p><p>Dates differ in the South and for other crops. Ask an agent well before the deadline, because missing it by one day means no coverage for the year.</p></div>"
+    },
+    {
+      "id": "worth",
+      "title": "Is it worth it?",
+      "html": "<div class=\"prose\"><p>What is crop insurance worth to you? For most row crop farms with a loan, the bank decides, since lenders want it. Beyond that, ask what one bad year would do. If you would have to sell land or cows, cover more. If you could ride it out, a lower level may do.</p></div><div class=\"prose\"><ul><li>Compare 75, 80 and 85 percent. The top step costs a lot more because the subsidy falls.</li><li>Look at enterprise units first.</li><li>Keep yield records for each field. A better APH raises your guarantee for years.</li><li>Remember that a payment is based on your own average. If your APH is low, so is the safety net.</li></ul></div><div class=\"prose\"><p>To set a realistic yield, compare your fields with <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">the state corn averages</a>. For what grain brings today, see <a href=\"/grain-prices/\">cash grain prices</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What is crop insurance in simple terms?",
+      "It is a safety net. A farmer pays a premium, and the policy pays out if weather, pests or a price drop cut the crop’s yield or income below the guarantee."
+    ],
+    [
+      "What is crop insurance paid by, farmers or taxpayers?",
+      "Farmers and the federal government share the premium. In 2025 the government paid about 63 percent. It also pays the companies to run the program."
+    ],
+    [
+      "Is crop insurance mandatory?",
+      "No, but lenders often require it, and some farm programs and disaster aid are tied to having it."
+    ],
+    [
+      "What is the difference between crop insurance and crop-hail insurance?",
+      "Federal crop insurance covers nearly all natural causes and must be bought before a deadline. Crop-hail is private, covers hail and sometimes fire or wind, and can be bought during the season."
+    ],
+    [
+      "Who sells crop insurance?",
+      "Private agents working for companies approved by USDA. The Risk Management Agency has an agent finder on its website. Rates are the same with every agent."
+    ]
+  ],
+  "faqTitle": "Questions about crop insurance",
+  "sources": [
+    {
+      "name": "Mississippi State Extension P4102, Crop Insurance Basics",
+      "url": "https://extension.msstate.edu/publications/crop-insurance-basics",
+      "note": "policy types, causes of loss, units"
+    },
+    {
+      "name": "farmdoc daily, 2026 harvest prices",
+      "url": "https://farmdocdaily.illinois.edu/2026/11/2026-crop-insurance-harvest-prices-for-corn-and-soybeans.html",
+      "note": "projected and harvest prices, payment examples"
+    },
+    {
+      "name": "USDA RMA, Manager’s Bulletin 25-006",
+      "url": "https://www.rma.usda.gov/policy-procedure/bulletins-memos/managers-bulletin/mgr-25-006-one-big-beautiful-bill-act-amendment",
+      "note": "subsidy rates and beginning farmer benefits"
+    },
+    {
+      "name": "farmdoc daily, SCO changes in 2027",
+      "url": "https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html",
+      "note": "new coverage bands"
+    },
+    {
+      "name": "farmdoc daily, comparing scenarios for 2026",
+      "url": "https://farmdocdaily.illinois.edu/2026/02/comparing-crop-insurance-scenarios-with-sco-and-eco-for-2026.html",
+      "note": "McLean County premiums"
+    },
+    {
+      "name": "farmdoc daily, SCO and ECO choices",
+      "url": "https://farmdocdaily.illinois.edu/2026/02/sco-and-eco-choices-in-2026.html",
+      "note": "Logan County add-on premiums"
+    },
+    {
+      "name": "USDA RMA, Summary of Business 2025",
+      "url": "https://public-rma.fpac.usda.gov/ReportShare//Extranet/SOB/WeeklyReports/20260720/state2025.pdf",
+      "note": "premiums and indemnities by state"
+    },
+    {
+      "name": "Iowa Farm Bureau, planting dates",
+      "url": "https://www.iowafarmbureau.com/Article/Crop-Insurance-Planting-Dates-Iowa",
+      "note": "deadlines in Iowa"
+    }
+  ],
+  "images": [
+    "hail-damage-corn-leaf",
+    "farmer-checking-hail-corn",
+    "corn-plant-flooded-river"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

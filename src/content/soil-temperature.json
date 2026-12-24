@@ -1,0 +1,155 @@
+{
+  "path": "/learn/grain-prices/soil-temperature-for-planting/",
+  "kind": "article",
+  "kw": "soil temperature",
+  "title": "Soil Temperature for Planting: Chart for 27 Crops",
+  "desc": "Soil temperature chart for planting corn, soybeans, wheat, alfalfa and garden crops, plus how to measure it and why it differs from air temperature.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Soil temperature for planting",
+      "/learn/grain-prices/soil-temperature-for-planting/"
+    ]
+  ],
+  "kick": "PLANTING GUIDE",
+  "h1": "Soil temperature for planting",
+  "em": "chart by crop, and how to measure it",
+  "h1plain": "Soil temperature for planting chart by crop, and how to measure it",
+  "lede": "Soil temperature tells you when seed will grow, far better than the calendar or the air temperature does. Corn needs about 50 to 55°F at planting depth, soybeans 55 to 60°F, and spring wheat only 37°F. Measure in the morning at the depth you plant, for three days running. The chart below covers 27 crops, followed by the steps, the differences from air temperature and the mistakes that cost stands.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Crop minimums from Nebraska Extension",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "chart",
+      "title": "Soil temperature chart by crop",
+      "html": "<div class=\"prose\"><p>These are the lowest temperatures at which planting makes sense, from <a href=\"https://extensionpubs.unl.edu/publication/g2122/na/html/view\" target=\"_blank\" rel=\"noopener\">Nebraska Extension</a>. They are averages over several days, not one warm afternoon.</p></div><div class=\"tbl\"><table><thead><tr><th>Field crop</th><th>Minimum soil temperature</th></tr></thead><tbody><tr><td>Spring wheat</td><td>37°F</td></tr><tr><td>Spring barley</td><td>40°F</td></tr><tr><td>Rye</td><td>41°F</td></tr><tr><td>Oats</td><td>43°F</td></tr><tr><td>Alfalfa</td><td>45°F</td></tr><tr><td>Spring canola</td><td>50°F</td></tr><tr><td>Sugarbeets</td><td>50°F</td></tr><tr><td>Field corn</td><td>55°F</td></tr><tr><td>Soybeans</td><td>59°F</td></tr><tr><td>Sunflowers</td><td>60°F</td></tr><tr><td>Millet</td><td>60°F</td></tr><tr><td>Sorghum</td><td>65°F</td></tr><tr><td>Dry beans</td><td>70°F</td></tr></tbody></table></div><div class=\"tbl\"><table><thead><tr><th>Garden crop</th><th>Minimum</th></tr></thead><tbody><tr><td>Spinach</td><td>38°F</td></tr><tr><td>Radishes</td><td>40°F</td></tr><tr><td>Lettuce, onions</td><td>41°F</td></tr><tr><td>Peas</td><td>42°F</td></tr><tr><td>Potatoes, cabbage</td><td>45°F</td></tr><tr><td>Carrots</td><td>46°F</td></tr><tr><td>Sweet corn</td><td>55°F</td></tr><tr><td>Peppers, snap beans, tomatoes</td><td>57°F</td></tr><tr><td>Cucumbers</td><td>58°F</td></tr><tr><td>Pumpkins</td><td>60°F</td></tr></tbody></table></div><div class=\"prose\"><p>Other states use slightly different numbers. <a href=\"https://www.riley.k-state.edu/crops-livestock/soils-and-crops/cropplantingtemps/index.html\" target=\"_blank\" rel=\"noopener\">Kansas State</a> lists 50°F for corn, 55 to 60°F for soybeans, 65 to 70°F for grain sorghum and cotton, and 50 to 60°F for sunflowers. The gap reflects how much risk you accept. Corn can sprout at 50°F, but it comes up slowly. At 55°F it comes up faster and more evenly.</p></div>"
+    },
+    {
+      "id": "measure",
+      "title": "How to measure soil temperature",
+      "html": "<div class=\"prose\"><ol><li>Get a probe thermometer. A metal dial or digital food thermometer works if the stem is 4 inches or longer. Check it in ice water first. It should read 32°F.</li><li>Pick two or three spots that look like most of the field. Include the coldest one, such as a north slope or a wet corner.</li><li>In hard ground, make a pilot hole with a screwdriver so the stem does not bend.</li><li>Push the tip to planting depth, about 2 inches for corn. For weather station figures and fertilizer decisions, use 4 inches.</li><li>Shade the top from the sun and wait until the number stops moving.</li><li>Repeat at the same time for three days and take the average.</li></ol></div><div class=\"prose\"><p><b>What time of day?</b> Soil is coolest around <a href=\"https://ask.extension.org/kb/faq.php?id=897951\" target=\"_blank\" rel=\"noopener\">6 to 8 in the morning</a>, and warmest in mid to late afternoon. A morning reading is the safe one. If it is already above the minimum, the whole day is. Kansas State suggests 10 a.m. to noon, which lands closer to the daily average. Either works if you stay with it.</p></div>"
+    },
+    {
+      "id": "air",
+      "title": "Soil temperature vs. air temperature",
+      "html": "<div class=\"prose\"><p>Air can jump 30 degrees in an afternoon. Soil follows later and moves less, and the deeper you go the slower it moves. So a 75°F day in early April does not mean warm ground.</p><p>The top few inches still swing more than most people think. In one Indiana spring, <a href=\"https://www.farmprogress.com/corn/all-you-ever-wanted-to-know-about-soil-temperature\" target=\"_blank\" rel=\"noopener\">Purdue recorded</a> 59°F in the afternoon and 42°F the next morning, 4 inches down in bare soil. That is a 17 degree drop overnight. At 40 inches there is almost no change between day and night.</p></div><div class=\"tbl\"><table><thead><tr><th>Factor</th><th>What it does</th></tr></thead><tbody><tr><td>Sun on bare, dark soil</td><td>Warms it above the air by afternoon</td></tr><tr><td>Crop residue</td><td>Keeps it cooler in spring</td></tr><tr><td>Wet soil</td><td>Warms slowly, since water takes more heat</td></tr><tr><td>Sandy soil</td><td>Warms fast and cools fast</td></tr><tr><td>South slope</td><td>Ahead of a north slope by days</td></tr><tr><td>Snow cover</td><td>Holds it near 32°F in a cold snap</td></tr></tbody></table></div><div class=\"prose\"><p>Some gardeners average the day's high and low air temperature as a stand-in for soil. Over a week it gets you near. For the day you plant, use a thermometer.</p></div>"
+    },
+    {
+      "id": "corn",
+      "title": "Soil temperature for corn and soybeans",
+      "html": "<div class=\"prose\"><p>The number that matters most is the one in the first day after planting. Seed drinks water within <a href=\"https://cropwatch.unl.edu/early-planting-using-soil-temperature-windows-corn-and-soybean/\" target=\"_blank\" rel=\"noopener\">about 24 hours</a>, and very cold water in that window can damage it. Nebraska advises planting when the soil 2 inches down is at 50°F or above, with 24 to 48 hours of rising temperatures in the forecast. After that first day, seedlings can take soil down to 35 to 40°F for a time.</p></div><div class=\"prose\"><p><a href=\"https://extension.sdstate.edu/soil-temperature-planting-spring-crops\" target=\"_blank\" rel=\"noopener\">South Dakota State</a> looks at a 3 day average because shallow soil can swing more than 15°F in 24 hours. For soybeans it gives 50°F as the point where they can sprout and 77°F as ideal, which few growers wait for.</p><p>Early planting pays only if the stand is good. Dates by state, frost risk and the cost of waiting are in <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a>. Once the crop is up, heat units take over. The <a href=\"/learn/grain-prices/growing-degree-days-calculator/\">growing degree days calculator</a> tracks them.</p></div>"
+    },
+    {
+      "id": "residue",
+      "title": "Bare ground, no-till and the 60°F rule",
+      "html": "<div class=\"prose\"><p>Station readings are normally taken <a href=\"https://cropwatch.unl.edu/2016/qa-how-are-soil-temperatures-recorded\" target=\"_blank\" rel=\"noopener\">4 inches below bare soil</a>. If your field is covered in stalks, it is colder than the map says. Nebraska's advice for one-day readings is to wait for 60°F on the map, not 50°F, when you plant into residue. Weekly averages should be above 50°F.</p><p>Row cleaners help. They brush residue off a strip a few inches wide, and that strip warms faster while the rest of the field stays covered. Drainage helps even more, because dry soil warms first.</p></div>"
+    },
+    {
+      "id": "dates",
+      "title": "When does soil reach 50°F?",
+      "html": "<div class=\"prose\"><p>It depends on latitude, the year and the soil. As a rough guide for bare ground at 4 inches:</p></div><div class=\"tbl\"><table><thead><tr><th>Area</th><th>Usual time</th></tr></thead><tbody><tr><td>Texas, Gulf Coast</td><td>February to early March</td></tr><tr><td>Mid-South, southern Plains</td><td>Mid-March to early April</td></tr><tr><td>Central Corn Belt</td><td>Mid to late April</td></tr><tr><td>Northern Corn Belt, Dakotas</td><td>Late April to mid-May</td></tr></tbody></table></div><div class=\"prose\"><p>Those windows are our own summary, so use them only for planning. Nebraska maps its own state from ten years of data, and <a href=\"https://cropwatch.unl.edu/soil-temperature-guide-planting-agronomic-crops-nebraska\" target=\"_blank\" rel=\"noopener\">much of it reaches 55°F in the first three weeks of April</a>. Look up today's figure on your state's mesonet or climate office site. Most land-grant universities run one, with hourly readings at 2 or 4 inches, and it is free.</p></div>"
+    },
+    {
+      "id": "fall",
+      "title": "Fall fieldwork and the 50°F mark",
+      "html": "<div class=\"prose\"><p>The same thermometer guides fall work. Nitrogen put on warm soil turns into nitrate and can wash away before spring. <a href=\"https://mda.state.mn.us/soiltemp\" target=\"_blank\" rel=\"noopener\">Minnesota</a> tells growers to wait until the soil at 6 inches stays below 50°F before they apply <a href=\"/learn/grain-prices/anhydrous-ammonia/\">anhydrous ammonia</a> or urea, and says not to do it at all in the southeast of the state.</p><p>Other fall uses:</p></div><div class=\"prose\"><ul><li><b>Winter wheat</b> sprouts across a wide range, so planting dates are set by insects and winter hardiness more than by temperature.</li><li><b>Alfalfa</b> seeded in late summer needs about six weeks of growth before a hard freeze.</li><li><b>Garlic and bulbs</b> go in when soil at 4 inches is about 50 to 60°F.</li><li><b>Lawn weed control</b> for crabgrass is a spring job, timed to soil near 55°F.</li></ul></div>"
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes",
+      "html": "<div class=\"prose\"><ul><li>Reading once, at 3 p.m., on a sunny day. It can be 15 degrees above the next morning.</li><li>Measuring in the garden by the house, where walls and pavement warm the ground.</li><li>Going by the number and not by the ground. Soil at 55°F that is too wet still makes a bad seedbed.</li><li>Ignoring the forecast. A cold rain the day after planting does more harm than a cool day before it.</li><li>Waiting too long for a perfect number. By mid-May the cost of delay is usually larger than the risk from a cool morning.</li></ul></div><div class=\"prose\"><p>Wetness is the other half of the decision. The hand test in <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a> takes a minute at the same stop.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What soil temperature is too cold for planting corn?",
+      "Below 50°F at planting depth, above all if colder weather is on the way. Seed that takes in very cold water in the first day can fail to come up."
+    ],
+    [
+      "At what depth do you measure?",
+      "Weather networks mostly use 4 inches, and some use 2 or 6. For planting, measure at seed depth."
+    ],
+    [
+      "Is soil as warm as the air?",
+      "No. Soil lags behind and swings less. In spring it is often cooler than the afternoon air and warmer than the night air."
+    ],
+    [
+      "How long does it take soil to warm up?",
+      "The top 2 inches respond within a day to sun. At 4 inches, a steady warm spell of several days is usually needed. Wet soil takes longer."
+    ],
+    [
+      "Can I use a meat thermometer to check soil temperature?",
+      "Yes, if it reads down to 32°F and the stem is long enough. Keep it for soil from then on."
+    ]
+  ],
+  "faqTitle": "Questions about soil temperature",
+  "sources": [
+    {
+      "name": "Nebraska Extension G2122",
+      "url": "https://extensionpubs.unl.edu/publication/g2122/na/html/view",
+      "note": "minimum planting temperatures by crop"
+    },
+    {
+      "name": "Kansas State Extension, Riley County",
+      "url": "https://www.riley.k-state.edu/crops-livestock/soils-and-crops/cropplantingtemps/index.html",
+      "note": "planting temperatures and time of day"
+    },
+    {
+      "name": "South Dakota State University Extension",
+      "url": "https://extension.sdstate.edu/soil-temperature-planting-spring-crops",
+      "note": "3 day average, wheat, corn and soybeans"
+    },
+    {
+      "name": "Nebraska CropWatch, planting windows",
+      "url": "https://cropwatch.unl.edu/early-planting-using-soil-temperature-windows-corn-and-soybean/",
+      "note": "the first 24 hours after planting"
+    },
+    {
+      "name": "Nebraska CropWatch, how soil temperatures are recorded",
+      "url": "https://cropwatch.unl.edu/2016/qa-how-are-soil-temperatures-recorded",
+      "note": "bare soil and residue"
+    },
+    {
+      "name": "Nebraska CropWatch, planting guide",
+      "url": "https://cropwatch.unl.edu/soil-temperature-guide-planting-agronomic-crops-nebraska",
+      "note": "dates when soil warms"
+    },
+    {
+      "name": "Farm Progress, with Purdue agronomists",
+      "url": "https://www.farmprogress.com/corn/all-you-ever-wanted-to-know-about-soil-temperature",
+      "note": "daily swings and depth"
+    },
+    {
+      "name": "Minnesota Department of Agriculture",
+      "url": "https://mda.state.mn.us/soiltemp",
+      "note": "fall nitrogen and 50°F"
+    },
+    {
+      "name": "Ask Extension",
+      "url": "https://ask.extension.org/kb/faq.php?id=897951",
+      "note": "how to use a thermometer"
+    }
+  ],
+  "images": [
+    "soil-thermometer-dial",
+    "soil-temperature-probe",
+    "corn-planter-in-field"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

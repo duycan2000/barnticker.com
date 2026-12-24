@@ -1,0 +1,135 @@
+{
+  "path": "/learn/grain-prices/types-of-soil/",
+  "kind": "article",
+  "kw": "types of soil",
+  "title": "Types of Soil: Texture, the 12 Orders and Best for Farming",
+  "desc": "Different types of soil explained for farm ground: sand, silt, clay and loam, the 12 US soil orders, which holds the most water and which suits crops.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Types of soil",
+      "/learn/grain-prices/types-of-soil/"
+    ]
+  ],
+  "kick": "SOIL GUIDE",
+  "h1": "Types of soil",
+  "em": "texture, orders and what grows best",
+  "h1plain": "Types of soil texture, orders and what grows best",
+  "lede": "The main types of soil are sand, silt, clay and loam, which is a mix of the three. Farmers sort soil by that texture because it decides how much water a field holds and how early it can be worked. Soil scientists use a second system with 12 orders, based on how the soil formed. Here is how both work, how to test your own ground, and which soils grow the best crops.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Soil order figures from the University of Idaho",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "What are the main types of soil?",
+      "html": "<div class=\"prose\"><p>Soil is made of mineral particles in three sizes. The names say nothing about color or richness, only size. <a href=\"https://extension.colostate.edu/resource/estimating-soil-texture-sandy-loamy-or-clayey/\" target=\"_blank\" rel=\"noopener\">Colorado State University Extension</a> gives these limits:</p></div><div class=\"tbl\"><table><thead><tr><th>Particle</th><th>Size</th><th>How it feels wet</th></tr></thead><tbody><tr><td>Sand</td><td>0.05 to 2.0 mm</td><td>Gritty, falls apart</td></tr><tr><td>Silt</td><td>0.002 to 0.05 mm</td><td>Smooth like flour, not sticky</td></tr><tr><td>Clay</td><td>Under 0.002 mm</td><td>Sticky, rolls into a ribbon</td></tr></tbody></table></div><div class=\"prose\"><p>Hardly any field is all one size. A soil gets its name from the blend, and USDA recognizes 12 blends, called textural classes. Loam sits in the middle of the chart. It has enough sand to drain, enough silt to hold water plants can use, and enough clay to hold nutrients.</p><p>Clay has more pull than its share suggests. Colorado State says about 20 percent clay is enough to make a soil act clayey, while it takes roughly 45 to 60 percent sand before a soil acts sandy. That is why a “clay loam” can be only about a third clay and still stick to your boots.</p></div>"
+    },
+    {
+      "id": "compare",
+      "title": "Different types of soil compared",
+      "html": "<div class=\"prose\"><p>The same rain, planter and fertilizer give different results on different ground. This is what each type is like to farm.</p></div><div class=\"prose\"><ul><li><b>Sandy soil.</b> Drains fast, warms early in spring and is easy to work. It dries out within days and lets nitrogen wash down. It suits peanuts, potatoes, melons and irrigated corn.</li><li><b>Silty soil.</b> Holds a lot of water and is easy to till, but the surface can seal into a crust after hard rain and it washes away on slopes.</li><li><b>Clay soil.</b> Holds nutrients well and stays wet late. Work it wet and it turns to clods, and in a dry summer it cracks. Rice growers like it because water stays on top.</li><li><b>Loam.</b> The easiest to manage and the most forgiving in a dry spell. Most top corn and soybean ground is silt loam or silty clay loam.</li><li><b>Peat and muck.</b> These are organic soils from old wetlands, with more than 20 percent organic matter. Drained, they grow vegetables and sod, though they slowly sink.</li></ul></div>"
+    },
+    {
+      "id": "water",
+      "title": "Which type of soil holds the most water?",
+      "html": "<div class=\"prose\"><p>Clay holds the most water in total, but plants cannot pull all of it out. Silt loam holds the most water that a crop can use. <a href=\"https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water\" target=\"_blank\" rel=\"noopener\">University of Wisconsin Extension</a> lists the usable water in each foot of depth:</p></div><div class=\"tbl\"><table><thead><tr><th>Soil texture</th><th>Usable water, inches per foot</th></tr></thead><tbody><tr><td>Silt loam</td><td>2.00 to 2.50</td></tr><tr><td>Fine sandy loam</td><td>1.40 to 2.00</td></tr><tr><td>Loam</td><td>1.95</td></tr><tr><td>Silty clay loam</td><td>1.80 to 2.00</td></tr><tr><td>Silty clay</td><td>1.50 to 1.70</td></tr><tr><td>Clay</td><td>1.20 to 1.50</td></tr><tr><td>Sandy loam</td><td>1.20 to 1.40</td></tr><tr><td>Loamy sand</td><td>1.10</td></tr><tr><td>Fine sand</td><td>0.75 to 1.00</td></tr><tr><td>Coarse sand</td><td>0.25 to 0.75</td></tr></tbody></table></div><div class=\"prose\"><p>Think about corn with roots 3 feet down. On silt loam it can draw on 6 to 7.5 inches of stored water. On coarse sand it has about 2 inches at best. Corn in July uses around 1.6 inches a week, so the sand field is in trouble in little more than a week without rain, and the silt loam can go about a month.</p><p>Speed matters too. Coarse sand can take in up to 10 inches of water an hour, and clay less than 0.05 inch. That is why a storm runs off heavy ground and soaks into light ground. To check what your own field holds today, see <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
+    },
+    {
+      "id": "orders",
+      "title": "The 12 soil orders in the United States",
+      "html": "<div class=\"prose\"><p>Texture describes the top few inches. The 12 orders describe the whole profile, from the surface to several feet down, and how it formed. The <a href=\"https://www.uidaho.edu/agricultural-life-sciences/soil-orders\" target=\"_blank\" rel=\"noopener\">University of Idaho</a> keeps a guide to each one. Shares are of all US land, farmed or not.</p></div><div class=\"tbl\"><table><thead><tr><th>Order</th><th>Share of US land</th><th>What it is</th></tr></thead><tbody><tr><td>Mollisols</td><td>21.5%</td><td>Dark prairie soil, the heart of US grain country</td></tr><tr><td>Alfisols</td><td>13.9%</td><td>Fertile soil formed mostly under forest</td></tr><tr><td>Entisols</td><td>12.3%</td><td>Young soil, on river bottoms and steep ground</td></tr><tr><td>Inceptisols</td><td>9.7%</td><td>Fairly young, common in mountains</td></tr><tr><td>Ultisols</td><td>9.2%</td><td>Old, acid soil, needs lime and fertilizer</td></tr><tr><td>Gelisols</td><td>8.7%</td><td>Frozen ground in Alaska</td></tr><tr><td>Aridisols</td><td>8.3%</td><td>Desert soil, farmed only with irrigation</td></tr><tr><td>Spodosols</td><td>3.5%</td><td>Acid and infertile, under conifer forest</td></tr><tr><td>Vertisols</td><td>2.0%</td><td>Clay that shrinks and swells, mostly in Texas</td></tr><tr><td>Andisols</td><td>1.7%</td><td>Volcanic ash, Pacific Northwest</td></tr><tr><td>Histosols</td><td>1.6%</td><td>Peat and muck</td></tr><tr><td>Oxisols</td><td>0.02%</td><td>Deeply weathered, only in Hawaii</td></tr></tbody></table></div><div class=\"prose\"><p>The rest is mostly bare rock, water and built-up land. Two orders do most of the work on US grain farms. Mollisols and Alfisols together cover about 35 percent of the country.</p></div>"
+    },
+    {
+      "id": "best",
+      "title": "Best type of soil for farming",
+      "html": "<div class=\"prose\"><p>For most crops the best type of soil for farming is a deep, well-drained loam or silt loam with plenty of organic matter. In the orders, that usually means a Mollisol. USDA says <a href=\"https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soil/mollisols\" target=\"_blank\" rel=\"noopener\">Mollisols are used mainly as cropland</a>, with corn and soybeans in the wetter areas and small grains and sorghum in the drier ones.</p><p>Grass roots built them. Over thousands of years prairie plants grew, died and left dark organic matter a foot or more deep. Illinois rates its soils on one scale, and the <a href=\"https://extension.illinois.edu/sites/default/files/2023-03/bulletin811all.pdf\" target=\"_blank\" rel=\"noopener\">top score of 147</a> goes to Muscatune silt loam, a prairie soil, with 180 bushels of corn and 57 bushels of soybeans per acre under top management. Those yields were set years ago and good farms now beat them, but the ranking still holds.</p></div><div class=\"prose\"><p>Not every crop wants the same thing. Match the crop to the ground you have:</p></div><div class=\"tbl\"><table><thead><tr><th>Crop</th><th>Ground that suits it</th><th>Normal pH range</th></tr></thead><tbody><tr><td>Corn</td><td>Deep silt loam, drained</td><td>5.8 to 7.0</td></tr><tr><td>Soybeans</td><td>Loam to clay loam</td><td>6.5 to 7.5</td></tr><tr><td>Wheat</td><td>Loam to clay loam</td><td>6.3 to 7.0</td></tr><tr><td>Alfalfa</td><td>Deep and well drained, never wet feet</td><td>6.5 to 7.5</td></tr></tbody></table></div><div class=\"prose\"><p>The pH figures are <a href=\"https://nrcca.cals.cornell.edu/crop/CA1/CA0102.php\" target=\"_blank\" rel=\"noopener\">Cornell University’s ranges for New York</a>. Local advice can differ a little, so ask your county extension office for the target in your state.</p></div>"
+    },
+    {
+      "id": "test",
+      "title": "How to tell what type of soil you have",
+      "html": "<div class=\"prose\"><p>You can get close at home in two ways. Both come from Colorado State University.</p></div><div class=\"prose\"><p><b>The ribbon test</b> takes a minute. Wet a small handful until it feels like putty. Squeeze it between thumb and finger so a flat ribbon grows over the finger until it breaks.</p><ul><li>Under 1 inch and gritty: sandy soil.</li><li>Under 1 inch and smooth: high in silt.</li><li>1 to 2 inches: a loam with some clay, such as clay loam.</li><li>Over 2 inches: clay.</li></ul></div><div class=\"prose\"><p><b>The jar test</b> gives percentages.</p><ol><li>Dry the soil, crush it, and take out stones and roots.</li><li>Fill a tall jar one quarter full, then add water to the three-quarter mark and a teaspoon of powdered dishwasher detergent.</li><li>Shake hard for 10 to 15 minutes and set it down.</li><li>Mark the layer after 1 minute. That is sand. Mark again after 2 hours for silt. The clay settles in one to three days, sometimes longer.</li><li>Divide each layer by the total depth to get its percentage, and look it up on the USDA texture triangle.</li></ol></div><div class=\"prose\"><p>Before buying or renting land, look it up in the free <a href=\"https://websoilsurvey.nrcs.usda.gov/app/\" target=\"_blank\" rel=\"noopener\">USDA Web Soil Survey</a>. Draw a box around the field and it lists every mapped soil, its slope, drainage and expected yields. Dig a few holes anyway, because the map was not drawn at the scale of one field.</p></div>"
+    },
+    {
+      "id": "improve",
+      "title": "Can you change your soil type?",
+      "html": "<div class=\"prose\"><p>Not the texture. An acre of topsoil 6 to 7 inches deep weighs about 2 million pounds, so hauling in enough sand to change it makes no sense on a farm. Adding sand to clay in a garden often makes it harder, not looser.</p></div><div class=\"prose\"><p>What you can change is how the soil behaves:</p><ul><li><b>Organic matter.</b> Manure, cover crops and crop residue help sand hold water and help clay crumble. Wisconsin cites a study in which silt loam with 4 percent organic matter held more than twice the water of one with 1 percent.</li><li><b>Drainage.</b> Tile lines turn wet clay loam into some of the best corn ground there is.</li><li><b>pH.</b> Lime brings acid soils into range. A soil test tells you how much.</li><li><b>Staying off it wet.</b> One pass with a loaded grain cart on wet clay can pack it for years.</li></ul></div><div class=\"prose\"><p>Soil is also a large part of what land sells for. The gap between states shows up in our table of <a href=\"/learn/grain-prices/farmland-prices-per-acre/\">farmland prices per acre</a>. For what good ground produces, see <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "What are the 4 types of soil?",
+      "Sand, silt, clay and loam. Loam is a blend of the other three. Some lists add peat, chalk or gravel to make six."
+    ],
+    [
+      "What are the 12 types of soil?",
+      "The 12 soil orders are Mollisols, Alfisols, Entisols, Inceptisols, Ultisols, Gelisols, Aridisols, Spodosols, Vertisols, Andisols, Histosols and Oxisols. The number 12 can also mean the USDA texture classes, from sand to clay."
+    ],
+    [
+      "Which type of soil is best for plant growth?",
+      "Loam or silt loam with good organic matter and drainage. It holds water without staying soggy and is easy for roots to push through."
+    ],
+    [
+      "Which soil holds the least water?",
+      "Coarse sand. It keeps only 0.25 to 0.75 inch of usable water in each foot of depth."
+    ],
+    [
+      "What type of soil does corn grow best in?",
+      "Deep, well-drained silt loam with a pH of about 5.8 to 7.0. The prairie soils of Iowa and Illinois are the classic example."
+    ]
+  ],
+  "faqTitle": "Questions about types of soil",
+  "sources": [
+    {
+      "name": "University of Idaho, The Twelve Soil Orders",
+      "url": "https://www.uidaho.edu/agricultural-life-sciences/soil-orders",
+      "note": "what each order is and its share of US land"
+    },
+    {
+      "name": "University of Wisconsin Extension, soil texture and water",
+      "url": "https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water",
+      "note": "usable water and infiltration by texture"
+    },
+    {
+      "name": "Colorado State University Extension, estimating soil texture",
+      "url": "https://extension.colostate.edu/resource/estimating-soil-texture-sandy-loamy-or-clayey/",
+      "note": "particle sizes, ribbon test and jar test"
+    },
+    {
+      "name": "USDA NRCS, Mollisols",
+      "url": "https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soil/mollisols",
+      "note": "where they are found and what they grow"
+    },
+    {
+      "name": "University of Illinois, Bulletin 811",
+      "url": "https://extension.illinois.edu/sites/default/files/2023-03/bulletin811all.pdf",
+      "note": "soil productivity ratings and yields"
+    },
+    {
+      "name": "Cornell University, crop adaptation",
+      "url": "https://nrcca.cals.cornell.edu/crop/CA1/CA0102.php",
+      "note": "pH ranges by crop"
+    }
+  ],
+  "images": [
+    "soil-in-hands",
+    "soil-profile-pit",
+    "soil-profile-scobey"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

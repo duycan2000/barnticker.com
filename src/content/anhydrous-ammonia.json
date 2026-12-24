@@ -1,0 +1,149 @@
+{
+  "path": "/learn/grain-prices/anhydrous-ammonia/",
+  "kind": "article",
+  "kw": "anhydrous ammonia",
+  "title": "Anhydrous Ammonia: What It Is, Uses, Price and Safety",
+  "desc": "What is anhydrous ammonia? Why farmers use it, what it costs per pound of nitrogen, when to apply it, if it is flammable, and what to do if someone is exposed.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Grain prices",
+      "/learn/grain-prices/"
+    ],
+    [
+      "Anhydrous ammonia",
+      "/learn/grain-prices/anhydrous-ammonia/"
+    ]
+  ],
+  "kick": "FERTILIZER GUIDE",
+  "h1": "Anhydrous ammonia",
+  "em": "what it is, why farmers use it, and how to stay safe",
+  "h1plain": "Anhydrous ammonia what it is, why farmers use it, and how to stay safe",
+  "lede": "Anhydrous ammonia is ammonia with no water in it. It is 82 percent nitrogen, the strongest nitrogen fertilizer sold, and often the cheapest per pound of nitrogen. Farmers inject it into the soil, mainly for corn. It is stored as a liquid under pressure and turns to gas when it escapes, which is also why it can burn skin, eyes and lungs in seconds.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "Prices for the week of Dec 7, 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "what",
+      "title": "What is anhydrous ammonia?",
+      "html": "<div class=\"prose\"><p>“Anhydrous” means “without water.” The chemical is NH3, one nitrogen atom and three hydrogen atoms. Household ammonia is the same thing with a lot of water added. The farm product has none, so it grabs moisture wherever it finds it. In soil that is useful. On a person it is dangerous.</p></div><div class=\"tbl\"><table><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody><tr><td>Nitrogen content</td><td>82% (sold as 82-0-0)</td></tr><tr><td>Boiling point</td><td>-28°F</td></tr><tr><td>Weight</td><td>5.15 lb per gallon, water is 8.33</td></tr><tr><td>Nitrogen per gallon</td><td>About 4.2 lb</td></tr><tr><td>Expansion</td><td>1 gallon of liquid makes about 850 gallons of gas</td></tr><tr><td>Pressure in the tank at 40°F</td><td>58 psi</td></tr><tr><td>Pressure in the tank at 100°F</td><td>197 psi</td></tr><tr><td>Color and smell</td><td>No color, sharp smell</td></tr></tbody></table></div><div class=\"prose\"><p>The figures come from the <a href=\"https://www.mda.state.mn.us/physical-chemical-properties-anhydrous-ammonia\" target=\"_blank\" rel=\"noopener\">Minnesota Department of Agriculture</a>. Because it boils at 28 below zero, it wants to be a gas in any normal weather. Only the pressure of a steel tank keeps it liquid. That is what the white nurse tanks behind pickups in spring and fall are for.</p></div>"
+    },
+    {
+      "id": "used",
+      "title": "What is anhydrous ammonia used for?",
+      "html": "<div class=\"prose\"><p>Fertilizer is the main use by far. The US Geological Survey estimates that <a href=\"https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf\" target=\"_blank\" rel=\"noopener\">88 percent of the ammonia made in the US</a> in 2025 went to fertilizer. Some goes on the field as it is. The rest is turned into urea, UAN liquid, ammonium nitrate and the ammonium phosphates DAP and MAP.</p><p>Other uses you may come across:</p></div><div class=\"prose\"><ul><li><b>Refrigeration.</b> Meat plants, dairies, ice rinks and cold stores use it as a coolant.</li><li><b>Industry.</b> It goes into plastics, fibers, explosives and cleaning products.</li><li><b>Clean air equipment.</b> Power plants spray it into exhaust to cut nitrogen oxides.</li></ul></div><div class=\"prose\"><p>On the farm nearly all of it goes on corn, which needs far more nitrogen than soybeans or alfalfa. See <a href=\"/learn/grain-prices/what-is-fertilizer-made-of/\">what fertilizer is made of</a> for how the gas is produced.</p></div>"
+    },
+    {
+      "id": "why",
+      "title": "Why farmers use anhydrous ammonia",
+      "html": "<div class=\"prose\"><p>The short answer is price. Compare fertilizers by the pound of nitrogen, not by the ton. DTN's survey of retailers for December 7 to 11, 2026 shows the difference.</p></div><div class=\"tbl\"><table><thead><tr><th>Fertilizer</th><th>Per lb of nitrogen</th><th>Per ton</th></tr></thead><tbody><tr><td>Anhydrous ammonia</td><td>$0.62</td><td>$1,013</td></tr><tr><td>Urea</td><td>$0.69</td><td>$637</td></tr><tr><td>UAN32</td><td>$0.76</td><td>$486</td></tr><tr><td>UAN28</td><td>$0.77</td><td>$431</td></tr></tbody></table></div><div class=\"prose\"><p>It cost the most per ton and the least per pound of nitrogen, because each ton carries 1,640 lb of it. <a href=\"https://www.dtnpf.com/agriculture/web/AG/crops/article/2026/12/16/fertilizer-prices-slightly-higher\" target=\"_blank\" rel=\"noopener\">DTN reports</a> it was 17 percent dearer than a year before, when it averaged $867.</p><p>On 160 lb of nitrogen per acre, the gap between $0.62 and $0.77 is $24 an acre. On 500 acres of corn that is $12,000. The full list of products is on our <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer prices page</a>.</p></div><div class=\"prose\"><p>There are two other reasons:</p><ul><li>It is slower to wash away than nitrate. Ammonia sticks to clay and organic matter until soil microbes change it.</li><li>It can go on in fall in cold areas, which spreads the work out before a busy spring.</li></ul></div><div class=\"prose\"><p>The drawbacks are real too. It needs special steel equipment, a pressure tank, trained people and good soil conditions. Many smaller farms hire it done or choose urea.</p></div>"
+    },
+    {
+      "id": "apply",
+      "title": "How and when it is applied",
+      "html": "<div class=\"prose\"><p>A tractor pulls a toolbar with knives that cut slots in the soil. Ammonia flows down behind each knife and disks or wings close the slot. Iowa State recommends <a href=\"https://crops.extension.iastate.edu/post/anhydrous-ammonia-applications-and-corn-planting\" target=\"_blank\" rel=\"noopener\">6 to 8 inches deep</a> with a good seal. If you see white vapor or smell ammonia behind the bar, nitrogen is leaving the field.</p><p>In the soil the gas dissolves in water and binds to particles. <a href=\"https://crops.extension.iastate.edu/post/anhydrous-ammonia-application-dry-soil\" target=\"_blank\" rel=\"noopener\">Most of it stays within an inch or two</a> of where it was released, in a band that reaches 3 to 4 inches out.</p></div><div class=\"prose\"><p><b>Fall.</b> Wait until the soil 4 inches down is below 50°F and still cooling. Microbes then turn ammonia into nitrate slowly, so less is lost over winter. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/fall-applied-anhydrous-ammonia-best-practices\" target=\"_blank\" rel=\"noopener\">Purdue</a> does not advise fall ammonia south of Interstate 70 in Indiana, or on sandy or poorly drained fields. <a href=\"https://mda.state.mn.us/soiltemp\" target=\"_blank\" rel=\"noopener\">Minnesota</a> advises against any fall nitrogen fertilizer in the southeast of that state.</p><p><b>Spring before planting.</b> There is no set number of days to wait. Iowa State says time helps but does not remove the risk of burned roots. Depth is a better guard. Run it deep, and put the corn rows at least 4 to 6 inches to the side of the knife tracks.</p><p><b>Sidedress.</b> Knifing it between rows of small corn puts the nitrogen down just before the crop needs it most.</p></div><div class=\"prose\"><p>Dry, cloddy ground does not seal well, and neither does wet, sticky ground. If the slot stays open, stop and wait. Our guide to <a href=\"/learn/grain-prices/soil-temperature-for-planting/\">soil temperature</a> explains how to take the 4 inch reading.</p></div>"
+    },
+    {
+      "id": "flammable",
+      "title": "Is anhydrous ammonia flammable?",
+      "html": "<div class=\"prose\"><p>It can burn, but only under rare conditions. <a href=\"https://www.mda.state.mn.us/physical-chemical-properties-anhydrous-ammonia\" target=\"_blank\" rel=\"noopener\">Minnesota</a> describes it as classed nonflammable for transport. The vapor has to make up 15 to 28 percent of the air and meet a heat source of 1,204°F. Paper catches fire at about 450°F.</p><p>Outdoors, the gas thins out too fast to reach that range. Inside a closed shed or cold store it is possible, so keep flames and sparks away and air the building out. The bigger danger in a fire is the tank. Heat raises the pressure, and tanks need room for that, so they are never filled past 85 percent.</p></div>"
+    },
+    {
+      "id": "danger",
+      "title": "Why ammonia is dangerous",
+      "html": "<div class=\"prose\"><p>Ammonia harms people in three ways at once. It pulls water out of tissue, it is strongly alkaline, and the escaping liquid is cold enough to freeze clothing to skin. Eyes, throat and lungs are wet, so they take the worst of it.</p><p><a href=\"https://ag.purdue.edu/department/extension/ppp/resources/ppp-publications/ppp-140.html\" target=\"_blank\" rel=\"noopener\">Purdue Extension</a> says most people smell it at 5 to 50 parts per million. That warns you early. Levels above 220 ppm can do lasting harm. The gas is lighter than air, but in humid weather a leak forms a white cloud that hugs the ground, so do not walk or drive into it.</p></div><div class=\"prose\"><p>Rules that prevent most accidents:</p><ul><li>Wear unvented goggles, ammonia-rated gloves with long cuffs, long sleeves and closed shoes. No contact lenses.</li><li>Keep at least 5 gallons of clean water on every nurse tank, and more in the cab when it is freezing.</li><li>Check hoses for cuts, soft spots and the expiry date. Replace them, never tape them.</li><li>Bleed the pressure off before undoing any fitting.</li><li>Tow at 25 mph or less, with safety chains crossed.</li><li>Stay upwind when connecting and disconnecting.</li><li>Do not use brass, copper or galvanized fittings. Ammonia eats them.</li></ul></div>"
+    },
+    {
+      "id": "firstaid",
+      "title": "What to do after exposure",
+      "html": "<div class=\"prose\"><p><b>Water first, and at once.</b> Purdue calls water the only immediate first aid.</p></div><div class=\"prose\"><ol><li>Get upwind, out of the vapor.</li><li>Flush skin and eyes with clean water for at least 15 minutes. Hold the eyelids open.</li><li>Leave frozen clothing on until water has thawed it. Pulling it off can tear skin.</li><li>Call 911 and say it is anhydrous ammonia.</li><li>Do not put on salve, oil or lotion.</li><li>See a doctor even if the person feels fine. Lung trouble can start hours later.</li></ol></div><div class=\"prose\"><p>Do not go into a cloud to pull someone out without breathing gear. Leaks above 100 lb, about 18 gallons, must be reported to the National Response Center within 15 minutes, on 800-424-8802.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Why is it called anhydrous ammonia?",
+      "Anhydrous means without water. Household ammonia is mostly water. The farm product is pure ammonia."
+    ],
+    [
+      "How much does it cost?",
+      "About $1,013 a ton on average in the second week of December 2026, or $0.62 per pound of nitrogen, according to DTN."
+    ],
+    [
+      "How many pounds of nitrogen are in a gallon?",
+      "About 4.2 lb. A gallon weighs 5.15 lb and 82 percent of that is nitrogen."
+    ],
+    [
+      "Can you plant corn right after applying it?",
+      "It is risky. Iowa State gives no safe number of days. Deep placement and keeping the seed row 4 to 6 inches or more from the knife track matter more than waiting."
+    ],
+    [
+      "Does it kill earthworms and soil life?",
+      "It does in the narrow band where the knife passes. The rest of the soil is not touched, and life moves back into the band as the ammonia changes form."
+    ],
+    [
+      "Is it the same as urea?",
+      "No. Urea is a dry granule with 46 percent nitrogen, made from ammonia and carbon dioxide. It is easier to handle and usually costs more per pound of nitrogen."
+    ]
+  ],
+  "faqTitle": "Questions about ammonia fertilizer",
+  "sources": [
+    {
+      "name": "Purdue Extension, PPP-140",
+      "url": "https://ag.purdue.edu/department/extension/ppp/resources/ppp-publications/ppp-140.html",
+      "note": "properties, health, handling and transport"
+    },
+    {
+      "name": "Minnesota Department of Agriculture, properties",
+      "url": "https://www.mda.state.mn.us/physical-chemical-properties-anhydrous-ammonia",
+      "note": "boiling point, pressure and flammability"
+    },
+    {
+      "name": "Iowa State University Extension, ammonia and corn planting",
+      "url": "https://crops.extension.iastate.edu/post/anhydrous-ammonia-applications-and-corn-planting",
+      "note": "depth and distance from the row"
+    },
+    {
+      "name": "Iowa State University Extension, application in dry soil",
+      "url": "https://crops.extension.iastate.edu/post/anhydrous-ammonia-application-dry-soil",
+      "note": "how far ammonia moves in soil"
+    },
+    {
+      "name": "Iowa State University Extension, safety",
+      "url": "https://crops.extension.iastate.edu/post/safety-first-anhydrous-ammonia-applications",
+      "note": "protective gear, water and first aid"
+    },
+    {
+      "name": "Purdue Extension, fall applied ammonia",
+      "url": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/fall-applied-anhydrous-ammonia-best-practices",
+      "note": "soil temperature and where not to apply"
+    },
+    {
+      "name": "DTN, retail fertilizer trends (December 16, 2026)",
+      "url": "https://www.dtnpf.com/agriculture/web/AG/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+      "note": "price per ton and per pound of nitrogen"
+    },
+    {
+      "name": "USGS, Mineral Commodity Summaries 2026, nitrogen",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "note": "share used as fertilizer"
+    }
+  ],
+  "images": [
+    "ammonia-storage-tank",
+    "tractor-fertilizer-tanks",
+    "corn-field-fertilizer"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

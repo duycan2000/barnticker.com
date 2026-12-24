@@ -73,3 +73,19 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | nitrogen-fertilizer-granules-1200.webp | https://commons.wikimedia.org/wiki/File:Calcium_Ammonium_Nitrate_Pellets.png | Dawid3030 | CC0 |
 | sprayer-young-crop-rows-1000.webp | https://commons.wikimedia.org/wiki/File:Farm_fertilizer.jpg | Wikideas1 | CC0 |
 | corn-kernels-close-up-1200.webp | https://commons.wikimedia.org/wiki/File:Corn_Kernels_4151_(1576648135).jpg | James Emery | CC BY 2.0 |
+| soil-in-hands-1200.webp | https://commons.wikimedia.org/wiki/File:Soil_Survey09_(39041768842).jpg | USDA NRCS Montana | Public domain |
+| soil-profile-pit-1000.webp | https://commons.wikimedia.org/wiki/File:Soil_Survey88_(24211243977).jpg | USDA NRCS Montana | Public domain |
+| soil-profile-scobey-1000.webp | https://commons.wikimedia.org/wiki/File:Soil_Survey115_(39072529791).jpg | USDA NRCS Montana | Public domain |
+| soil-clods-in-hand-1200.webp | https://commons.wikimedia.org/wiki/File:A_soil_scientist_examines_soil_health._(24816169900).jpg | USDA NRCS Texas | CC BY 2.0 |
+| soil-moisture-sensor-1200.webp | https://commons.wikimedia.org/wiki/File:272_soilmoisture.JPG | Christianjhart1 | CC0 |
+| soil-moisture-data-phone-1200.webp | https://commons.wikimedia.org/wiki/File:Real_Time_Data_on_Soil_Moisture_(08010648)_(32201479997).jpg | IAEA Imagebank | CC BY 2.0 |
+| soil-thermometer-dial-1200.webp | https://commons.wikimedia.org/wiki/File:Soil_Health_NR_20_(24210740887).jpg | USDA NRCS Montana | Public domain |
+| soil-temperature-probe-1200.webp | https://commons.wikimedia.org/wiki/File:Soil_temperature_probe.jpg | Christianjhart1 | CC0 |
+| rancher-rain-gauge-1200.webp | https://commons.wikimedia.org/wiki/File:Volunteers05_(39075563121).jpg | USDA NRCS Montana | Public domain |
+| home-rain-gauge-1200.webp | https://commons.wikimedia.org/wiki/File:AcuRite_Wireless_Digital_Rain_Gauge_-_Sarah_Stierch_01.jpg | Sarah Stierch | CC BY 4.0 |
+| tipping-bucket-rain-gauge-1200.webp | https://commons.wikimedia.org/wiki/File:272_rainbucket.JPG | Christianjhart1 | CC0 |
+| hail-damage-corn-leaf-1200.webp | https://commons.wikimedia.org/wiki/File:Plants_NR_85_(38851124922).jpg | USDA NRCS Montana | Public domain |
+| farmer-checking-hail-corn-1000.webp | https://commons.wikimedia.org/wiki/File:People_NR_64_(38848146972).jpg | USDA NRCS Montana | Public domain |
+| corn-plant-flooded-river-1200.webp | https://commons.wikimedia.org/wiki/File:Missouri_River_Flooding_in_Iowa_(20190623-OSEC-LSC-0171).jpg | USDA | Public domain |
+| houses-on-iowa-farmland-1200.webp | https://commons.wikimedia.org/wiki/File:NRCSIA00016_-_Iowa_(2235)(NRCS_Photo_Gallery).jpg | Lynn Betts / USDA NRCS | Public domain |
+| potash-mine-saskatchewan-1200.webp | https://commons.wikimedia.org/wiki/File:Nutrien_Lanigan_Potash.jpg | Quintin Soloviev | CC BY 4.0 |

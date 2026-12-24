@@ -19,18 +19,26 @@ const HAY = [
   [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
 ];
 const GRAIN = [
-  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", G + "fertilizer-prices/"],
-  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", G + "corn-yield-calculator/", G + "growing-degree-days-calculator/", G + "what-is-a-combine-harvester/", G + "urea-fertilizer/"],
+  [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", G + "fertilizer-prices/", G + "farmland-prices-per-acre/", G + "what-is-crop-insurance/"],
+  [G + "when-to-harvest-corn/", G + "how-many-bushels-of-soybeans-per-acre/", G + "when-to-plant-corn/", G + "how-is-wheat-harvested/", G + "how-is-rice-harvested/", G + "how-are-peanuts-harvested/", G + "corn-yield-calculator/", G + "growing-degree-days-calculator/", G + "what-is-a-combine-harvester/", G + "urea-fertilizer/", G + "types-of-soil/", G + "soil-temperature-for-planting/", G + "how-to-measure-soil-moisture/", G + "how-to-measure-rainfall/", G + "anhydrous-ammonia/", G + "what-is-fertilizer-made-of/"],
   [C + "what-is-cattle-feeding/", C + "what-to-feed-calves-to-gain-weight/", C + "why-are-cattle-prices-so-high/"],
 ];
 const SHEEP = [[S + "how-much-does-a-goat-cost/", S + "lamb-price-per-pound/"], [S + "lamb-vs-goat-meat-price/"], [S + "what-is-sheep-grazing/", H + "can-goats-eat-alfalfa-hay/"]];
 
 // Hand-picked next reads for each guide, by subject.
 const NEXT = {
+  [G + "types-of-soil/"]: [G + "how-to-measure-soil-moisture/", G + "farmland-prices-per-acre/", G + "soil-temperature-for-planting/"],
+  [G + "how-to-measure-soil-moisture/"]: [G + "types-of-soil/", G + "how-to-measure-rainfall/", G + "soil-temperature-for-planting/"],
+  [G + "soil-temperature-for-planting/"]: [G + "when-to-plant-corn/", G + "growing-degree-days-calculator/", G + "how-to-measure-soil-moisture/"],
+  [G + "how-to-measure-rainfall/"]: [G + "how-to-measure-soil-moisture/", G + "growing-degree-days-calculator/", G + "what-is-crop-insurance/"],
+  [G + "anhydrous-ammonia/"]: [G + "fertilizer-prices/", G + "urea-fertilizer/", G + "what-is-fertilizer-made-of/"],
+  [G + "what-is-fertilizer-made-of/"]: [G + "urea-fertilizer/", G + "anhydrous-ammonia/", G + "fertilizer-prices/"],
+  [G + "what-is-crop-insurance/"]: [G + "farmland-prices-per-acre/", G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/"],
+  [G + "farmland-prices-per-acre/"]: [G + "types-of-soil/", G + "what-is-crop-insurance/", G + "how-many-bushels-of-corn-per-acre/"],
   [C + "gallon-of-milk-price/"]: [C + "class-3-milk-price/", C + "do-dairy-cows-produce-milk-without-having-a-calf/", C + "what-happens-to-dairy-cows-calves/"],
   [C + "class-3-milk-price/"]: [C + "gallon-of-milk-price/", C + "what-is-a-cull-cow/", G + "corn-price-forecast/"],
   [C + "cattle-on-feed-report/"]: [C + "how-to-read-cattle-market-report/", C + "cattle-price-forecast-2026/", C + "what-is-cattle-feeding/"],
-  [G + "fertilizer-prices/"]: [G + "urea-fertilizer/", G + "corn-price-forecast/", G + "how-many-bushels-of-corn-per-acre/"],
+  [G + "fertilizer-prices/"]: [G + "urea-fertilizer/", G + "anhydrous-ammonia/", G + "what-is-fertilizer-made-of/"],
   [G + "urea-fertilizer/"]: [G + "fertilizer-prices/", G + "growing-degree-days-calculator/", H + "how-to-grow-hay/"],
   [G + "corn-yield-calculator/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "growing-degree-days-calculator/", G + "when-to-harvest-corn/"],
   [G + "growing-degree-days-calculator/"]: [G + "when-to-plant-corn/", G + "corn-yield-calculator/", G + "urea-fertilizer/"],
@@ -40,7 +48,7 @@ const NEXT = {
   [G + "corn-price-forecast/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "fertilizer-prices/", C + "cattle-price-forecast-2026/"],
   [S + "how-much-does-a-goat-cost/"]: [S + "lamb-vs-goat-meat-price/", H + "can-goats-eat-alfalfa-hay/", S + "what-is-sheep-grazing/"],
   [S + "lamb-price-per-pound/"]: [S + "lamb-vs-goat-meat-price/", S + "how-much-does-a-goat-cost/", S + "what-is-sheep-grazing/"],
-  [G + "when-to-plant-corn/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "when-to-harvest-corn/", G + "growing-degree-days-calculator/"],
+  [G + "when-to-plant-corn/"]: [G + "soil-temperature-for-planting/", G + "how-many-bushels-of-corn-per-acre/", G + "growing-degree-days-calculator/"],
   [G + "when-to-harvest-corn/"]: [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "how-is-wheat-harvested/"],
   [G + "how-many-bushels-of-corn-per-acre/"]: [G + "corn-price-forecast/", G + "how-many-bushels-of-soybeans-per-acre/", G + "corn-yield-calculator/"],
   [G + "how-many-bushels-of-soybeans-per-acre/"]: [G + "how-many-bushels-of-corn-per-acre/", G + "what-is-a-combine-harvester/", G + "when-to-harvest-corn/"],

@@ -374,6 +374,15 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - **Cần cập nhật định kỳ:** `class-3-milk-price.json` đầu mỗi tháng (thông báo giá của USDA AMS); `cattle-on-feed.json` sau mỗi báo cáo, thường thứ Sáu thứ ba hoặc thứ tư của tháng; `milk-gallon-price.json` khi BLS ra số tháng mới; `fertilizer-prices.json` mỗi quý và trước vụ xuân.
 - Sau merge không cần lệnh D1 nào.
 
+### 8.11 Đợt từ khóa thứ tư: đất, thời tiết, phân bón, đất đai và bảo hiểm (24/12/2026)
+
+- 8 bài mới trong `/learn/grain-prices/`: types-of-soil, how-to-measure-soil-moisture, soil-temperature-for-planting, how-to-measure-rainfall, anhydrous-ammonia, what-is-fertilizer-made-of, what-is-crop-insurance, farmland-prices-per-acre.
+- Ba máy tính mới trong `public/js/site.js`: `rncalc` (inch mưa ra gallon), `smcalc` (độ ẩm đất từ khối lượng ướt và khô), `cicalc` (bồi thường Revenue Protection). `cicalc` khớp ví dụ của Đại học Illinois (220 bu, 85%: $33.25 và $128.25).
+- Giá bảo hiểm là projected price và harvest price do USDA RMA công bố, không phải giá futures.
+- **Cần cập nhật định kỳ:** `farmland-prices.json` đầu tháng 8/2027 (USDA Land Values); `crop-insurance.json` đầu tháng 3 (projected price) và tháng 11 (harvest price); `anhydrous-ammonia.json` cùng lúc với `fertilizer-prices.json`.
+- Bảng giá thuê đất bỏ trống Kansas: số trong nguồn báo ($234) cao bất thường so với giá đất, chưa đối chiếu được với USDA.
+- Sau merge không cần lệnh D1 nào.
+
 ---
 
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)

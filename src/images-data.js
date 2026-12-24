@@ -1655,5 +1655,389 @@ export const IMG = {
 "lic": "CC BY 2.0",
 "licUrl": "https://creativecommons.org/licenses/by/2.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Corn_Kernels_4151_(1576648135).jpg"
+},
+"soil-in-hands": {
+"alt": "Two hands holding dark crumbly loam, one of the main types of soil",
+"cap": "Dark, crumbly soil like this is rich in organic matter",
+"topic": "grain_guide",
+"lg": [
+"soil-in-hands-1200.webp",
+1200,
+800
+],
+"sm": [
+"soil-in-hands-800.webp",
+800,
+533
+],
+"og": [
+"soil-in-hands-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soil_Survey09_(39041768842).jpg"
+},
+"soil-profile-pit": {
+"alt": "Soil profile with dark topsoil over pale subsoil next to a measuring tape",
+"cap": "Soil profile in Cascade County, Montana. The dark layer on top is where most roots feed. Tape in centimeters",
+"topic": "grain_guide",
+"lg": [
+"soil-profile-pit-1000.webp",
+1000,
+1000
+],
+"sm": [
+"soil-profile-pit-800.webp",
+800,
+800
+],
+"og": [
+"soil-profile-pit-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soil_Survey88_(24211243977).jpg"
+},
+"soil-profile-scobey": {
+"alt": "Deep cut through Scobey soil in Montana showing layers beside a black tape",
+"cap": "Scobey soil near Glasgow, Montana",
+"topic": "grain_guide",
+"lg": [
+"soil-profile-scobey-1000.webp",
+1000,
+1000
+],
+"sm": [
+"soil-profile-scobey-800.webp",
+800,
+800
+],
+"og": [
+"soil-profile-scobey-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soil_Survey115_(39072529791).jpg"
+},
+"soil-clods-in-hand": {
+"alt": "Hand holding moist soil clods, how to measure soil moisture by feel",
+"cap": "Feeling soil from the root zone is the oldest moisture test there is",
+"topic": "grain_guide",
+"lg": [
+"soil-clods-in-hand-1200.webp",
+1200,
+799
+],
+"sm": [
+"soil-clods-in-hand-800.webp",
+800,
+532
+],
+"og": [
+"soil-clods-in-hand-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:A_soil_scientist_examines_soil_health._(24816169900).jpg"
+},
+"soil-moisture-sensor": {
+"alt": "White soil moisture sensor pushed into the ground with a black cable",
+"cap": "A sensor in the ground sends readings by cable to a logger",
+"topic": "grain_guide",
+"lg": [
+"soil-moisture-sensor-1200.webp",
+1200,
+800
+],
+"sm": [
+"soil-moisture-sensor-800.webp",
+800,
+533
+],
+"og": [
+"soil-moisture-sensor-og.webp",
+1200,
+630
+],
+"by": "Christianjhart1",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:272_soilmoisture.JPG"
+},
+"soil-moisture-data-phone": {
+"alt": "Phone screen showing live soil moisture data in a dry field",
+"cap": "Live soil moisture data on a phone, at a research farm in Kuwait",
+"topic": "grain_guide",
+"lg": [
+"soil-moisture-data-phone-1200.webp",
+1200,
+800
+],
+"sm": [
+"soil-moisture-data-phone-800.webp",
+800,
+533
+],
+"og": [
+"soil-moisture-data-phone-og.webp",
+1200,
+630
+],
+"by": "IAEA Imagebank",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Real_Time_Data_on_Soil_Moisture_(08010648)_(32201479997).jpg"
+},
+"soil-thermometer-dial": {
+"alt": "Dial thermometer in the ground showing soil temperature between crop rows",
+"cap": "A dial soil thermometer in a lentil field near Ekalaka, Montana, in July",
+"topic": "grain_guide",
+"lg": [
+"soil-thermometer-dial-1200.webp",
+1200,
+795
+],
+"sm": [
+"soil-thermometer-dial-800.webp",
+800,
+530
+],
+"og": [
+"soil-thermometer-dial-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_20_(24210740887).jpg"
+},
+"soil-temperature-probe": {
+"alt": "Two soil temperature probes on cables lying in grass before burial",
+"cap": "Probes like these are buried at a set depth and read by a weather station",
+"topic": "grain_guide",
+"lg": [
+"soil-temperature-probe-1200.webp",
+1200,
+800
+],
+"sm": [
+"soil-temperature-probe-800.webp",
+800,
+533
+],
+"og": [
+"soil-temperature-probe-og.webp",
+1200,
+630
+],
+"by": "Christianjhart1",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Soil_temperature_probe.jpg"
+},
+"rancher-rain-gauge": {
+"alt": "Rancher in a cowboy hat beside a tall rain gauge in a barnyard",
+"cap": "A volunteer observer with a precipitation gauge in Carbon County, Montana",
+"topic": "grain_guide",
+"lg": [
+"rancher-rain-gauge-1200.webp",
+1200,
+800
+],
+"sm": [
+"rancher-rain-gauge-800.webp",
+800,
+533
+],
+"og": [
+"rancher-rain-gauge-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Volunteers05_(39075563121).jpg"
+},
+"home-rain-gauge": {
+"alt": "Gray digital rain gauge on a garden table, how to measure rainfall at home",
+"cap": "A home digital gauge. Keep it level, in the open, and away from plants",
+"topic": "grain_guide",
+"lg": [
+"home-rain-gauge-1200.webp",
+1200,
+800
+],
+"sm": [
+"home-rain-gauge-800.webp",
+800,
+533
+],
+"og": [
+"home-rain-gauge-og.webp",
+1200,
+630
+],
+"by": "Sarah Stierch",
+"lic": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0/",
+"src": "https://commons.wikimedia.org/wiki/File:AcuRite_Wireless_Digital_Rain_Gauge_-_Sarah_Stierch_01.jpg"
+},
+"tipping-bucket-rain-gauge": {
+"alt": "Tipping bucket rain gauge with a gold funnel at a weather station",
+"cap": "A tipping bucket gauge at a university weather station",
+"topic": "grain_guide",
+"lg": [
+"tipping-bucket-rain-gauge-1200.webp",
+1200,
+800
+],
+"sm": [
+"tipping-bucket-rain-gauge-800.webp",
+800,
+533
+],
+"og": [
+"tipping-bucket-rain-gauge-og.webp",
+1200,
+630
+],
+"by": "Christianjhart1",
+"lic": "CC0",
+"licUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:272_rainbucket.JPG"
+},
+"hail-damage-corn-leaf": {
+"alt": "Hand holding a corn leaf torn by hail, a loss crop insurance can cover",
+"cap": "Hail damage on corn near Ekalaka, Montana",
+"topic": "grain_guide",
+"lg": [
+"hail-damage-corn-leaf-1200.webp",
+1200,
+795
+],
+"sm": [
+"hail-damage-corn-leaf-800.webp",
+800,
+530
+],
+"og": [
+"hail-damage-corn-leaf-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Plants_NR_85_(38851124922).jpg"
+},
+"farmer-checking-hail-corn": {
+"alt": "Farmer in a plaid shirt checking hail damage in a corn field",
+"cap": "Look at the damage early, then call your agent before you do anything to the field",
+"topic": "grain_guide",
+"lg": [
+"farmer-checking-hail-corn-1000.webp",
+1000,
+1000
+],
+"sm": [
+"farmer-checking-hail-corn-800.webp",
+800,
+800
+],
+"og": [
+"farmer-checking-hail-corn-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Montana",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:People_NR_64_(38848146972).jpg"
+},
+"corn-plant-flooded-river": {
+"alt": "Young corn plant on a rocky bank above the flooded Missouri River",
+"cap": "High water on the Missouri River at Council Bluffs, Iowa, June 2019",
+"topic": "grain_guide",
+"lg": [
+"corn-plant-flooded-river-1200.webp",
+1200,
+800
+],
+"sm": [
+"corn-plant-flooded-river-800.webp",
+800,
+533
+],
+"og": [
+"corn-plant-flooded-river-og.webp",
+1200,
+630
+],
+"by": "USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Missouri_River_Flooding_in_Iowa_(20190623-OSEC-LSC-0171).jpg"
+},
+"houses-on-iowa-farmland": {
+"alt": "New houses next to a red barn and fields, which push farmland prices per acre up",
+"cap": "New homes replacing farmland in Dallas County, Iowa, west of Des Moines",
+"topic": "grain_guide",
+"lg": [
+"houses-on-iowa-farmland-1200.webp",
+1200,
+800
+],
+"sm": [
+"houses-on-iowa-farmland-800.webp",
+800,
+533
+],
+"og": [
+"houses-on-iowa-farmland-og.webp",
+1200,
+630
+],
+"by": "Lynn Betts / USDA NRCS",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:NRCSIA00016_-_Iowa_(2235)(NRCS_Photo_Gallery).jpg"
+},
+"potash-mine-saskatchewan": {
+"alt": "Potash mine and plant on the horizon at dusk behind a field and an old barn",
+"cap": "The Lanigan potash mine in Saskatchewan. Canada mines more potash than any other country",
+"topic": "grain_guide",
+"lg": [
+"potash-mine-saskatchewan-1200.webp",
+1200,
+800
+],
+"sm": [
+"potash-mine-saskatchewan-800.webp",
+800,
+533
+],
+"og": [
+"potash-mine-saskatchewan-og.webp",
+1200,
+630
+],
+"by": "Quintin Soloviev",
+"lic": "CC BY 4.0",
+"licUrl": "https://creativecommons.org/licenses/by/4.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Nutrien_Lanigan_Potash.jpg"
 }
 };

@@ -2039,5 +2039,341 @@ export const IMG = {
 "lic": "CC BY 4.0",
 "licUrl": "https://creativecommons.org/licenses/by/4.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Nutrien_Lanigan_Potash.jpg"
+},
+"rancher-moving-cattle": {
+"alt": "Rancher on horseback behind a black cattle herd",
+"cap": "At a video sale the cattle stay on the ranch until delivery day",
+"topic": "cattle_guide",
+"lg": [
+"rancher-moving-cattle-1200.webp",
+1200,
+787
+],
+"sm": [
+"rancher-moving-cattle-800.webp",
+800,
+524
+],
+"og": [
+"rancher-moving-cattle-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS South Dakota",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Rancher_Moving_Cattle_(8120018344).jpg"
+},
+"cattle-auctioneer-block": {
+"alt": "Men on the auction block above a ring full of Hereford calves",
+"cap": "Calf auction at Chamberlain, South Dakota, around 1950. The block still looks much the same",
+"topic": "cattle_guide",
+"lg": [
+"cattle-auctioneer-block-1200.webp",
+1200,
+800
+],
+"sm": [
+"cattle-auctioneer-block-800.webp",
+800,
+533
+],
+"og": [
+"cattle-auctioneer-block-og.webp",
+1200,
+630
+],
+"by": "National Archives (NARA 285301)",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Auction_of_calves_at_Chamberllain_Sales_Ring._Chamberlain,_South_Dakota._-_NARA_-_285301.jpg"
+},
+"rancher-with-cattle-oklahoma": {
+"alt": "Rancher checking cattle in a green pasture",
+"cap": "Tammy Higgins with cattle in Okfuskee County, Oklahoma",
+"topic": "cattle_guide",
+"lg": [
+"rancher-with-cattle-oklahoma-1200.webp",
+1200,
+800
+],
+"sm": [
+"rancher-with-cattle-oklahoma-800.webp",
+800,
+533
+],
+"og": [
+"rancher-with-cattle-oklahoma-og.webp",
+1200,
+630
+],
+"by": "Preston Keres / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20181107-FPAC-PJK-3059_TONED_(45813151492).jpg"
+},
+"drought-cracked-soil": {
+"alt": "Dry cracked lake bed near Anson, Texas",
+"cap": "A dried-out playa lake near Anson, Texas",
+"topic": "grain_guide",
+"lg": [
+"drought-cracked-soil-1200.webp",
+1200,
+799
+],
+"sm": [
+"drought-cracked-soil-800.webp",
+800,
+532
+],
+"og": [
+"drought-cracked-soil-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Drought_conditions_have_hurt_the_playa_lakes_area_in_Anson,_Texas._(24483677363).jpg"
+},
+"drought-stressed-corn": {
+"alt": "Brown, dead corn stalks on bare red soil after a drought in Texas",
+"cap": "Corn killed by drought in Texas, August 2013",
+"topic": "grain_guide",
+"lg": [
+"drought-stressed-corn-1200.webp",
+1200,
+797
+],
+"sm": [
+"drought-stressed-corn-800.webp",
+800,
+531
+],
+"og": [
+"drought-stressed-corn-og.webp",
+1200,
+630
+],
+"by": "Bob Nichols / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Corn_shows_the_effect_of_drought.jpg"
+},
+"dry-stock-pond-ranch": {
+"alt": "Range specialist walking up from a shrunken stock pond on a dry ranch",
+"cap": "A USDA range specialist walks from the old waterline of a stock pond, April 2015",
+"topic": "cattle_guide",
+"lg": [
+"dry-stock-pond-ranch-1200.webp",
+1200,
+675
+],
+"sm": [
+"dry-stock-pond-ranch-800.webp",
+800,
+450
+],
+"og": [
+"dry-stock-pond-ranch-og.webp",
+1200,
+630
+],
+"by": "Lance Cheung / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Drought_Mitigation_-_Solar_Powered_Cattle_Watering_(20150416-NRCS-LSC-0270).jpg"
+},
+"rain-clouds-over-grassland": {
+"alt": "Dark rain clouds over dry Kansas grassland before a storm",
+"cap": "A storm building over Cimarron National Grassland in southwest Kansas",
+"topic": "grain_guide",
+"lg": [
+"rain-clouds-over-grassland-1200.webp",
+1200,
+800
+],
+"sm": [
+"rain-clouds-over-grassland-800.webp",
+800,
+533
+],
+"og": [
+"rain-clouds-over-grassland-og.webp",
+1200,
+630
+],
+"by": "National Park Service",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Prairie_storm_brewing_in_the_distance_at_Cimarron_National_Grassland_(e3aeebd4cbba43cfa1e44f0a09815166).JPG"
+},
+"supercell-storm-kansas": {
+"alt": "Supercell thunderstorm over a red barn and a farm road in Kansas",
+"cap": "Summer thunderstorms bring much of the rain on the Plains",
+"topic": "grain_guide",
+"lg": [
+"supercell-storm-kansas-1200.webp",
+1200,
+801
+],
+"sm": [
+"supercell-storm-kansas-800.webp",
+800,
+534
+],
+"og": [
+"supercell-storm-kansas-og.webp",
+1200,
+630
+],
+"by": "Mike Coniglio / NOAA NSSL",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Supercell-thunderstorm-in-Kansas.jpg"
+},
+"cow-rain-puddles-montana": {
+"alt": "Black cow standing by rain puddles in a flat Montana pasture",
+"cap": "Standing water in a Montana pasture, May 2022",
+"topic": "cattle_guide",
+"lg": [
+"cow-rain-puddles-montana-1200.webp",
+1200,
+800
+],
+"sm": [
+"cow-rain-puddles-montana-800.webp",
+800,
+533
+],
+"og": [
+"cow-rain-puddles-montana-og.webp",
+1200,
+630
+],
+"by": "Preston Keres / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:20220523-FPAC-PJK-4660_TONED.jpg"
+},
+"soybean-planter-no-till": {
+"alt": "Large planter putting soybeans into a field of yellow wild mustard",
+"cap": "Planting no-till soybeans into corn residue and wild mustard near Vincennes, Indiana",
+"topic": "grain_guide",
+"lg": [
+"soybean-planter-no-till-1200.webp",
+1200,
+800
+],
+"sm": [
+"soybean-planter-no-till-800.webp",
+800,
+533
+],
+"og": [
+"soybean-planter-no-till-og.webp",
+1200,
+630
+],
+"by": "Brandon O’Connor / USDA NRCS",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Indiana_Soybean_Planting_2021_(20210513-NRCS-BJOC-0006).jpg"
+},
+"tractor-corn-planter-road": {
+"alt": "Tractor pulling a row planter down a country road",
+"cap": "Heading home after planting corn near Keymar, Maryland",
+"topic": "grain_guide",
+"lg": [
+"tractor-corn-planter-road-1200.webp",
+1200,
+800
+],
+"sm": [
+"tractor-corn-planter-road-800.webp",
+800,
+533
+],
+"og": [
+"tractor-corn-planter-road-og.webp",
+1200,
+630
+],
+"by": "Preston Keres / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:-Plant2020_(20200429-FPAC-Planting-107).jpg"
+},
+"cotton-stripper-harvest": {
+"alt": "Cotton stripper crossing a white field near Lubbock, Texas",
+"cap": "A cotton stripper at work near Lubbock, Texas",
+"topic": "grain_guide",
+"lg": [
+"cotton-stripper-harvest-1200.webp",
+1200,
+799
+],
+"sm": [
+"cotton-stripper-harvest-800.webp",
+800,
+532
+],
+"og": [
+"cotton-stripper-harvest-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._A_cotton_stripper_is_pulling_the_cotton_bolls_and_leaves_off_the_cottons_stalk._(24749605389).jpg"
+},
+"cotton-picker-front": {
+"alt": "Front of a green cotton picker with its row units facing the camera",
+"cap": "A picker at a farm in Batesville, south Texas, in August",
+"topic": "grain_guide",
+"lg": [
+"cotton-picker-front-1200.webp",
+1200,
+800
+],
+"sm": [
+"cotton-picker-front-800.webp",
+800,
+533
+],
+"og": [
+"cotton-picker-front-og.webp",
+1200,
+630
+],
+"by": "Lance Cheung / USDA",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cotton_Harvest_at_Schirmer_Farms,_TX_(20200823-NRCS-LSC-1047).jpg"
+},
+"cotton-module-builder": {
+"alt": "Harvested cotton being dumped from a buggy into a module builder",
+"cap": "The module builder packs loose cotton into a block for the gin",
+"topic": "grain_guide",
+"lg": [
+"cotton-module-builder-1200.webp",
+1200,
+799
+],
+"sm": [
+"cotton-module-builder-800.webp",
+800,
+532
+],
+"og": [
+"cotton-module-builder-og.webp",
+1200,
+630
+],
+"by": "USDA NRCS Texas",
+"lic": "Public domain",
+"licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._Harvested_cotton_is_being_dumped_into_a_module_builder._(24821626880).jpg"
 }
 };

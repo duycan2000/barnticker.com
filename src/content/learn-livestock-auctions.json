@@ -24,7 +24,7 @@
   "h1plain": "Livestock auction guide: sale barns, sale types and USDA reports",
   "lede": "This livestock auction guide explains what a sale barn is, what it must do for you under federal rules, and how ring, video, graded and private treaty sales differ. It also shows how USDA reports each sale and how to read the {{barns}} barn pages on BarnTicker, then links our auction and cattle price guides.",
   "upd": [
-    "Updated <b>Dec 14, 2026</b>",
+    "Updated <b>Dec 24, 2026</b>",
     "From USDA and extension sources",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -37,7 +37,7 @@
     {
       "id": "types",
       "title": "Types of livestock sales",
-      "html": "<div class=\"prose\"><p>The weekly ring sale is only one way to sell. <a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> compares the main methods in its feeder calf marketing guide.</p></div><div class=\"tbl\"><table><thead><tr><th>Sale type</th><th>How it works</th><th>Watch for</th></tr></thead><tbody><tr><td>Local auction</td><td>Cattle sell through the ring to the highest bidder, with prompt payment</td><td>You do not know the price until the animals sell</td></tr><tr><td>Tele-auction (board sale)</td><td>Cattle are listed on a board; buyers bid by phone or at the sale site, often without seeing them</td><td>A pencil shrink is agreed for each sale</td></tr><tr><td>Video auction</td><td>Cattle are shown by satellite or internet video to buyers in many places</td><td>Costs more than a tele-auction</td></tr><tr><td>Graded or pooled sale</td><td>Producers combine animals into large, even lots</td><td>Needs enough cattle to draw buyers, plus time to sort, grade and pen</td></tr><tr><td>Private treaty</td><td>You sell straight from the farm or ranch to a buyer</td><td>Generally unregulated, so you carry the risk of collecting payment</td></tr></tbody></table></div><div class=\"prose\"><p>In the 1999 Mississippi survey the guide cites, 56.3 percent of large beef operations and 74.0 percent of small ones sold through auctions. Only 7.2 percent of large and 0.5 percent of small operations regularly used video auctions. The guide also warns that calves can shrink up to 10 percent of their weight overnight, which is why shipping straight from the farm after a board or video sale can help.</p><p>Private treaty usually costs the least because you skip commission, hauling to the barn and some shrink. You still owe the $1 per head beef checkoff on every bovine you sell, and you have to collect it and send it in yourself.</p></div>"
+      "html": "<div class=\"prose\"><p>The weekly ring sale is only one way to sell. <a href=\"https://extension.msstate.edu/publications/marketing-feeder-calves\" target=\"_blank\" rel=\"noopener\">Mississippi State University Extension</a> compares the main methods in its feeder calf marketing guide.</p></div><div class=\"tbl\"><table><thead><tr><th>Sale type</th><th>How it works</th><th>Watch for</th></tr></thead><tbody><tr><td>Local auction</td><td>Cattle sell through the ring to the highest bidder, with prompt payment</td><td>You do not know the price until the animals sell</td></tr><tr><td>Tele-auction (board sale)</td><td>Cattle are listed on a board; buyers bid by phone or at the sale site, often without seeing them</td><td>A pencil shrink is agreed for each sale</td></tr><tr><td><a href=\"/learn/livestock-auctions/online-cattle-auctions/\">Video auction</a></td><td>Cattle are shown by satellite or internet video to buyers in many places</td><td>Costs more than a tele-auction</td></tr><tr><td>Graded or pooled sale</td><td>Producers combine animals into large, even lots</td><td>Needs enough cattle to draw buyers, plus time to sort, grade and pen</td></tr><tr><td>Private treaty</td><td>You sell straight from the farm or ranch to a buyer</td><td>Generally unregulated, so you carry the risk of collecting payment</td></tr></tbody></table></div><div class=\"prose\"><p>In the 1999 Mississippi survey the guide cites, 56.3 percent of large beef operations and 74.0 percent of small ones sold through auctions. Only 7.2 percent of large and 0.5 percent of small operations regularly used video auctions. The guide also warns that calves can shrink up to 10 percent of their weight overnight, which is why shipping straight from the farm after a board or video sale can help.</p><p>Private treaty usually costs the least because you skip commission, hauling to the barn and some shrink. You still owe the $1 per head beef checkoff on every bovine you sell, and you have to collect it and send it in yourself.</p></div>"
     },
     {
       "id": "usda-reports",
@@ -52,7 +52,7 @@
     {
       "id": "guides",
       "title": "Livestock auction guides",
-      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>How do cattle auctions work?</h3><p>Step by step from haul-in to payment, how $/cwt prices turn into a check, fees, shrink and the best months to sell calves.</p><p class=\"meta\"><span>Sale day</span><span>Fees and shrink</span></p></a></li></ul>"
+      "html": "<ul class=\"cards\"><li><a class=\"card\" href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>How do cattle auctions work?</h3><p>Step by step from haul-in to payment, how $/cwt prices turn into a check, fees, shrink and the best months to sell calves.</p><p class=\"meta\"><span>Sale day</span><span>Fees and shrink</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/how-to-sell-cattle-at-auction/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>How to sell cattle at auction</h3><p>A checklist from two months out to the check, what buyers dock, and a calculator that compares two barns.</p><p class=\"meta\"><span>Sellers</span><span>Calculator</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/online-cattle-auctions/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>Online cattle auctions</h3><p>How video and internet sales work, the contract terms that move your price, and who they suit.</p><p class=\"meta\"><span>Video sales</span><span>Contracts</span></p></a></li><li><a class=\"card\" href=\"/learn/livestock-auctions/cattle-auctioneer/\"><p class=\"kick\">LIVESTOCK AUCTIONS</p><h3>Cattle auctioneer</h3><p>What the chant says and how to follow it, bidding signals, pay, licenses and how to start.</p><p class=\"meta\"><span>The chant</span><span>Bidding</span></p></a></li></ul>"
     },
     {
       "id": "related",
@@ -103,11 +103,14 @@
   ],
   "schema": "CollectionPage",
   "published": "2026-12-14",
-  "modified": "2026-12-14",
+  "modified": "2026-12-24",
   "list": [
     "/learn/livestock-auctions/how-do-cattle-auctions-work/",
     "/learn/cattle-prices/how-to-read-cattle-market-report/",
     "/learn/cattle-prices/what-is-a-cull-cow/",
-    "/learn/cattle-prices/when-to-wean-calves/"
+    "/learn/cattle-prices/when-to-wean-calves/",
+    "/learn/livestock-auctions/how-to-sell-cattle-at-auction/",
+    "/learn/livestock-auctions/online-cattle-auctions/",
+    "/learn/livestock-auctions/cattle-auctioneer/"
   ]
 }

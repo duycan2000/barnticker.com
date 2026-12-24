@@ -1,0 +1,145 @@
+{
+  "path": "/learn/farm-costs/cost-to-plant-an-acre-of-corn/",
+  "kind": "article",
+  "kw": "cost to plant an acre of corn",
+  "title": "Cost to Plant an Acre of Corn: 2027 Budget and Profit",
+  "desc": "Cost to plant an acre of corn for 2027: about $880 before land and $1,200 with rent. Every line of the budget, profit per acre, and a breakeven calculator.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Learn",
+      "/learn/"
+    ],
+    [
+      "Farm costs",
+      "/learn/farm-costs/"
+    ],
+    [
+      "Cost to plant an acre of corn",
+      "/learn/farm-costs/cost-to-plant-an-acre-of-corn/"
+    ]
+  ],
+  "kick": "FARM COSTS GUIDE",
+  "h1": "Cost to plant an acre of corn",
+  "em": "The full bill, and what is left",
+  "h1plain": "Cost to plant an acre of corn: The full bill, and what is left",
+  "lede": "The cost to plant an acre of corn in Illinois is about $880 for 2027 before you pay for the land, and close to $1,200 with cash rent. Seed, fertilizer and spray make up more than half of the first number. These figures come from the University of Illinois, which builds its budgets on real farm records. Below is each line, what profit per acre has looked like since 2020, and a calculator for your own farm.",
+  "upd": [
+    "Updated <b>Dec 24, 2026</b>",
+    "University of Illinois budgets, August 2026",
+    "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
+  ],
+  "sections": [
+    {
+      "id": "total",
+      "title": "Cost to plant an acre of corn: every line",
+      "html": "<div class=\"prose\"><p>This is <a href=\"https://farmdoc.illinois.edu/assets/management/crop-budgets/crop_budgets_2026_Aug.pdf\" target=\"_blank\" rel=\"noopener\">the 2027 budget</a> for corn after soybeans on good central Illinois land, with a yield of 245 bushels.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Cost</th><th>$ per acre</th><th>Share</th></tr></thead><tbody><tr><td>Fertilizer</td><td>$263</td><td>22%</td></tr><tr><td>Seed</td><td>$134</td><td>11%</td></tr><tr><td>Pesticides</td><td>$119</td><td>10%</td></tr><tr><td>Crop insurance</td><td>$35</td><td>3%</td></tr><tr><td>Drying and storage</td><td>$28</td><td>2%</td></tr><tr><td>Machinery and fuel</td><td>$186</td><td>15%</td></tr><tr><td>Labor, interest, other</td><td>$120</td><td>10%</td></tr><tr><td><b>Before land</b></td><td><b>$885</b></td><td><b>73%</b></td></tr><tr><td>Land, cash rent</td><td>$321</td><td>27%</td></tr><tr><td><b>Everything</b></td><td><b>$1,206</b></td><td><b>100%</b></td></tr></tbody></table></div><div class=\"prose\"><p>If someone tells you corn costs $500 an acre and someone else says $1,200, both may be right. The first counts only what goes in the ground, and the second counts the machinery, the loan and the land as well.</p></div>"
+    },
+    {
+      "id": "calculator",
+      "title": "Corn profit and breakeven calculator",
+      "html": "<div class=\"prose\"><p>It starts with the central Illinois budget. Replace the numbers with your own.</p></div><div class=\"calc\"><form class=\"cform\" id=\"cccalc\" action=\"#calculator\" onsubmit=\"return false\"><div><label for=\"k-fe\">FERTILIZER, $/ACRE</label><input id=\"k-fe\" name=\"k-fe\" type=\"number\" inputmode=\"decimal\" value=\"263\" min=\"0\" step=\"any\"></div><div><label for=\"k-se\">SEED, $/ACRE</label><input id=\"k-se\" name=\"k-se\" type=\"number\" inputmode=\"decimal\" value=\"134\" min=\"0\" step=\"any\"></div><div><label for=\"k-pe\">PESTICIDES, $/ACRE</label><input id=\"k-pe\" name=\"k-pe\" type=\"number\" inputmode=\"decimal\" value=\"119\" min=\"0\" step=\"any\"></div><div><label for=\"k-ot\">ALL OTHER NON-LAND, $/ACRE</label><input id=\"k-ot\" name=\"k-ot\" type=\"number\" inputmode=\"decimal\" value=\"369\" min=\"0\" step=\"any\"><p class=\"hint\">Machinery, drying, insurance, labor, interest</p></div><div><label for=\"k-la\">LAND OR RENT, $/ACRE</label><input id=\"k-la\" name=\"k-la\" type=\"number\" inputmode=\"decimal\" value=\"321\" min=\"0\" step=\"any\"></div><div><label for=\"k-yi\">YIELD, BU/ACRE</label><input id=\"k-yi\" name=\"k-yi\" type=\"number\" inputmode=\"decimal\" value=\"245\" min=\"0\" step=\"any\"></div><div class=\"full\"><label for=\"k-pr\">PRICE, $/BU</label><input id=\"k-pr\" name=\"k-pr\" type=\"number\" inputmode=\"decimal\" value=\"5.00\" min=\"0\" step=\"0.01\"></div></form><div class=\"panel sheet\" aria-live=\"polite\"><p class=\"kick\">ONE ACRE OF CORN</p><dl><dt>Total cost</dt><dd id=\"k-tc\">–</dd><dt>Crop revenue</dt><dd id=\"k-re\">–</dd><dt>Breakeven price</dt><dd id=\"k-bp\">–</dd><dt>Breakeven yield</dt><dd id=\"k-by\">–</dd><dt class=\"tot\">Profit per acre</dt><dd class=\"tot\" id=\"k-out\">–</dd></dl></div></div><div class=\"prose\"><p>The university also counts $17 of farm program payments, which is why its own bottom line is $36 and this one shows $19. The $5.00 is its price assumption for 2027 and not a bid. For what elevators pay today, see <a href=\"/grain-prices/corn/\">cash corn prices</a>.</p></div>"
+    },
+    {
+      "id": "price",
+      "title": "At $4.60 corn the acre loses money",
+      "html": "<div class=\"prose\"><p>The August budget is already dated on price. On December 8, 2026 the <a href=\"https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html\" target=\"_blank\" rel=\"noopener\">University of Illinois checked its numbers again</a>. Cash bids in central Illinois for fall 2027 had slipped to about $4.60, and it now expects corn to lose money in every part of the state.</p></div><div class=\"prose\"><p>Put 4.60 in the calculator and you can see why. On 245 bushels, 40 cents is $98 an acre, so a $19 profit becomes a $79 loss. Costs did not move at all. Here is the same acre at other prices, before any farm program payment:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Price per bu</th><th>Crop revenue</th><th>Left after $1,206</th></tr></thead><tbody><tr><td>$4.00</td><td>$980</td><td>-$226</td></tr><tr><td>$4.50</td><td>$1,103</td><td>-$104</td></tr><tr><td>$5.00</td><td>$1,225</td><td>$19</td></tr><tr><td>$5.50</td><td>$1,348</td><td>$142</td></tr></tbody></table></div><div class=\"prose\"><p>It is also why many growers sell part of the crop before harvest, on the days the price is above their breakeven.</p></div>"
+    },
+    {
+      "id": "regions",
+      "title": "How the cost changes across Illinois",
+      "html": "<div class=\"tbl\"><table><thead><tr><th>2027, corn after soybeans</th><th>Before land</th><th>With land</th><th>Breakeven per bu</th></tr></thead><tbody><tr><td>Northern</td><td>$881</td><td>$1,174</td><td>$4.91</td></tr><tr><td>Central, best soils</td><td>$885</td><td>$1,206</td><td>$4.92</td></tr><tr><td>Central, lower soils</td><td>$873</td><td>$1,152</td><td>$4.90</td></tr><tr><td>Southern</td><td>$876</td><td>$1,062</td><td>$5.34</td></tr></tbody></table></div><div class=\"prose\"><p>The bill before land hardly changes from one end of the state to the other. What changes is the yield. Southern Illinois is budgeted at 199 bushels, so the same dollars are spread over fewer bushels and the breakeven goes up, even though rent is $135 lower than on the best soils.</p><p>Indiana looks much the same. <a href=\"https://ag.purdue.edu/commercialag/home/resource/2026/02/what-2026-crop-budgets-mean\" target=\"_blank\" rel=\"noopener\">Purdue put the 2026 breakeven</a> at $5.34 on average soil, $4.94 on the best and $5.68 on the poorest.</p></div>"
+    },
+    {
+      "id": "profit",
+      "title": "Profit per acre of corn, 2020 to 2027",
+      "html": "<div class=\"prose\"><p>What is left after every cost, including average rent, on <a href=\"https://farmdoc.illinois.edu/assets/management/crop-budgets/actual_projected_costs_Aug_2026.pdf\" target=\"_blank\" rel=\"noopener\">high-productivity central Illinois farms</a>. These come from farm records through 2025. The last two are projections.</p></div><div class=\"tbl fit\"><table><thead><tr><th>Year</th><th>Profit per acre</th><th>Total cost</th><th>Yield</th></tr></thead><tbody><tr><td>2020</td><td>$133</td><td>$873</td><td>214</td></tr><tr><td>2021</td><td>$351</td><td>$938</td><td>221</td></tr><tr><td>2022</td><td>$334</td><td>$1,158</td><td>235</td></tr><tr><td>2023</td><td>-$166</td><td>$1,235</td><td>232</td></tr><tr><td>2024</td><td>-$56</td><td>$1,146</td><td>244</td></tr><tr><td>2025</td><td>-$52</td><td>$1,132</td><td>242</td></tr><tr><td>2026, projected</td><td>$59</td><td>$1,156</td><td>240</td></tr><tr><td>2027, projected</td><td>$36</td><td>$1,206</td><td>245</td></tr></tbody></table></div><div class=\"prose\"><p>Two years paid very well and three lost money. Costs jumped by nearly $300 between 2021 and 2023, and they have not come back down, while the price of corn has. That is why farmers say $5 corn today isn't like $5 corn in 2021.</p><p>An owner with no mortgage doesn't write a rent check, so more cash stays. But the land could be rented to someone else for $321, and that is a cost too. <a href=\"/learn/farm-costs/farmland-prices-per-acre/\">Farmland prices and rents by state</a> has figures for your area.</p></div>"
+    },
+    {
+      "id": "why",
+      "title": "What pushed the cost up for 2027",
+      "html": "<div class=\"prose\"><p>Mostly fertilizer and fuel. <a href=\"https://farmdocdaily.illinois.edu/2026/09/illinois-crop-budgets-for-2027.html\" target=\"_blank\" rel=\"noopener\">The University of Illinois</a> links both to the war with Iran that began in late February 2026. In its central Illinois table, fertilizer goes from $229 an acre in 2026 to $263. Fuel was $22 in 2025 and is $30 for 2027. Interest is up as well, since farms are borrowing more to put a crop in.</p></div><div class=\"prose\"><p>Check current prices in <a href=\"/learn/farm-costs/fertilizer-prices/\">our fertilizer price table</a>. Nitrogen is the big piece, and <a href=\"/learn/farm-costs/anhydrous-ammonia/\">anhydrous ammonia</a> is usually the cheapest form of it.</p></div>"
+    },
+    {
+      "id": "continuous",
+      "title": "Corn after corn costs more",
+      "html": "<div class=\"prose\"><p>Planting corn on last year's corn ground takes more nitrogen and more spray, and yields about 10 bushels less. In central Illinois that is $15 more cost and $50 less income. The profit of $36 turns into a loss of $29. This is why most fields go back and forth between corn and soybeans.</p><p>Soybeans cost about $534 an acre before land in the same budget, against $885 for corn. In August they were expected to leave $40 to $50 more per acre than corn in northern and central Illinois. At December prices the university puts the gap near $125 on the best central ground.</p></div>"
+    },
+    {
+      "id": "small",
+      "title": "If you only have a few acres",
+      "html": "<div class=\"prose\"><p>The budgets are for farms of well over 1,000 acres. On five or ten acres you won't get those numbers. Expect to pay a neighbor by the acre for planting, spraying and combining, and to pay retail for seed and fertilizer. On the other side, you don't need to own a combine that costs more than a house.</p></div><div class=\"prose\"><ul><li>Ask for custom rates in your state. Several universities publish a survey every year.</li><li>Buy seed by the bag. One bag of 80,000 plants a bit over two acres.</li><li>Have a buyer or a use for the corn before you plant. Feeding it yourself often beats hauling a few hundred bushels to the elevator.</li></ul></div><div class=\"prose\"><p><a href=\"/learn/grain-prices/seeding-rate-calculator/\">The seeding rate calculator</a> will tell you how much seed to buy.</p></div>"
+    },
+    {
+      "id": "cut",
+      "title": "Where farmers save",
+      "html": "<div class=\"prose\"><ul><li><b>Soil test.</b> Don't pay for phosphorus and potash that the ground already has.</li><li><b>Seeding rate.</b> In Illinois trials the most profitable stand was about 4,000 plants under the highest yielding one.</li><li><b>Machinery.</b> At $89 an acre, depreciation is a big line that never comes as a bill. Running a tractor longer or sharing a machine cuts it.</li><li><b>Rent.</b> It is the largest single cost for a tenant, and the one most open to talk. Some leases now move with price and yield.</li><li><b>Don't cut the wrong thing.</b> Saving $20 on weed control can cost 20 bushels.</li></ul></div><div class=\"prose\"><p>Insurance is a small line, $35 here, and it is there for the year the yield fails. <a href=\"/learn/farm-costs/what-is-crop-insurance/\">How crop insurance works</a> explains the choices.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "How much does it cost to grow an acre of corn?",
+      "About $1,060 to $1,210 in Illinois for 2027 with average cash rent, or $873 to $885 without land. Across the state, actual cost averaged $1,187 in 2025 by the university’s broader economic measure."
+    ],
+    [
+      "How much profit does an acre of corn make?",
+      "Projected at $36 to $39 for 2027 in northern and central Illinois after rent, if corn brings $5.00. At the $4.60 being bid in December it is a loss. It was more than $330 in 2021 and 2022, and negative from 2023 to 2025."
+    ],
+    [
+      "How much does corn seed cost per acre?",
+      "$132 to $137 in the 2027 Illinois budgets. That is roughly 36,000 seeds from a bag of 80,000 costing about $300."
+    ],
+    [
+      "How many bushels of corn do I need to break even?",
+      "At $5.00 and $1,206 of cost, 241 bushels an acre. At $4.50, 268 bushels."
+    ],
+    [
+      "Is growing corn worth it?",
+      "On rented land it has been thin since 2023. Farms with owned land, good yields or livestock to feed do better. Run your own numbers in the calculator."
+    ]
+  ],
+  "faqTitle": "Questions about corn costs and profit",
+  "sources": [
+    {
+      "name": "farmdoc daily, Update on 2027 returns",
+      "url": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
+      "note": "December 8, 2026 price update"
+    },
+    {
+      "name": "University of Illinois farmdoc, 2027 crop budgets",
+      "url": "https://farmdoc.illinois.edu/assets/management/crop-budgets/crop_budgets_2026_Aug.pdf",
+      "note": "Tables 1 to 4, August 2026"
+    },
+    {
+      "name": "farmdoc, Corn revenue and costs 2020 to 2027",
+      "url": "https://farmdoc.illinois.edu/assets/management/crop-budgets/actual_projected_costs_Aug_2026.pdf",
+      "note": "Table 3, farm records and projections"
+    },
+    {
+      "name": "farmdoc daily, Illinois crop budgets for 2027",
+      "url": "https://farmdocdaily.illinois.edu/2026/09/illinois-crop-budgets-for-2027.html",
+      "note": "what changed and why"
+    },
+    {
+      "name": "farmdoc daily, Cost to produce corn in 2025",
+      "url": "https://farmdocdaily.illinois.edu/2026/04/cost-to-produce-corn-and-soybeans-in-illinois-2025.html",
+      "note": "statewide economic cost"
+    },
+    {
+      "name": "Purdue Center for Commercial Agriculture",
+      "url": "https://ag.purdue.edu/commercialag/home/resource/2026/02/what-2026-crop-budgets-mean",
+      "note": "Indiana breakeven prices for 2026"
+    }
+  ],
+  "images": [
+    "tractor-corn-planter-road",
+    "tractor-fertilizer-tanks",
+    "combine-unloading-corn"
+  ],
+  "schema": "Article",
+  "published": "2026-12-24",
+  "modified": "2026-12-24"
+}

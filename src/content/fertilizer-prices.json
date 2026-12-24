@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/fertilizer-prices/",
+  "path": "/learn/farm-costs/fertilizer-prices/",
   "kind": "article",
   "kw": "fertilizer prices",
   "title": "Fertilizer Prices per Ton in 2026: Urea, DAP, Potash",
@@ -14,19 +14,19 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Farm costs",
+      "/learn/farm-costs/"
     ],
     [
       "Fertilizer prices",
-      "/learn/grain-prices/fertilizer-prices/"
+      "/learn/farm-costs/fertilizer-prices/"
     ]
   ],
   "kick": "CROP INPUTS GUIDE",
   "h1": "Fertilizer prices",
   "em": "per ton, per pound and per acre",
   "h1plain": "Fertilizer prices per ton, per pound and per acre",
-  "lede": "Fertilizer prices ended 2026 higher than they started it. In mid December, dealers across the country were asking about $637 a ton for urea, $1,013 for <a href=\"/learn/grain-prices/anhydrous-ammonia/\">anhydrous ammonia</a>, $943 for DAP and $508 for potash. This page lists USDA and trade prices per ton, turns them into a cost per pound of nutrient and per acre, and explains why they rose.",
+  "lede": "Fertilizer prices ended 2026 higher than they started it. In mid December, dealers across the country were asking about $637 a ton for urea, $1,013 for <a href=\"/learn/farm-costs/anhydrous-ammonia/\">anhydrous ammonia</a>, $943 for DAP and $508 for potash. This page lists USDA and trade prices per ton, turns them into a cost per pound of nutrient and per acre, and explains why they rose.",
   "upd": [
     "Updated <b>Dec 23, 2026</b>",
     "Prices from Oct to Dec 2026",
@@ -66,7 +66,7 @@
     {
       "id": "save",
       "title": "How to spend less on fertilizer",
-      "html": "<div class=\"prose\"><ol><li>Learn to read the grade. The three numbers on a bag or ticket are percent nitrogen, phosphate and potash. A ton of 18-46-0 holds 360 lb of nitrogen and 920 lb of phosphate. A cheaper ton with a lower grade may cost more per pound.</li><li>Test the soil. Fields with a history of manure or steady potash often need less than habit says.</li><li>Ask for a price per ton and work out the price per pound of nutrient yourself.</li><li>Get quotes from at least three dealers, with delivery and spreading listed apart.</li><li>Split the purchase. Buy some after harvest and some in winter, so one bad week does not set the whole bill.</li><li>Protect what you buy. Surface urea can lose a good part of its nitrogen in warm weather, as our guide to <a href=\"/learn/grain-prices/urea-fertilizer/\">urea fertilizer</a> shows.</li><li>Price manure from a neighbor's barn. Test it, and count the hauling.</li></ol></div>"
+      "html": "<div class=\"prose\"><ol><li>Learn to read the grade. The three numbers on a bag or ticket are percent nitrogen, phosphate and potash. A ton of 18-46-0 holds 360 lb of nitrogen and 920 lb of phosphate. A cheaper ton with a lower grade may cost more per pound.</li><li>Test the soil. Fields with a history of manure or steady potash often need less than habit says.</li><li>Ask for a price per ton and work out the price per pound of nutrient yourself.</li><li>Get quotes from at least three dealers, with delivery and spreading listed apart.</li><li>Split the purchase. Buy some after harvest and some in winter, so one bad week does not set the whole bill.</li><li>Protect what you buy. Surface urea can lose a good part of its nitrogen in warm weather, as our guide to <a href=\"/learn/farm-costs/urea-fertilizer/\">urea fertilizer</a> shows.</li><li>Price manure from a neighbor's barn. Test it, and count the hauling.</li></ol></div>"
     }
   ],
   "faq": [

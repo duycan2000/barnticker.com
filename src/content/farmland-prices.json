@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/farmland-prices-per-acre/",
+  "path": "/learn/farm-costs/farmland-prices-per-acre/",
   "kind": "article",
   "kw": "farmland prices per acre",
   "title": "Farmland Prices per Acre by State in 2026, With Cash Rent",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Farm costs",
+      "/learn/farm-costs/"
     ],
     [
       "Farmland prices per acre",
-      "/learn/grain-prices/farmland-prices-per-acre/"
+      "/learn/farm-costs/farmland-prices-per-acre/"
     ]
   ],
   "kick": "FARM BUSINESS GUIDE",
@@ -51,12 +51,12 @@
     {
       "id": "why",
       "title": "What moves farmland prices per acre",
-      "html": "<div class=\"prose\"><ul><li><b>Soil.</b> The biggest factor in the Corn Belt. See <a href=\"/learn/grain-prices/types-of-soil/\">types of soil</a> for what makes ground productive.</li><li><b>Water.</b> Irrigation rights can double the price in the West. Good tile drainage adds value in the Midwest.</li><li><b>Grain and cattle prices.</b> Strong years give neighbors cash to bid with.</li><li><b>Interest rates.</b> Higher rates make a loan dearer and other investments more tempting.</li><li><b>Location.</b> Closeness to towns, roads, elevators and feedlots.</li><li><b>Size and shape.</b> A square 80 or 160 acres with no ditches is easier to sell than odd corners.</li><li><b>Other income.</b> Hunting leases, wind turbines, solar and minerals. Ask whether mineral rights come with the land.</li></ul></div><div class=\"prose\"><p>Averages also depend on who is asked. <a href=\"https://farmland.card.iastate.edu/isu-land-value-survey-2025\" target=\"_blank\" rel=\"noopener\">Iowa State University</a> surveys farm professionals such as brokers and lenders and put Iowa at $11,549 an acre in late 2025, while USDA surveys farmers and says $10,100 for 2026. Neither is wrong. For one farm, look at recent auction results within 20 miles, or pay an appraiser.</p></div>"
+      "html": "<div class=\"prose\"><ul><li><b>Soil.</b> The biggest factor in the Corn Belt. See <a href=\"/learn/soil-weather/types-of-soil/\">types of soil</a> for what makes ground productive.</li><li><b>Water.</b> Irrigation rights can double the price in the West. Good tile drainage adds value in the Midwest.</li><li><b>Grain and cattle prices.</b> Strong years give neighbors cash to bid with.</li><li><b>Interest rates.</b> Higher rates make a loan dearer and other investments more tempting.</li><li><b>Location.</b> Closeness to towns, roads, elevators and feedlots.</li><li><b>Size and shape.</b> A square 80 or 160 acres with no ditches is easier to sell than odd corners.</li><li><b>Other income.</b> Hunting leases, wind turbines, solar and minerals. Ask whether mineral rights come with the land.</li></ul></div><div class=\"prose\"><p>Averages also depend on who is asked. <a href=\"https://farmland.card.iastate.edu/isu-land-value-survey-2025\" target=\"_blank\" rel=\"noopener\">Iowa State University</a> surveys farm professionals such as brokers and lenders and put Iowa at $11,549 an acre in late 2025, while USDA surveys farmers and says $10,100 for 2026. Neither is wrong. For one farm, look at recent auction results within 20 miles, or pay an appraiser.</p></div>"
     },
     {
       "id": "rent",
       "title": "Cash rent per acre",
-      "html": "<div class=\"prose\"><p>Rent follows what the ground can grow. <a href=\"https://www.fb.org/intel/markets/farmland-values-climb-to-new-highs-as-cash-rents-hold-near-records\" target=\"_blank\" rel=\"noopener\">The Farm Bureau</a> lists California ($331), Hawaii ($280), Iowa ($271) and Illinois ($261) at the top. Oklahoma and Montana are lowest at about $41.</p><p>Irrigated cropland rented for $244 on average, dry cropland for $146 and pasture for $16.50.</p></div><div class=\"prose\"><p>Here is a quick test for a renter. At $271 an acre and 210 bushels of corn, rent alone is $1.29 on every bushel. At {{iaCorn}} a bushel, the Iowa price on {{iaGrainDate}}, that leaves the rest to pay for seed, <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer</a>, fuel and labor. Some leases now set a lower base rent plus a bonus when yields or prices are good.</p></div>"
+      "html": "<div class=\"prose\"><p>Rent follows what the ground can grow. <a href=\"https://www.fb.org/intel/markets/farmland-values-climb-to-new-highs-as-cash-rents-hold-near-records\" target=\"_blank\" rel=\"noopener\">The Farm Bureau</a> lists California ($331), Hawaii ($280), Iowa ($271) and Illinois ($261) at the top. Oklahoma and Montana are lowest at about $41.</p><p>Irrigated cropland rented for $244 on average, dry cropland for $146 and pasture for $16.50.</p></div><div class=\"prose\"><p>Here is a quick test for a renter. At $271 an acre and 210 bushels of corn, rent alone is $1.29 on every bushel. At {{iaCorn}} a bushel, the Iowa price on {{iaGrainDate}}, that leaves the rest to pay for seed, <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer</a>, fuel and labor. Some leases now set a lower base rent plus a bonus when yields or prices are good.</p></div>"
     },
     {
       "id": "own",

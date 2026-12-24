@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/growing-degree-days-calculator/",
+  "path": "/learn/soil-weather/growing-degree-days-calculator/",
   "kind": "article",
   "kw": "growing degree days calculator",
   "title": "Growing Degree Days Calculator and GDD Formula",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Soil and weather",
+      "/learn/soil-weather/"
     ],
     [
       "Growing degree days calculator",
-      "/learn/grain-prices/growing-degree-days-calculator/"
+      "/learn/soil-weather/growing-degree-days-calculator/"
     ]
   ],
   "kick": "CROP CALCULATOR",

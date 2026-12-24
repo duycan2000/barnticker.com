@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/urea-fertilizer/",
+  "path": "/learn/farm-costs/urea-fertilizer/",
   "kind": "article",
   "kw": "urea fertilizer",
   "title": "Urea Fertilizer: What It Is, How to Use It, Rates",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Farm costs",
+      "/learn/farm-costs/"
     ],
     [
       "Urea fertilizer",
-      "/learn/grain-prices/urea-fertilizer/"
+      "/learn/farm-costs/urea-fertilizer/"
     ]
   ],
   "kick": "CROP INPUTS GUIDE",
@@ -41,7 +41,7 @@
     {
       "id": "made",
       "title": "How is urea made?",
-      "html": "<div class=\"prose\"><p>Urea is made from <a href=\"/learn/grain-prices/anhydrous-ammonia/\">ammonia</a> and carbon dioxide. <a href=\"https://gaftp.epa.gov/ap42/ch08/s02/final/c08s02_jan1995.pdf\" target=\"_blank\" rel=\"noopener\">EPA describes the process</a> like this:</p></div><div class=\"prose\"><ol><li>Ammonia is made first, from nitrogen in the air and hydrogen, which mostly comes from natural gas. That step also gives off carbon dioxide.</li><li>Ammonia and carbon dioxide are put together at about 180 to 200°C (roughly 360 to 390°F) and 140 to 250 times normal air pressure. They form ammonium carbamate.</li><li>The carbamate loses water and becomes urea, in a solution of 70 to 77 percent.</li><li>The solution is concentrated to a melt.</li><li>The melt is sprayed down a tower to form prills, or built up in layers to form granules. Granules are harder and spread farther.</li></ol></div><div class=\"prose\"><p>Both raw materials trace back to natural gas, so the price of urea tends to follow gas. EPA's figures, from 1991, had about 85 percent of US urea going to fertilizer, 3 percent to cattle feed and 12 percent to plastics and other products.</p></div>"
+      "html": "<div class=\"prose\"><p>Urea is made from <a href=\"/learn/farm-costs/anhydrous-ammonia/\">ammonia</a> and carbon dioxide. <a href=\"https://gaftp.epa.gov/ap42/ch08/s02/final/c08s02_jan1995.pdf\" target=\"_blank\" rel=\"noopener\">EPA describes the process</a> like this:</p></div><div class=\"prose\"><ol><li>Ammonia is made first, from nitrogen in the air and hydrogen, which mostly comes from natural gas. That step also gives off carbon dioxide.</li><li>Ammonia and carbon dioxide are put together at about 180 to 200°C (roughly 360 to 390°F) and 140 to 250 times normal air pressure. They form ammonium carbamate.</li><li>The carbamate loses water and becomes urea, in a solution of 70 to 77 percent.</li><li>The solution is concentrated to a melt.</li><li>The melt is sprayed down a tower to form prills, or built up in layers to form granules. Granules are harder and spread farther.</li></ol></div><div class=\"prose\"><p>Both raw materials trace back to natural gas, so the price of urea tends to follow gas. EPA's figures, from 1991, had about 85 percent of US urea going to fertilizer, 3 percent to cattle feed and 12 percent to plastics and other products.</p></div>"
     },
     {
       "id": "lose",
@@ -61,7 +61,7 @@
     {
       "id": "farm",
       "title": "Urea rates for corn, wheat and hay",
-      "html": "<div class=\"prose\"><p>Divide the nitrogen you need by 0.46 to get pounds of urea.</p></div><div class=\"tbl\"><table><thead><tr><th>Nitrogen wanted per acre</th><th>Urea per acre</th><th>Cost at $770 a ton</th><th>Cost at $637 a ton</th></tr></thead><tbody><tr><td>30 lb</td><td>65 lb</td><td>$25</td><td>$21</td></tr><tr><td>50 lb</td><td>109 lb</td><td>$42</td><td>$35</td></tr><tr><td>100 lb</td><td>217 lb</td><td>$84</td><td>$69</td></tr><tr><td>150 lb</td><td>326 lb</td><td>$126</td><td>$104</td></tr><tr><td>180 lb</td><td>391 lb</td><td>$151</td><td>$125</td></tr></tbody></table></div><div class=\"prose\"><p>The two prices are USDA's Illinois average in October 2026 and DTN's national average in December. Our page on <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer prices</a> compares urea with ammonia and liquid nitrogen.</p><p>Timing counts for corn. Over 24 years at Lamberton, Minnesota, corn yielded 97 bushels with fall urea, 102 with a spring topdress and 103 when it was sidedressed. Nitrogen put on near the time the crop needs it has less chance to leave.</p><p>On hay and pasture you cannot work it in, so aim for a cool, damp spell and rain in the forecast. <a href=\"/learn/hay-prices/how-to-grow-hay/\">Our hay growing guide</a> covers the rest of the season.</p></div>"
+      "html": "<div class=\"prose\"><p>Divide the nitrogen you need by 0.46 to get pounds of urea.</p></div><div class=\"tbl\"><table><thead><tr><th>Nitrogen wanted per acre</th><th>Urea per acre</th><th>Cost at $770 a ton</th><th>Cost at $637 a ton</th></tr></thead><tbody><tr><td>30 lb</td><td>65 lb</td><td>$25</td><td>$21</td></tr><tr><td>50 lb</td><td>109 lb</td><td>$42</td><td>$35</td></tr><tr><td>100 lb</td><td>217 lb</td><td>$84</td><td>$69</td></tr><tr><td>150 lb</td><td>326 lb</td><td>$126</td><td>$104</td></tr><tr><td>180 lb</td><td>391 lb</td><td>$151</td><td>$125</td></tr></tbody></table></div><div class=\"prose\"><p>The two prices are USDA's Illinois average in October 2026 and DTN's national average in December. Our page on <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices</a> compares urea with ammonia and liquid nitrogen.</p><p>Timing counts for corn. Over 24 years at Lamberton, Minnesota, corn yielded 97 bushels with fall urea, 102 with a spring topdress and 103 when it was sidedressed. Nitrogen put on near the time the crop needs it has less chance to leave.</p><p>On hay and pasture you cannot work it in, so aim for a cool, damp spell and rain in the forecast. <a href=\"/learn/hay-prices/how-to-grow-hay/\">Our hay growing guide</a> covers the rest of the season.</p></div>"
     },
     {
       "id": "mix",

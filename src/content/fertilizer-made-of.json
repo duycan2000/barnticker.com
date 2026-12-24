@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/what-is-fertilizer-made-of/",
+  "path": "/learn/farm-costs/what-is-fertilizer-made-of/",
   "kind": "article",
   "kw": "what is fertilizer made of",
   "title": "What Is Fertilizer Made Of? N, P and K From Start to Bag",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Farm costs",
+      "/learn/farm-costs/"
     ],
     [
       "What is fertilizer made of",
-      "/learn/grain-prices/what-is-fertilizer-made-of/"
+      "/learn/farm-costs/what-is-fertilizer-made-of/"
     ]
   ],
   "kick": "FERTILIZER GUIDE",
@@ -56,7 +56,7 @@
     {
       "id": "where",
       "title": "Where the raw materials come from",
-      "html": "<div class=\"prose\"><p>World output in 2025, from the USGS estimates, in million metric tons. The columns measure different things, so read down each one, not across.</p></div><div class=\"tbl\"><table><thead><tr><th>Country</th><th>Ammonia (as N)</th><th>Phosphate rock</th><th>Potash (as K2O)</th></tr></thead><tbody><tr><td>China</td><td>49</td><td>110</td><td>6.3</td></tr><tr><td>Russia</td><td>15</td><td>14</td><td>10</td></tr><tr><td>India</td><td>15</td><td>–</td><td>–</td></tr><tr><td>United States</td><td>14</td><td>20</td><td>0.5</td></tr><tr><td>Canada</td><td>–</td><td>–</td><td>15</td></tr><tr><td>Morocco</td><td>–</td><td>36</td><td>–</td></tr><tr><td>Belarus</td><td>–</td><td>–</td><td>6</td></tr><tr><td>World total</td><td>160</td><td>250</td><td>49</td></tr></tbody></table></div><div class=\"prose\"><p>A dash means the country is not among the main producers we list. The table explains a lot of price news. Trouble in Russia or Belarus hits potash, a Chinese export ban hits phosphate, and a gas price spike hits nitrogen first.</p></div><div class=\"prose\"><p>See what that does at the dealer on our <a href=\"/learn/grain-prices/fertilizer-prices/\">fertilizer prices page</a>, updated from USDA and DTN reports.</p></div>"
+      "html": "<div class=\"prose\"><p>World output in 2025, from the USGS estimates, in million metric tons. The columns measure different things, so read down each one, not across.</p></div><div class=\"tbl\"><table><thead><tr><th>Country</th><th>Ammonia (as N)</th><th>Phosphate rock</th><th>Potash (as K2O)</th></tr></thead><tbody><tr><td>China</td><td>49</td><td>110</td><td>6.3</td></tr><tr><td>Russia</td><td>15</td><td>14</td><td>10</td></tr><tr><td>India</td><td>15</td><td>–</td><td>–</td></tr><tr><td>United States</td><td>14</td><td>20</td><td>0.5</td></tr><tr><td>Canada</td><td>–</td><td>–</td><td>15</td></tr><tr><td>Morocco</td><td>–</td><td>36</td><td>–</td></tr><tr><td>Belarus</td><td>–</td><td>–</td><td>6</td></tr><tr><td>World total</td><td>160</td><td>250</td><td>49</td></tr></tbody></table></div><div class=\"prose\"><p>A dash means the country is not among the main producers we list. The table explains a lot of price news. Trouble in Russia or Belarus hits potash, a Chinese export ban hits phosphate, and a gas price spike hits nitrogen first.</p></div><div class=\"prose\"><p>See what that does at the dealer on our <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices page</a>, updated from USDA and DTN reports.</p></div>"
     },
     {
       "id": "organic",
@@ -66,7 +66,7 @@
     {
       "id": "label",
       "title": "How to read a fertilizer label",
-      "html": "<div class=\"prose\"><p>Multiply the bag weight by each number. A 50 lb bag of 10-10-10 has 5 lb each of nitrogen, phosphate and potash. A 50 lb bag of urea has 23 lb of nitrogen and nothing else.</p></div><div class=\"prose\"><ul><li><b>Buy nutrients, not weight.</b> Divide the price by the pounds of nutrient. A cheap bag with low numbers is often the dear one.</li><li><b>Test the soil first.</b> Many fields already have enough phosphorus or potassium.</li><li><b>Look for “slow release.”</b> It means the granules are coated or treated so that nitrogen comes out over weeks.</li><li><b>Check for sulfur and zinc.</b> They are listed after the three main numbers.</li></ul></div><div class=\"prose\"><p>For the two most common nitrogen products, read <a href=\"/learn/grain-prices/urea-fertilizer/\">urea fertilizer</a> and <a href=\"/learn/grain-prices/anhydrous-ammonia/\">anhydrous ammonia</a>. Their figures for losses and safety differ a lot.</p></div>"
+      "html": "<div class=\"prose\"><p>Multiply the bag weight by each number. A 50 lb bag of 10-10-10 has 5 lb each of nitrogen, phosphate and potash. A 50 lb bag of urea has 23 lb of nitrogen and nothing else.</p></div><div class=\"prose\"><ul><li><b>Buy nutrients, not weight.</b> Divide the price by the pounds of nutrient. A cheap bag with low numbers is often the dear one.</li><li><b>Test the soil first.</b> Many fields already have enough phosphorus or potassium.</li><li><b>Look for “slow release.”</b> It means the granules are coated or treated so that nitrogen comes out over weeks.</li><li><b>Check for sulfur and zinc.</b> They are listed after the three main numbers.</li></ul></div><div class=\"prose\"><p>For the two most common nitrogen products, read <a href=\"/learn/farm-costs/urea-fertilizer/\">urea fertilizer</a> and <a href=\"/learn/farm-costs/anhydrous-ammonia/\">anhydrous ammonia</a>. Their figures for losses and safety differ a lot.</p></div>"
     }
   ],
   "faq": [

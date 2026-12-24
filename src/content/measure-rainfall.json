@@ -1,5 +1,5 @@
 {
-  "path": "/learn/grain-prices/how-to-measure-rainfall/",
+  "path": "/learn/soil-weather/how-to-measure-rainfall/",
   "kind": "article",
   "kw": "how to measure rainfall",
   "title": "How to Measure Rainfall, and How Much Rain Is a Lot",
@@ -14,12 +14,12 @@
       "/learn/"
     ],
     [
-      "Grain prices",
-      "/learn/grain-prices/"
+      "Soil and weather",
+      "/learn/soil-weather/"
     ],
     [
       "How to measure rainfall",
-      "/learn/grain-prices/how-to-measure-rainfall/"
+      "/learn/soil-weather/how-to-measure-rainfall/"
     ]
   ],
   "kick": "WEATHER GUIDE",
@@ -61,7 +61,7 @@
     {
       "id": "crops",
       "title": "How much rain do crops need?",
-      "html": "<div class=\"prose\"><p>Corn is the thirsty one. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/\" target=\"_blank\" rel=\"noopener\">Purdue Extension</a> puts its use at about 0.23 inch a day from tassel through the three weeks after, or 1.6 inches a week. A cool, cloudy week needs 1.4 and a hot, dry one up to 2. Part of that comes from water already stored in the soil.</p><p>So a week with 0.6 inch in July leaves corn about an inch short. A deep loam can cover the gap from storage for a while. Sand cannot, which is why irrigated sand needs watching every few days.</p></div><div class=\"prose\"><p>Rain figures matter for more than yield:</p><ul><li><b>Spraying and spreading.</b> Labels give the hours without rain that a product needs. Urea needs a quarter to a half inch to wash it in.</li><li><b>Hay.</b> Look for three or four dry days before you cut.</li><li><b>Grain marketing.</b> Rain in the Corn Belt in July is among the biggest drivers of corn prices.</li><li><b>Insurance and disaster claims.</b> A dated log of daily totals is good supporting evidence.</li></ul></div><div class=\"prose\"><p>To see what the rain did below the surface, read <a href=\"/learn/grain-prices/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Corn is the thirsty one. <a href=\"https://extension.entm.purdue.edu/newsletters/pestandcrop/article/july-august-corn-water-needs/\" target=\"_blank\" rel=\"noopener\">Purdue Extension</a> puts its use at about 0.23 inch a day from tassel through the three weeks after, or 1.6 inches a week. A cool, cloudy week needs 1.4 and a hot, dry one up to 2. Part of that comes from water already stored in the soil.</p><p>So a week with 0.6 inch in July leaves corn about an inch short. A deep loam can cover the gap from storage for a while. Sand cannot, which is why irrigated sand needs watching every few days.</p></div><div class=\"prose\"><p>Rain figures matter for more than yield:</p><ul><li><b>Spraying and spreading.</b> Labels give the hours without rain that a product needs. Urea needs a quarter to a half inch to wash it in.</li><li><b>Hay.</b> Look for three or four dry days before you cut.</li><li><b>Grain marketing.</b> Rain in the Corn Belt in July is among the biggest drivers of corn prices.</li><li><b>Insurance and disaster claims.</b> A dated log of daily totals is good supporting evidence.</li></ul></div><div class=\"prose\"><p>To see what the rain did below the surface, read <a href=\"/learn/soil-weather/how-to-measure-soil-moisture/\">how to measure soil moisture</a>.</p></div>"
     },
     {
       "id": "snow",

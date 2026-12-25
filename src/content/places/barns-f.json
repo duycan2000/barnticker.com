@@ -1,0 +1,741 @@
+{
+ "/livestock-auctions/oklahoma/el-reno/": {
+  "sections": [
+   {
+    "id": "canadian-county",
+    "h": "OKC West livestock auction and Canadian County wheat country",
+    "html": "<p>The OKC West livestock auction sits in El Reno, on Interstate 40 west of Oklahoma City. Oklahoma Farm Report says the yard was built in the 1980s to move truckload lots in and out easily, and that it has grown into one of the largest weekly cattle auctions in the region.</p><p>Wheat explains much of the traffic. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40017.pdf\">2022 Census of Agriculture</a> counted 1,200 farms in Canadian County and 94,008 acres of wheat cut for grain, more than any other crop there. Stocker operators graze young cattle on wheat through winter and sell them as heavier feeders in spring, so the same acres send cattle to town twice in a trade cycle: once as light calves, once as yearlings.</p><p>Cattle and calves brought $64.8 million in 2022, about 61% of everything the county's farms sold. The county held 76,721 cattle at the end of that year.</p>"
+   },
+   {
+    "id": "three-days",
+    "h": "Which day to sell at OKC West",
+    "html": "<p>Manager Bill Barnhart told Oklahoma Farm Report in August 2025 that the yard sells three days a week. Cows and bulls go on Monday, calves and stockers on Tuesday, and yearlings on Wednesday. USDA files two reports for it: one for feeder cattle, and a separate one for slaughter and replacement cattle that covers the Monday sale.</p><p>That split matters when you compare numbers. A big feeder run says nothing about cow demand, and a thin Monday does not mean the calf market is weak. Check which report a price came from before you quote it to a neighbor.</p>"
+   },
+   {
+    "id": "weaned-tags",
+    "h": "Weaned or not: the line that moves the price",
+    "html": "<p>Look for the word Unweaned beside a lot. In the December 15, 2026 report it appeared on dozens of rows, next to weaned lots of the same grade and weight. Reading the two side by side is the quickest local test of what weaning pays this month.</p><p>OKC West has also hosted Oklahoma Quality Beef Network sales, the Oklahoma State University program for calves weaned at least 45 days and vaccinated. In 2020 it ran them weekly from October 13 into February. Oklahoma State said calves in the program had averaged $12.75 per hundredweight more than non-preconditioned calves over nine years, and that 61% of sellers brought 50 head or fewer.</p><p>Weigh that against feed and death loss first. Our guide on <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> covers the timing, and the <a href=\"/livestock-auctions/oklahoma/oklahoma-city/\">Oklahoma National Stockyards</a> page shows the big market next door.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day does OKC West sell cattle?",
+    "Management told Oklahoma Farm Report in 2025 that cows and bulls sell Monday, calves and stockers Tuesday, and yearlings Wednesday. Holiday weeks change that, so call before hauling."
+   ],
+   [
+    "Where is OKC West?",
+    "In El Reno, Oklahoma, in Canadian County, on Interstate 40 west of Oklahoma City."
+   ],
+   [
+    "Is OKC West the same as Oklahoma National Stockyards?",
+    "No. OKC West is in El Reno. Oklahoma National Stockyards is in Oklahoma City, and USDA reports the two separately."
+   ],
+   [
+    "What does Unweaned mean in the OKC West report?",
+    "It marks calves sold straight off the cow. Buyers usually bid them below weaned calves of the same grade and weight because they carry more health risk."
+   ]
+  ],
+  "sources": [
+   [
+    "OKC West Livestock Auction, El Reno, OK (AMS 1281), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1281.pdf"
+   ],
+   [
+    "OKC West Slaughter/Replacement Cattle, El Reno, OK (AMS 1825), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1825.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Canadian County, Oklahoma, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40017.pdf"
+   ],
+   [
+    "Bill Barnhart, OKC West: cattle market history in the making, Oklahoma Farm Report, 2025",
+    "https://www.oklahomafarmreport.com/2025/08/22/bill-barnhart-okc-west-cattle-market-history-in-the-making/"
+   ],
+   [
+    "OQBN fall sales, Oklahoma State University, 2020",
+    "https://news.okstate.edu/articles/agriculture/2020/stotts_oqbn-fall-sales"
+   ]
+  ]
+ },
+ "/livestock-auctions/oklahoma/beaver/": {
+  "sections": [
+   {
+    "id": "panhandle",
+    "h": "Beaver livestock auction in the Oklahoma Panhandle",
+    "html": "<p>The Beaver livestock auction, known locally as Beaver County Stockyards, works in the strip once called No Man's Land. Beaver City was founded in 1880 along trails that carried Texas cattle north, and it is still the county seat. The Oklahoma Historical Society traces ranches such as the Anchor D and the 101 to the years before the county had any formal law.</p><p>The country is still mostly grass. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40007.pdf\">2022 Census of Agriculture</a> found 750 farms averaging 1,538 acres, with 820,788 acres of pasture, about 71% of the farmland. Livestock made up 89% of farm sales. The county held 72,140 cattle and only about 5,000 people at the 2020 census.</p>"
+   },
+   {
+    "id": "growth",
+    "h": "How a small sale barn grew to 200,000 head",
+    "html": "<p>Angus Beef Bulletin profiled the barn in early 2025. Owner Jeff Slatten bought it in 2013, when it sold fewer than 40,000 head a year and could hold about 800. By 2024 it had sold more than 200,000 in a year, and the pens could hold about 10,000.</p><p>A typical Tuesday ran about 4,000 head, the magazine reported, and no week that year fell under 2,000. Volume feeds on itself: buyers who need truckloads go where they can fill one, and more buyers in the seats bring sellers from farther away.</p>"
+   },
+   {
+    "id": "reading-beaver",
+    "h": "Reading the Beaver sale barn reports",
+    "html": "<p>USDA splits this barn into a feeder cattle report and a slaughter and replacement report. In December 2026 the cow report carried a Monday date and the feeder report a Tuesday one.</p><ul><li><b>Start with the share over 600 lb.</b> USDA prints it at the end of the comments. When most of the run is heavy, the 500 lb average rests on few cattle and can jump from week to week.</li><li><b>Look for Fancy and Replacement lots.</b> They are listed on their own rows. A pen of heifers bought to breed is not the price of a feeder heifer.</li><li><b>Bred cows are priced by the head.</b> Slaughter cows are priced per hundredweight. Do not put them in one average.</li></ul><p>Slatten told the magazine that calves weaned at least 45 days earn a premium from mid-September to January 1. For a second western Oklahoma bid, compare <a href=\"/livestock-auctions/oklahoma/woodward/\">Woodward livestock auction</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Who owns Beaver County Stockyards?",
+    "Angus Beef Bulletin reported in early 2025 that Jeff Slatten bought the barn in 2013."
+   ],
+   [
+    "How many cattle sell at Beaver, Oklahoma?",
+    "More than 200,000 head in 2024, according to Angus Beef Bulletin, with about 4,000 on a typical Tuesday. Each USDA report on this page gives the count for that sale."
+   ],
+   [
+    "Does Beaver sell cows as well as calves?",
+    "Yes. USDA publishes a separate Beaver report for slaughter cows and bulls, bred cows, bred heifers and stock cows."
+   ],
+   [
+    "Where is Beaver, Oklahoma?",
+    "It is the seat of Beaver County, at the east end of the Oklahoma Panhandle, between Kansas and Texas."
+   ]
+  ],
+  "sources": [
+   [
+    "Beaver Livestock Auction Feeder Cattle, Beaver, OK (AMS 3794), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3794.pdf"
+   ],
+   [
+    "Beaver Livestock Auction Slaughter/Replacement Cattle, Beaver, OK (AMS 3795), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3795.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Beaver County, Oklahoma, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Oklahoma/cp40007.pdf"
+   ],
+   [
+    "A sale barn perspective, Angus Beef Bulletin, 2025",
+    "https://aimsdata.angus.org/angus-media/angus-beef-bulletin/abb-angus-at-work/2025/q1/a-sale-barn-perspective"
+   ],
+   [
+    "Beaver County, Encyclopedia of Oklahoma History and Culture",
+    "https://www.okhistory.org/publications/enc/entry?entry=BE006"
+   ]
+  ]
+ },
+ "/livestock-auctions/oklahoma/ada/": {
+  "sections": [
+   {
+    "id": "hereford-heaven",
+    "h": "Southern Oklahoma livestock auction at Ada",
+    "html": "<p>The Southern Oklahoma livestock auction is in Ada, the seat of Pontotoc County in the south-central part of the state. The Canadian River forms the county's northern edge. Three railroads met at Ada, which is how it outgrew the older towns of Stonewall and Center and became county seat in 1907.</p><p>Cattle came first here, then cotton took over. The Oklahoma Historical Society says sharecropping had largely disappeared by 1950 and that extensive cattle production later revived, tying the county to the ranch district known as Hereford Heaven. By the early 2000s it had barely 1,000 farms, a little over a third of the 1930 number.</p><p>The land changed hands from many small crop farms to fewer grass farms, and the sale barn is where that shift shows up every week.</p>"
+   },
+   {
+    "id": "two-days",
+    "h": "Feeder sale one day, cow sale the next",
+    "html": "<p>USDA dates the Ada feeder cattle report on Wednesday and the slaughter and replacement report on Thursday. If you have both calves and cull cows to sell, that can mean two trips or one night of yardage. Ask the barn which day it wants each class delivered.</p><p>The Thursday report is a mixed one. On December 17, 2026, 54% of the 458 head were slaughter cattle and 44% were replacement cattle, mostly bred cows and cow-calf pairs. Slaughter cows sell by the hundredweight and bred cows by the head, so check the unit before you compare rows.</p><p>Deciding whether an old cow should go in the slaughter line or the bred line? Start with <a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">what a cull cow is</a> and what sets its price.</p>"
+   },
+   {
+    "id": "light-calves",
+    "h": "Why the Ada report is full of light calves",
+    "html": "<p>Ada leans light. In the December 16, 2026 report only 29% of the feeder cattle weighed over 600 lb, against 53% at El Reno the same week. That fits cow-calf country, where many calves are sold young instead of being held as stockers.</p><ul><li><b>Expect many Unweaned rows.</b> Compare a calf with rows that carry the same tag, or you will misjudge your own bid.</li><li><b>Mind the grade.</b> USDA lists cattle down to Medium and Large 2-3 here. A 2-3 calf is not a small discount from a 1; it is a separate market.</li></ul><p>The statewide picture is on <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a>, and <a href=\"/livestock-auctions/oklahoma/apache/\">Apache livestock auction</a> gives a second bid from the southwest.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What days are cattle sold in Ada, Oklahoma?",
+    "USDA reports for Southern Oklahoma Livestock Auction carry a Wednesday date for feeder cattle and a Thursday date for slaughter and replacement cattle."
+   ],
+   [
+    "What county is the Ada sale barn in?",
+    "Pontotoc County, in south-central Oklahoma. Ada is the county seat."
+   ],
+   [
+    "Can I sell cow-calf pairs at Ada?",
+    "Pairs do sell there. USDA's slaughter and replacement report for Ada lists pairs, bred cows, bred heifers and stock cows when enough are offered."
+   ],
+   [
+    "Why are Ada calves often lighter than at bigger markets?",
+    "The run is mostly from cow-calf herds. In mid-December 2026 USDA counted 29% of Ada's feeder cattle over 600 lb, compared with 53% at El Reno that week."
+   ]
+  ],
+  "sources": [
+   [
+    "Southern Oklahoma Livestock Auction Feeder Cattle, Ada, OK (AMS 1830), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1830.pdf"
+   ],
+   [
+    "Southern Oklahoma Livestock Auction Slaughter/Replacement Cattle, Ada, OK (AMS 1843), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1843.pdf"
+   ],
+   [
+    "OKC West Livestock Auction, El Reno, OK (AMS 1281), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1281.pdf"
+   ],
+   [
+    "Pontotoc County, Encyclopedia of Oklahoma History and Culture",
+    "https://www.okhistory.org/publications/enc/entry?entry=PO010"
+   ]
+  ]
+ },
+ "/livestock-auctions/north-dakota/mandan/": {
+  "sections": [
+   {
+    "id": "kist-history",
+    "h": "Kist livestock auction in Mandan since the 1940s",
+    "html": "<p>The Kist livestock auction is a family name in Mandan, across the Missouri River from Bismarck. Prairie Public's Dakota Datebook says Fred Kist Sr. and his wife Laura ran the business from 1942 to 1956 on the south side of town, at the old Morton County fairgrounds. In 1956 they built a $300,000 sales ring on the strip between Mandan and Bismarck, described then as one of the largest in the country.</p><p>Their son Fred started working there at age nine and later became president. He was also a national college bull riding champion, in 1959. The North Dakota Stockmen's Foundation honors him in its Memorial Hall for a lifetime in livestock marketing and for giving jobs to people who needed a chance. He died in 2010.</p>"
+   },
+   {
+    "id": "morton-county",
+    "h": "Morton County cattle and the fall calf run",
+    "html": "<p>Mandan is the seat of Morton County, where the plains turn to ranch country west of the river. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/North_Dakota/cp38059.pdf\">2022 Census of Agriculture</a> counted 688 farms averaging 1,786 acres, and about half of the farmland was pasture. The county had 116,822 cattle, and cattle and calves brought in $94.3 million.</p><p>Wheat covered 155,379 acres, so many places run cows on the rough ground and crop the rest. North Dakota had 891,000 beef cows on January 1, 2026, yet USDA's cattle on feed table does not list the state on its own line. Many of its calves are finished somewhere else, which makes the fall sale the main payday of the year for a lot of herds.</p>"
+   },
+   {
+    "id": "shots",
+    "h": "Reading the Mandan report: shots, strings and load lots",
+    "html": "<p>The reporter's comments for Mandan are worth reading in full. The December 16, 2026 comments said calves with no shots were bringing considerably less than those with a shot record. That is a direct answer to a question many sellers ask.</p><ul><li><b>Bring the paperwork.</b> Vaccination dates only help if the auctioneer can read them out.</li><li><b>Watch lot size.</b> Rows with big head counts are strings from one ranch. A handful of calves will usually sell below them.</li><li><b>Mind the calendar.</b> The run is heavy in fall and stops for the holidays, so a thin week in summer tells you little about November.</li></ul><p>New to selling this way? Read <a href=\"/learn/livestock-auctions/how-to-sell-cattle-at-auction/\">how to sell cattle at auction</a>, then check <a href=\"/cattle-prices/north-dakota/\">North Dakota cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is Kist Livestock?",
+    "In Mandan, North Dakota, the Morton County seat, across the Missouri River from Bismarck."
+   ],
+   [
+    "How old is Kist Livestock Auction?",
+    "Prairie Public says the Kist family ran the business at the old fairgrounds from 1942 and built a new sales ring between Mandan and Bismarck in 1956."
+   ],
+   [
+    "What day is the Mandan cattle sale?",
+    "USDA's feeder cattle reports for Mandan carry a Wednesday date. Other classes may sell on other days, so ask the barn."
+   ],
+   [
+    "Do vaccinated calves bring more at Mandan?",
+    "USDA's reporter wrote in December 2026 that calves without shots were bringing considerably less than calves with a shot record."
+   ]
+  ],
+  "sources": [
+   [
+    "Kist Livestock Auction, Mandan, ND (AMS 2097), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_2097.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Morton County, North Dakota, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/North_Dakota/cp38059.pdf"
+   ],
+   [
+    "Fred Kist Jr., Dakota Datebook, Prairie Public, 2022",
+    "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-30/fred-kist-jr"
+   ],
+   [
+    "Fred C. Kist, Memorial Hall honorees, North Dakota Stockmen's Foundation",
+    "https://ndstockmen.org/foundation/memorial-hall-honorees/1155/"
+   ],
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ]
+  ]
+ },
+ "/livestock-auctions/missouri/norwood/": {
+  "sections": [
+   {
+    "id": "ozark-sheep-goats",
+    "h": "Norwood livestock auction: a big sheep and goat sale in the Ozarks",
+    "html": "<p>The Norwood livestock auction that USDA covers is Producers Auction Yards, and the federal report is for sheep and goats only. Norwood is a small town in Wright County, in the south-central Missouri Ozarks.</p><p>The sale is far bigger than its home county. The <a href=\"https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29229.pdf\">2022 Census of Agriculture</a> counted 3,286 sheep and 1,710 goats in Wright County, 4,996 head in all. On November 14, 2026 USDA counted 4,938 head at this one sale. Most of those animals had to come from other counties, and a crowd like that is what draws the order buyers.</p><p>Cattle and milk still pay most of the bills locally: $31.4 million and $12.7 million of the county's $53 million in farm sales in 2022.</p>"
+   },
+   {
+    "id": "missouri-flock",
+    "h": "Hair sheep, meat goats and the Missouri flock",
+    "html": "<p>Missouri had 103,000 sheep and 74,000 meat goats on January 1, 2026, by USDA's count. A 2025 survey report from Lincoln University in Jefferson City ranked the state second in the country for meat goats. More than half of the sheep producers who answered kept Katahdin or Katahdin crosses, a hair breed that needs no shearing. The survey was small, with 64 replies.</p><p>The Norwood report shows the same thing from the buyer's side. In the November 14 sale, hair lambs were 76% of the slaughter sheep and wooled lambs only 5%. If you raise wool breeds, look for the Wooled and Shorn rows, because the hair rows will not match your lambs.</p>"
+   },
+   {
+    "id": "reading-norwood",
+    "h": "Reading the Norwood sheep and goat report",
+    "html": "<p>This barn does not sell sheep every week. Recent USDA reports came two or three weeks apart, on Saturdays, and each one names the next sale date in its special note.</p><ul><li><b>Goats use Selection 1, 2 and 3.</b> Selection 1 is the thickest-muscled kid. The gap between 1 and 2 at the same weight is what better bucks can earn you.</li><li><b>Lambs use Choice, Prime and Good</b> with a number for fatness.</li><li><b>Watch the unit.</b> Slaughter animals sell per hundredweight. Many breeding ewes and does sell per head.</li></ul><p>Kid and lamb prices also move with holidays and season. See <a href=\"/goat-prices/\">goat prices</a> and <a href=\"/sheep-prices/\">sheep and lamb prices</a> across all the barns we track, or compare <a href=\"/livestock-auctions/missouri/buffalo/\">Buffalo livestock auction</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Does the Norwood, Missouri auction sell cattle?",
+    "The USDA report for Producers Auction Yards covers sheep and goats only. Ask the barn about its cattle sales, because they are not in the federal report."
+   ],
+   [
+    "How often is the Norwood sheep and goat sale?",
+    "Recent USDA reports came two to three weeks apart, on Saturdays. The report's special note gives the next date."
+   ],
+   [
+    "How many sheep and goats sell at Norwood?",
+    "USDA counted 4,938 head on November 14, 2026 and 3,059 on October 24, 2026."
+   ],
+   [
+    "What county is Norwood, Missouri in?",
+    "Wright County, in the south-central Ozarks."
+   ]
+  ],
+  "sources": [
+   [
+    "Producers Auction Yards Sheep/Goat, Norwood, MO (AMS 1806), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1806.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Wright County, Missouri, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29229.pdf"
+   ],
+   [
+    "Sheep and Goats, January 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.pdf"
+   ],
+   [
+    "Missouri Small Ruminant Production Survey Report, Lincoln University, 2025",
+    "https://www.lincolnu.edu/publications/animal-science/pdfs/missouri-small-ruminant-survey-report-oct-2025.pdf"
+   ]
+  ]
+ },
+ "/livestock-auctions/missouri/tina/": {
+  "sections": [
+   {
+    "id": "row-crop-county",
+    "h": "Tina livestock auction in a corn and soybean county",
+    "html": "<p>The Tina livestock auction, reported by USDA as Tina Livestock Market, runs in a county where cattle are the side business. Tina is a village in Carroll County, in northwest Missouri. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29033.pdf\">2022 Census of Agriculture</a> counted 960 farms there and put livestock at just 8% of farm sales.</p><p>Crops do the rest: 142,225 acres of soybeans and 84,748 acres of corn in 2022, against 34,526 acres of pasture. The county held 24,360 cattle at the end of that year.</p><p>Set that beside the sale. USDA counted 1,712 head at Tina on December 21, 2026. At that pace a barn would sell every animal in the county in about fourteen weeks, so it is fair to assume that many of its cattle come from the grass counties around it.</p>"
+   },
+   {
+    "id": "only-northwest",
+    "h": "The one USDA-reported sale barn in northwest Missouri",
+    "html": "<p>Missouri's Department of Agriculture groups its market news by region. Tina is the only auction it lists in the northwest, with a weekly report from the Monday sale and a seasonal replacement cow report. The next cluster of reported barns is in north central Missouri, at Green City, Macon, New Cambria and Unionville.</p><p>That makes this report the main public price for a wide area. If you sell at a barn with no federal reporter, Tina is a fair yardstick, as long as you allow for freight and for smaller lots. <a href=\"/livestock-auctions/missouri/macon/\">Lolli Brothers at Macon</a> sells on Tuesday, so the two reports together show how the week opened.</p>"
+   },
+   {
+    "id": "reading-tina",
+    "h": "Reading the Tina cattle report",
+    "html": "<p>The report covers feeder steers, heifers and bulls by weight, then slaughter cows and bulls.</p><ul><li><b>Check the last line of the comments.</b> It gives the share of feeders over 600 lb. On December 21, 2026 that was 58%, so the run held more yearlings and heavy calves than light ones.</li><li><b>Cows come in four grades here.</b> Premium White cows are the fattest, then Breakers, Boners and Leans. The dressing note beside each row matters as much as the grade.</li><li><b>Fleshy or Thin Fleshed</b> beside a lot explains an odd price. Fleshy calves are docked because they will not gain as cheaply.</li></ul><p>For the wider market see <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>. To turn a bid into dollars per head, use the <a href=\"/learn/cattle-prices/cattle-price-calculator/\">cattle price calculator</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the Tina, Missouri cattle auction?",
+    "The Missouri Department of Agriculture lists the Tina report as a Monday report, and USDA's December 2026 reports carry Monday dates."
+   ],
+   [
+    "What county is Tina Livestock Market in?",
+    "Carroll County, in northwest Missouri."
+   ],
+   [
+    "Does Tina hold replacement cow sales?",
+    "Yes, in season. USDA publishes a separate report titled Tina Livestock Market Replacement Cattle Special when one is held."
+   ],
+   [
+    "What does Premium White mean in the cow prices?",
+    "It is the fattest slaughter cow class in USDA reports, estimated at 65 to 75% lean. Breakers, Boners and Leans follow, each leaner than the last."
+   ]
+  ],
+  "sources": [
+   [
+    "Tina Livestock Market Cattle Auction, Tina, MO (AMS 3635), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3635.pdf"
+   ],
+   [
+    "Tina Livestock Market Replacement Cattle Special, Tina, MO (AMS 3648), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3648.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Carroll County, Missouri, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29033.pdf"
+   ],
+   [
+    "Market reports by region, Missouri Department of Agriculture",
+    "https://agmarketnews.mo.gov/reports"
+   ]
+  ]
+ },
+ "/livestock-auctions/missouri/new-cambria/": {
+  "sections": [
+   {
+    "id": "macon-county",
+    "h": "New Cambria livestock auction in Macon County",
+    "html": "<p>The New Cambria livestock auction shares Macon County with a much better known neighbor. Lolli Brothers sells in the town of Macon, and New Cambria Livestock Market sits in the west of the county. Two reported cattle markets in one county is unusual, and it gives local sellers a choice of day.</p><p>There are cattle enough to feed both. The <a href=\"https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29121.pdf\">2022 Census of Agriculture</a> counted 1,258 farms and 44,945 cattle in Macon County, with 116,932 acres of pasture and 51,073 acres cut for hay. Cattle and calves brought $28.2 million, about 18% of farm sales. Soybeans, at 101,939 acres, are the biggest crop.</p>"
+   },
+   {
+    "id": "every-other-week",
+    "h": "A Thursday sale that is not reported every week",
+    "html": "<p>The Missouri Department of Agriculture lists New Cambria as a Thursday report, but USDA does not publish one every week. The two reports before Christmas 2026 were dated November 19 and December 3. The first counted 390 head and the second 1,985.</p><p>That swing is the thing to remember. The comments compare each sale with the one before, and a line like sharply higher can simply mean the last sale was too small to test the market. Look at the head count first, then at the change.</p><p>The department also lists a monthly replacement cow sale at New Cambria. That is the one to watch if you are buying bred cows instead of selling calves.</p>"
+   },
+   {
+    "id": "long-weaned",
+    "h": "What long-time weaned cattle look like in the report",
+    "html": "<p>The December 3, 2026 comments said most of the cattle had a full health history and were long-time weaned, and that buyers were aggressive. Only one row in that report was marked Unweaned. So the averages here describe calves that are already past the risky weeks.</p><p>If your own calves came off the cow last week, do not expect those prices. Either hold them 45 days or price them against the Unweaned rows at a barn that prints more of them. The guide on <a href=\"/learn/cattle-prices/when-to-wean-calves/\">when to wean calves</a> works through that choice.</p><p>Compare the same week at <a href=\"/livestock-auctions/missouri/macon/\">Macon</a> and on the <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a> page before you pick a sale date.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the New Cambria cattle sale?",
+    "The Missouri Department of Agriculture lists New Cambria as a Thursday report. USDA does not publish it every week."
+   ],
+   [
+    "Is New Cambria the same as Lolli Brothers?",
+    "No. Both are in Macon County, but Lolli Brothers is in Macon and New Cambria Livestock Market is a separate barn in New Cambria."
+   ],
+   [
+    "Does New Cambria sell bred cows?",
+    "The state lists a monthly replacement cow report for New Cambria, separate from the regular feeder and slaughter sale."
+   ],
+   [
+    "Why do New Cambria head counts change so much?",
+    "Sales vary with season and weather. USDA counted 390 head on November 19, 2026 and 1,985 on December 3."
+   ]
+  ],
+  "sources": [
+   [
+    "New Cambria Livestock Market, New Cambria, MO (AMS 1248), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1248.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Macon County, Missouri, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Missouri/cp29121.pdf"
+   ],
+   [
+    "Market reports by region, Missouri Department of Agriculture",
+    "https://agmarketnews.mo.gov/reports"
+   ]
+  ]
+ },
+ "/livestock-auctions/arkansas/hope/": {
+  "sections": [
+   {
+    "id": "hempstead",
+    "h": "Hope livestock auction in Hempstead County",
+    "html": "<p>The Hope livestock auction serves southwest Arkansas, close to the Texas and Louisiana lines. Hope is the Hempstead County seat. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/cp05057.pdf\">2022 Census of Agriculture</a> counted 622 farms there, averaging 370 acres.</p><p>Chickens bring most of the money. Poultry and eggs were $327.2 million of the county's $369.5 million in farm sales in 2022, and cattle and calves were $27.6 million. Yet there were 64,180 cattle in the county at the end of that year, on 101,925 acres of pasture and 46,842 acres of hay ground. Cattle use the land that the broiler houses do not.</p>"
+   },
+   {
+    "id": "three-sales",
+    "h": "Three kinds of sale in Hope: ring, video and sheep and goats",
+    "html": "<p>USDA covers more than one market here. The weekly ring sale is a Thursday report. A second report, titled Hope Livestock Cattle Video Auction, lists load lots that sell by description and are delivered later. On December 4, 2026 it showed 347 head, all heifers.</p><p>The Arkansas Department of Agriculture also lists a monthly sheep and goat sale at Hope, on the fourth Saturday. The figures on this page come from the Thursday ring sale only.</p><p>Video prices are quoted at a set weight with a pencil shrink and a price slide, so do not lay them beside a ring price without adjusting. Our guide to <a href=\"/learn/livestock-auctions/online-cattle-auctions/\">online cattle auctions</a> shows how.</p>"
+   },
+   {
+    "id": "small-run",
+    "h": "Reading a small sale barn report",
+    "html": "<p>Hope is a modest run. USDA counted 608 head on December 17, 2026 and 517 the week before. With a few hundred feeders split across steers, heifers, bulls and a dozen weights, some rows hold only one or two calves.</p><ul><li><b>Ignore single-head rows.</b> One calf is an anecdote. Trust rows with five head or more.</li><li><b>Count the bulls.</b> They were 9% of the feeders that day. Bull calves are listed apart from steers, usually at a lower price.</li><li><b>Look for stock cow specials.</b> On December 17 a fifth of the run was replacement cattle, mostly pairs, because of one.</li></ul><p>See the state's other reported barns on <a href=\"/livestock-auctions/arkansas/\">Arkansas livestock auctions</a>, or check <a href=\"/livestock-auctions/arkansas/searcy/\">Searcy</a> for a larger run.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the Hope, Arkansas livestock auction?",
+    "The Arkansas Department of Agriculture lists the Hope cattle report as a weekly Thursday report."
+   ],
+   [
+    "Is there a goat sale in Hope, Arkansas?",
+    "The Arkansas Department of Agriculture lists a monthly sheep and goat auction at Hope Livestock on the fourth Saturday."
+   ],
+   [
+    "Is this the Mount Hope auction?",
+    "No. Mount Hope is in Ohio. This page covers Hope Livestock Auction in Hope, Arkansas."
+   ],
+   [
+    "How many cattle sell at Hope?",
+    "USDA counted 608 head on December 17, 2026, 517 the week before and 799 at the same sale a year earlier."
+   ]
+  ],
+  "sources": [
+   [
+    "Hope Livestock Auction, Hope, AR (AMS 2058), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_2058.pdf"
+   ],
+   [
+    "Hope Livestock Cattle Video Auction (AMS 3628), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3628.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Hempstead County, Arkansas, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/cp05057.pdf"
+   ],
+   [
+    "Market reports, Arkansas Department of Agriculture",
+    "https://agriculture.arkansas.gov/resources/market-reports/"
+   ]
+  ]
+ },
+ "/livestock-auctions/arkansas/siloam-springs/": {
+  "sections": [
+   {
+    "id": "benton-county",
+    "h": "Benton County Sale Barn in Siloam Springs",
+    "html": "<p>Benton County Sale Barn is in Siloam Springs, on the Oklahoma line in the northwest corner of Arkansas. Buyers and sellers from both states are within an easy haul.</p><p>Farms here are small. The <a href=\"https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/cp05007.pdf\">2022 Census of Agriculture</a> counted 1,796 farms averaging 121 acres, a third of the size of farms around Hope. Poultry and eggs made up $818.3 million of the county's $871.2 million in farm sales. Cattle and calves added $35.9 million.</p><p>The cattle number is bigger than that share suggests. There were 75,474 head in the county at the end of 2022, more than in Hempstead County on almost the same amount of farmland. Hay covered 56,660 acres, by far the largest crop.</p>"
+   },
+   {
+    "id": "value-added",
+    "h": "The Value Added tag in the Benton County report",
+    "html": "<p>USDA marks some lots here Value Added. The tag shows up beside calves sold with extra management behind them, such as weaning and vaccinations, and it appeared on eleven rows in the December 17, 2026 report. Those rows sit next to untagged calves of the same grade and weight, so you can read the difference for yourself.</p><p>For small herds that is useful. A seller with eight calves cannot offer a truckload, but can offer eight that are weaned, castrated and through their shots. Arkansas runs a program for exactly that, GoGREEN, described on the <a href=\"/livestock-auctions/arkansas/\">Arkansas livestock auctions</a> page.</p><p>Before you spend the money, price it. Subtract feed, vaccine and any sick calves from the extra dollars per head, not per hundredweight.</p>"
+   },
+   {
+    "id": "thursday",
+    "h": "Thursday sale, with gaps in the reports",
+    "html": "<p>The state lists this barn as a Thursday report. Some weeks have no report, and when that happens USDA's comments say there is no comparison to make. A blank in the change column on this page means the same thing: we do not fill in a missing sale.</p><ul><li><b>Run size:</b> USDA counted 908 head on December 17, 2026, against 1,073 a year before.</li><li><b>Mix:</b> four in five were feeders, and most of the rest were slaughter cows.</li><li><b>Weights:</b> only 26% of the feeders weighed over 600 lb, so light calves set the averages.</li></ul><p>To the north, <a href=\"/livestock-auctions/missouri/joplin/\">Joplin Regional Stockyards</a> is the giant of the region and a good check on any local bid.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where is the Benton County Sale Barn?",
+    "In Siloam Springs, Arkansas, near the Oklahoma state line."
+   ],
+   [
+    "What day does the Siloam Springs sale barn sell cattle?",
+    "The Arkansas Department of Agriculture lists its report as a Thursday report."
+   ],
+   [
+    "What does Value Added mean in the USDA report?",
+    "It marks lots sold with extra management, such as weaning and vaccination. USDA lists them on separate rows from ordinary calves."
+   ],
+   [
+    "How many cattle are in Benton County, Arkansas?",
+    "The 2022 Census of Agriculture counted 75,474 cattle and calves in the county."
+   ]
+  ],
+  "sources": [
+   [
+    "Benton County Sale Barn, Siloam Springs, AR (AMS 2051), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_2051.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Benton County, Arkansas, USDA NASS",
+    "https://data.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/cp05007.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Hempstead County, Arkansas, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Arkansas/cp05057.pdf"
+   ],
+   [
+    "Market reports, Arkansas Department of Agriculture",
+    "https://agriculture.arkansas.gov/resources/market-reports/"
+   ]
+  ]
+ },
+ "/livestock-auctions/florida/lakeland/": {
+  "sections": [
+   {
+    "id": "polk-county",
+    "h": "Lakeland cattle auction in Polk County",
+    "html": "<p>The Lakeland cattle auction is Cattlemen's Livestock Auction, on Highway 92 east of the city. Lakeland is in Polk County, between Tampa and Orlando, and the county is still serious cattle country behind the subdivisions.</p><p>USDA's Florida office put Polk second in the state for all cattle in 2024, with 110,000 head, and third for beef cows, with 57,000. The 2022 Census of Agriculture counted 2,197 farms and 269,459 acres of pasture. Cattle and calves brought $30.5 million, third highest among Florida counties, though crops bring in most of the county's farm income.</p>"
+   },
+   {
+    "id": "florida-calves",
+    "h": "Why Florida calves sell light",
+    "html": "<p>The Lakeland run is mostly calves. On December 15, 2026 only 19% of the feeders weighed over 600 lb, and almost a third of them were bulls. University of Florida extension agents explain the first part: the state grazes nearly year-round but weans calves light, and most of them ship to feedlots in the Texas Panhandle.</p><p>Freight comes out of the bid. A buyer filling a truck for West Texas wants calves that match in size and will stay healthy for the trip. The agents who toured those feedyards in 2025 heard the same requests again and again: early castration, two rounds of vaccine and even groups.</p><p>They also noted that Florida bull calves have historically sold 5 to 6% below steers. That is a cost you can remove with a knife or a band at a few weeks old.</p>"
+   },
+   {
+    "id": "reading-lakeland",
+    "h": "Reading the Lakeland report",
+    "html": "<p>The barn's 2014 schedule put the beef sale on Tuesday, and USDA's 2026 reports still carry Tuesday dates.</p><ul><li><b>Bulls get their own table.</b> With so many in the run, compare bull with bull.</li><li><b>Medium and Large 2 is common.</b> Brahman influence helps cattle stand the heat, but thinner-muscled calves grade lower. A 2 in the report is not a sick calf.</li><li><b>Small run, big swings.</b> USDA counted 372 head on December 15. Two good trailer loads can move an average.</li></ul><p>The state summary on <a href=\"/cattle-prices/florida/\">Florida cattle prices</a> pools several barns and is steadier. If you are selling for the first time, read <a href=\"/learn/livestock-auctions/how-do-cattle-auctions-work/\">how cattle auctions work</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day is the Lakeland, Florida cattle auction?",
+    "Tuesday. USDA's 2026 reports for Cattlemen's Livestock Auction carry Tuesday dates."
+   ],
+   [
+    "Is this the same Cattlemen's Livestock Auction as in Belen or Harrison?",
+    "No. Several markets share the name. This page covers the one in Lakeland, Florida."
+   ],
+   [
+    "Where do Florida calves go after the sale?",
+    "University of Florida extension says most Florida calves are shipped to the Texas Panhandle to be finished in feedlots."
+   ],
+   [
+    "How many cattle are in Polk County, Florida?",
+    "USDA estimated 110,000 cattle and calves in 2024, second in the state, including 57,000 beef cows."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattlemen's Livestock Auction, Lakeland, FL (AMS 1607), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1607.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Polk County, Florida, USDA NASS",
+    "https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Florida/cp12105.pdf"
+   ],
+   [
+    "Florida Cattle Facts 2024, USDA NASS",
+    "https://nass.usda.gov/Statistics_by_State/Florida/Publications/Brochures/FLCattleFacts2024.pdf"
+   ],
+   [
+    "Florida calves in the feedlot, UF/IFAS Range Cattle Research and Education Center, 2025",
+    "https://blogs.ifas.ufl.edu/rcrec/2025/10/08/florida-calves-in-the-feedlot-what-extension-agents-learned-in-west-texas/"
+   ],
+   [
+    "Cattlemen's Livestock Auction Market schedule, Heartland In The Field, January 2014",
+    "https://issuu.com/heartlandmagazine/docs/jan_2014/47"
+   ]
+  ]
+ },
+ "/livestock-auctions/colorado/la-junta/": {
+  "sections": [
+   {
+    "id": "winter-family",
+    "h": "Winter Livestock and the La Junta livestock auction",
+    "html": "<p>The La Junta livestock auction covered on this page is the Tuesday sale at Winter Livestock. Karl Winter and Ted McKinley started the company in 1936, and it is based in Dodge City, Kansas. High Plains Journal lists its barns as Dodge City and Pratt in Kansas, La Junta in Colorado and Riverton in Wyoming. In December 2024 the family added Farmers and Ranchers in Salina, Kansas.</p><p>That network matters to a seller. The same company sees calves and buyers from the Wyoming range to the Kansas feedyards. We track its sister barns at <a href=\"/livestock-auctions/kansas/dodge-city/\">Dodge City</a> and <a href=\"/livestock-auctions/wyoming/riverton/\">Riverton</a>.</p>"
+   },
+   {
+    "id": "otero-county",
+    "h": "Otero County: grass above the river, crops along it",
+    "html": "<p>La Junta is the Otero County seat, in the Arkansas River valley of southeast Colorado. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08089.pdf\">2022 Census of Agriculture</a> counted 397 farms averaging 1,333 acres. About 85% of the farmland, 448,312 acres, was pasture.</p><p>Cattle and calves brought $86.7 million in 2022, close to two dollars of every three the county's farms earned. The county held 52,853 head at the end of that year. Irrigated ground along the river grows hay, corn and the vegetables that made nearby Rocky Ford known for melons.</p><p>Dry years change everything here. When the grass fails, cows and light calves come to town early, and the head count on this page is the first place it shows.</p>"
+   },
+   {
+    "id": "reading-winter",
+    "h": "Reading the Tuesday report",
+    "html": "<p>USDA publishes one La Junta report for this barn and another for the Wednesday sale across town.</p><ul><li><b>Yearlings lead.</b> On December 15, 2026, 65% of the feeders weighed over 600 lb. The light rows are thinner, so treat them with more care.</li><li><b>Large 1 is a frame, not a premium.</b> Large-frame cattle get their own rows because they finish at heavier weights.</li><li><b>Return to Feed cows</b> are thin cows bought to gain weight before slaughter, and they are priced on their own rows.</li></ul><p>The other La Junta barn has its own page, <a href=\"/livestock-auctions/colorado/la-junta-livestock-commission/\">La Junta Livestock Commission</a>. For the state average, see <a href=\"/cattle-prices/colorado/\">Colorado cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many livestock auctions are in La Junta, Colorado?",
+    "Two, by The Fence Post's count: Winter Livestock, which USDA reports on Tuesday, and La Junta Livestock Commission, which sells on Wednesday. The town once had five."
+   ],
+   [
+    "Who owns Winter Livestock?",
+    "The Winter family of Dodge City, Kansas. Karl Winter co-founded it in 1936, and High Plains Journal reported in 2025 that his descendants run it."
+   ],
+   [
+    "What day does Winter Livestock sell in La Junta?",
+    "USDA titles the report Winter Livestock (Tuesday)."
+   ],
+   [
+    "How much of Otero County is ranch land?",
+    "About 85% of its farmland was pasture in the 2022 Census of Agriculture, 448,312 acres."
+   ]
+  ],
+  "sources": [
+   [
+    "Winter Livestock (Tuesday), La Junta, CO (AMS 1901), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1901.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Otero County, Colorado, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08089.pdf"
+   ],
+   [
+    "Livestock auction innovator values customer relationships, High Plains Journal, 2018",
+    "https://hpj.com/?p=34812"
+   ],
+   [
+    "Winter family purchases Salina's Farmers and Ranchers, High Plains Journal, 2025",
+    "https://hpj.com/?p=92779"
+   ],
+   [
+    "La Junta Livestock Commission drives people to town every Wednesday, The Fence Post",
+    "https://www.thefencepost.com/news/la-junta-livestock-commission-drives-people-to-town-every-wednesday/"
+   ]
+  ]
+ },
+ "/livestock-auctions/colorado/la-junta-livestock-commission/": {
+  "sections": [
+   {
+    "id": "honey-family",
+    "h": "La Junta Livestock Commission and the Honey family",
+    "html": "<p>La Junta Livestock Commission has sold cattle since 1955. The Fence Post tells the story: Les and Margaret Honey opened it with a partner, Ken Vera, who died in a plane crash in 1960. Don Honey joined in 1962 and Ron Honey in 1965. Don and Janet Honey later owned it, with a third generation in the ring and a fourth growing up around the pens.</p><p>Les also leased a barn in Liberal, Kansas in the early years, selling Mondays in La Junta and later in the week there. La Junta itself once had five auction barns. Two are left, this one and <a href=\"/livestock-auctions/colorado/la-junta/\">Winter Livestock</a>.</p>"
+   },
+   {
+    "id": "drought-years",
+    "h": "What drought did to head counts at this sale barn",
+    "html": "<p>Few barns have published their volume through a drought. This one did. The Fence Post gave 150,000 head in 2001 and 350,000 in 2002, a drought year. In 2003 the count fell to 50,000. The likely reason is that cows sold in 2002 raised no calves for 2003.</p><p>After that the barn ran about 45,000 to 65,000 head a year. The lesson for reading any drought market: a flood of cattle now often means a shortage later. Our guide on <a href=\"/learn/cattle-prices/when-will-cattle-prices-go-down/\">when cattle prices go down</a> follows the same cycle for the whole country.</p>"
+   },
+   {
+    "id": "reading-commission",
+    "h": "Reading the Wednesday cattle report",
+    "html": "<p>USDA spells the barn's name La Junta Livestock Commision, with one s, which is worth knowing if you search the federal site.</p><ul><li><b>Light calves show here.</b> On December 16, 2026, 31% of the feeders weighed over 600 lb. Across town the day before, 65% did. The two barns can have different averages and the same market.</li><li><b>Many rows say Unweaned.</b> Set those apart when you compare with a barn selling mostly weaned cattle.</li><li><b>Cows are a regular part of the sale.</b> Slaughter cattle were 17% of that run and replacement cattle 11%.</li></ul><p>An anniversary sale is held each March, The Fence Post reported, and the 2017 one drew 6,000 head. Expect that week to stand out in the past sales table. The state view is on <a href=\"/cattle-prices/colorado/\">Colorado cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "When was La Junta Livestock Commission founded?",
+    "In 1955, by Les and Margaret Honey with partner Ken Vera, according to The Fence Post."
+   ],
+   [
+    "What day does La Junta Livestock Commission sell?",
+    "Wednesday. USDA's reports for the barn carry Wednesday sale dates."
+   ],
+   [
+    "How many cattle does it sell in a year?",
+    "The Fence Post put it at about 45,000 to 65,000 head a year after 2003, with 350,000 in the 2002 drought."
+   ],
+   [
+    "Is there a special sale?",
+    "The barn has held an anniversary sale each March. The 2017 sale drew 6,000 head."
+   ]
+  ],
+  "sources": [
+   [
+    "La Junta Livestock Commission, La Junta, CO (AMS 1903), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1903.pdf"
+   ],
+   [
+    "Winter Livestock (Tuesday), La Junta, CO (AMS 1901), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1901.pdf"
+   ],
+   [
+    "La Junta Livestock Commission drives people to town every Wednesday, The Fence Post",
+    "https://www.thefencepost.com/news/la-junta-livestock-commission-drives-people-to-town-every-wednesday/"
+   ]
+  ]
+ },
+ "/livestock-auctions/colorado/brush/": {
+  "sections": [
+   {
+    "id": "morgan-county",
+    "h": "Brush livestock auction in Colorado's feedlot county",
+    "html": "<p>The Brush livestock auction is reported by USDA as Livestock Exchange. Brush is in Morgan County, on the plains northeast of Denver, and few counties lean on cattle this hard. The <a href=\"https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08087.pdf\">2022 Census of Agriculture</a> counted 245,516 cattle on 653 farms.</p><p>Cattle and calves brought $414.3 million in 2022 and milk another $247 million. Together that is about 86% of the county's $765.9 million in farm sales. Corn for grain and silage covered almost 70,000 acres, the raw material of a feedlot ration.</p><p>So the barn has two customers close to home. Feedyards want feeder cattle, and dairies need somewhere to sell cows and extra heifers.</p>"
+   },
+   {
+    "id": "thursday-friday",
+    "h": "Thursday cows and dairy heifers, Friday feeders",
+    "html": "<p>USDA files two reports. The Friday report is feeder steers and heifers. The Thursday one is slaughter cows and bulls, dairy heifers and, some weeks, bred cows. On December 17, 2026 half of Thursday's 1,873 head were slaughter cattle, and nine in ten of its feeders were dairy heifers.</p><p>A Colorado Politics columnist spent a Thursday there in May 2022. Auctioneer Tyler Kanode sold nearly 2,000 head in about 11 hours, some 1,200 of them cows going to slaughter, with owner Robin Varelman and the clerks working beside him. The Drovers Cafe in the building fed the crowd.</p><p>Friday reports are not weekly all year. USDA's note in December 2026 said the next would come when receipts warranted it.</p>"
+   },
+   {
+    "id": "superior",
+    "h": "Superior Livestock Auction and Brush",
+    "html": "<p>People who search for Superior Livestock Auction in Brush are looking for a different business. Superior sells cattle by video and online, not through this ring, and lists an office at 114 Clayton Street in Brush. Jim Odle of Brush and Buddy Jeffers of Texas founded it, holding their first satellite sale in Denver in 1987.</p><p>The two are linked by history. Odle once owned the livestock market in Brush and told The Fence Post that he lost money on it, then turned to dispersal sales and later to video. By 2018 Superior sold 1.3 million head in a year, Drovers reported.</p><p>We do not yet carry Superior's sale prices. For how video lots are priced and delivered, read <a href=\"/learn/livestock-auctions/online-cattle-auctions/\">online cattle auctions</a>. For ring prices in the state, see <a href=\"/cattle-prices/colorado/\">Colorado cattle prices</a>.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Is Superior Livestock Auction in Brush, Colorado a sale barn?",
+    "No. Superior is a video and online auction with an office at 114 Clayton Street in Brush. The sale barn in town is Livestock Exchange."
+   ],
+   [
+    "What days does the Brush sale barn sell?",
+    "USDA reports a Thursday sale of slaughter cows, dairy heifers and replacement cattle, and a Friday feeder cattle sale."
+   ],
+   [
+    "Who owns Livestock Exchange in Brush?",
+    "Colorado Politics named Robin Varelman as the owner in May 2022."
+   ],
+   [
+    "Can I sell dairy heifers at Brush?",
+    "Dairy heifers are a regular class in USDA's Thursday report, graded Large or Small and 1-2 through 3-4."
+   ]
+  ],
+  "sources": [
+   [
+    "Livestock Exchange Feeder Cattle Auction (Friday), Brush, CO (AMS 1906), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1906.pdf"
+   ],
+   [
+    "Livestock Exchange Cattle Auction (Thursday), Brush, CO (AMS 3090), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_3090.pdf"
+   ],
+   [
+    "2022 Census of Agriculture County Profile, Morgan County, Colorado, USDA NASS",
+    "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/County_Profiles/Colorado/cp08087.pdf"
+   ],
+   [
+    "Gabel: Cows build towns, Colorado Politics, 2022",
+    "https://www.coloradopolitics.com/2022/05/23/gabel-cows-build-towns-130e2652-d89f-11ec-b501-1bd7a6cbdcbb/"
+   ],
+   [
+    "About, Superior Livestock Auction",
+    "https://superiorlivestock.com/about/"
+   ],
+   [
+    "Jim Odle: perspective from a Colorado cattleman, The Fence Post, 2026",
+    "https://www.thefencepost.com/special-features/breeders-connection/breeders-connection-2026-jim-odle-perspective-from-a-colorado-cattleman/"
+   ],
+   [
+    "Cattle Feeders Hall of Fame: Jim Odle's revolutionary marketing, Drovers, 2019",
+    "https://www.drovers.com/article/2019-cattle-feeders-hall-fame-jim-odles-revolutionary-marketing"
+   ]
+  ]
+ }
+}

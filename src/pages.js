@@ -8,7 +8,7 @@ import {
 import { renderHome } from "./home.js";
 import { imageSet, imageSitemap } from "./images.js";
 import { CONTENT, MOVED, contentData, renderContentPath } from "./content.js";
-import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
+import { kwFor, kcap, ksent, kmid, kbarn, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
@@ -29,11 +29,14 @@ const HUBS = {
   "/livestock-auctions/arkansas/": "hub_astate",
   "/livestock-auctions/alabama/": "hub_astate",
   "/livestock-auctions/south-carolina/": "hub_astate",
+  "/livestock-auctions/oklahoma/": "hub_astate",
+  "/livestock-auctions/missouri/": "hub_astate",
+  "/livestock-auctions/iowa/": "hub_astate",
   ...GRAIN_HUBS,
   ...SG_HUBS,
 };
 // State livestock auction pages (slug -> state code).
-const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC" };
+const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC", oklahoma: "OK", missouri: "MO", iowa: "IA" };
 const SITEMAP = "/image-sitemap.xml";
 const PAGE_SITEMAP = "/sitemap.xml";
 const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices", hub_states: "cattle and hay prices by state", hub_near: "livestock auction near me", hub_astate: "livestock auctions" };
@@ -603,14 +606,14 @@ async function renderBarn(env, path, sources, strip) {
   const main = series[0];
   const latest = main.ss.at(-1);
   const h = latest.raw0;
-  const name = h.market_location_name || main.title.split(" - ")[0];
+  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission"); // USDA spelling slip
   const town = h.market_location_city || "";
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;
   const lastDate = series.map((s) => s.ss.at(-1).date).sort().at(-1);
   // Head count for the newest sale comes from the report that holds that sale (barns with 2 reports).
   const lastSale = series.map((s) => s.ss.at(-1)).find((x) => x.date === lastDate) || latest;
-  const kw = kwFor(path, `${town} livestock auction`.toLowerCase());
+  const kw = kbarn(kwFor(path, `${town} livestock auction`.toLowerCase()));
   // Sheep and goat sales (e.g. Centennial, Fort Collins CO) need their own wording.
   const sg = series.every((s) => /sheep|goat/i.test(s.title));
   const stock = sg ? "sheep and goats" : "cattle";
@@ -680,7 +683,7 @@ async function renderBarn(env, path, sources, strip) {
   const crumbsArr = AUCTION_STATES[stSl] ? [["Home", "/"], ["Livestock auctions", "/livestock-auctions/"], [esc(stateName), `/livestock-auctions/${stSl}/`], [esc(name), path]] : [["Home", "/"], ["Livestock auctions", "/livestock-auctions/"], [esc(name), path]];
   const heroHtml = hero({
     cr: crumbsArr, kick: `SALE BARN · ${esc(town.toUpperCase())}, ${esc(stateName.toUpperCase())} · USDA-REPORTED`,
-    h1: esc(name), em: "market report",
+    h1: esc(name), em: /market$/i.test(name) ? "report" : "market report",
     lede: `${esc(ksent(kw))} results from every USDA-reported sale at ${esc(name)} in ${esc(town)}, ${esc(stateName)}: prices by class and weight, head counts and sale days.`,
     upd: `<span>Updated <b>${fmtDY(lastDate)}</b></span><span>From the USDA AMS sale report</span>`,
     factsHtml,
@@ -1088,7 +1091,8 @@ async function amsAuctions(env) {
     e.barns.add(base); e.types.add(type);
     if (note && /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)$/.test(note)) e.days.add(note);
     if (r.d > e.last) e.last = r.d;
-    if (r.pg) e.pg = r.pg;
+    // Two barns in one town (La Junta): link the page named after the town.
+    if (r.pg && (!e.pg || r.pg.endsWith(`/${stateSlug(town)}/`))) e.pg = r.pg;
   }
   const norm = (x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\b(llc|inc|co|company)\b/g, "").replace(/\s+/g, " ").trim();
   const dedupe = (xs) => { const out = []; for (const x of [...xs].sort((a, b) => b.length - a.length)) if (!out.some((y) => norm(y).startsWith(norm(x)))) out.push(x); return out; };

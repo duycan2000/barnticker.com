@@ -4,7 +4,7 @@
 // from D1 at render time, so every figure comes from a stored USDA report.
 // A page is rendered on its first request and again whenever the cron
 // re-renders the hubs; a page view is still one D1 read.
-import { page, crumbs, crumbsLd, doc, faq, faqLd, esc, n0, DOM } from "./html.js";
+import { page, crumbs, crumbsLd, doc, faq, faqLd, esc, n0, DOM, ORG } from "./html.js";
 import { imagesFor } from "./images.js";
 import { nextGuides } from "./related.js";
 import SITE from "./content/site.json";
@@ -135,12 +135,13 @@ export async function contentData(env) {
       (SELECT COUNT(*) FROM pages WHERE kind='state_cattle' AND html IS NOT NULL) cattleStates,
       (SELECT COUNT(*) FROM pages WHERE kind='state_hay' AND html IS NOT NULL) hayStates,
       (SELECT COUNT(*) FROM pages WHERE kind='hay_auction' AND html IS NOT NULL) hayAuctions,
+      (SELECT COUNT(*) FROM pages WHERE kind='state_grain' AND html IS NOT NULL) grainStates,
       (SELECT COUNT(*) FROM sources WHERE active=1) sources,
       (SELECT COUNT(*) FROM reports) reports,
       (SELECT MAX(last_report_date) FROM sources WHERE active=1) last,
       (SELECT MIN(report_date) FROM reports) first`).first();
   Object.assign(D, {
-    barns: c.barns, cattleStates: c.cattleStates, hayStates: c.hayStates, hayAuctions: c.hayAuctions,
+    barns: c.barns, cattleStates: c.cattleStates, hayStates: c.hayStates, hayAuctions: c.hayAuctions, grainStates: c.grainStates,
     sources: c.sources, reports: n0(c.reports), lastReport: fmtDY(c.last), firstReport: fmtDY(c.first),
   });
   // Hay auction figures (USDA AMS hay auction reports, $ per ton).
@@ -222,10 +223,10 @@ export function renderContent(spec0, D) {
   const body = heroHtml(s, cr) + "\n" + doc(secs.map((x) => [x.id, x.title, x.html, x.sub, x.src]));
   const imgs = imagesFor(s.images, s.kw);
   const ld = [crumbsLd(cr)];
-  const pub = { "@type": "Organization", name: SITE.name, url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com" };
+  const pub = ORG;
   const author = SITE.author ? { "@type": SITE.author.type || "Person", name: SITE.author.name, url: DOM + SITE.author.path } : pub;
   if (s.schema === "Article") ld.push({ "@type": "Article", headline: s.h1plain || s.title, description: s.desc, datePublished: s.published, dateModified: s.modified, author, publisher: pub, mainEntityOfPage: DOM + s.path, image: imgs[0] ? DOM + "/img/" + imgs[0].lg[0] : undefined, keywords: s.kw });
-  if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });
+  if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", "@id": DOM + "/#website", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });
   if (s.schema === "AboutPage" || s.schema === "ContactPage" || s.schema === "WebPage") ld.push({ "@type": s.schema, name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, publisher: pub });
   if (s.schema === "ProfilePage" && SITE.author) ld.push({ "@type": "ProfilePage", url: DOM + s.path, mainEntity: SITE.author.type === "Organization" ? { "@type": "Organization", name: SITE.author.name, url: DOM + SITE.author.path, parentOrganization: pub } : { "@type": "Person", name: SITE.author.name, jobTitle: SITE.author.role, worksFor: pub, sameAs: SITE.author.sameAs || [] } });
   if (s.faq && s.faq.length) ld.push(faqLd(s.faq));

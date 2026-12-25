@@ -20,7 +20,7 @@
   "h1plain": "Cattle and hay prices, straight from USDA reports",
   "lede": "About BarnTicker: we read the public USDA AMS Market News reports for sale barns, state cattle auctions and hay markets, and turn them into plain price tables. Every number on a price page comes from a USDA report, with the report named and dated.",
   "upd": [
-    "Updated <b>Dec 13, 2026</b>",
+    "Updated <b>Dec 25, 2026</b>",
     "USDA reports through <b>{{lastReport}}</b>",
     "<a href=\"/about/data/\">How we report</a>"
   ],
@@ -38,7 +38,7 @@
     {
       "id": "cover",
       "title": "What we cover today",
-      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGES</th><th>COUNT</th><th>BUILT FROM</th></tr></thead><tbody><tr><td><a href=\"/livestock-auctions/\">Sale barn reports</a></td><td>{{barns}}</td><td>USDA livestock auction report for each barn, sale by sale</td></tr><tr><td><a href=\"/cattle-prices/\">State cattle prices</a></td><td>{{cattleStates}}</td><td>USDA weekly cattle auction summary for each state</td></tr><tr><td><a href=\"/hay-prices/\">State hay prices</a></td><td>{{hayStates}}</td><td>USDA direct hay report for each state</td></tr><tr><td>Hay auctions</td><td>{{hayAuctions}}</td><td>USDA hay auction report for each sale</td></tr></tbody></table></div><p>Behind those pages sit {{sources}} USDA report series and {{reports}} stored reports, the oldest dated {{firstReport}} and the newest {{lastReport}}. Some of the barns also sell sheep and goats, and those rows show on the barn pages too.</p><p>The list is short on purpose while we check each page against its USDA report. The site is in preview and is not yet open to search engines, so coverage will grow before launch.</p></div>"
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGES</th><th>COUNT</th><th>BUILT FROM</th></tr></thead><tbody><tr><td><a href=\"/livestock-auctions/\">Sale barn reports</a></td><td>{{barns}}</td><td>USDA livestock auction report for each barn, sale by sale</td></tr><tr><td><a href=\"/cattle-prices/\">State cattle prices</a></td><td>{{cattleStates}}</td><td>USDA weekly cattle auction summary for each state</td></tr><tr><td><a href=\"/hay-prices/\">State hay prices</a></td><td>{{hayStates}}</td><td>USDA direct hay report for each state</td></tr><tr><td>Hay auctions</td><td>{{hayAuctions}}</td><td>USDA hay auction report for each sale</td></tr><tr><td><a href=\"/grain-prices/\">State grain prices</a></td><td>{{grainStates}}</td><td>USDA daily grain bid report for each state</td></tr><tr><td><a href=\"/sheep-goat-prices/\">Sheep and goat prices</a></td><td>3</td><td>Sheep and goat rows in the USDA auction reports of the barns that sell them</td></tr></tbody></table></div><p>Behind those pages sit {{sources}} USDA report series and {{reports}} stored reports, the oldest dated {{firstReport}} and the newest {{lastReport}}. Sheep and goat rows also show on the page of the barn that sold them.</p><p>The list is short on purpose while we check each page against its USDA report. The site is in preview and is not yet open to search engines, so coverage will grow before launch.</p></div>"
     },
     {
       "id": "not",
@@ -97,5 +97,5 @@
   ],
   "schema": "AboutPage",
   "published": "2026-12-13",
-  "modified": "2026-12-13"
+  "modified": "2026-12-25"
 }

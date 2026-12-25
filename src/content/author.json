@@ -24,7 +24,7 @@
   "h1plain": "BarnTicker editorial team, and how our guides are made",
   "lede": "The BarnTicker editorial team writes the guides on this site: what a bale weighs, what hay costs per ton, and how to read a USDA market report. Guides are drafted with AI writing tools, every figure is checked against the source we cite or comes live from a USDA report, and each guide gets a separate review before it goes up.",
   "upd": [
-    "Updated <b>Dec 13, 2026</b>",
+    "Updated <b>Dec 25, 2026</b>",
     "<a href=\"/about/\">About BarnTicker</a>",
     "<a href=\"/about/data/\">How we report</a>"
   ],
@@ -57,7 +57,7 @@
     {
       "id": "work",
       "title": "Our published work",
-      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGE</th><th>WHAT IT COVERS</th></tr></thead><tbody><tr><td><a href=\"/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/\">How much does a round bale of hay weigh?</a></td><td>Bale weights by size, a density test, and price per bale at three USDA-reported hay auctions</td></tr><tr><td><a href=\"/learn/hay-prices/difference-between-hay-and-straw/\">Hay vs straw</a></td><td>What each is, feed value, and when straw works as feed or bedding</td></tr><tr><td><a href=\"/learn/hay-prices/how-many-bales-of-hay-per-acre/\">How many bales of hay per acre</a></td><td>Bales per acre by yield, crop and bale size</td></tr><tr><td><a href=\"/learn/hay-prices/alfalfa-vs-timothy-hay/\">Alfalfa vs timothy hay</a></td><td>Protein, energy and which animals each suits</td></tr><tr><td><a href=\"/learn/hay-prices/how-many-flakes-in-a-bale-of-hay/\">How many flakes in a bale of hay</a></td><td>Flakes per bale and weight per flake</td></tr><tr><td><a href=\"/learn/hay-prices/how-big-is-a-bale-of-hay/\">How big is a bale of hay</a></td><td>Bale dimensions and weights by type</td></tr><tr><td><a href=\"/learn/cattle-prices/how-many-calves-can-a-cow-have/\">How many calves can a cow have</a></td><td>Calves per year and over a cow's working life</td></tr><tr><td><a href=\"/learn/cattle-prices/when-to-wean-calves/\">When to wean calves</a></td><td>Weaning age, methods and how weaned calves sell</td></tr><tr><td><a href=\"/learn/cattle-prices/what-is-a-cull-cow/\">What is a cull cow</a></td><td>Why cows are culled and how cull cows are priced</td></tr><tr><td><a href=\"/learn/\">Cattle and hay price guides</a></td><td>All our guides in one list</td></tr><tr><td><a href=\"/learn/hay-prices/\">Hay price guides</a></td><td>Guides on hay cost, bale weight and the per-ton math</td></tr><tr><td><a href=\"/learn/cattle-prices/\">Cattle price guides</a></td><td>Guides on calves, weaning and cull cows</td></tr><tr><td><a href=\"/about/data/\">Data and methods</a></td><td>Which USDA reports we use, every formula, and what we leave out</td></tr></tbody></table></div><p>More guides will be added to this list as they pass review.</p></div>"
+      "html": "<div class=\"prose\"><div class=\"tbl\"><table><thead><tr><th>PAGE</th><th>WHAT IT COVERS</th></tr></thead><tbody><tr><td><a href=\"/learn/\">All guides</a></td><td>Every guide in one list</td></tr><tr><td><a href=\"/learn/hay-prices/\">Hay price guides</a></td><td>Bale weights and sizes, cost, quality, feeding, growing and storing hay</td></tr><tr><td><a href=\"/learn/cattle-prices/\">Cattle price guides</a></td><td>Cattle prices and forecasts, calves, weaning, feeding, dairy and beef</td></tr><tr><td><a href=\"/learn/livestock-auctions/\">Livestock auction guides</a></td><td>How sale barns work, selling at auction, online sales and auctioneers</td></tr><tr><td><a href=\"/learn/grain-prices/\">Grain price guides</a></td><td>Corn, soybean, wheat, rice, peanut and cotton yields, harvest and prices</td></tr><tr><td><a href=\"/learn/sheep-goat-prices/\">Sheep and goat price guides</a></td><td>Lamb and goat prices and sheep grazing</td></tr><tr><td><a href=\"/learn/farm-costs/\">Farm cost guides</a></td><td>Fertilizer, crop budgets, farmland prices and crop insurance</td></tr><tr><td><a href=\"/learn/soil-weather/\">Soil and weather guides</a></td><td>Soil types, moisture and temperature, rainfall and drought</td></tr><tr><td><a href=\"/about/data/\">Data and methods</a></td><td>Which USDA reports we use, every formula, and what we leave out</td></tr></tbody></table></div><p>Each list grows as new guides pass review.</p></div>"
     },
     {
       "id": "contact",
@@ -103,5 +103,5 @@
   ],
   "schema": "ProfilePage",
   "published": "2026-12-13",
-  "modified": "2026-12-13"
+  "modified": "2026-12-25"
 }

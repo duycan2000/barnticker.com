@@ -212,7 +212,7 @@
    {
     "id": "ar-reports",
     "h": "Arkansas livestock auction reports and the weekly summary",
-    "html": "<p>The Arkansas Department of Agriculture posts the state's auction reports on one page, most of them USDA AMS files. The Arkansas Weekly Cattle Auction Summary comes out on Mondays and rolls the week's barns into one table. Each reported barn also has its own sale report. The reported rings stretch from Siloam Springs and Green Forest in the northwest to Hope in the southwest, so read the summary for the statewide trend and your own barn's report for local bids.</p><p>Two extras are worth a look. I-40 Livestock in Ozark has a monthly feeder cattle special, where calves sell in groups big enough for a pot load. It runs once a month, so check the date before you plan weaning around it; follow it on the <a href=\"/livestock-auctions/arkansas/ozark/\">Ozark livestock auction</a> page. And the state page lists sheep and goat sales: a weekly sale at Salem and monthly sales at Beebe, Romance and Hope.</p><p>For a single weekly barn, see the <a href=\"/livestock-auctions/arkansas/searcy/\">Searcy cattle auction</a>. The statewide picture is on <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a>.</p>"
+    "html": "<p>The Arkansas Department of Agriculture posts the state's auction reports on one page, most of them USDA AMS files. The Arkansas Weekly Cattle Auction Summary comes out on Mondays and rolls the week's barns into one table. Each reported barn also has its own sale report. The reported rings stretch from <a href=\"/livestock-auctions/arkansas/siloam-springs/\">Siloam Springs</a> and Green Forest in the northwest to <a href=\"/livestock-auctions/arkansas/hope/\">Hope</a> in the southwest, so read the summary for the statewide trend and your own barn's report for local bids.</p><p>Two extras are worth a look. I-40 Livestock in Ozark has a monthly feeder cattle special, where calves sell in groups big enough for a pot load. It runs once a month, so check the date before you plan weaning around it; follow it on the <a href=\"/livestock-auctions/arkansas/ozark/\">Ozark livestock auction</a> page. And the state page lists sheep and goat sales: a weekly sale at Salem and monthly sales at Beebe, Romance and Hope.</p><p>For a single weekly barn, see the <a href=\"/livestock-auctions/arkansas/searcy/\">Searcy cattle auction</a>. The statewide picture is on <a href=\"/cattle-prices/arkansas/\">Arkansas cattle prices</a>.</p>"
    },
    {
     "id": "ar-gogreen",
@@ -376,6 +376,175 @@
    [
     "Livestock Programs, Clemson Cooperative Extension",
     "https://www.clemson.edu/extension/livestock/programs/index.html"
+   ]
+  ]
+ },
+ "/livestock-auctions/oklahoma/": {
+  "sections": [
+   {
+    "id": "ok-herd",
+    "h": "Why Oklahoma livestock auctions stay busy",
+    "html": "<p>Oklahoma livestock auctions draw on the second largest beef cow herd in the country. USDA counted 1.966 million beef cows on January 1, 2026, and 4.65 million cattle of all kinds. Oklahoma State economist Derrell Peel points out that the state has held second place behind Texas for 12 years.</p><p>It was also one of only three top-ten states whose herd grew in 2025. Drought cut it by 18% from 2010 to 2013 and by 11% from 2021 to 2024, and a shrinking herd means extra cows in town first and fewer calves later.</p><p>Winter wheat adds a second wave. Light calves bought in fall go out on wheat pasture and come back through the ring as yearlings in spring.</p>"
+   },
+   {
+    "id": "ok-where",
+    "h": "Picking an Oklahoma cattle auction by region",
+    "html": "<p>The state's reported barns differ more than the map suggests. A few starting points:</p><ul><li><b>Center:</b> <a href=\"/livestock-auctions/oklahoma/oklahoma-city/\">Oklahoma National Stockyards</a> has long sold Monday and Tuesday, and <a href=\"/livestock-auctions/oklahoma/el-reno/\">OKC West at El Reno</a> is a short drive west.</li><li><b>Panhandle and northwest:</b> <a href=\"/livestock-auctions/oklahoma/beaver/\">Beaver</a> and <a href=\"/livestock-auctions/oklahoma/woodward/\">Woodward</a> serve the big pasture counties, where feeders tend to come in heavier.</li><li><b>South:</b> <a href=\"/livestock-auctions/oklahoma/ada/\">Ada</a> leans to light calves from cow-calf herds, and <a href=\"/livestock-auctions/oklahoma/apache/\">Apache</a> covers the southwest.</li></ul><p>USDA also rolls the week into one Oklahoma Weekly Cattle Auction Summary. It counted 33,411 head in the week of December 13 to 19, 2026. Use it for the trend, on our <a href=\"/cattle-prices/oklahoma/\">Oklahoma cattle prices</a> page, and a barn's own report for the bid you can expect.</p>"
+   },
+   {
+    "id": "ok-oqbn",
+    "h": "OQBN sales: a premium with rules",
+    "html": "<p>The Oklahoma Quality Beef Network is run by Oklahoma State University for calves that are weaned at least 45 days and vaccinated before the sale. In the fall of 2020 its sales were spread over El Reno, Cherokee, McAlester, Perkins, Woodward and Blackwell.</p><p>The university reported an average premium of $12.75 per hundredweight over nine years compared with calves that had no preconditioning. On a 550 lb calf that is about $70 before feed and vaccine. Six in ten sellers had 50 head or fewer, so it is not just for big ranches.</p><p>Weaning deadlines run back from each sale date. Ask your county extension office for this year's list in summer, not in October.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Which Oklahoma cattle auction is the biggest?",
+    "Oklahoma National Stockyards in Oklahoma City is the best known, and OKC West and Beaver also sell thousands of head in a normal week. The table on this page shows the latest count for each barn we track."
+   ],
+   [
+    "Where does Oklahoma rank in beef cows?",
+    "Second, behind Texas, with 1.966 million beef cows on January 1, 2026."
+   ],
+   [
+    "What is an OQBN calf?",
+    "A calf that met the Oklahoma Quality Beef Network rules, which include at least 45 days weaned and a set vaccination program."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "The development of Oklahoma's beef cow herd, Derrell Peel, Oklahoma Farm Report, 2026",
+    "https://www.oklahomafarmreport.com/2026/02/16/cow-calf-corner-dr-derrell-peel-the-development-of-oklahomas-beef-cow-herd/"
+   ],
+   [
+    "OQBN fall sales, Oklahoma State University, 2020",
+    "https://news.okstate.edu/articles/agriculture/2020/stotts_oqbn-fall-sales"
+   ],
+   [
+    "Oklahoma National Stockyards: a steady tradition, Oklahoma Farm & Ranch, 2019",
+    "https://okfronline.com/2019/04/a-steady-tradition/"
+   ],
+   [
+    "Oklahoma Weekly Cattle Auction Summary (AMS 1831), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_1831.pdf"
+   ]
+  ]
+ },
+ "/livestock-auctions/missouri/": {
+  "sections": [
+   {
+    "id": "mo-regions",
+    "h": "Missouri livestock auctions, region by region",
+    "html": "<p>Missouri livestock auctions are spread more evenly than in most states. The Department of Agriculture lists reported cattle barns in every corner, because cow herds are too. USDA counted 1.806 million beef cows on January 1, 2026, third in the country, and 3.85 million cattle in all.</p><ul><li><b>Southwest:</b> <a href=\"/livestock-auctions/missouri/joplin/\">Joplin Regional Stockyards</a> at Carthage and <a href=\"/livestock-auctions/missouri/springfield/\">Springfield</a>, plus Exeter.</li><li><b>South central:</b> <a href=\"/livestock-auctions/missouri/west-plains/\">West Plains</a> and <a href=\"/livestock-auctions/missouri/phillipsburg/\">Phillipsburg</a>.</li><li><b>North:</b> <a href=\"/livestock-auctions/missouri/macon/\">Macon</a>, <a href=\"/livestock-auctions/missouri/new-cambria/\">New Cambria</a> and <a href=\"/livestock-auctions/missouri/tina/\">Tina</a>, with Green City and Unionville nearby.</li><li><b>West central:</b> <a href=\"/livestock-auctions/missouri/kingsville/\">Kingsville</a>, Butler, Windsor and Osceola.</li></ul><p>USDA also writes weekly summaries for seven Missouri regions, which is why the state's prices are easier to compare than most. The combined view is on <a href=\"/cattle-prices/missouri/\">Missouri cattle prices</a>.</p>"
+   },
+   {
+    "id": "mo-sheep-heifers",
+    "h": "Sheep, goats and Show-Me-Select heifers",
+    "html": "<p>Two kinds of sale set Missouri apart. The first is sheep and goats. The state lists reported sales at <a href=\"/livestock-auctions/missouri/norwood/\">Norwood</a>, <a href=\"/livestock-auctions/missouri/buffalo/\">Buffalo</a>, Jackson and Montgomery City, among others. Missouri had 103,000 sheep and 74,000 meat goats on January 1, 2026.</p><p>The second is the Show-Me-Select replacement heifer program from University of Missouri Extension. Its heifers sell at seasonal auctions in towns such as Farmington, Joplin, Kingsville, Kirksville, Palmyra and Vienna. At Palmyra, 486 heifers averaged $4,236 across the spring and fall sales of 2025, Extension reported.</p><p>Those are bred heifers with records behind them. Do not use that price to value an ordinary replacement heifer.</p>"
+   },
+   {
+    "id": "mo-license",
+    "h": "What a Missouri sale barn must do",
+    "html": "<p>Every market needs a yearly license from the state's Division of Animal Health. It costs $75, and renewals are due by December 1. Before a license is issued, the barn must show a bond or other surety, at least $10,000 and more for larger volume. The bond is there to back up what the market owes its sellers.</p><p>A licensed, accredited veterinarian approved by the state must inspect all livestock offered, so expect your animals to be looked over before they reach the ring. Bring any health papers and official identification with you.</p><p>First time selling? Our guide on <a href=\"/learn/livestock-auctions/how-to-sell-cattle-at-auction/\">how to sell cattle at auction</a> covers fees, shrink and when to haul.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where does Missouri rank in beef cows?",
+    "Third, behind Texas and Oklahoma, with 1.806 million beef cows on January 1, 2026."
+   ],
+   [
+    "Do Missouri sale barns need a license?",
+    "Yes. The Missouri Department of Agriculture issues a yearly license and requires proof of surety and an approved veterinarian."
+   ],
+   [
+    "Where can I sell goats in Missouri?",
+    "The state lists USDA-reported sheep and goat sales at Norwood, Buffalo, Jackson, Montgomery City and Diamond. Many are monthly or every few weeks, so check dates."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Market reports by region, Missouri Department of Agriculture",
+    "https://agmarketnews.mo.gov/reports"
+   ],
+   [
+    "Missouri livestock markets and sales, Missouri Department of Agriculture",
+    "https://agriculture.mo.gov/animals/markets/"
+   ],
+   [
+    "2 CSR 30-6.015, Requirements and responsibilities of market licensees, Cornell Legal Information Institute",
+    "https://law.cornell.edu/regulations/missouri/2-CSR-30-6-015"
+   ],
+   [
+    "Sheep and Goats, January 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795751/shep0126.pdf"
+   ],
+   [
+    "2025 Macon County annual report, University of Missouri Extension",
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Macon/Docs/2025-macon-county-annual-report.pdf"
+   ]
+  ]
+ },
+ "/livestock-auctions/iowa/": {
+  "sections": [
+   {
+    "id": "ia-feeders",
+    "h": "Iowa livestock auctions sell to feedlots down the road",
+    "html": "<p>Iowa livestock auctions work differently from those farther south, because the buyers live here. USDA counted 1.18 million cattle on feed in Iowa on January 1, 2026, more than the state's 815,000 beef cows. Farmers with corn to feed buy calves at the local ring and finish them at home.</p><p>That shows in the reports. In the week of December 13 to 19, 2026, USDA's Iowa summary counted 10,777 head, and 73% of the slaughter cattle were fed steers and heifers instead of cull cows. In cow-calf states the slaughter line is mostly old cows.</p><p>It also means corn prices matter to calf prices here more than almost anywhere. When corn is cheap, farmer-feeders bid harder for light calves. See <a href=\"/grain-prices/iowa/\">Iowa grain prices</a> next to <a href=\"/cattle-prices/iowa/\">Iowa cattle prices</a>.</p>"
+   },
+   {
+    "id": "ia-map",
+    "h": "How many Iowa sale barns there are, and which ones USDA reports",
+    "html": "<p>The Iowa Department of Agriculture lists 34 livestock auctions in 33 towns, from Algona to Winterset. USDA reports cover only some of them, so a barn missing from the table on this page may still sell every week.</p><ul><li><b>South:</b> <a href=\"/livestock-auctions/iowa/bloomfield/\">Bloomfield</a>, <a href=\"/livestock-auctions/iowa/lamoni/\">Lamoni</a>, <a href=\"/livestock-auctions/iowa/russell/\">Russell</a>, <a href=\"/livestock-auctions/iowa/creston/\">Creston</a> and <a href=\"/livestock-auctions/iowa/clarinda/\">Clarinda</a> sit along the southern tiers of counties.</li><li><b>West:</b> <a href=\"/livestock-auctions/iowa/dunlap/\">Dunlap</a> and <a href=\"/livestock-auctions/iowa/denison/\">Denison</a>.</li><li><b>Center and east:</b> <a href=\"/livestock-auctions/iowa/tama/\">Tama</a>, <a href=\"/livestock-auctions/iowa/knoxville/\">Knoxville</a> and <a href=\"/livestock-auctions/iowa/kalona/\">Kalona</a>.</li></ul><p>Some sales are seasonal. The report date in the table tells you how fresh a price is.</p>"
+   },
+   {
+    "id": "ia-tags",
+    "h": "Green tags, gold tags and what the vet checks",
+    "html": "<p>Iowa auctions sell certified preconditioned calves, and economists have measured what buyers pay for them. A study in the Journal of Agricultural and Resource Economics followed sales at a dozen Iowa auctions from December 2008 to February 2014, 34,414 lots in all. Certified preconditioned calves beat calves at regular sales by an average of $1.71 to $7.44 per hundredweight for steers and $6.03 to $11.76 for heifers, depending on the auction they were compared with.</p><p>Those premiums are from years of lower cattle prices, so read them as a direction, not as this year's number.</p><p>State rules add a floor of protection. Iowa requires an approved veterinarian to inspect all animals at a market and to be there for the whole sale. Markets must keep records of where animals came from and went for at least two years.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many livestock auctions are in Iowa?",
+    "The Iowa Department of Agriculture lists 34 auctions in 33 towns. Maquoketa has two."
+   ],
+   [
+    "Why do Iowa auctions sell so many fed cattle?",
+    "Iowa is a feeding state. It had 1.18 million cattle on feed on January 1, 2026, and small feedlots sell finished steers and heifers through local rings."
+   ],
+   [
+    "Does a vet check cattle at Iowa sale barns?",
+    "Yes. State rules require an approved, accredited veterinarian to inspect animals and to be present for the whole auction."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Iowa livestock auctions, Iowa Department of Agriculture and Land Stewardship",
+    "https://iowaagriculture.gov/agricultural-diversification-market-development-bureau/iowa-livestock-auctions"
+   ],
+   [
+    "Iowa Administrative Code 21, chapter 66, Livestock movement and markets",
+    "https://www.legis.iowa.gov/docs/iac/chapter/02-18-2026.21.66.pdf"
+   ],
+   [
+    "Certified preconditioned calf premiums at Iowa auctions, Journal of Agricultural and Resource Economics, 2015",
+    "https://ageconsearch.umn.edu/record/206594/files/JAREMay20153Schulzpp220-241_v1.pdf"
+   ],
+   [
+    "Iowa Weekly Cattle Auction Summary (AMS 2167), USDA AMS Market News",
+    "https://www.ams.usda.gov/mnreports/ams_2167.pdf"
    ]
   ]
  }

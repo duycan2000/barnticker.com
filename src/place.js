@@ -9,11 +9,12 @@ import BB from "./content/places/barns-b.json";
 import BC from "./content/places/barns-c.json";
 import BD from "./content/places/barns-d.json";
 import BE from "./content/places/barns-e.json";
+import BF from "./content/places/barns-f.json";
 import GR from "./content/places/grain.json";
 import AS from "./content/places/auction-states.json";
 import { faq, faqLd, esc } from "./html.js";
 
-const ALL = Object.assign({}, HUBS, SC, SH, HA, BA, BB, BC, BD, BE, AS, GR);
+const ALL = Object.assign({}, HUBS, SC, SH, HA, BA, BB, BC, BD, BE, BF, AS, GR);
 const BEFORE = ["perton", "nearby", "value", "slides", "qual", "read", "faq", "sources"];
 const ext = (h) => h.replace(/<a href="(https?:\/\/[^"]+)"(?![^>]*rel=)/g, '<a href="$1" target="_blank" rel="noopener"');
 

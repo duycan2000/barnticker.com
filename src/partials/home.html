@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cattle Auction and Hay Prices by State | BarnTicker</title>
-<meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Cattle auction and hay prices from USDA Market News: weekly sale barn results by state, steer and heifer prices by weight, and hay per ton by grade.">
 <link rel="canonical" href="https://barnticker.com/">
 <meta name="theme-color" content="#F2EDE0" id="tc">
@@ -15,6 +14,8 @@
 <meta property="og:description" content="Sale barn results and hay prices for every U.S. state, from USDA AMS Market News.">
 <meta property="og:url" content="https://barnticker.com/">
 {{OGIMG}}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='translate(5.6 0) scale(.72) rotate(-7 17 22)'%3E%3Cpath fill-rule='evenodd' fill='%23FFB020' d='M13 0H21Q24 0 24 3V9L32 14Q34 15.2 34 17.5V39Q34 44 29 44H5Q0 44 0 39V17.5Q0 15.2 2 14L10 9V3Q10 0 13 0ZM19.6 5.2A2.6 2.6 0 1 0 14.4 5.2A2.6 2.6 0 1 0 19.6 5.2Z'/%3E%3C/g%3E%3Cpath transform='translate(10.60 27.6) rotate(-7)' fill='%231B1C18' d='M1.03 0.0V-13.03H7.12Q8.19 -13.03 8.95 -12.63Q9.71 -12.24 10.13 -11.52Q10.54 -10.81 10.54 -9.88Q10.54 -8.91 10.21 -8.29Q9.88 -7.68 9.36 -7.33Q8.83 -6.99 8.25 -6.82V-6.73Q8.7 -6.63 9.16 -6.42Q9.61 -6.21 10 -5.84Q10.39 -5.47 10.62 -4.89Q10.85 -4.31 10.85 -3.48Q10.85 -2.47 10.39 -1.68Q9.94 -0.89 9.13 -0.45Q8.32 0.0 7.24 0.0ZM3.91 -2.43H6.35Q6.82 -2.43 7.14 -2.65Q7.47 -2.87 7.63 -3.23Q7.79 -3.59 7.79 -3.99Q7.79 -4.5 7.6 -4.85Q7.41 -5.19 7.08 -5.36Q6.75 -5.53 6.35 -5.53H3.91ZM3.91 -7.79H6.14Q6.55 -7.79 6.87 -7.97Q7.18 -8.15 7.35 -8.5Q7.52 -8.85 7.52 -9.31Q7.52 -10.07 7.17 -10.42Q6.82 -10.77 6.21 -10.77H3.91Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://barnticker.com/#website","url":"https://barnticker.com/","name":"BarnTicker","publisher":{"@id":"https://barnticker.com/#org"}},
-{"@type":"Organization","@id":"https://barnticker.com/#org","name":"BarnTicker","url":"https://barnticker.com/","logo":"https://barnticker.com/logo/favicon-final.svg","email":"contact@barnticker.com","founder":{"@type":"Person","@id":"https://barnticker.com/authors/duy-phung/#person","name":"Duy Phung","url":"https://barnticker.com/authors/duy-phung/"}},
+{"@type":"Organization","@id":"https://barnticker.com/#org","name":"BarnTicker","url":"https://barnticker.com/","logo":"https://barnticker.com/logo/barnticker-icon-512.png","email":"contact@barnticker.com","founder":{"@type":"Person","@id":"https://barnticker.com/authors/duy-phung/#person","name":"Duy Phung","url":"https://barnticker.com/authors/duy-phung/"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Where do the cattle auction prices come from?","acceptedAnswer":{"@type":"Answer","text":"From USDA AMS Market News livestock auction reports. Each sale barn page links to the report it was built from and shows the report date."}},
 {"@type":"Question","name":"How often are hay prices updated?","acceptedAnswer":{"@type":"Answer","text":"Most state hay reports from USDA AMS come out weekly or every two weeks. Each state page shows the date of the latest report."}},
@@ -206,7 +207,7 @@ html.menu-open{overflow:hidden}
 
 /* markets index (sale-bill list, not cards) */
 .idx{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 48px}
-.idx li:first-child{grid-row:span 3}
+.idx li:first-child{grid-row:span 5}
 .idx a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px 12px;padding:22px 0;border-top:1px solid var(--line);height:100%}
 .idx a:hover h3{color:var(--hot)}
 .idx .n{grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--mute);padding-top:.5em}
@@ -215,7 +216,6 @@ html.menu-open{overflow:hidden}
 .idx li:first-child h3{font-family:var(--disp);font-size:clamp(34px,4.2vw,52px);line-height:1.02;padding-bottom:4px}
 .idx li:first-child p{font-size:17px;max-width:26em;margin-top:8px;line-height:1.55}
 .idx li:first-child .cta{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:13px;color:var(--hot)}
-.idx .later h3{color:var(--mute)}
 
 /* states */
 .lead-states{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0 0 22px;padding:0;list-style:none}
@@ -249,10 +249,6 @@ html.menu-open{overflow:hidden}
 .src b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--hot)}
 .src span{color:var(--soft);font-size:15px}
 
-/* signup: tear-off sheet */
-.signup{padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:28px;align-items:center;border-top:2px dashed var(--line2);border-radius:0 0 6px 6px}
-.signup h2{margin:8px 0 10px;font-family:var(--disp);font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1.04}
-.signup p{margin:0;color:var(--soft)}
 
 /* footer */
 .foot{border-top:1px solid var(--line);padding:40px 0 48px;margin-top:60px}
@@ -264,7 +260,7 @@ html.menu-open{overflow:hidden}
 
 @media (max-width:1020px){
  .nav{display:none}.menu{display:block}
- .hero .wrap,.week,.split,.two,.signup,.idx{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap,.week,.split,.two,.idx{grid-template-columns:minmax(0,1fr)}
  .idx li:first-child{grid-row:auto}
  .states{grid-template-columns:repeat(3,minmax(0,1fr))}
  .foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -315,7 +311,6 @@ html.menu-open{overflow:hidden}
  .states{grid-template-columns:repeat(2,minmax(0,1fr))}
  .bars li{grid-template-columns:84px minmax(0,1fr) 40px}
  .sec{padding:46px 0}
- .signup{padding:20px}
 }
 /* market notes + compare */
 .notes{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
@@ -519,11 +514,11 @@ html.menu-open{overflow:hidden}
    <p class="kick">{{KICK}}</p>
    <h1 id="h1">Cattle auction and hay prices, <em>before you load the trailer.</em></h1>
    <p class="lede">Cattle auction and hay prices from USDA reports: what feeder steers, heifers and cull cows brought at the sale barns near you this week, and what hay is going for by the ton. Every number shows the report it came from.</p>
-   <form class="search" role="search" action="/search/" id="find">
-    <label for="q">ZIP CODE, TOWN OR SALE BARN</label>
+   <form class="search" role="search" action="/livestock-auctions/near-me/" id="find">
+    <label for="q">STATE, TOWN OR SALE BARN</label>
     <div class="field">
-     <input id="q" name="q" type="search" autocomplete="postal-code" placeholder="64801 or Joplin" required>
-     <button class="btn" type="submit">Find nearby prices</button>
+     <input id="q" name="q" type="search" list="places" autocomplete="off" placeholder="Missouri or Joplin" required><datalist id="places">{{PLACES}}</datalist>
+     <button class="btn" type="submit">Find prices</button>
     </div>
     <p class="msg" id="msg" role="status" aria-live="polite"></p>
    </form>
@@ -576,13 +571,13 @@ html.menu-open{overflow:hidden}
 
 <section class="sec" aria-labelledby="notes-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="notes-h">Why prices moved this week</h2><a href="/cattle-prices/">Past notes →</a></div>
+  <div class="rule"><h2 id="notes-h">Why prices moved this week</h2><a href="/cattle-prices/">Every state →</a></div>
   <div class="notes">
    <div>{{NOTES}}
    </div>
    <div class="panel scroll">
     <table class="tbl cmp">
-     <caption>How this week compares</caption>{{CMP}}<div class="board-foot"><p class="note">{{CMPNOTE}}</p><a href="/cattle-prices/">Full history →</a></div>
+     <caption>How this week compares</caption>{{CMP}}<div class="board-foot"><p class="note">{{CMPNOTE}}</p><a href="/cattle-prices/">Prices by state →</a></div>
    </div>
   </div>
  </div>
@@ -601,7 +596,7 @@ html.menu-open{overflow:hidden}
 
 <section class="sec" aria-labelledby="cal-h" style="padding-top:20px">
  <div class="wrap">
-  <div class="rule"><h2 id="cal-h">Coming up at the barns</h2><a href="/livestock-auctions/">Full calendar →</a></div>
+  <div class="rule"><h2 id="cal-h">Coming up at the barns</h2><a href="/livestock-auctions/near-me/">Find a sale near you →</a></div>
   {{CAL}}
  </div>
 </section>
@@ -684,11 +679,12 @@ html.menu-open{overflow:hidden}
  <div class="wrap">
   <div class="rule"><h2 id="hubs-h">Start with what you sell or buy</h2></div>
   <ul class="idx">
-   <li><a href="/cattle-prices/"><span class="n">01</span><h3>Cattle prices by state, class and weight</h3><p>Feeder, stocker and slaughter cattle, every weight break from 300 to 1,000 lb, week over week and against the 5-year average.<br><span class="cta">Open cattle prices →</span></p></a></li>
+   <li><a href="/cattle-prices/"><span class="n">01</span><h3>Cattle prices by state, class and weight</h3><p>Feeder, stocker and slaughter cattle, every weight break from 300 to 1,000 lb, with the change from the week before.<br><span class="cta">Open cattle prices →</span></p></a></li>
    <li><a href="/livestock-auctions/"><span class="n">02</span><h3>Sale barns</h3><p>Every barn that reports to USDA, with its sale day and head count.</p></a></li>
    <li><a href="/hay-prices/"><span class="n">03</span><h3>Hay prices</h3><p>Alfalfa, grass and mixed hay by bale type and quality grade.</p></a></li>
    <li><a href="/cattle-prices/"><span class="n">04</span><h3>Cull cows &amp; bulls</h3><p>What culls bring at auction, by dressing percent.</p></a></li>
-   <li class="later"><a href="/about/data/"><span class="n">05</span><h3>Crops, land &amp; soil</h3><p>Planting progress, farmland values and soil data come later.</p></a></li>
+   <li><a href="/grain-prices/"><span class="n">05</span><h3>Grain prices</h3><p>Corn, soybean and wheat cash bids by state, from USDA grain reports.</p></a></li>
+   <li><a href="/sheep-goat-prices/"><span class="n">06</span><h3>Sheep &amp; goats</h3><p>Lamb, ewe and goat prices from the barns that report them.</p></a></li>
   </ul>
  </div>
 </section>
@@ -707,21 +703,21 @@ html.menu-open{overflow:hidden}
    <div>
     <h3>Cattle</h3>
     <ul>
-     <li>What is a cull cow? <small>(guide coming)</small></li>
-     <li>When to wean calves <small>(guide coming)</small></li>
-     <li>How many calves can a cow have? <small>(guide coming)</small></li>
-     <li>What is cattle feeding? <small>(guide coming)</small></li>
-     <li>What does $/cwt mean? <small>(guide coming)</small></li>
+     <li><a href="/learn/cattle-prices/what-is-a-cull-cow/">What is a cull cow?</a></li>
+     <li><a href="/learn/cattle-prices/when-to-wean-calves/">When to wean calves</a></li>
+     <li><a href="/learn/cattle-prices/how-many-calves-can-a-cow-have/">How many calves can a cow have?</a></li>
+     <li><a href="/learn/cattle-prices/how-to-read-cattle-market-report/">How do I read a market report?</a></li>
+     <li><a href="/learn/livestock-auctions/how-do-cattle-auctions-work/">How do cattle auctions work?</a></li>
     </ul>
    </div>
    <div>
     <h3>Hay</h3>
     <ul>
      <li><a href="/learn/hay-prices/how-much-does-a-round-bale-of-hay-weigh/">How much does a round bale weigh?</a></li>
-     <li>Hay vs straw: what's the difference? <small>(guide coming)</small></li>
-     <li>Alfalfa vs timothy hay <small>(guide coming)</small></li>
-     <li>How many bales of hay per acre? <small>(guide coming)</small></li>
-     <li>How much hay does a cow eat? <small>(guide coming)</small></li>
+     <li><a href="/learn/hay-prices/how-much-hay-bales-cost/">How much does a bale of hay cost?</a></li>
+     <li><a href="/learn/hay-prices/difference-between-hay-and-straw/">Hay vs straw: what's the difference?</a></li>
+     <li><a href="/learn/hay-prices/alfalfa-vs-timothy-hay/">Alfalfa vs timothy hay</a></li>
+     <li><a href="/learn/hay-prices/how-many-bales-of-hay-per-cow-for-winter/">How much hay does a cow eat?</a></li>
     </ul>
    </div>
   </div>
@@ -780,33 +776,14 @@ html.menu-open{overflow:hidden}
    <ol class="wk" aria-label="Our publishing week">
     <li><b>Sale day</b><span><strong>Barn reports</strong>Each barn's results go up the night its USDA report comes out.</span></li>
     <li><b>Midweek</b><span><strong>State hay reports</strong>Hay prices update as each state releases its weekly or biweekly report.</span></li>
-    <li><b>Friday</b><span><strong>National summaries</strong>Weekly feeder, stocker and slaughter cattle averages, with the 5-year comparison.</span></li>
-    <li><b>Monday</b><span><strong>Market notes</strong>An editor writes up what moved and why, and checks each figure against its report.</span></li>
-    <li><b>Monday night</b><span><strong>The Monday sheet</strong>Your state's prices by email, after the big Monday sales close.</span></li>
+    <li><b>Friday</b><span><strong>State summaries</strong>Weekly feeder and slaughter cattle averages for each state, next to the week before.</span></li>
+    <li><b>Every day</b><span><strong>Homepage averages</strong>The averages here are worked out again whenever a new report comes in.</span></li>
    </ol>
   </div>
  </div>
 </section>
 
-<section aria-labelledby="sign-h">
- <div class="wrap">
-  <div class="panel signup">
-   <div>
-    <p class="kick">The Monday sheet</p>
-    <h2 id="sign-h">Your state's cattle and hay prices, every Monday night.</h2>
-    <p>One short email after the big Monday sales. Unsubscribe any time.</p>
-   </div>
-   <form id="signup" class="search" action="/subscribe/">
-    <label for="em">EMAIL</label>
-    <div class="field">
-     <input id="em" name="email" type="email" autocomplete="email" placeholder="you@farm.com" required>
-     <button class="btn" type="submit">Sign up</button>
-    </div>
-    <p class="msg" id="msg2" role="status" aria-live="polite"></p>
-   </form>
-  </div>
- </div>
-</section>
+
 </main>
 
 <footer class="foot">
@@ -817,7 +794,7 @@ html.menu-open{overflow:hidden}
   </div>
   <div><h2>Markets</h2><ul><li><a href="/cattle-prices/">Cattle prices</a></li><li><a href="/livestock-auctions/">Sale barns</a></li><li><a href="/hay-prices/">Hay prices</a></li><li><a href="/grain-prices/">Grain prices</a></li></ul></div>
   <div><h2>Learn</h2><ul><li><a href="/learn/">All guides</a></li><li><a href="/learn/cattle-prices/">Cattle guides</a></li><li><a href="/learn/hay-prices/">Hay guides</a></li><li><a href="/learn/livestock-auctions/">Auction guides</a></li><li><a href="/learn/sheep-goat-prices/">Sheep &amp; goat guides</a></li><li><a href="/learn/grain-prices/">Grain guides</a></li><li><a href="/learn/soil-weather/">Soil &amp; weather guides</a></li><li><a href="/learn/farm-costs/">Farm cost guides</a></li></ul></div>
-  <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/about/data/">Data &amp; methods</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+  <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/about/data/">Data &amp; methods</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="mailto:contact@barnticker.com">contact@barnticker.com</a></li></ul></div>
  </div>
 </footer>
 
@@ -846,9 +823,11 @@ html.menu-open{overflow:hidden}
  let cur=N;svg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){cur=Math.max(0,cur-1);show(cur);e.preventDefault()}if(e.key==='ArrowRight'){cur=Math.min(N,cur+1);show(cur);e.preventDefault()}});
  svg.addEventListener('pointerleave',()=>{show(N);vl.style.display='none'});
  const f=document.getElementById('find'),m=document.getElementById('msg');
- f.addEventListener('submit',e=>{e.preventDefault();const v=f.q.value.trim();m.textContent=v?'Search by ZIP is coming soon. For now, pick your state below.':'';});
- const s=document.getElementById('signup'),m2=document.getElementById('msg2');
- s.addEventListener('submit',e=>{e.preventDefault();m2.textContent='Email sign-up is not open yet. Nothing was sent or saved.';s.reset();});
+ const plain=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ f.addEventListener('submit',e=>{e.preventDefault();const v=plain(f.q.value);if(!v)return;
+  const P=[...document.querySelectorAll('#places option')].map(o=>[plain(o.value),o.dataset.u]);
+  const hit=P.find(p=>p[0]===v)||P.find(p=>p[0].startsWith(v))||P.find(p=>(' '+p[0]).includes(' '+v));
+  if(hit)location.href=hit[1];else m.textContent='No match in the markets we track. Try a state name, or pick your state further down.';});
  const $=id=>document.getElementById(id),usd=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
  const cf=$('calc'),cc=$('c-class'),num=(id,d)=>{const v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:d};
  const calc=()=>{const h=Math.round(num('c-head',0)),w=num('c-wt',0),pr=num('c-pr',0),sh=Math.min(num('c-sh',0),10),cm=Math.min(num('c-cm',0),10);

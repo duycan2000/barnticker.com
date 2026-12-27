@@ -20,7 +20,7 @@
   "h1plain": "BarnTicker privacy policy",
   "lede": "The BarnTicker privacy policy is short because the site collects very little. We have no accounts, no sign-up or contact forms, no analytics scripts and no ads, and we set no cookies. Two outside services see your request when a page loads: Cloudflare, which hosts the site, and Google Fonts, which serves the typefaces.",
   "upd": [
-    "Effective <b>Dec 13, 2026</b>",
+    "Effective <b>Dec 27, 2026</b>",
     "Plain-language summary, not legal advice"
   ],
   "sections": [
@@ -57,12 +57,12 @@
     {
       "id": "changes",
       "title": "Changes to this policy",
-      "html": "<div class=\"prose\"><p>BarnTicker is in preview and is kept out of search results until launch. Before we add analytics, advertising, a contact form or anything else that collects information, we will update this page first and change the effective date at the top.</p><p>If we ever change which outside services load on a page, such as switching font providers or hosts, this page will name them.</p></div>"
+      "html": "<div class=\"prose\"><p>Before we add analytics, advertising, a contact form or anything else that collects information, we will update this page first and change the effective date at the top.</p><p>If we ever change which outside services load on a page, such as switching font providers or hosts, this page will name them.</p></div>"
     },
     {
       "id": "contact",
       "title": "Contact",
-      "html": "<div class=\"prose\"><p>Questions about this policy or about BarnTicker can go to <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>, which is also on the <a href=\"/contact/\">contact page</a>. See also <a href=\"/about/\">about BarnTicker</a> for what the site is and the <a href=\"/about/data/\">data page</a> for where the numbers come from.</p></div>"
+      "html": "<div class=\"prose\"><p>Questions about this policy or about BarnTicker can go to <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>, which is also on the <a href=\"/contact/\">contact page</a>. See also <a href=\"/about/\">about BarnTicker</a> for what the site is and the <a href=\"/about/data/\">data page</a> for where the numbers come from and the <a href=\"/terms/\">terms of use</a>.</p></div>"
     }
   ],
   "faq": [
@@ -105,5 +105,5 @@
   ],
   "schema": "WebPage",
   "published": "2026-12-13",
-  "modified": "2026-12-13"
+  "modified": "2026-12-27"
 }

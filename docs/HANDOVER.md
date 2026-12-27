@@ -461,16 +461,8 @@ Thứ tự gợi ý (DUY chưa duyệt): 11.1 → A (5 chợ lớn trước) →
 1. DUY tự mua **barnticker.com** (Claude không mua).
 2. Gắn custom domain cho Worker `barnticker` trong Cloudflare (Workers & Pages → barnticker → Settings → Domains & Routes), cả `barnticker.com` và `www` (redirect www → apex). Có thể thêm `routes`/`custom_domain` trong `wrangler.jsonc`.
 3. Bật **Cloudflare Email Routing** cho `contact@barnticker.com` chuyển về hộp thư DUY chọn (DUY cung cấp địa chỉ nhận).
-4. **Gỡ noindex** ở tất cả chỗ sau (cùng 1 commit):
-   - `public/robots.txt`: đổi `Disallow: /` thành `Allow: /` và thêm `Sitemap: https://barnticker.com/sitemap.xml` và `/image-sitemap.xml`.
-   - `public/_headers`: bỏ khối `/*  X-Robots-Tag: noindex, nofollow` (giữ khối cache `/img/*`).
-   - `src/html.js` dòng ~33: bỏ `<meta name="robots" content="noindex, nofollow">`.
-   - `src/partials/home.html` dòng ~7: bỏ meta robots noindex.
-   - `src/pages.js` trong `servePage`: bỏ header `x-robots-tag` của trang thường (giữ cho 404).
-   - `src/pages.js` `stripInfo`: bỏ chữ "noindex preview" trên dải thông tin.
-   - Giữ `noindex` trong `public/404.html`.
-   - Đánh dirty mọi trang (`UPDATE pages SET dirty = 1`) để cron dựng lại không có meta noindex, hoặc chờ lượt dựng kế tiếp (nội dung và hub dựng lại khi có trang lá mới).
-5. **Thêm `/sitemap.xml`** liệt kê mọi trang có `html` (có thể dựng trong `renderPages` giống image sitemap).
+4. **Mở index**: đổi `LAUNCHED = true` trong `src/release.js` (một dòng duy nhất, từ 27/12/2026). Khi đó chỉ `barnticker.com` mở cho Google; `workers.dev` vẫn noindex và robots.txt vẫn chặn. Trước khi đổi, kiểm mọi trang trong D1 đã dựng lại không còn meta noindex: `SELECT COUNT(*) FROM pages WHERE html LIKE '%name="robots"%'` phải bằng 0.
+5. **Lịch đăng guide** (DUY 27/12: chỉ lên vài bài, còn lại đăng từ từ): cũng ở `src/release.js`. Danh sách `LAUNCH` mở ngày `LAUNCH_DAY`, danh sách `QUEUE` mỗi ngày mở 1 bài. Bài chưa mở trả 404 trên domain, không có trong sitemap, link tới nó tự được gỡ; trên `workers.dev` vẫn xem được. **Bài mới phải thêm vào `QUEUE`**, nếu không sẽ không bao giờ mở. Nếu dời ngày ra mắt thì đổi `LAUNCH_DAY`.
 6. Kiểm canonical, og:url, JSON-LD đều là `https://barnticker.com` (hằng `DOM` trong `src/html.js` đã đúng).
 7. Kiểm mobile thật ở 360–390px trên trang chủ, barn, bang, chợ cỏ, bài viết, near-me.
 8. Thêm site vào **Google Search Console** (DUY xác minh quyền sở hữu domain), gửi `sitemap.xml` và `image-sitemap.xml`. Theo Doc quy trình SEO: phát hành theo đợt, mở đợt sau khi ≥ 70% đã index **[DUY quyết cách chia đợt]**.

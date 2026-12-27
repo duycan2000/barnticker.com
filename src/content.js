@@ -7,6 +7,7 @@
 import { page, crumbs, crumbsLd, doc, faq, faqLd, esc, n0, DOM, ORG } from "./html.js";
 import { imagesFor } from "./images.js";
 import { nextGuides } from "./related.js";
+import { isOpen, opensOn } from "./release.js";
 import SITE from "./content/site.json";
 import BLOG from "./content/learn.json";
 import HAYCAT from "./content/learn-hay-prices.json";
@@ -17,6 +18,7 @@ import AUTHOR from "./content/author.json";
 import FOUNDER from "./content/duy-phung.json";
 import CONTACT from "./content/contact.json";
 import PRIVACY from "./content/privacy.json";
+import TERMS from "./content/terms.json";
 import HAY_VS_STRAW from "./content/hay-vs-straw.json";
 import HAY_BALES_PER_ACRE from "./content/hay-bales-per-acre.json";
 import ALFALFA_VS_TIMOTHY from "./content/alfalfa-vs-timothy.json";
@@ -111,7 +113,7 @@ import G_SEEDING from "./content/seeding-rate-calculator.json";
 import G_CORN_COST from "./content/corn-cost-per-acre.json";
 import G_COTTON from "./content/cotton-harvest.json";
 
-const SPECS = [FOUNDER, BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, G_GRAZING_CATTLE, G_ALFALFA_VS_PELLETS, G_WHY_CATTLE_PRICES_HIGH, G_KOBE_BEEF_CATTLE, G_STACK_HAY_BALES, G_ACRES_PER_COW, G_CATTLE_PRICE_FORECAST, G_HAY_BALE_USES, G_PLANT_ALFALFA, G_ALFALFA_FOR_HORSES, G_CATTLE_AUCTIONS_WORK, G_COW_HEAT_AFTER_CALVING, G_DAIRY_MILK_WITHOUT_CALF, G_READ_CATTLE_MARKET_REPORT, G_BALES_PER_COW_WINTER, G_COWS_MOURN_CALVES, G_LONGHORN_BEEF, G_HAY_BALE_FIRE, G_CATTLE_PRICES_GO_DOWN, G_BALES_IN_A_TON, G_HAY_BALE_LAST, G_GOATS_ALFALFA_HAY, G_HOW_TO_GROW_HAY, G_SCOURS_IN_CALVES, G_CATTLE_FEEDING, G_DAIRY_COW_CALVES, G_HOW_TO_MAKE_HAY, G_DO_COWS_EAT_HAY, G_HOW_MANY_BEEF_CATTLE_IN_US, G_LEARN_LIVESTOCK_AUCTIONS, G_LEARN_SHEEP_GOAT_PRICES, G_HAY_BALE_COST, G_ALFALFA_HAY_LOOK, G_BEEF_CATTLE_TYPES, G_SHEEP_GRAZING, G_WRAPPED_HAY_BALES, G_CATTLE_PRICE_CALC, G_ALFALFA_BLOAT, G_WHERE_BUY_HAY, G_CALVING_SEASON, G_CUT_ALFALFA, G_FEEDING_HAY_SEASON, G_CALF_WEIGHT_GAIN, G_LAMB_GOAT_PRICE, G_BEEF_BUSINESS, G_BOTTLE_CALF, G_LEARN_GRAIN_PRICES, G_PLANT_CORN, G_HARVEST_CORN, G_CORN_PER_ACRE, G_SOY_PER_ACRE, G_WHEAT_HARVEST, G_GRAIN_ELEVATOR, G_RICE_HARVEST, G_PEANUT_HARVEST, G_CORN_FORECAST, G_GOAT_COST, G_MILK_GALLON, G_CLASS3, G_FERT, G_UREA, G_CORN_CALC, G_GDD, G_COMBINE, G_COF, G_LAMB_PRICE, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY, G_SOIL_TYPES, G_SOIL_MOISTURE, G_SOIL_TEMP, G_RAINFALL, G_AMMONIA, G_FERT_MADE, G_CROP_INS, G_FARMLAND, G_LEARN_SOIL, G_LEARN_COSTS, G_ONLINE_AUCTIONS, G_AUCTIONEER, G_SELL_AUCTION, G_DROUGHT, G_RAIN_STATES, G_SEEDING, G_CORN_COST, G_COTTON].filter((s) => s && s.path && !s.draft);
+const SPECS = [FOUNDER, BLOG, HAYCAT, BALE, HAY_VS_STRAW, HAY_BALES_PER_ACRE, ALFALFA_VS_TIMOTHY, FLAKES_PER_BALE, BALE_SIZE, CALVES_PER_COW, WEAN_CALVES, CULL_COW, LEARN_CATTLE_PRICES, G_GRAZING_CATTLE, G_ALFALFA_VS_PELLETS, G_WHY_CATTLE_PRICES_HIGH, G_KOBE_BEEF_CATTLE, G_STACK_HAY_BALES, G_ACRES_PER_COW, G_CATTLE_PRICE_FORECAST, G_HAY_BALE_USES, G_PLANT_ALFALFA, G_ALFALFA_FOR_HORSES, G_CATTLE_AUCTIONS_WORK, G_COW_HEAT_AFTER_CALVING, G_DAIRY_MILK_WITHOUT_CALF, G_READ_CATTLE_MARKET_REPORT, G_BALES_PER_COW_WINTER, G_COWS_MOURN_CALVES, G_LONGHORN_BEEF, G_HAY_BALE_FIRE, G_CATTLE_PRICES_GO_DOWN, G_BALES_IN_A_TON, G_HAY_BALE_LAST, G_GOATS_ALFALFA_HAY, G_HOW_TO_GROW_HAY, G_SCOURS_IN_CALVES, G_CATTLE_FEEDING, G_DAIRY_COW_CALVES, G_HOW_TO_MAKE_HAY, G_DO_COWS_EAT_HAY, G_HOW_MANY_BEEF_CATTLE_IN_US, G_LEARN_LIVESTOCK_AUCTIONS, G_LEARN_SHEEP_GOAT_PRICES, G_HAY_BALE_COST, G_ALFALFA_HAY_LOOK, G_BEEF_CATTLE_TYPES, G_SHEEP_GRAZING, G_WRAPPED_HAY_BALES, G_CATTLE_PRICE_CALC, G_ALFALFA_BLOAT, G_WHERE_BUY_HAY, G_CALVING_SEASON, G_CUT_ALFALFA, G_FEEDING_HAY_SEASON, G_CALF_WEIGHT_GAIN, G_LAMB_GOAT_PRICE, G_BEEF_BUSINESS, G_BOTTLE_CALF, G_LEARN_GRAIN_PRICES, G_PLANT_CORN, G_HARVEST_CORN, G_CORN_PER_ACRE, G_SOY_PER_ACRE, G_WHEAT_HARVEST, G_GRAIN_ELEVATOR, G_RICE_HARVEST, G_PEANUT_HARVEST, G_CORN_FORECAST, G_GOAT_COST, G_MILK_GALLON, G_CLASS3, G_FERT, G_UREA, G_CORN_CALC, G_GDD, G_COMBINE, G_COF, G_LAMB_PRICE, ABOUT, DATA, AUTHOR, CONTACT, PRIVACY, TERMS, G_SOIL_TYPES, G_SOIL_MOISTURE, G_SOIL_TEMP, G_RAINFALL, G_AMMONIA, G_FERT_MADE, G_CROP_INS, G_FARMLAND, G_LEARN_SOIL, G_LEARN_COSTS, G_ONLINE_AUCTIONS, G_AUCTIONEER, G_SELL_AUCTION, G_DROUGHT, G_RAIN_STATES, G_SEEDING, G_CORN_COST, G_COTTON].filter((s) => s && s.path && !s.draft);
 export const CONTENT = Object.fromEntries(SPECS.map((s) => [s.path, s]));
 
 // Guides that changed address (24 Dec 2026): old path -> new path. servePage
@@ -211,6 +213,15 @@ function heroHtml(s, cr) {
 
 export function renderContent(spec0, D) {
   const s = deep(spec0, D, spec0.path);
+  // A guide is published on the day it opens, not the day it was written.
+  const opens = opensOn(s.path);
+  if (opens && opens > s.published) {
+    s.published = opens;
+    if (opens > s.modified) {
+      s.modified = opens;
+      s.upd = (s.upd || []).map((u) => (/^Updated <b>/.test(u) ? `Published <b>${fmtDY(opens)}</b>` : u));
+    }
+  }
   const cr = s.crumbs;
   const secs = [...s.sections];
   const next = nextGuides(s.path);
@@ -229,7 +240,7 @@ export function renderContent(spec0, D) {
   const pub = ORG;
   const author = SITE.author ? { "@type": SITE.author.type || "Person", name: SITE.author.name, url: DOM + SITE.author.path } : pub;
   if (s.schema === "Article") ld.push({ "@type": "Article", headline: s.h1plain || s.title, description: s.desc, datePublished: s.published, dateModified: s.modified, author, publisher: pub, mainEntityOfPage: DOM + s.path, image: imgs[0] ? DOM + "/img/" + imgs[0].lg[0] : undefined, keywords: s.kw });
-  if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", "@id": DOM + "/#website", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });
+  if (s.schema === "CollectionPage") ld.push({ "@type": "CollectionPage", name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, isPartOf: { "@type": "WebSite", "@id": DOM + "/#website", name: SITE.name, url: DOM + "/" }, mainEntity: { "@type": "ItemList", itemListElement: (s.list || []).filter((u) => isOpen(u)).map((u, i) => ({ "@type": "ListItem", position: i + 1, url: DOM + u })) } });
   if (s.schema === "AboutPage" || s.schema === "ContactPage" || s.schema === "WebPage") ld.push({ "@type": s.schema, name: s.h1plain || s.title, url: DOM + s.path, description: s.desc, publisher: pub });
   if (s.person) ld.push({ "@type": "ProfilePage", url: DOM + s.path, dateCreated: s.published, dateModified: s.modified, mainEntity: { "@type": "Person", "@id": DOM + s.path + "#person", url: DOM + s.path, image: DOM + "/img/" + s.portrait.lg[0], description: s.lede, worksFor: { "@id": ORG["@id"] }, ...s.person } }, ORG);
   else if (s.schema === "ProfilePage" && SITE.author) ld.push({ "@type": "ProfilePage", url: DOM + s.path, mainEntity: SITE.author.type === "Organization" ? { "@type": "Organization", name: SITE.author.name, url: DOM + SITE.author.path, parentOrganization: pub } : { "@type": "Person", name: SITE.author.name, jobTitle: SITE.author.role, worksFor: pub, sameAs: SITE.author.sameAs || [] } });

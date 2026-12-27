@@ -3,6 +3,7 @@
 // approved homepage design in partials/home.html.
 import HOME from "./partials/home.html";
 import { esc, n0, n2 } from "./html.js";
+import { gate } from "./release.js";
 import { imageSet, figure, imagesLd, ogTags } from "./images.js";
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -167,12 +168,13 @@ export async function renderHome(env, strip) {
 
   // Coming up: next expected sale per barn in the next 7 days.
   const today = new Date().toISOString().slice(0, 10);
+  const running = barns.filter((o) => o.m.last >= addDays(today, -28)); // a barn that stopped reporting has no expected sale
   const nextOf = (o) => { let n = addDays(o.m.last, 7); while (n < today) n = addDays(n, 7); return n; };
   const span = [];
   for (let i = 0; span.length < 6 && i < 8; i++) { const d = addDays(today, i); if (D(d).getUTCDay() !== 0) span.push(d); }
   out.CAL = `<p class="sub">Expected sales in the next few days, worked out from each barn's USDA-reported sale day. Call the barn before you haul, since specials fill up and holiday weeks change.</p>
   <ol class="cal">${span.map((d, i) => {
-    const xs = barns.filter((o) => nextOf(o) === d);
+    const xs = running.filter((o) => nextOf(o) === d);
     return `<li${i === 0 ? ' class="today"' : ""}><h3><b>${D(d).getUTCDate()}</b>${DAY[D(d).getUTCDay()].slice(0, 3).toUpperCase()}</h3><ul>${xs.length ? xs.map((o) => `<li><a href="${o.path}">${esc(o.m.name)}</a><span>${esc(o.m.state)} · expected</span></li>`).join("") : "<li><span>No sale we track</span></li>"}</ul></li>`;
   }).join("\n")}</ol>
   <p class="note" style="margin-top:10px">Dates are expected from past USDA reports, not confirmed by the barn. Holiday weeks often skip a sale.</p>`;
@@ -209,12 +211,17 @@ export async function renderHome(env, strip) {
   out.STATES = `<ul class="lead-states" aria-label="States with the most cattle sold">${lead.map(([st, e]) => `<li><a href="${e.path}">${STATES[st]} <small>${st}</small></a></li>`).join("")}</ul>
   <ul class="states">${[...cover.entries()].sort((a, b) => STATES[a[0]].localeCompare(STATES[b[0]])).map(([st, e]) => `<li><a href="${e.path}">${STATES[st]}<abbr title="${STATES[st]}">${st}</abbr></a></li>`).join("")}</ul>`;
 
+  // Search box: states first, then barns.
+  out.PLACES = [...cover.entries()].sort((a, b) => STATES[a[0]].localeCompare(STATES[b[0]])).map(([st, e]) => [STATES[st], e.path])
+    .concat(barns.map((o) => [`${o.m.town}, ${STATES[o.m.state] || o.m.state}: ${o.m.name}`, o.path]), hays.filter((o) => o.m.kind === "hay_auction").map((o) => [`${o.m.name}, ${STATES[o.m.state] || o.m.state}`, o.path]))
+    .map(([n, u]) => `<option value="${esc(n)}" data-u="${u}"></option>`).join("");
+
   out.UPDATED = new Date().toLocaleString("en-US", { timeZone: "America/Chicago", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) + " CT";
 
   const imgs = imageSet("home", "/", "", "cattle auction and hay prices");
   out.OGIMG = ogTags(imgs[0]);
   out.PHOTOS = imgs.map((im) => figure(im, { cls: "pfig pfig-sm" })).join("");
   out.IMGLD = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": imagesLd("/", imgs) }).replace(/</g, "\\u003c")}</script>`;
-  const html = HOME.replace(/\{\{([A-Z_]+)\}\}/g, (m, key) => (key in out ? out[key] : m));
+  const html = gate(HOME).replace(/\{\{([A-Z_]+)\}\}/g, (m, key) => (key in out ? out[key] : m));
   return { html, meta: { kind: "home", last: newestState, imgs: imgs.map((i) => i.slug) } };
 }

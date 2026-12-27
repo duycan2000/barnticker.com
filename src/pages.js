@@ -12,6 +12,7 @@ import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
+import { LAUNCHED, HOST, isOpen, opensOn } from "./release.js";
 import { SG_HUBS, sgRows, renderSgHub } from "./sheepgoat.js";
 
 const MAX_PAGES_PER_RUN = 60;
@@ -45,7 +46,13 @@ const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct
 export async function servePage(request, env) {
   const url = new URL(request.url);
   let path = url.pathname;
-  if (request.method === "GET" || request.method === "HEAD") {
+  const live = url.hostname === HOST; // workers.dev stays a private preview
+  if (url.hostname === "www." + HOST || (live && url.protocol === "http:")) return Response.redirect(`https://${HOST}${path}${url.search}`, 301);
+  const index = live && LAUNCHED;
+  if (path === "/robots.txt") {
+    return new Response(index ? `User-agent: *\nAllow: /\n\nSitemap: ${DOM}${PAGE_SITEMAP}\nSitemap: ${DOM}${SITEMAP}\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=300" } });
+  }
+  if ((request.method === "GET" || request.method === "HEAD") && !(live && !isOpen(path) && !Object.hasOwn(MOVED, path))) {
     if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) {
       return Response.redirect(url.origin + path + "/" + url.search, 301);
     }
@@ -63,7 +70,7 @@ export async function servePage(request, env) {
         headers: {
           "content-type": path.endsWith(".xml") ? "application/xml; charset=utf-8" : "text/html; charset=utf-8",
           "cache-control": "public, max-age=300, s-maxage=1800",
-          "x-robots-tag": "noindex, nofollow",
+          ...(index ? {} : { "x-robots-tag": "noindex, nofollow" }),
           "last-modified": new Date(row.updated_at).toUTCString(),
         },
       });
@@ -278,26 +285,35 @@ export async function renderPages(env, changed) {
     }
     // Image sitemap from each page's stored photo list (no meta, so hubs skip it).
     const { results: rows } = await env.DB.prepare("SELECT path, meta FROM pages WHERE html IS NOT NULL AND meta IS NOT NULL").all();
-    const entries = rows.filter((r) => !MOVED[r.path]).map((r) => ({ path: r.path, imgs: (JSON.parse(r.meta).imgs || []) })).filter((e) => e.imgs.length);
+    const entries = rows.filter((r) => !MOVED[r.path] && isOpen(r.path)).map((r) => ({ path: r.path, imgs: (JSON.parse(r.meta).imgs || []) })).filter((e) => e.imgs.length);
     await env.DB.prepare(
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
     ).bind(SITEMAP, imageSitemap(entries), new Date().toISOString()).run();
-    // Page sitemap: every rendered HTML page with its last build date.
+    // Page sitemap: every open HTML page. Data pages carry their last build date,
+    // guides and trust pages the day they opened or were last edited.
     const { results: all } = await env.DB.prepare("SELECT path, updated_at FROM pages WHERE html IS NOT NULL AND kind IS NOT NULL AND kind != 'sitemap' ORDER BY path").all();
     await env.DB.prepare(
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
-    ).bind(PAGE_SITEMAP, pageSitemap(all.filter((r) => !MOVED[r.path])), new Date().toISOString()).run();
+    ).bind(PAGE_SITEMAP, pageSitemap(all.filter((r) => !MOVED[r.path] && isOpen(r.path)).map((r) => ({ ...r, updated_at: contentDate(r.path) || r.updated_at }))), new Date().toISOString()).run();
   }
   return done.length ? `rendered ${done.length}: ${done.join(", ")}${pending.n ? ` | ${pending.n} left` : ""}` : "";
+}
+
+// Content pages are rebuilt on every run, so their build date says nothing.
+function contentDate(path) {
+  const s = CONTENT[path];
+  if (!s || !s.modified) return null;
+  const o = opensOn(path);
+  return o && o > s.modified && o <= new Date().toISOString().slice(0, 10) ? o : s.modified;
 }
 
 export async function stripInfo(env) {
   const r = await env.DB.prepare("SELECT MAX(last_report_date) d, COUNT(DISTINCT page) n FROM sources WHERE active = 1 AND last_report_date IS NOT NULL").first();
   if (!r || !r.d) return {};
   return {
-    html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${fmtD(r.d)}</b></span><span><b>${r.n}</b> markets tracked</span><span>noindex preview</span><a href="/about/data/">How we report</a></div></div>`,
+    html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${fmtD(r.d)}</b></span><span><b>${r.n}</b> markets tracked</span><a href="/about/data/">How we report</a></div></div>`,
     note: `USDA reports through ${fmtD(r.d)} · ${r.n} markets tracked`,
   };
 }

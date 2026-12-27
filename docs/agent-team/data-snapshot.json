@@ -1,6 +1,6 @@
 {
  "_note": "Copy of D1 values on 2026-12-13 for local previews only. The live site reads D1. Refresh with the SQL in docs/agent-team/README.md.",
- "counts": {"barns":25,"cattleStates":11,"hayStates":6,"hayAuctions":3,"sources":54,"reports":694,"last":"2026-12-11","first":"2026-09-07"},
+ "counts": {"barns":25,"cattleStates":11,"hayStates":6,"hayAuctions":3,"grainStates":10,"sources":54,"reports":694,"last":"2026-12-11","first":"2026-09-07"},
  "strip": {"last":"2026-12-11","n":50},
  "meta": {
   "/grain-prices/iowa/": {"last":"2026-12-21","crops":{"corn":{"avg":4.1793},"soybeans":{"avg":12.2665}}},

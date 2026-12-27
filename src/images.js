@@ -94,13 +94,14 @@ function credit(v) {
 
 export function figure(im, { hero = false, cls = "pfig" } = {}) {
   const [lg, lw, lh] = im.lg, [sm, sw] = im.sm;
+  if (im.portrait) return `<figure class="pfig pfig-person"><img src="/img/${sm}" srcset="/img/${sm} ${sw}w, /img/${lg} ${lw}w" sizes="260px" width="${lw}" height="${lh}" alt="${esc(im.alt)}" title="${esc(im.cap)}" fetchpriority="high" decoding="async"><figcaption>${esc(im.cap)}</figcaption></figure>`;
   const load = hero ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
   const sizes = hero ? "(min-width: 1200px) 1140px, 100vw" : "(min-width: 1100px) 760px, 100vw";
   return `<figure class="${cls}${hero ? " pfig-hero" : ""}"><img src="/img/${sm}" srcset="/img/${sm} ${sw}w, /img/${lg} ${lw}w" sizes="${sizes}" width="${lw}" height="${lh}" alt="${esc(im.alt)}" title="${esc(im.cap)}" ${load}><figcaption>${esc(im.cap)}. <span>${credit(im)}</span></figcaption></figure>`;
 }
 
 export function imagesLd(path, imgs) {
-  return imgs.map((im, i) => ({
+  return imgs.map((im, i) => im.portrait ? { "@type": "ImageObject", "@id": `${DOM}${path}#img${i + 1}`, contentUrl: `${DOM}/img/${im.lg[0]}`, width: im.lg[1], height: im.lg[2], caption: im.cap, description: im.alt } : ({
     "@type": "ImageObject",
     "@id": `${DOM}${path}#img${i + 1}`,
     contentUrl: `${DOM}/img/${im.lg[0]}`,

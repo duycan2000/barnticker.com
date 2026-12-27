@@ -103,3 +103,5 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | cotton-stripper-harvest-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._A_cotton_stripper_is_pulling_the_cotton_bolls_and_leaves_off_the_cottons_stalk._(24749605389).jpg | USDA NRCS Texas | Public domain |
 | cotton-picker-front-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_Harvest_at_Schirmer_Farms,_TX_(20200823-NRCS-LSC-1047).jpg | Lance Cheung / USDA | Public domain |
 | cotton-module-builder-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._Harvested_cotton_is_being_dumped_into_a_module_builder._(24821626880).jpg | USDA NRCS Texas | Public domain |
+
+Portrait `duy-phung-*.webp`: supplied by DUY on 27 Dec 2026 for the founder page.

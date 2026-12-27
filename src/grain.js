@@ -2,7 +2,7 @@
 // State pages (kind state_grain) read their own report; the four hubs read
 // only the metadata those pages store, so they cost no extra report parsing.
 import {
-  page, crumbsLd, facts, doc, hero, lineChart, faq, faqLd, tbl, chg, tabs, esc, n0, n2, DOM,
+  page, crumbsLd, facts, doc, hero, lineChart, faq, faqLd, tbl, chg, tabs, esc, n0, n2, DOM, ORG,
 } from "./html.js";
 import { imageSet } from "./images.js";
 import { kwFor, kcap, ksent, kmid, reportLinks } from "./seo.js";
@@ -314,7 +314,7 @@ export async function renderStateGrain(env, path, src, strip) {
   ];
   applyPlace(path, blocks, qs);
   addRelated(blocks, { path, kind: "state_grain", state: stName, slug, paths: await statePaths(env, slug) });
-  const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} daily cash grain prices`, description: `Daily cash bids for ${listText(names)} by region in ${area}, from USDA AMS.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: { "@type": "Organization", name: "BarnTicker" }, dateModified: latest.date }, faqLd(qs)];
+  const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} daily cash grain prices`, description: `Daily cash bids for ${listText(names)} by region in ${area}, from USDA AMS.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: ORG, dateModified: latest.date }, faqLd(qs)];
   const imgs = imageSet("state_grain", path, st, kmid(kw));
   const html = page({
     title: fit60([`${kcap(kw)} Today: Corn, Soybeans, Wheat | BarnTicker`, `${kcap(kw)} Today: Corn & Soybeans | BarnTicker`, `${kcap(kw)} Today: Cash Bids | BarnTicker`, `${kcap(kw)} Today | BarnTicker`]),

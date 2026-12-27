@@ -1,0 +1,112 @@
+{
+  "path": "/authors/duy-phung/",
+  "kind": "trust",
+  "kw": "duy phung",
+  "title": "Duy Phung: Founder and Publisher of BarnTicker",
+  "desc": "Duy Phung is the founder and publisher of BarnTicker. Over 10 years of building websites and online stores, the role at BarnTicker, and how to get in touch.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Duy Phung",
+      "/authors/duy-phung/"
+    ]
+  ],
+  "kick": "FOUNDER AND PUBLISHER",
+  "h1": "Duy Phung,",
+  "em": "founder and publisher",
+  "h1plain": "Duy Phung, founder and publisher of BarnTicker",
+  "lede": "Duy Phung founded BarnTicker and is responsible for what it publishes. The background is over 10 years of building websites, online stores and small businesses in Da Nang, Vietnam.",
+  "upd": [
+    "Updated <b>Dec 27, 2026</b>",
+    "<a href=\"https://www.linkedin.com/in/duy-digital/\" target=\"_blank\" rel=\"me noopener\">LinkedIn profile</a>",
+    "<a href=\"/about/\">About BarnTicker</a>"
+  ],
+  "sections": [
+    {
+      "id": "background",
+      "title": "About Duy Phung",
+      "html": "<div class=\"prose\"><p>I have spent over 10 years building things online: websites, online stores and my own small businesses here in Da Nang. That mix means I do not only design pages. I also know what it takes for a page to be useful to the person reading it.</p><p>Most of my clients are not technical, so I handle the design, the build and the parts behind the scenes, and I explain each step in plain language. I work with WordPress and Elementor, user interface design and AI-assisted workflows. I care about the details: sites that load fast and read well on every phone and computer.</p></div>"
+    },
+    {
+      "id": "role",
+      "title": "What Duy Phung does at BarnTicker",
+      "html": "<div class=\"prose\"><p>BarnTicker takes public USDA market reports, which are free but long and hard to compare, and turns them into pages you can read in a minute. My part of that work is the site itself:</p><ul><li><b>What the site covers.</b> I decide which markets and guides are added: cattle, hay, grain, sheep and goats.</li><li><b>The data rule.</b> Prices come from USDA reports, and each price page names the report and its date. Our <a href=\"/about/data/\">data and methods page</a> lists the reports and formulas.</li><li><b>Sign-off.</b> I approve changes to the site before they go live.</li><li><b>Corrections.</b> I am responsible for fixing the site when a page is wrong.</li></ul></div>"
+    },
+    {
+      "id": "limits",
+      "title": "What I do not claim",
+      "html": "<div class=\"prose\"><p>I am a web builder and publisher. I am not a farmer, livestock dealer, agronomist, economist or veterinarian, and BarnTicker does not present my work as expert advice on any of those subjects.</p><p>That is why the site leans on sources you can open yourself. Prices come from <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA AMS MyMarketNews</a>. Farm practice in the guides comes from university extension services and USDA agencies, and each guide lists what it used.</p></div>"
+    },
+    {
+      "id": "guides",
+      "title": "Who writes the guides",
+      "html": "<div class=\"prose\"><p>Guides carry the name of the <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>. They are drafted with AI writing tools from cited sources and then checked in a separate review step. The team page sets out each step and the rules a guide has to meet. You can see the results in the <a href=\"/learn/\">full list of guides</a>.</p><p>I do not put my own byline on a guide as if I had written it as an expert. My name is here so that you know which person stands behind the site.</p></div>"
+    },
+    {
+      "id": "contact",
+      "title": "How to reach me",
+      "html": "<div class=\"prose\"><p>For anything about BarnTicker, such as a wrong figure or a market we should add, email <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a>. Include the page address and the report date you were looking at. The <a href=\"/contact/\">contact page</a> shows who can answer questions about a sale or a USDA report.</p><p>For my work outside BarnTicker, see <a href=\"https://www.linkedin.com/in/duy-digital/\" target=\"_blank\" rel=\"me noopener\">Duy Phung on LinkedIn</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Who owns and runs BarnTicker?",
+      "Duy Phung founded BarnTicker and is its publisher. The site is independent. It is not run by, connected with or endorsed by USDA or any sale barn."
+    ],
+    [
+      "Is Duy Phung a farmer or a cattle dealer?",
+      "No. Duy builds websites and runs small businesses. BarnTicker's prices come from USDA reports and its farm guidance from cited extension and USDA sources."
+    ],
+    [
+      "Does BarnTicker buy or sell cattle or hay?",
+      "No. It reports prices from public USDA reports. To buy or consign, call the sale barn or hay auction."
+    ]
+  ],
+  "portrait": {
+    "alt": "Duy Phung, founder and publisher of BarnTicker, in a dark blue shirt",
+    "cap": "Duy Phung, founder and publisher",
+    "lg": [
+      "duy-phung-720.webp",
+      720,
+      720
+    ],
+    "sm": [
+      "duy-phung-400.webp",
+      400,
+      400
+    ],
+    "og": [
+      "duy-phung-og.webp",
+      1200,
+      630
+    ]
+  },
+  "images": [
+    "usda-market-news-reporter",
+    "hay-field-round-bales"
+  ],
+  "person": {
+    "name": "Duy Phung",
+    "jobTitle": "Founder and Publisher",
+    "sameAs": [
+      "https://www.linkedin.com/in/duy-digital/"
+    ],
+    "knowsAbout": [
+      "Web design",
+      "Web development",
+      "WordPress",
+      "User interface design",
+      "E-commerce"
+    ]
+  },
+  "schema": "ProfilePage",
+  "published": "2026-12-27",
+  "modified": "2026-12-27"
+}

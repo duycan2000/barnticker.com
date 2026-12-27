@@ -40,7 +40,7 @@ Quy ước trong file:
 4. **Chống thin content**: DUY nhiều lần yêu cầu thêm phần để trang không mỏng ("Trang chợ đấu giá thêm section để chống thin content. Hãy nghiên cứu đối thủ", "Thêm cho chợ cỏ", "Viết thêm"). Nội dung phải có nguồn, viết như người thật, không bịa số liệu, người, câu trích dẫn.
 5. **Chưa ra mắt** (15/12, lời DUY: "Chưa ra mắt"): site giữ noindex, không làm bước ra mắt nào khi DUY chưa nói.
 6. **Domain**: DUY tự mua barnticker.com ở bước cuối. Không bao giờ tự mua.
-7. **Tác giả**: DUY chọn tên tác giả "Nhóm biên tập BarnTicker" → trang `/authors/barnticker-editorial-team/` (schema Organization, không có tên người thật).
+7. **Tác giả**: DUY chọn tên tác giả "Nhóm biên tập BarnTicker" → trang `/authors/barnticker-editorial-team/` (schema Organization). Từ 26/12/2026 DUY đứng tên thật là Founder & Publisher: trang `/authors/duy-phung/` (schema Person).
 8. DUY thích câu trả lời **ngắn, thẳng, có việc cụ thể**, viết tiếng Việt.
 
 Quy tắc an toàn khi làm tiếp:

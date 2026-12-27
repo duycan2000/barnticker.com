@@ -6,7 +6,7 @@ import { placeImages, imagesLd, ogTags } from "./images.js";
 
 export const DOM = "https://barnticker.com";
 // One entity for the publisher on every page: same @id as the homepage graph.
-export const ORG = { "@type": "Organization", "@id": DOM + "/#org", name: "BarnTicker", url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com" };
+export const ORG = { "@type": "Organization", "@id": DOM + "/#org", name: "BarnTicker", url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com", founder: { "@type": "Person", "@id": DOM + "/authors/duy-phung/#person", name: "Duy Phung", url: DOM + "/authors/duy-phung/" } };
 const ICON = "/logo/favicon-final.svg";
 
 export const esc = (s) =>

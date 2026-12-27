@@ -318,3 +318,35 @@
 div.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
 div.tbl>table{min-width:max(100%,540px)}
 div.tbl.fit>table{min-width:100%}
+
+/* weather maps and level chips */
+.wmap{padding:18px;margin:0}
+.wmap svg{display:block;width:100%;height:auto;max-height:560px}
+.wmap path{stroke:var(--bg);stroke-width:.7;stroke-linejoin:round}
+.wmap a:hover path,.wmap a:focus path{stroke:var(--ink);stroke-width:1.6}
+.wmap .base path{fill:var(--sunk);stroke:var(--line2)}
+.wmap circle{stroke:var(--ink);stroke-width:1}
+.wmap .dn{fill:var(--sunk);background:var(--sunk)}
+.wmap .d0,.wd.d0{fill:#ffff00;background:#ffff00}
+.wmap .d1,.wd.d1{fill:#fcd37f;background:#fcd37f}
+.wmap .d2,.wd.d2{fill:#ffaa00;background:#ffaa00}
+.wmap .d3,.wd.d3{fill:#e60000;background:#e60000}
+.wmap .d4,.wd.d4{fill:#730000;background:#730000}
+.wmap .b1{fill:#fbe6b6;background:#fbe6b6}
+.wmap .b2{fill:#f5c56b;background:#f5c56b}
+.wmap .b3{fill:#e8953a;background:#e8953a}
+.wmap .b4{fill:#c4571f;background:#c4571f}
+.wmap .b5{fill:#7d2413;background:#7d2413}
+.wmap .r0{fill:#a5561f;background:#a5561f}
+.wmap .r1{fill:#e0b26a;background:#e0b26a}
+.wmap .r2{fill:#ece7d2;background:#ece7d2}
+.wmap .r3{fill:#7fb7c4;background:#7fb7c4}
+.wmap .r4{fill:#1f6f8b;background:#1f6f8b}
+.wmap .rx{fill:var(--panel);background:var(--panel)}
+.wkey{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 10px;padding:0;font-size:14px;color:var(--soft)}
+.wkey li{display:flex;align-items:center;gap:7px}
+.wkey i,.wd{display:inline-block;width:14px;height:14px;border:1px solid var(--line2);border-radius:3px;flex:none}
+.wd{margin-right:7px;vertical-align:-2px}
+.wd.dn{background:var(--sunk)}
+.wall{margin-top:16px}
+.wall summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--hot)}

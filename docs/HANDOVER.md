@@ -433,6 +433,19 @@ INSERT INTO sources (slug_id, page, label, kind, active, min_hours, gap_days) VA
 ('3090','/livestock-auctions/colorado/brush/','Livestock Exchange cows and dairy heifers','barn',1,4,5);
 ```
 
+### 8.15 Trang hạn hán và lượng mưa theo bang (đợt 7, 27/12/2026)
+
+102 trang mới, chọn theo từ khóa dễ còn trống (nhóm "drought" và "rainfall totals"):
+- `/drought-monitor/` + 50 bang: bản đồ quận tự vẽ, % diện tích D0 đến D4, 12 tháng qua, quận khô nhất, lịch sử từ 2000. Nguồn U.S. Drought Monitor (NDMC cho dùng thương mại nếu ghi nguồn đúng câu trong hằng `CREDIT`, đừng sửa câu đó).
+- `/rainfall-totals/` + 50 bang: 676 trạm, tổng 24 giờ, 7 ngày, 30 ngày, tháng, năm, so với mức 1991 đến 2020. Nguồn NOAA Regional Climate Centers (ACIS). Không cần API key.
+
+Code: `src/weather.js` (lấy số liệu và dựng trang), gọi từ `run()` trong `src/index.js` trước phần USDA. **Không cần SQL sau khi merge**: lượt cron đầu tiên tự lấy số liệu và dựng đủ 102 trang; sitemap có các trang này khi `renderPages` dựng lại (thường ngay trong lượt đó).
+- Chi phí: hạn hán 3 lượt gọi mỗi tuần (bản đồ ra sáng thứ Năm, giờ Mỹ), mưa 1 lượt gọi mỗi ngày ở lượt 14:20 UTC. Dựng 102 trang hết khoảng 0,2 giây CPU khi thử trên máy. Mỗi bộ số liệu là một dòng trong bảng `reports` (`slug_id` là `usdm` và `acis`), dòng cũ hơn 3 tuần tự xóa.
+- File tĩnh cron đọc qua `ASSETS`: `public/data/county-maps.json` (hình quận, Census 2023), `rain-stations.json` (trạm, mức trung bình tháng, kỷ lục), `drought-history.json` (thống kê 2000 đến 22/12/2026).
+- Chữ riêng từng bang: `src/content/places/weather-states.json`, lấy ý từ NOAA State Climate Summaries 2025. Sửa file này hoặc template thì đánh dirty một trang mỗi nhóm là cả nhóm dựng lại: `UPDATE pages SET dirty = 1 WHERE path IN ('/drought-monitor/','/rainfall-totals/');`
+- Mỗi năm nên làm lại `drought-history.json` và kỷ lục trạm (tháng 1).
+- Lỗi lấy số liệu ghi trong `runs.note` bắt đầu bằng `weather:`; trang cũ vẫn giữ, lượt cron sau thử lại.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

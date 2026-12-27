@@ -114,14 +114,14 @@ export function hero({ cr, kick, h1, em, lede, upd, factsHtml }) {
 </div></header>`;
 }
 
-export function lineChart(cid, title, labels, series, { prefix = "$", dec = 2, note = "", ticks = 5 } = {}) {
+export function lineChart(cid, title, labels, series, { prefix = "$", dec = 2, note = "", ticks = 5, range = null } = {}) {
   const n = labels.length;
   if (n < 2) return "";
   const all = series.flatMap((s) => s[1]).filter((v) => v != null);
   let lo = Math.min(...all), hi = Math.max(...all);
   const pad = (hi - lo) * 0.12 || hi * 0.05 || 1;
   const step = Math.pow(10, Math.floor(Math.log10(pad * 2)));
-  const ymin = Math.floor((lo - pad) / step) * step, ymax = Math.ceil((hi + pad) / step) * step;
+  const [ymin, ymax] = range || [Math.floor((lo - pad) / step) * step, Math.ceil((hi + pad) / step) * step];
   const W = 600, H = 220;
   const xy = (v) => v.map((x, i) => (x == null ? null : `${((i / (n - 1)) * W).toFixed(1)},${((1 - (x - ymin) / (ymax - ymin)) * H).toFixed(1)}`)).filter(Boolean);
   let grid = "";

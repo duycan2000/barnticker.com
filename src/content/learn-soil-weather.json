@@ -52,7 +52,7 @@
     {
       "id": "use",
       "title": "From the field to the price",
-      "html": "<div class=\"prose\"><p>Weather in the Corn Belt moves grain prices as well as yields, above all rain in July. Check <a href=\"/grain-prices/\">cash grain prices</a> and <a href=\"/grain-prices/corn/\">corn prices by state</a> to see how the market has taken the latest forecast.</p><p>For what to do with these readings, see <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>. Hay growers can use the same rain and moisture checks with <a href=\"/learn/hay-prices/how-to-grow-hay/\">how to grow hay</a>. Costs are in our <a href=\"/learn/farm-costs/\">farm costs guides</a>.</p></div>"
+      "html": "<div class=\"prose\"><p>Weather in the Corn Belt moves grain prices as well as yields, above all rain in July. Check <a href=\"/grain-prices/\">cash grain prices</a> and <a href=\"/grain-prices/corn/\">corn prices by state</a> to see how the market has taken the latest forecast.</p><p>Two pages here run on live data. The <a href=\"/drought-monitor/\">drought monitor map</a> has county detail for every state, and <a href=\"/rainfall-totals/\">rainfall totals by state</a> are updated each morning.</p><p>For what to do with these readings, see <a href=\"/learn/grain-prices/when-to-plant-corn/\">when to plant corn</a> and <a href=\"/learn/grain-prices/how-many-bushels-of-corn-per-acre/\">corn yields by state</a>. Hay growers can use the same rain and moisture checks with <a href=\"/learn/hay-prices/how-to-grow-hay/\">how to grow hay</a>. Costs are in our <a href=\"/learn/farm-costs/\">farm costs guides</a>.</p></div>"
     }
   ],
   "faq": [
@@ -108,7 +108,7 @@
   ],
   "schema": "CollectionPage",
   "published": "2026-12-24",
-  "modified": "2026-12-24",
+  "modified": "2026-12-27",
   "list": [
     "/learn/soil-weather/types-of-soil/",
     "/learn/soil-weather/how-to-measure-soil-moisture/",

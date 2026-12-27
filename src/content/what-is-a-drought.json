@@ -56,7 +56,7 @@
     {
       "id": "now",
       "title": "Where is the US in drought now?",
-      "html": "<div class=\"prose\"><p>As of <a href=\"https://droughtmonitor.unl.edu/Summary.aspx\" target=\"_blank\" rel=\"noopener\">the map for December 22, 2026</a>, drought covers much less ground than it did in the fall. It peaked at nearly 60 percent of the lower 48 states in late September. A strong El Niño has since brought relief to the Southwest, the southern Plains and parts of the East.</p></div><div class=\"prose\"><ul><li><b>Still bad:</b> Arkansas and the lower Mississippi Valley, with areas from D2 up to D4. Parts of Colorado and Wyoming also have D4.</li><li><b>Getting worse:</b> northeast Texas and Hawaii.</li><li><b>Improving:</b> western Oregon and Washington, New England, southwest Florida.</li></ul><p>This changes weekly. The link above always opens the newest summary.</p></div>"
+      "html": "<div class=\"prose\"><p>As of <a href=\"https://droughtmonitor.unl.edu/Summary.aspx\" target=\"_blank\" rel=\"noopener\">the map for December 22, 2026</a>, drought covers much less ground than it did in the fall. It peaked at nearly 60 percent of the lower 48 states in late September. A strong El Niño has since brought relief to the Southwest, the southern Plains and parts of the East.</p></div><div class=\"prose\"><ul><li><b>Still bad:</b> Arkansas and the lower Mississippi Valley, with areas from D2 up to D4. Parts of Colorado and Wyoming also have D4.</li><li><b>Getting worse:</b> northeast Texas and Hawaii.</li><li><b>Improving:</b> western Oregon and Washington, New England, southwest Florida.</li></ul><p>This changes weekly. Our <a href=\"/drought-monitor/\">drought monitor map by state</a> is redrawn every Thursday, with a county map for each state.</p></div>"
     },
     {
       "id": "history",
@@ -171,5 +171,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-24",
-  "modified": "2026-12-24"
+  "modified": "2026-12-27"
 }

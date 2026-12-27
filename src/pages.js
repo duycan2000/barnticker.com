@@ -11,6 +11,7 @@ import { CONTENT, MOVED, contentData, renderContentPath } from "./content.js";
 import { kwFor, kcap, ksent, kmid, kbarn, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
+import { isWeather } from "./weather.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
 import { SG_HUBS, sgRows, renderSgHub } from "./sheepgoat.js";
 
@@ -225,8 +226,8 @@ export async function renderPages(env, changed) {
     `INSERT OR IGNORE INTO pages (path, dirty)
      SELECT DISTINCT s.page, 1 FROM sources s WHERE s.active = 1 AND s.last_report_date IS NOT NULL`
   ).run();
-  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
-  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP);
+  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 AND COALESCE(kind, '') NOT IN ('drought','hub_drought','rain','hub_rain') LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
+  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP && !isWeather(p));
   const done = [];
   for (const path of leaf) {
     try {

@@ -65,11 +65,22 @@ const TOPICS = {
   hub_astate: ["auction", "cattle", "auction"],
   state_grain: ["grain", "corn", "soy"],
 };
+// Weather pages: every state gets three of these, one from each list.
+const WEATHER = {
+  drought: [["drought-cracked-soil", "dry-creek-bed-kansas"], ["dry-stock-pond-ranch", "drought-stressed-corn"], ["drought-stressed-corn", "dry-stock-pond-ranch", "drought-cracked-soil", "dry-creek-bed-kansas"]],
+  rain: [["rancher-rain-gauge", "tipping-bucket-rain-gauge", "rain-over-kansas-highway"], ["rain-clouds-over-grassland", "supercell-storm-kansas", "rain-over-kansas-highway"], ["cow-rain-puddles-montana", "corn-plant-flooded-river", "home-rain-gauge"]],
+};
 
 // Three photo slugs for a page, stable across renders.
 export function pickImages(kind, path, st) {
   if (FIXED[kind]) return FIXED[kind];
   if (kind === "state_grain" && GRAIN_PICK[st]) return GRAIN_PICK[st];
+  const lists = WEATHER[kind.replace("hub_", "")];
+  if (lists) {
+    const pick = [];
+    lists.forEach((l, i) => { const open = l.filter((x) => IMG[x] && !pick.includes(x)); pick.push(open[hash(path + i) % open.length]); });
+    return pick;
+  }
   const topics = TOPICS[kind] || ["auction", "cattle", "hay"];
   const out = [];
   for (const t of topics) {

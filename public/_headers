@@ -4,3 +4,7 @@
 
 /img/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Map shapes and station lists the cron reads; nothing for a search page.
+/data/*
+  X-Robots-Tag: noindex

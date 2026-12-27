@@ -3,7 +3,7 @@
 import KW from "./content/keywords.json";
 import { esc } from "./html.js";
 
-const UP = new Set(["ky", "il", "ia", "sd", "mn", "ne", "tx", "ok", "mo", "usda", "ams"]);
+const UP = new Set(["ky", "il", "ia", "sd", "mn", "ne", "tx", "ok", "mo", "usda", "ams", "okc"]);
 const SMALL = new Set(["in", "of", "and", "a", "the", "per", "for"]);
 
 // State names keep their capitals in running text.
@@ -17,6 +17,9 @@ export const kcap = (kw) => kw.split(" ").map((w, i) => (UP.has(w) ? w.toUpperCa
 // Sentence case: "ky cattle prices" -> "KY cattle prices"
 export const ksent = (kw) => cap(kmid(kw));
 export const kmid = (kw) => kw.split(" ").map((w, i, a) => proper(w, a[i + 1])).join(" ");
+// Barn keyword in running text, proper names kept: "la junta livestock auction" -> "La Junta livestock auction"
+const COMMON = new Set("livestock auction auctions sale barn cattle market marketing center report prices".split(" "));
+export const kbarn = (kw) => kw.split(" ").map((w) => (UP.has(w) ? w.toUpperCase() : COMMON.has(w) || SMALL.has(w) ? w : cap(w))).join(" ");
 export const viewReport = (slug) => `https://mymarketnews.ams.usda.gov/viewReport/${encodeURIComponent(slug)}`;
 // Dofollow links to the USDA reports a page is built from.
 export function reportLinks(list) {

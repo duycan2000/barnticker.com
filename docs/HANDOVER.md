@@ -401,6 +401,51 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 
 ---
 
+### 8.14 Đợt 6: 13 chợ gia súc và 3 trang chợ theo bang (25/12/2026)
+
+- Chợ mới: El Reno, Beaver, Ada (OK); Mandan (ND); Norwood, Tina, New Cambria (MO); Hope, Siloam Springs (AR); Lakeland (FL); La Junta (2 chợ, 2 trang) và Brush (CO). Nội dung ở `src/content/places/barns-f.json`.
+- Trang chợ theo bang mới: Oklahoma, Missouri, Iowa (`HUBS` và `AUCTION_STATES` trong `src/pages.js`, nội dung ở `auction-states.json`).
+- La Junta có hai chợ khác chủ nên tách trang. Bảng theo thị trấn (near-me, trang bang) chỉ nối tới trang mang tên thị trấn; trang còn lại có trong bảng "Latest sales" và liên kết trong bài.
+- `kbarn()` trong `src/seo.js` giữ chữ hoa cho tên riêng khi từ khóa của chợ nằm giữa câu.
+- Norwood chỉ có báo cáo cừu và dê, 2 đến 3 tuần một lần, nên `gap_days` là 7.
+- Chưa làm: Superior Livestock (2713) và Northern Livestock Video (2772). Báo cáo video chia theo vùng và tháng giao, cần bộ dựng trang riêng.
+
+Chạy một lần trong D1 **sau khi merge**:
+
+```sql
+INSERT INTO sources (slug_id, page, label, kind, active, min_hours, gap_days) VALUES
+('1281','/livestock-auctions/oklahoma/el-reno/','OKC West feeder cattle','barn',1,4,5),
+('1825','/livestock-auctions/oklahoma/el-reno/','OKC West slaughter and replacement cattle','barn',1,4,5),
+('3794','/livestock-auctions/oklahoma/beaver/','Beaver feeder cattle','barn',1,4,5),
+('3795','/livestock-auctions/oklahoma/beaver/','Beaver slaughter and replacement cattle','barn',1,4,5),
+('1830','/livestock-auctions/oklahoma/ada/','Ada feeder cattle','barn',1,4,5),
+('1843','/livestock-auctions/oklahoma/ada/','Ada slaughter and replacement cattle','barn',1,4,5),
+('2097','/livestock-auctions/north-dakota/mandan/','Kist Livestock Auction','barn',1,4,5),
+('1806','/livestock-auctions/missouri/norwood/','Producers Auction Yards sheep and goats','barn',1,4,7),
+('3635','/livestock-auctions/missouri/tina/','Tina Livestock Market','barn',1,4,5),
+('1248','/livestock-auctions/missouri/new-cambria/','New Cambria Livestock Market','barn',1,4,5),
+('2058','/livestock-auctions/arkansas/hope/','Hope Livestock Auction','barn',1,4,5),
+('2051','/livestock-auctions/arkansas/siloam-springs/','Benton County Sale Barn','barn',1,4,5),
+('1607','/livestock-auctions/florida/lakeland/','Cattlemen''s Livestock Auction','barn',1,4,5),
+('1901','/livestock-auctions/colorado/la-junta/','Winter Livestock Tuesday sale','barn',1,4,5),
+('1903','/livestock-auctions/colorado/la-junta-livestock-commission/','La Junta Livestock Commission','barn',1,4,5),
+('1906','/livestock-auctions/colorado/brush/','Livestock Exchange feeder cattle','barn',1,4,5),
+('3090','/livestock-auctions/colorado/brush/','Livestock Exchange cows and dairy heifers','barn',1,4,5);
+```
+
+### 8.15 Trang hạn hán và lượng mưa theo bang (đợt 7, 27/12/2026)
+
+102 trang mới, chọn theo từ khóa dễ còn trống (nhóm "drought" và "rainfall totals"):
+- `/drought-monitor/` + 50 bang: bản đồ quận tự vẽ, % diện tích D0 đến D4, 12 tháng qua, quận khô nhất, lịch sử từ 2000. Nguồn U.S. Drought Monitor (NDMC cho dùng thương mại nếu ghi nguồn đúng câu trong hằng `CREDIT`, đừng sửa câu đó).
+- `/rainfall-totals/` + 50 bang: 676 trạm, tổng 24 giờ, 7 ngày, 30 ngày, tháng, năm, so với mức 1991 đến 2020. Nguồn NOAA Regional Climate Centers (ACIS). Không cần API key.
+
+Code: `src/weather.js` (lấy số liệu và dựng trang), gọi từ `run()` trong `src/index.js` trước phần USDA. **Không cần SQL sau khi merge**: lượt cron đầu tiên tự lấy số liệu và dựng đủ 102 trang; sitemap có các trang này khi `renderPages` dựng lại (thường ngay trong lượt đó).
+- Chi phí: hạn hán 3 lượt gọi mỗi tuần (bản đồ ra sáng thứ Năm, giờ Mỹ), mưa 1 lượt gọi mỗi ngày ở lượt 14:20 UTC. Dựng 102 trang hết khoảng 0,2 giây CPU khi thử trên máy. Mỗi bộ số liệu là một dòng trong bảng `reports` (`slug_id` là `usdm` và `acis`), dòng cũ hơn 3 tuần tự xóa.
+- File tĩnh cron đọc qua `ASSETS`: `public/data/county-maps.json` (hình quận, Census 2023), `rain-stations.json` (trạm, mức trung bình tháng, kỷ lục), `drought-history.json` (thống kê 2000 đến 22/12/2026).
+- Chữ riêng từng bang: `src/content/places/weather-states.json`, lấy ý từ NOAA State Climate Summaries 2025. Sửa file này hoặc template thì đánh dirty một trang mỗi nhóm là cả nhóm dựng lại: `UPDATE pages SET dirty = 1 WHERE path IN ('/drought-monitor/','/rainfall-totals/');`
+- Mỗi năm nên làm lại `drought-history.json` và kỷ lục trạm (tháng 1).
+- Lỗi lấy số liệu ghi trong `runs.note` bắt đầu bằng `weather:`; trang cũ vẫn giữ, lượt cron sau thử lại.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

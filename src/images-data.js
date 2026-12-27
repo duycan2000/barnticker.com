@@ -2375,5 +2375,53 @@ export const IMG = {
 "lic": "Public domain",
 "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
 "src": "https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._Harvested_cotton_is_being_dumped_into_a_module_builder._(24821626880).jpg"
+},
+"dry-creek-bed-kansas": {
+"alt": "Dry creek bed with pale cracked mud and brown grass in Kansas",
+"cap": "A creek that ran dry at Quivira National Wildlife Refuge in Kansas",
+"topic": "weather",
+"lg": [
+"dry-creek-bed-kansas-1200.webp",
+1200,
+800
+],
+"sm": [
+"dry-creek-bed-kansas-800.webp",
+800,
+533
+],
+"og": [
+"dry-creek-bed-kansas-og.webp",
+1200,
+630
+],
+"by": "Rachel Laubhan / USFWS",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Dry_creek_bed,_Quivira_Refuge_(8426146245).jpg"
+},
+"rain-over-kansas-highway": {
+"alt": "Rain falling from dark clouds over an open highway in Kansas",
+"cap": "Rain ahead on US-54 in Kansas",
+"topic": "weather",
+"lg": [
+"rain-over-kansas-highway-1200.webp",
+1200,
+800
+],
+"sm": [
+"rain-over-kansas-highway-800.webp",
+800,
+533
+],
+"og": [
+"rain-over-kansas-highway-og.webp",
+1200,
+630
+],
+"by": "Janusz Sobolewski",
+"lic": "CC BY 2.0",
+"licUrl": "https://creativecommons.org/licenses/by/2.0/",
+"src": "https://commons.wikimedia.org/wiki/File:Riders_on_the_storm_-_Kansas,_US-54_(18541104701).jpg"
 }
 };

@@ -71,7 +71,7 @@
     {
       "id": "own",
       "title": "Find the average for your own farm",
-      "html": "<div class=\"prose\"><p>A state figure can be far off for your county. In Kansas the southeast corner gets more than twice what the western edge does.</p></div><div class=\"prose\"><ul><li><b>For a map:</b> <a href=\"https://prism.oregonstate.edu/graphics/gallery.php\" target=\"_blank\" rel=\"noopener\">Oregon State’s PRISM maps</a> show the 1991 to 2020 average for every few miles in each state.</li><li><b>For your nearest station:</b> NOAA's <a href=\"https://www.climate.gov/news-features/featured-images/new-maps-annual-average-temperature-and-precipitation-us-climate\" target=\"_blank\" rel=\"noopener\">climate normals</a> list monthly figures for thousands of places.</li><li><b>For your field:</b> a $40 gauge beats both after a few years. See <a href=\"/learn/soil-weather/how-to-measure-rainfall/\">how to measure rainfall</a>, which also turns inches into gallons.</li></ul></div><div class=\"prose\"><p>One inch on one acre is 27,154 gallons. A state average of 35 inches puts about 950,000 gallons on every acre in a year.</p></div>"
+      "html": "<div class=\"prose\"><p>A state figure can be far off for your county. In Kansas the southeast corner gets more than twice what the western edge does.</p></div><div class=\"prose\"><ul><li><b>For a map:</b> <a href=\"https://prism.oregonstate.edu/graphics/gallery.php\" target=\"_blank\" rel=\"noopener\">Oregon State’s PRISM maps</a> show the 1991 to 2020 average for every few miles in each state.</li><li><b>For your nearest station:</b> NOAA's <a href=\"https://www.climate.gov/news-features/featured-images/new-maps-annual-average-temperature-and-precipitation-us-climate\" target=\"_blank\" rel=\"noopener\">climate normals</a> list monthly figures for thousands of places.</li><li><b>For this week and this year:</b> <a href=\"/rainfall-totals/\">rainfall totals by state</a> show how far each station is above or below normal.</li><li><b>For your field:</b> a $40 gauge beats both after a few years. See <a href=\"/learn/soil-weather/how-to-measure-rainfall/\">how to measure rainfall</a>, which also turns inches into gallons.</li></ul></div><div class=\"prose\"><p>One inch on one acre is 27,154 gallons. A state average of 35 inches puts about 950,000 gallons on every acre in a year.</p></div>"
     },
     {
       "id": "uses",
@@ -135,5 +135,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-24",
-  "modified": "2026-12-24"
+  "modified": "2026-12-27"
 }

@@ -5,7 +5,8 @@
 // The cron below pulls USDA AMS MyMarketNews (MARS API) data into D1.
 // The API key is read only from the AMS_API_KEY secret. Never log or store it.
 
-import { renderPages, servePage } from "./pages.js";
+import { renderPages, servePage, stripInfo } from "./pages.js";
+import { runWeather } from "./weather.js";
 
 const API = "https://marsapi.ams.usda.gov/services/v1.2";
 const CATALOG_MAX_AGE_DAYS = 7;   // refresh the report list weekly
@@ -40,6 +41,13 @@ async function note(env, cron, msg) {
 }
 
 async function run(env, cron) {
+  // Weather needs no key and its pages must exist before the sitemap is built.
+  try {
+    const w = await runWeather(env, await stripInfo(env));
+    if (w) await note(env, cron, "weather: " + w);
+  } catch (e) {
+    await note(env, cron, "weather error: " + (e && e.message));
+  }
   if (!env.AMS_API_KEY) return note(env, cron, "missing AMS_API_KEY");
   const log = [];
   try {

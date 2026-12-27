@@ -105,3 +105,5 @@ All images are self-hosted WebP copies. Public domain = US government work (USDA
 | cotton-module-builder-1200.webp | https://commons.wikimedia.org/wiki/File:Cotton_harvest_on_the_South_Plains_near_Lubbock,_Texas._Harvested_cotton_is_being_dumped_into_a_module_builder._(24821626880).jpg | USDA NRCS Texas | Public domain |
 
 Portrait `duy-phung-*.webp`: supplied by DUY on 27 Dec 2026 for the founder page.
+| dry-creek-bed-kansas-1200.webp | https://commons.wikimedia.org/wiki/File:Dry_creek_bed,_Quivira_Refuge_(8426146245).jpg | Rachel Laubhan / USFWS | CC BY 2.0 |
+| rain-over-kansas-highway-1200.webp | https://commons.wikimedia.org/wiki/File:Riders_on_the_storm_-_Kansas,_US-54_(18541104701).jpg | Janusz Sobolewski | CC BY 2.0 |

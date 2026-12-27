@@ -185,6 +185,8 @@ export function relatedBlock({ path, kind, state, slug, paths, sheep, blocks }) 
     const u = `${base}${slug}/`;
     if (paths.has(u) && fresh(u)) items.push(li(u, `${esc(state)} ${what}`));
   }
+  // Every state has both weather pages.
+  if (slug) items.push(li(`/drought-monitor/${slug}/`, `${esc(state)} drought map`), ...(/hay|grain/.test(kind) ? [li(`/rainfall-totals/${slug}/`, `${esc(state)} rainfall totals`)] : []));
   if (HUB[kind] && fresh(HUB[kind][0])) items.push(li(...HUB[kind]));
   if (HUB_GUIDES[kind]) {
     const [cats, guides] = HUB_GUIDES[kind];

@@ -1,0 +1,106 @@
+{
+  "path": "/terms/",
+  "kind": "trust",
+  "kw": "barnticker terms of use",
+  "title": "BarnTicker Terms of Use: Prices, Limits, Reuse | BarnTicker",
+  "desc": "BarnTicker terms of use in plain words: prices come from public USDA reports, they are not advice or an offer, and here is what you may reuse.",
+  "crumbs": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Terms",
+      "/terms/"
+    ]
+  ],
+  "kick": "TERMS",
+  "h1": "Terms",
+  "em": "of use",
+  "h1plain": "BarnTicker terms of use",
+  "lede": "The BarnTicker terms of use come down to three points. The prices are USDA's, reported after the sale. They are information, not advice or an offer. And you should confirm anything that matters with the barn, the seller or the USDA report before you act on it.",
+  "upd": [
+    "Effective <b>Dec 27, 2026</b>"
+  ],
+  "sections": [
+    {
+      "id": "summary",
+      "title": "The BarnTicker terms of use in short",
+      "html": "<div class=\"prose\"><ul><li>BarnTicker is free to read and needs no account. By using it you accept these terms.</li><li>We publish market information. We do not buy, sell, broker or haul livestock, hay or grain.</li><li>Nothing here is financial, legal, tax or veterinary advice.</li><li>Prices describe sales that have already happened. Yours will differ.</li><li>You may quote our figures with a link. Please do not copy whole pages.</li></ul></div>"
+    },
+    {
+      "id": "prices",
+      "title": "What our prices are, and what they are not",
+      "html": "<div class=\"prose\"><p>Cattle, sheep, goat, hay and grain prices on BarnTicker come from public USDA AMS Market News reports. Each page names its report and shows the report date. Our <a href=\"/about/data/\">data page</a> explains how the averages are worked out.</p><p>A reported price is a record of what buyers paid on that day. It is not a bid, a quote or an offer from us, the barn or USDA. The price you get depends on weight, grade, condition, lot size, freight and who is bidding.</p><p>Reports can be late, corrected or stopped by USDA. We check for new ones several times a day, but a page can be behind, so read the date before you use a number.</p></div>"
+    },
+    {
+      "id": "tools",
+      "title": "Calculators and guides",
+      "html": "<div class=\"prose\"><p>Calculators give estimates from the numbers you type in or from recent averages. They leave out costs such as yardage and trucking, and some fees vary by barn.</p><p>Guides are general information, with sources listed at the end of each one. For the health of an animal, call a veterinarian. For crop, feed and land decisions, your county extension office knows local conditions better than any website.</p></div>"
+    },
+    {
+      "id": "sales",
+      "title": "Sale days and barns",
+      "html": "<div class=\"prose\"><p>Sale days are worked out from past USDA reports. Barns change days for holidays, weather and special sales, so call before you haul.</p><p>A barn appears on BarnTicker because USDA reports its sales. A listing does not mean that the barn endorses us or that we recommend the barn. Names of barns, auctions and other companies belong to their owners.</p></div>"
+    },
+    {
+      "id": "usda",
+      "title": "BarnTicker and USDA",
+      "html": "<div class=\"prose\"><p>BarnTicker is an independent website. It is not part of the U.S. Department of Agriculture and is not endorsed by it. Mentions of USDA tell you where the numbers come from.</p><p>You can always read the original reports on <a href=\"https://mymarketnews.ams.usda.gov/\" target=\"_blank\" rel=\"noopener\">USDA MyMarketNews</a>. If our page and the USDA report disagree, go by the USDA report, and please tell us.</p></div>"
+    },
+    {
+      "id": "reuse",
+      "title": "What you may reuse",
+      "html": "<div class=\"prose\"><p>The USDA figures are public information and are not ours to restrict. For the rest of the site:</p><ul><li><b>Quoting is fine.</b> Use a price, a chart figure or a short passage, name BarnTicker and link to the page.</li><li><b>Copying is not.</b> Please do not republish whole pages, our guides, the logo or the site design without asking.</li><li><b>Photos have their own licenses.</b> The credit and license are shown under each photo. Follow those terms if you reuse one.</li><li><b>Go easy on the server.</b> If you need data in bulk, get it from the USDA API, which is free and more complete than our pages.</li></ul></div>"
+    },
+    {
+      "id": "liability",
+      "title": "No warranty and limits on liability",
+      "html": "<div class=\"prose\"><p>We work to keep BarnTicker correct, but we provide it as is, without a warranty of any kind, including that it is accurate, complete, current or always online.</p><p>As far as the law allows, BarnTicker and the people who run it are not liable for losses that come from using the site or relying on something on it, such as a sale, a purchase, a missed sale day or a trip to a barn. Some places do not allow limits like this, so parts of it may not apply to you.</p></div>"
+    },
+    {
+      "id": "links",
+      "title": "Links, privacy and changes",
+      "html": "<div class=\"prose\"><p>We link to USDA, universities and other sites so you can check our sources. We do not control those sites and are not responsible for what they publish.</p><p>Our <a href=\"/privacy/\">privacy policy</a> explains what data the site handles. If these terms change, we will post the new version here and update the date at the top.</p></div>"
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "html": "<div class=\"prose\"><p>Email <a href=\"mailto:contact@barnticker.com\">contact@barnticker.com</a> about these terms, a wrong figure or permission to reuse something. BarnTicker is published by <a href=\"/authors/duy-phung/\">Duy Phung</a>. More is on the <a href=\"/about/\">about page</a>.</p></div>"
+    }
+  ],
+  "faq": [
+    [
+      "Can I use BarnTicker prices to set my own price?",
+      "Use them as a starting point. They show what similar animals or hay brought at a reported sale, not what yours will bring. Check the report date, weight and grade first."
+    ],
+    [
+      "Is BarnTicker run by USDA?",
+      "No. BarnTicker is an independent website that uses public USDA Market News reports."
+    ],
+    [
+      "Can I quote a price from BarnTicker?",
+      "Yes. Name BarnTicker, give the report date and link to the page."
+    ],
+    [
+      "What should I do if a number looks wrong?",
+      "Compare it with the USDA report linked on the page, then email contact@barnticker.com with the page address and the figure."
+    ]
+  ],
+  "faqTitle": "Questions about these terms",
+  "sources": [
+    {
+      "name": "USDA AMS, MyMarketNews",
+      "url": "https://mymarketnews.ams.usda.gov/",
+      "note": "the public market reports our prices come from"
+    }
+  ],
+  "images": [
+    "livestock-auction-buyers",
+    "small-square-hay-bales",
+    "beef-heifers-rangeland"
+  ],
+  "schema": "WebPage",
+  "published": "2026-12-27",
+  "modified": "2026-12-27"
+}

@@ -4,6 +4,7 @@
 // guides so none depends on its category page alone.
 import { CONTENT } from "./content.js";
 import { esc } from "./html.js";
+import { isOpen } from "./release.js";
 
 const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/", G = "/learn/grain-prices/", W = "/learn/soil-weather/", F = "/learn/farm-costs/";
 
@@ -14,9 +15,9 @@ const CATTLE = [
   [C + "when-is-calving-season-for-cows/", C + "what-to-feed-calves-to-gain-weight/", C + "how-to-start-a-beef-cattle-business/", C + "what-type-of-cattle-is-used-for-beef/", C + "when-does-a-cow-come-in-heat-after-calving/", C + "are-longhorn-cattle-good-for-beef/", C + "scours-in-calves/", H + "when-to-stop-feeding-hay-to-cattle/"],
 ];
 const HAY = [
-  [H + "how-much-hay-bales-cost/", H + "where-buy-hay-bales/", H + "how-many-bales-of-hay-in-a-ton/"],
-  [H + "when-to-cut-alfalfa-for-hay/", H + "how-to-plant-alfalfa-hay/", H + "what-does-alfalfa-hay-look-like/", H + "alfalfa-hay-vs-pellets/", H + "does-alfalfa-hay-cause-bloat/", H + "is-alfalfa-hay-good-for-horses/"],
-  [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/"],
+  [H + "how-much-hay-bales-cost/", H + "where-buy-hay-bales/", H + "how-many-bales-of-hay-in-a-ton/", H + "how-much-does-a-round-bale-of-hay-weigh/"],
+  [H + "when-to-cut-alfalfa-for-hay/", H + "how-to-plant-alfalfa-hay/", H + "what-does-alfalfa-hay-look-like/", H + "alfalfa-hay-vs-pellets/", H + "does-alfalfa-hay-cause-bloat/", H + "is-alfalfa-hay-good-for-horses/", H + "alfalfa-vs-timothy-hay/"],
+  [H + "how-to-stack-bales-of-hay/", H + "why-are-hay-bales-wrapped-in-plastic/", H + "how-to-grow-hay/", H + "how-long-does-a-hay-bale-last/", H + "what-are-hay-bales-used-for/", H + "why-do-hay-bales-catch-fire-when-wet/", H + "difference-between-hay-and-straw/"],
 ];
 const GRAIN = [
   [G + "what-is-a-grain-elevator/", G + "how-many-bushels-of-corn-per-acre/", G + "corn-price-forecast/", F + "fertilizer-prices/", F + "farmland-prices-per-acre/", F + "what-is-crop-insurance/"],
@@ -119,7 +120,7 @@ const NEXT = {
 
 const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
 const li = (u, t) => `<li><a href="${u}">${t}</a></li>`;
-const guide = (u) => { const g = CONTENT[u]; return g ? li(u, esc(g.h1.replace(/<[^>]+>/g, ""))) : ""; };
+const guide = (u) => { const g = isOpen(u) && CONTENT[u]; return g ? li(u, esc(g.h1.replace(/<[^>]+>/g, ""))) : ""; };
 const list = (items) => `<ul class="rel">${items.join("")}</ul>`;
 
 // Each guide topic: its category page and the price page it supports.
@@ -151,9 +152,12 @@ const HUB_GUIDES = {
 
 // Related guides at the end of a guide (skipped for hubs and trust pages).
 export function nextGuides(path) {
-  const items = (NEXT[path] || []).map(guide).filter(Boolean);
+  // While guides are still going out, fill up with open ones on the same topic.
+  const own = Object.keys(TOPIC).find((t) => path.startsWith(t));
+  const next = NEXT[path] ? [...NEXT[path], ...Object.keys(CONTENT).filter((u) => u !== path && u !== own && own && u.startsWith(own))] : [];
+  const items = [...new Set(next)].filter((u) => isOpen(u)).slice(0, 3).map(guide).filter(Boolean);
   const topic = Object.keys(TOPIC).find((t) => path !== t && path.startsWith(t));
-  if (items.length && topic) items.push(li(topic, TOPIC[topic][0]), li(TOPIC[topic][1], TOPIC[topic][2]));
+  if (NEXT[path] && topic) items.push(li(topic, TOPIC[topic][0]), li(TOPIC[topic][1], TOPIC[topic][2]));
   return items.length ? list(items) : "";
 }
 
@@ -190,16 +194,19 @@ export function relatedBlock({ path, kind, state, slug, paths, sheep, blocks }) 
   if (HUB[kind] && fresh(HUB[kind][0])) items.push(li(...HUB[kind]));
   if (HUB_GUIDES[kind]) {
     const [cats, guides] = HUB_GUIDES[kind];
-    items.push(...cats.filter(fresh).map((t) => li(t, TOPIC[t][0])), ...guides.filter(fresh).map(guide));
+    items.push(...cats.filter((t) => fresh(t) && isOpen(t)).map((t) => li(t, TOPIC[t][0])), ...guides.filter(fresh).map(guide).filter(Boolean));
     return ["related", "Guides that go with these prices", list(items)];
   }
   const pools = sheep ? SHEEP : /hay/.test(kind) ? HAY : /grain|corn|soybean|wheat/.test(kind) ? GRAIN : CATTLE;
+  const picked = new Set();
   let h = hash(path);
   for (const pool of pools) {
-    const open = pool.filter(fresh);
-    if (open.length) items.push(guide(open[h % open.length]));
+    const open = pool.filter((u) => fresh(u) && isOpen(u));
+    if (open.length) picked.add(open[h % open.length]);
     h = Math.floor(h / 7);
   }
+  for (const u of pools.flat()) if (picked.size < 3 && fresh(u) && isOpen(u)) picked.add(u);
+  items.push(...[...picked].map(guide));
   const title = state ? `More ${esc(state)} prices and guides` : "Related prices and guides";
   return ["related", title, list(items)];
 }

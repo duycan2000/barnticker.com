@@ -3,10 +3,11 @@
 import HEADER from "./partials/header.html";
 import FOOTER from "./partials/footer.html";
 import { placeImages, imagesLd, ogTags } from "./images.js";
+import { gate } from "./release.js";
 
 export const DOM = "https://barnticker.com";
 // One entity for the publisher on every page: same @id as the homepage graph.
-export const ORG = { "@type": "Organization", "@id": DOM + "/#org", name: "BarnTicker", url: DOM + "/", logo: DOM + "/logo/favicon-final.svg", email: "contact@barnticker.com", founder: { "@type": "Person", "@id": DOM + "/authors/duy-phung/#person", name: "Duy Phung", url: DOM + "/authors/duy-phung/" } };
+export const ORG = { "@type": "Organization", "@id": DOM + "/#org", name: "BarnTicker", url: DOM + "/", logo: DOM + "/logo/barnticker-icon-512.png", email: "contact@barnticker.com", founder: { "@type": "Person", "@id": DOM + "/authors/duy-phung/#person", name: "Duy Phung", url: DOM + "/authors/duy-phung/" } };
 const ICON = "/logo/favicon-final.svg";
 
 export const esc = (s) =>
@@ -21,7 +22,7 @@ export const n2 = (v) => Number(v).toLocaleString("en-US", { minimumFractionDigi
 export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
   const im = imgs || [];
   const g = { "@context": "https://schema.org", "@graph": [...ld, ...imagesLd(path, im)] };
-  body = placeImages(body, im);
+  body = placeImages(gate(body), im);
   const s = stripInfo || {};
   const stripHtml = s.html || "";
   const header = HEADER.replace("{{STRIP}}", stripHtml).replace("{{STRIPNOTE}}", esc(s.note || "Prices from USDA AMS market reports"));
@@ -32,7 +33,6 @@ export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="${DOM}${path}">
 <meta name="theme-color" content="#F2EDE0" id="tc">
 <meta name="color-scheme" content="light dark">
@@ -42,7 +42,9 @@ export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${DOM}${path}">
 ${ogTags(im[0])}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="${ICON}">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Chivo:wght@400;500;700;800&family=Chivo+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -58,7 +60,7 @@ ${header}
 <main id="main">
 ${body}
 </main>
-${FOOTER}
+${gate(FOOTER)}
 <script src="/js/site.js"></script>
 </body>
 </html>
@@ -171,10 +173,10 @@ export function cols(labels, values, { fmt = (v) => n0(v), hi = null, ref = null
 }
 
 export function faq(qs) {
-  return '<div class="faq">' + qs.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("") + "</div>";
+  return '<div class="faq">' + qs.map(([q, a]) => `<details><summary>${q}</summary>${gate(`<p>${a}</p>`)}</details>`).join("") + "</div>";
 }
 export function faqLd(qs) {
-  return { "@type": "FAQPage", mainEntity: qs.map(([q, a]) => ({ "@type": "Question", name: strip(q), acceptedAnswer: { "@type": "Answer", text: strip(a) } })) };
+  return { "@type": "FAQPage", mainEntity: qs.map(([q, a]) => ({ "@type": "Question", name: strip(q), acceptedAnswer: { "@type": "Answer", text: strip(gate(`<p>${a}</p>`)) } })) };
 }
 
 export function tbl(head, rows, { cls = "minw", foot = null, rightFrom = 1 } = {}) {

@@ -1,5 +1,5 @@
-# Sample data only: keep search engines out until launch.
-/*
+# The domain itself is opened or closed to search engines in src/release.js.
+https://:worker.:subdomain.workers.dev/*
   X-Robots-Tag: noindex, nofollow
 
 /img/*

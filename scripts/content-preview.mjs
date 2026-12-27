@@ -23,7 +23,7 @@ const out = process.argv.slice(2).find((a) => !a.startsWith("--")) || "/tmp/barn
 mkdirSync(out, { recursive: true });
 const D = await contentData({ DB });
 const d = new Date(snap.strip.last + "T12:00:00Z");
-D.__strip = { html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${d.toUTCString().slice(8, 11)} ${d.getUTCDate()}</b></span><span><b>${snap.strip.n}</b> markets tracked</span><span>noindex preview</span><a href="/about/data/">How we report</a></div></div>`, note: "" };
+D.__strip = { html: `<div class="strip" role="note"><div class="wrap"><span>USDA reports through <b>${d.toUTCString().slice(8, 11)} ${d.getUTCDate()}</b></span><span><b>${snap.strip.n}</b> markets tracked</span><a href="/about/data/">How we report</a></div></div>`, note: "" };
 if (process.argv.includes("--tokens")) console.log(Object.entries(D).filter(([k]) => !k.startsWith("__")).map(([k, v]) => `${k} = ${v}`).join("\n"));
 for (const [p, spec] of Object.entries(CONTENT)) {
   const { html } = renderContent(spec, D);

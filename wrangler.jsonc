@@ -19,6 +19,11 @@
   // morning and weekly summaries). A run only calls USDA for sources whose
   // next report could be out, so most runs make a handful of requests.
   "triggers": { "crons": ["20 0,2,4,14,22 * * *"] },
+  // The Worker sends www to the bare domain.
+  "routes": [
+    { "pattern": "barnticker.com", "custom_domain": true },
+    { "pattern": "www.barnticker.com", "custom_domain": true }
+  ],
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": false }

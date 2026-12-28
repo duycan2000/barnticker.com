@@ -54,8 +54,12 @@ export async function renderHome(env, strip) {
   out.STRIPNOTE = esc(strip.note || "");
   out.KICK = `Week of ${fmtDY(newestState)} · from USDA AMS reports`;
 
-  // Board: barns with the most classes on their latest sale.
-  const boardBarns = barns.filter((o) => (o.m.board || []).length >= 3).slice(0, 6);
+  // Board: the biggest sales of the last week or so, since averages from a
+  // few head jump around. Older sales only fill in when there are too few.
+  const newestSale = barns[0].m.last;
+  const byHead = barns.filter((o) => (o.m.board || []).length >= 3).sort((a, b) => (b.m.head || 0) - (a.m.head || 0));
+  const isRecent = (o) => o.m.last >= addDays(newestSale, -8);
+  const boardBarns = [...byHead.filter(isRecent), ...byHead.filter((o) => !isRecent(o))].slice(0, 6);
   const brd = (o) => {
     const rows = o.m.board.map(([label, hc, lo, hi, avg, ch]) => {
       const pos = hi > lo ? Math.max(0, Math.min(100, ((avg - lo) / (hi - lo)) * 100)) : 50;
@@ -136,9 +140,12 @@ export async function renderHome(env, strip) {
   // Alfalfa bars.
   const alfS = [...alf].sort((a, b) => b.m.alfalfa - a.m.alfalfa).slice(0, 9);
   const amax = Math.max(...alfS.map((o) => o.m.alfalfa), 1);
+  // Two auctions can share an owner's name, so those show the town instead.
+  const short = (o) => (o.m.kind === "hay_auction" ? o.m.name.replace(/ hay auction.*$/i, "") : o.m.name);
+  const barName = (o) => (alfS.filter((x) => short(x) === short(o)).length > 1 && o.m.town ? o.m.town : short(o));
   out.HAYBARS = `<h3 id="hay-h">Alfalfa, $/ton</h3>
     <p class="note" style="margin-top:4px">All grades, latest USDA report per market</p>
-    <ul class="bars">${alfS.map((o) => `<li><a href="${o.path}">${esc(o.m.kind === "hay_auction" ? o.m.name.replace(/ hay auction.*$/i, "") : o.m.name)}</a><span class="bar" aria-hidden="true"><span style="width:${Math.round((o.m.alfalfa / amax) * 92)}%"></span></span><b>${n0(o.m.alfalfa)}</b></li>`).join("")}</ul>`;
+    <ul class="bars">${alfS.map((o) => `<li><a href="${o.path}">${esc(barName(o))}</a><span class="bar" aria-hidden="true"><span style="width:${Math.round((o.m.alfalfa / amax) * 92)}%"></span></span><b>${n0(o.m.alfalfa)}</b></li>`).join("")}</ul>`;
 
   // Why prices moved: reporter comments from the biggest state summaries.
   const withN = states.filter((o) => o.m.narr && o.m.narr.length > 60).sort((a, b) => (b.m.head || 0) - (a.m.head || 0)).slice(0, 3);

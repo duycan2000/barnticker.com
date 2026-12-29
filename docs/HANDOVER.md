@@ -408,7 +408,7 @@ Lượt lấy gần đây đều trả "ok 0 groups" (không có báo cáo mới
 - La Junta có hai chợ khác chủ nên tách trang. Bảng theo thị trấn (near-me, trang bang) chỉ nối tới trang mang tên thị trấn; trang còn lại có trong bảng "Latest sales" và liên kết trong bài.
 - `kbarn()` trong `src/seo.js` giữ chữ hoa cho tên riêng khi từ khóa của chợ nằm giữa câu.
 - Norwood chỉ có báo cáo cừu và dê, 2 đến 3 tuần một lần, nên `gap_days` là 7.
-- Chưa làm: Superior Livestock (2713) và Northern Livestock Video (2772). Báo cáo video chia theo vùng và tháng giao, cần bộ dựng trang riêng.
+- Superior Livestock (2713) đã làm ở 8.18. Chưa làm: Northern Livestock Video (2772).
 
 Chạy một lần trong D1 **sau khi merge**:
 
@@ -461,7 +461,7 @@ Code: `src/weather.js` (lấy số liệu và dựng trang), gọi từ `run()` 
 
 **Cron**: chợ vừa tới ngày bán thường lệ được lấy trước (`fetchDueSources` trong `src/index.js`), để kỳ nghỉ dài không làm chậm báo cáo mới. Vẫn 18 nguồn mỗi lượt.
 
-Chưa làm: Superior Livestock (2713). Tên cột vùng và tháng giao trong API chưa biết, cần xem dữ liệu thật rồi mới viết bộ dựng trang.
+Superior Livestock (2713): xem 8.18.
 
 Chạy một lần trong D1 **sau khi merge**:
 
@@ -539,6 +539,16 @@ ON CONFLICT(slug_id) DO NOTHING;
 - `public/data/soil-stations.json`: trạm, mức trung bình theo tuần, ngày đạt 50°F và 60°F, tính từ số liệu 2011 đến 27/12/2026. Nên làm lại mỗi tháng 1. `public/data/zip/{số đầu}.json`: tọa độ ZIP của Census 2024.
 - Chữ riêng từng bang: `src/content/places/soil-states.json`. New Jersey nhiều người tìm nhưng không có trạm nào trong ba mạng này nên không làm trang.
 - SCAN ghi số đọc cuối ngày, hai mạng kia ghi trung bình ngày; trang có nói rõ.
+
+### 8.18 Trang đấu giá video Superior Livestock (USDA AMS 2713)
+- Trang `/livestock-auctions/superior-livestock-auction/`, mã ở `src/video.js`, kind `video`. Giá theo cân nặng, vùng, tháng giao, từng lô và các phiên trước.
+- `cleanLots()` bỏ dòng gõ sai của USDA (cân nặng 6.003 lb, giá 1 USD hoặc 100 USD) trước khi tính trung bình. Trang ghi rõ số dòng đã bỏ.
+- Chạy một lần sau khi merge (dòng 2713 đã có trong `sources`):
+```sql
+UPDATE sources SET page = '/livestock-auctions/superior-livestock-auction/' WHERE slug_id = '2713';
+UPDATE pages SET dirty = 1 WHERE path LIKE '/livestock-auctions/tennessee/%';
+```
+- Số điện thoại, địa chỉ của Superior gõ tay, lấy từ trang của họ tháng 12/2026.
 
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 

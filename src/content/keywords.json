@@ -436,5 +436,6 @@
   "/soil-temperature/wisconsin/": "wisconsin soil temperature",
   "/soil-temperature/north-dakota/": "north dakota soil temperature",
   "/soil-temperature/south-dakota/": "south dakota soil temperature",
-  "/soil-temperature/texas/": "texas soil temperature"
+  "/soil-temperature/texas/": "texas soil temperature",
+  "/livestock-auctions/superior-livestock-auction/": "superior livestock auction"
 }

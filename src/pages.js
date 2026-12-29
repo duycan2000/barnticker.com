@@ -14,6 +14,7 @@ import { addRelated, statePaths } from "./related.js";
 import { isWeather } from "./weather.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
 import { LAUNCHED, HOST, isOpen, opensOn } from "./release.js";
+import { renderVideo } from "./video.js";
 import { SG_HUBS, sgRows, renderSgHub } from "./sheepgoat.js";
 
 const MAX_PAGES_PER_RUN = 60;
@@ -341,6 +342,7 @@ async function renderLeaf(env, path) {
   if (kind === "state_cattle") return renderStateCattle(env, path, sources[0], strip);
   if (kind === "state_hay" || kind === "hay_auction") return renderHay(env, path, sources, kind, strip);
   if (kind === "state_grain") return renderStateGrain(env, path, sources[0], strip);
+  if (kind === "video") return renderVideo(env, path, sources, strip);
   return null;
 }
 
@@ -633,7 +635,7 @@ async function renderBarn(env, path, sources, strip) {
   const main = series[0];
   const latest = main.ss.at(-1);
   const h = latest.raw0;
-  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission"); // USDA spelling slip
+  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission").replace(/\s+-\s+[^-]+,\s*[A-Z]{2}$/, ""); // USDA spelling slip
   const town = h.market_location_city || "";
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;
@@ -1161,7 +1163,7 @@ export async function renderHub(env, path, kind) {
     blocks = [
       ["latest", "Latest sales at livestock auctions", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "CHANGE"], barns.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." }), "Newest report first."],
       ["days", "Sale barns by sale day", (() => { const by = new Map(); for (const o of barns) { const d = o.m.sday || dow(o.m.last); if (!by.has(d)) by.set(d, []); by.get(d).push(o); } const order = DAY.filter((d) => by.has(d)); return order.length ? tbl(["DAY", "SALE BARNS", "NEXT EXPECTED"], order.map((d) => [`<b>${d}</b>`, by.get(d).map((o) => `<a href="${o.path}">${esc(o.m.name)}</a> <span style="display:inline">${esc(o.m.state)}</span>`).join("<br>"), by.get(d).map((o) => (o.m.next ? fmtD(o.m.next) : "–")).join("<br>")]), { foot: "Sale day worked out from each barn's USDA report dates. Holiday weeks often skip a sale." }) : ""; })(), "Find a sale on the day you can haul."],
-      ["states", "Sale barns by state", `<p class="note">Looking for a sale close to home? <a href="/livestock-auctions/near-me/">Find a livestock auction near you</a>, with every USDA-reported auction by state.</p><ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${AUCTION_STATES[stateSlug(s)] ? `<a href="/livestock-auctions/${stateSlug(s)}/">${esc(s)}</a>` : esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ") || "USDA-reported auction list"}</small></li>`).join("")}</ul>`],
+      ["states", "Sale barns by state", `<p class="note">Looking for a sale close to home? <a href="/livestock-auctions/near-me/">Find a livestock auction near you</a>, with every USDA-reported auction by state. Selling by the load? See the latest <a href="/livestock-auctions/superior-livestock-auction/">Superior Livestock Auction</a> video sale.</p><ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${AUCTION_STATES[stateSlug(s)] ? `<a href="/livestock-auctions/${stateSlug(s)}/">${esc(s)}</a>` : esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ") || "USDA-reported auction list"}</small></li>`).join("")}</ul>`],
       ["sources", "Sources and method", '<div class="prose"><p>Each barn page is built from the <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> report for that barn. Averages are weighted by head count.</p></div>'],
     ];
   } else if (kind === "hub_cattle") {

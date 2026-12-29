@@ -6,31 +6,33 @@
 import { page, crumbsLd, facts, doc, hero, lineChart, cols, faq, faqLd, tbl, esc, n0 } from "./html.js";
 import { imageSet } from "./images.js";
 import { kwFor } from "./seo.js";
+import CITIES from "./content/places/rain-cities.json";
 import NOTES from "./content/places/weather-states.json";
+import SOILS from "./content/places/soil-states.json";
 
-export const DROUGHT = "/drought-monitor/", RAIN = "/rainfall-totals/";
-export const isWeather = (p) => p.startsWith(DROUGHT) || p.startsWith(RAIN);
+export const DROUGHT = "/drought-monitor/", RAIN = "/rainfall-totals/", SOIL = "/soil-temperature/";
+export const isWeather = (p) => p.startsWith(DROUGHT) || p.startsWith(RAIN) || p.startsWith(SOIL);
 
 // Postal code: name, FIPS, neighbours.
-const ST = Object.fromEntries(`AL|Alabama|01|FL GA MS TN;AK|Alaska|02|;AZ|Arizona|04|CA CO NM NV UT;AR|Arkansas|05|LA MO MS OK TN TX;CA|California|06|AZ NV OR;CO|Colorado|08|AZ KS NE NM OK UT WY;CT|Connecticut|09|MA NY RI;DE|Delaware|10|MD NJ PA;FL|Florida|12|AL GA;GA|Georgia|13|AL FL NC SC TN;HI|Hawaii|15|;ID|Idaho|16|MT NV OR UT WA WY;IL|Illinois|17|IA IN KY MO WI;IN|Indiana|18|IL KY MI OH;IA|Iowa|19|IL MN MO NE SD WI;KS|Kansas|20|CO MO NE OK;KY|Kentucky|21|IL IN MO OH TN VA WV;LA|Louisiana|22|AR MS TX;ME|Maine|23|NH;MD|Maryland|24|DE PA VA WV;MA|Massachusetts|25|CT NH NY RI VT;MI|Michigan|26|IN OH WI;MN|Minnesota|27|IA ND SD WI;MS|Mississippi|28|AL AR LA TN;MO|Missouri|29|AR IA IL KS KY NE OK TN;MT|Montana|30|ID ND SD WY;NE|Nebraska|31|CO IA KS MO SD WY;NV|Nevada|32|AZ CA ID OR UT;NH|New Hampshire|33|MA ME VT;NJ|New Jersey|34|DE NY PA;NM|New Mexico|35|AZ CO OK TX UT;NY|New York|36|CT MA NJ PA VT;NC|North Carolina|37|GA SC TN VA;ND|North Dakota|38|MN MT SD;OH|Ohio|39|IN KY MI PA WV;OK|Oklahoma|40|AR CO KS MO NM TX;OR|Oregon|41|CA ID NV WA;PA|Pennsylvania|42|DE MD NJ NY OH WV;RI|Rhode Island|44|CT MA;SC|South Carolina|45|GA NC;SD|South Dakota|46|IA MN MT ND NE WY;TN|Tennessee|47|AL AR GA KY MO MS NC VA;TX|Texas|48|AR LA NM OK;UT|Utah|49|AZ CO ID NM NV WY;VT|Vermont|50|MA NH NY;VA|Virginia|51|KY MD NC TN WV;WA|Washington|53|ID OR;WV|West Virginia|54|KY MD OH PA VA;WI|Wisconsin|55|IA IL MI MN;WY|Wyoming|56|CO ID MT NE SD UT`
+export const ST = Object.fromEntries(`AL|Alabama|01|FL GA MS TN;AK|Alaska|02|;AZ|Arizona|04|CA CO NM NV UT;AR|Arkansas|05|LA MO MS OK TN TX;CA|California|06|AZ NV OR;CO|Colorado|08|AZ KS NE NM OK UT WY;CT|Connecticut|09|MA NY RI;DE|Delaware|10|MD NJ PA;FL|Florida|12|AL GA;GA|Georgia|13|AL FL NC SC TN;HI|Hawaii|15|;ID|Idaho|16|MT NV OR UT WA WY;IL|Illinois|17|IA IN KY MO WI;IN|Indiana|18|IL KY MI OH;IA|Iowa|19|IL MN MO NE SD WI;KS|Kansas|20|CO MO NE OK;KY|Kentucky|21|IL IN MO OH TN VA WV;LA|Louisiana|22|AR MS TX;ME|Maine|23|NH;MD|Maryland|24|DE PA VA WV;MA|Massachusetts|25|CT NH NY RI VT;MI|Michigan|26|IN OH WI;MN|Minnesota|27|IA ND SD WI;MS|Mississippi|28|AL AR LA TN;MO|Missouri|29|AR IA IL KS KY NE OK TN;MT|Montana|30|ID ND SD WY;NE|Nebraska|31|CO IA KS MO SD WY;NV|Nevada|32|AZ CA ID OR UT;NH|New Hampshire|33|MA ME VT;NJ|New Jersey|34|DE NY PA;NM|New Mexico|35|AZ CO OK TX UT;NY|New York|36|CT MA NJ PA VT;NC|North Carolina|37|GA SC TN VA;ND|North Dakota|38|MN MT SD;OH|Ohio|39|IN KY MI PA WV;OK|Oklahoma|40|AR CO KS MO NM TX;OR|Oregon|41|CA ID NV WA;PA|Pennsylvania|42|DE MD NJ NY OH WV;RI|Rhode Island|44|CT MA;SC|South Carolina|45|GA NC;SD|South Dakota|46|IA MN MT ND NE WY;TN|Tennessee|47|AL AR GA KY MO MS NC VA;TX|Texas|48|AR LA NM OK;UT|Utah|49|AZ CO ID NM NV WY;VT|Vermont|50|MA NH NY;VA|Virginia|51|KY MD NC TN WV;WA|Washington|53|ID OR;WV|West Virginia|54|KY MD OH PA VA;WI|Wisconsin|55|IA IL MI MN;WY|Wyoming|56|CO ID MT NE SD UT`
   .split(";").map((l) => { const [c, name, fips, nb] = l.split("|"); return [c, { c, name, fips, slug: name.toLowerCase().replace(/ /g, "-"), nb: nb ? nb.split(" ") : [] }]; }));
 const CODES = Object.keys(ST);
 
-const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const at = (iso) => new Date(iso + "T12:00:00Z");
-const D = (iso) => `${MON[at(iso).getUTCMonth()]} ${at(iso).getUTCDate()}`;
-const DY = (iso) => `${D(iso)}, ${iso.slice(0, 4)}`;
-const plus = (iso, n) => new Date(at(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
-const pc = (v) => (v > 0 && v < 1 ? "under 1%" : v > 99 && v < 100 ? "99%" : `${Math.round(v)}%`);
+export const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+export const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+export const at = (iso) => new Date(iso + "T12:00:00Z");
+export const D = (iso) => `${MON[at(iso).getUTCMonth()]} ${at(iso).getUTCDate()}`;
+export const DY = (iso) => `${D(iso)}, ${iso.slice(0, 4)}`;
+export const plus = (iso, n) => new Date(at(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+export const pc = (v) => (v > 0 && v < 1 ? "under 1%" : v > 99 && v < 100 ? "99%" : `${Math.round(v)}%`);
 const p1 = (v) => `${v.toFixed(1)}%`;
-const inch = (v) => (v === 0.001 ? "trace" : v === 1 ? "1.00 inch" : `${v.toFixed(2)} inches`);
-const plural = (n, one, many) => `${n0(n)} ${n === 1 ? one : many || one + "s"}`;
-const list = (a) => (a.length < 2 ? a.join("") : a.length === 2 ? a.join(" and ") : a.slice(0, -1).join(", ") + " and " + a.at(-1));
-const fit = (a, n) => a.find((t) => t.length <= n) || a.at(-1).slice(0, n);
-const med = (a) => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
-const link = (u, t) => `<a href="${u}">${t}</a>`;
-const out = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+export const inch = (v) => (v === 0.001 ? "trace" : v === 1 ? "1.00 inch" : `${v.toFixed(2)} inches`);
+export const plural = (n, one, many) => `${n0(n)} ${n === 1 ? one : many || one + "s"}`;
+export const list = (a) => (a.length < 2 ? a.join("") : a.length === 2 ? a.join(" and ") : a.slice(0, -1).join(", ") + " and " + a.at(-1));
+export const fit = (a, n) => a.find((t) => t.length <= n) || a.at(-1).slice(0, n);
+export const med = (a) => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+export const link = (u, t) => `<a href="${u}">${t}</a>`;
+export const out = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 
 const USDM = "https://droughtmonitor.unl.edu";
 // Wording asked for by the National Drought Mitigation Center for any reuse.
@@ -42,15 +44,15 @@ const LEVELS = [["D0", "Abnormally dry"], ["D1", "Moderate drought"], ["D2", "Se
 const DROUGHT_API = "https://usdmdataservices.unl.edu/api/";
 const ACIS_API = "https://data.rcc-acis.org/MultiStnData";
 
-async function asset(env, name) {
+export async function asset(env, name) {
   const r = await env.ASSETS.fetch(new URL("/data/" + name, "https://assets.local"));
   if (!r.ok) throw new Error(`asset ${name} ${r.status}`);
   return r.json();
 }
-async function latest(env, slug) {
+export async function latest(env, slug) {
   return env.DB.prepare("SELECT report_date d, body, fetched_at t FROM reports WHERE slug_id = ? ORDER BY report_date DESC LIMIT 1").bind(slug).first();
 }
-async function save(env, slug, date, body) {
+export async function save(env, slug, date, body) {
   await env.DB.batch([
     env.DB.prepare(`INSERT INTO reports (slug_id, report_date, section, body, fetched_at) VALUES (?,?,'all',?,?)
       ON CONFLICT(slug_id, report_date, section) DO UPDATE SET body=excluded.body, fetched_at=excluded.fetched_at`).bind(slug, date, body, new Date().toISOString()),
@@ -150,7 +152,7 @@ export async function runWeather(env, strip, now = new Date()) {
   return log.filter(Boolean).join(", ");
 }
 
-async function store(env, jobs) {
+export async function store(env, jobs) {
   const now = new Date().toISOString(), bad = [];
   const ins = env.DB.prepare(`INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,?,?,?,0)
     ON CONFLICT(path) DO UPDATE SET html=excluded.html, meta=excluded.meta, kind=excluded.kind, updated_at=excluded.updated_at, dirty=0`);
@@ -165,22 +167,23 @@ async function store(env, jobs) {
 
 // ---------- shared pieces ----------
 
-const shell = (o) => {
+export const shell = (o) => {
   const { path, kind, st, kw, title, desc, cr, heroHtml, blocks, qs, strip, last } = o;
   const imgs = imageSet(kind, path, st, kw);
   const html = page({ title, desc, path, ld: [crumbsLd(cr), faqLd(qs)], body: heroHtml + "\n" + doc(blocks), strip, imgs });
   return { path, html, meta: { kind, last, title, imgs: imgs.map((i) => i.slug) } };
 };
-const mapFig = (id, title, desc, w, h, shapes, legend, note) => `<figure class="panel wmap"><svg viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="${id}-t ${id}-d"><title id="${id}-t">${esc(title)}</title><desc id="${id}-d">${esc(desc)}</desc>${shapes}</svg>
+export const mapFig = (id, title, desc, w, h, shapes, legend, note) => `<figure class="panel wmap"><svg viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="${id}-t ${id}-d"><title id="${id}-t">${esc(title)}</title><desc id="${id}-d">${esc(desc)}</desc>${shapes}</svg>
  <ul class="wkey">${legend.map(([c, t]) => `<li><i class="${c}"></i>${t}</li>`).join("")}</ul>
  <figcaption class="note">${note}</figcaption></figure>`;
-const relList = (items) => `<ul class="rel">${items.map(([u, t, s]) => `<li><a href="${u}">${t}${s ? `<small>${s}</small>` : ""}</a></li>`).join("")}</ul>`;
-const prose = (h) => `<div class="prose">${h}</div>`;
+const soilLink = (s) => (SOILS[s.c] ? [`${SOIL}${s.slug}/`, `${s.name} soil temperature`] : [SOIL, "Soil temperature map by state"]);
+export const relList = (items) => `<ul class="rel">${items.map(([u, t, s]) => `<li><a href="${u}">${t}${s ? `<small>${s}</small>` : ""}</a></li>`).join("")}</ul>`;
+export const prose = (h) => `<div class="prose">${h}</div>`;
 const climate = (s) => `https://statesummaries.ncics.org/chapter/${s.c.toLowerCase()}/`;
 
 // ---------- drought ----------
 
-const Lv = (r, i) => r[i + 2]; // share of the area in Di or worse, from [date, none, D0..D4]
+export const Lv = (r, i) => r[i + 2]; // share of the area in Di or worse, from [date, none, D0..D4]
 // The map colour of a county: the worst level that covers at least half of it.
 const countyLevel = (v) => { for (let i = 4; i >= 0; i--) if (v[i] >= 50) return i; return -1; };
 const nearest = (rows, iso) => rows.find((r) => r[0] <= iso) || null;
@@ -270,7 +273,7 @@ ${H.d4[0] > 0 ? `<li>Exceptional drought (D4), the worst level, reached its wide
     ["near", "Drought in neighboring states", nb.length ? tbl(["STATE", "IN DROUGHT (D1+)", "EXTREME+ (D3+)", "LAST WEEK (D1+)"], nb, { foot: `Share of land area on the map of ${D(d)}.` }) : ""],
     ["levels", "What D0 to D4 mean", prose(`<p>Experts who draw the map weigh rain, soil moisture, streams, snowpack, crop conditions and reports from people on the ground. D0 is a warning and not yet drought. Our guide on ${link("/learn/soil-weather/what-is-a-drought/", "what a drought is")} covers the types and causes.</p>`) + prose("<ul>" + [["D0", "Abnormally dry", "slower pasture and crop growth"], ["D1", "Moderate drought", "some damage to crops and pasture, low ponds and wells"], ["D2", "Severe drought", "crop or pasture losses are likely"], ["D3", "Extreme drought", "major crop and pasture losses"], ["D4", "Exceptional drought", "widespread losses and water emergencies"]].map(([c, t, e], i) => `<li><i class="wd d${i}"></i><b>${c} ${t}:</b> ${e}</li>`).join("") + "</ul>")],
     ["faq", "Questions", faq(qs)],
-    ["related", `More on ${N} weather and prices`, relList([[`${RAIN}${s.slug}/`, `${N} rainfall totals`], [DROUGHT, "Drought monitor for all 50 states"], ...(hasHay(s) ? [[`/hay-prices/${s.slug}/`, `${N} hay prices`]] : [["/hay-prices/", "Hay prices by state"]]), ["/cattle-prices/", "Cattle prices by state"]])],
+    ["related", `More on ${N} weather and prices`, relList([[`${RAIN}${s.slug}/`, `${N} rainfall totals`], [DROUGHT, "Drought monitor for all 50 states"], soilLink(s), ...(hasHay(s) ? [[`/hay-prices/${s.slug}/`, `${N} hay prices`]] : [["/hay-prices/", "Hay prices by state"]]), ["/cattle-prices/", "Cattle prices by state"]])],
     ["sources", "Sources and method", prose(`<p>${CREDIT} BarnTicker is not part of the Drought Monitor. We take the weekly state and county figures, draw the map and work out the comparisons.</p><p>Climate background: ${out(climate(s), `NOAA State Climate Summary for ${N}`)}. History covers maps through ${DY(H.to)}. Disaster programs that use these maps set their own rules, so check with your USDA Service Center before you rely on a level.</p>`)],
   ];
   const cr = [["Home", "/"], ["Drought monitor", DROUGHT], [N, path]];
@@ -283,10 +286,10 @@ ${H.d4[0] > 0 ? `<li>Exceptional drought (D4), the worst level, reached its wide
 }
 // States that have their own hay price page on this site.
 const HAY = new Set(["AL", "AZ", "CA", "CO", "IA", "ID", "KS", "MO", "MT", "NE", "NM", "NV", "OK", "OR", "SD", "TN", "TX", "UT", "WA", "WY"]);
-const hasHay = (s) => HAY.has(s.c);
+export const hasHay = (s) => HAY.has(s.c);
 
-function usMap(id, title, desc, geo, base, cls, tip, legend, note) {
-  const shapes = CODES.map((c) => `<a href="${base}${ST[c].slug}/" aria-label="${ST[c].name}"><path class="${cls(c)}" d="${geo.us[c]}"><title>${ST[c].name}: ${tip(c)}</title></path></a>`).join("");
+export function usMap(id, title, desc, geo, base, cls, tip, legend, note, linked = () => true) {
+  const shapes = CODES.map((c) => { const p = `<path class="${cls(c)}" d="${geo.us[c]}"><title>${ST[c].name}: ${tip(c)}</title></path>`; return linked(c) ? `<a href="${base}${ST[c].slug}/" aria-label="${ST[c].name}">${p}</a>` : p; }).join("");
   return mapFig(id, title, desc, 600, 380, shapes, legend, note);
 }
 
@@ -316,7 +319,7 @@ export function renderDroughtHub({ usdm, geo, strip }) {
     ["trend", "U.S. drought over the past year", lineChart("uc", "Lower 48 land in drought, % of area", chart.map((r) => D(r[0])), [["In drought (D1+)", chart.map((r) => Lv(r, 1))], ["Extreme or worse (D3+)", chart.map((r) => Lv(r, 3))]], { prefix: "", dec: 1, range: [0, 100], note: "Weekly maps, lower 48 states." })],
     ["read", "How to read the drought map", prose(`<p>There are five colors. D0 means abnormally dry and is a warning. D1 to D4 are drought, from moderate to exceptional. A state can show several levels at once, so the most useful number is the share of land at each level. Read ${link("/learn/soil-weather/what-is-a-drought/", "what a drought is")} for the types of drought and how they start.</p><p>For farms, the map is more than background. USDA uses it to decide which counties qualify for the ${out("https://www.fsa.usda.gov/resources/disaster-recovery/livestock-forage-disaster-program-lfp", "Livestock Forage Disaster Program")}, which pays part of the cost of lost grazing. It also explains a good deal of what happens to ${link("/hay-prices/", "hay prices")} and to the number of cows at ${link("/livestock-auctions/", "sale barns")}.</p>`)],
     ["faq", "Questions", faq(qs)],
-    ["related", "Rain, soil and price pages", relList([[RAIN, "Rainfall totals by state"], ["/learn/soil-weather/average-rainfall-by-state/", "Average rainfall by state"], ["/hay-prices/", "Hay prices by state"], ["/cattle-prices/", "Cattle prices by state"]])],
+    ["related", "Rain, soil and price pages", relList([[RAIN, "Rainfall totals by state"], [SOIL, "Soil temperature map"], ["/learn/soil-weather/average-rainfall-by-state/", "Average rainfall by state"], ["/hay-prices/", "Hay prices by state"], ["/cattle-prices/", "Cattle prices by state"]])],
     ["sources", "Sources and method", prose(`<p>${CREDIT} BarnTicker is not part of the Drought Monitor. Figures are the weekly percent-of-area statistics for each state.</p>`)],
   ];
   const cr = [["Home", "/"], ["Drought monitor", path]];
@@ -329,12 +332,12 @@ export function renderDroughtHub({ usdm, geo, strip }) {
 
 // ---------- rain ----------
 
-const cell = (v) => (v == null ? "–" : v === 0.001 ? "T" : v.toFixed(2));
-const diff = (v, n) => { if (v == null || n == null) return "–"; const x = v - n; return [`${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`, "chg"]; };
+export const cell = (v) => (v == null ? "–" : v === 0.001 ? "T" : v.toFixed(2));
+export const diff = (v, n) => { if (v == null || n == null) return "–"; const x = v - n; return [`${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`, "chg"]; };
 const ratio = (x) => (x && x[4] != null && x[5] > 0 ? (x[4] / x[5]) * 100 : null);
 const rband = (r) => (r == null ? "rx" : r < 70 ? "r0" : r < 90 ? "r1" : r < 110 ? "r2" : r < 130 ? "r3" : "r4");
 const RKEY = [["r0", "Under 70%"], ["r1", "70 to 90%"], ["r2", "90 to 110%"], ["r3", "110 to 130%"], ["r4", "130% or more"], ["rx", "No total"]];
-const sum = (a) => a.reduce((x, y) => x + y, 0);
+export const sum = (a) => a.reduce((x, y) => x + y, 0);
 
 export function renderRain(s, { rain, stations, geo, usdm, strip }) {
   const path = `${RAIN}${s.slug}/`, N = s.name, d = rain.d, g = geo.states[s.c], kw = kwFor(path, `${N.toLowerCase()} rainfall totals`);
@@ -375,9 +378,10 @@ export function renderRain(s, { rain, stations, geo, usdm, strip }) {
       + tbl(["STATION", ...MON.map((m) => m.toUpperCase()), "YEAR"], A.map((x) => [esc(x.name), ...x.norm.map((v) => v.toFixed(1)), `<b>${x.ann.toFixed(1)}</b>`]), { foot: "1991 to 2020 averages in inches, NOAA U.S. Climate Normals." })],
     ["climate", `Where and when it rains in ${N}`, prose(`<p>${esc(note.r)}</p><p>State averages hide a lot. A thunderstorm can leave an inch on one farm and nothing two miles away, so the only total that counts for a field is the one from a gauge in it. We explain ${link("/learn/soil-weather/how-to-measure-rainfall/", "how to measure rainfall")} and how ${N} compares with other states in ${link("/learn/soil-weather/average-rainfall-by-state/", "average rainfall by state")}.</p>`)],
     ["records", "Heaviest one-day rain on record", recs.length ? tbl(["STATION", "MOST IN ONE DAY", "DATE", "WETTEST YEAR", "DRIEST YEAR", "DATA SINCE"], recs.map((x) => [esc(x.name), `${x.rec[0].toFixed(2)} in`, DY(x.rec[1]), x.ext ? `${x.ext[0][0]} (${x.ext[0][1].toFixed(1)})` : "–", x.ext ? `${x.ext[1][0]} (${x.ext[1][1].toFixed(1)})` : "–", String(x.since)]), { foot: "Station records through December 25, 2026, in inches. Stations that opened after 1995 are left out. Some records join more than one site in the same town." }) : ""],
+    ...(CITIES[s.c] ? [["cities", `Rainfall totals by city in ${N}`, relList(CITIES[s.c].map(([z, t]) => [`${path}${z}/`, `${t} rainfall totals`])), "Daily totals from more stations around each city, with records."]] : []),
     ["near", "Rain in neighboring states", nb.length ? tbl(["STATE", "7 DAYS, TYPICAL", "7 DAYS, MOST", `${y} VS NORMAL`], nb, { foot: "Typical is the middle station in each state. Inches, and percent of normal since January 1." }) : ""],
     ["faq", "Questions", faq(qs)],
-    ["related", `More on ${N} weather and prices`, relList([[`${DROUGHT}${s.slug}/`, `${N} drought monitor`, dr ? `${pc(Lv(dr, 1)).replace("under ", "&lt;")} in drought` : ""], [RAIN, "Rainfall totals for all 50 states"], ["/learn/soil-weather/how-to-measure-soil-moisture/", "How to measure soil moisture"], ...(hasHay(s) ? [[`/hay-prices/${s.slug}/`, `${N} hay prices`]] : [["/hay-prices/", "Hay prices by state"]])])],
+    ["related", `More on ${N} weather and prices`, relList([[`${DROUGHT}${s.slug}/`, `${N} drought monitor`, dr ? `${pc(Lv(dr, 1)).replace("under ", "&lt;")} in drought` : ""], [RAIN, "Rainfall totals for all 50 states"], soilLink(s), ["/learn/soil-weather/how-to-measure-soil-moisture/", "How to measure soil moisture"], ...(hasHay(s) ? [[`/hay-prices/${s.slug}/`, `${N} hay prices`]] : [["/hay-prices/", "Hay prices by state"]])])],
     ["sources", "Sources and method", prose(`<p>Daily totals, normals and records come from National Weather Service and cooperative stations through the ${out("https://www.rcc-acis.org/", "Applied Climate Information System")} of NOAA's Regional Climate Centers. Recent values are preliminary and can be corrected. We use ${S.length} stations spread over ${N} and leave out a total when too many days are missing.</p><p>Climate background: ${out(climate(s), `NOAA State Climate Summary for ${N}`)}.</p>`)],
   ];
   const cr = [["Home", "/"], ["Rainfall totals", RAIN], [N, path]];
@@ -406,11 +410,12 @@ export function renderRainHub({ rain, stations, geo, strip }) {
   const blocks = [
     ["map", `${y} rainfall compared with normal`, usMap("urm", `Rain since January 1 as a share of normal, through ${DY(d)}`, `${wetter} states are at 110% of normal or more, ${drier} at 90% or less.`, geo, path, (c) => rband(R[c]), (c) => (R[c] == null ? "no total" : `${Math.round(R[c])}% of normal`), RKEY.slice(0, 5), "The middle station of each state, compared with its 1991 to 2020 normal. Tap a state for its stations.")],
     ["states", "Rainfall totals by state", tbl(["STATE", "7 DAYS, TYPICAL", "7 DAYS, MOST", "WHERE", `${y} VS NORMAL`], S.map((x) => [lnk(x), x.wm == null ? "–" : cell(x.wm), x.w ? cell(x.w.v[1]) : "–", x.w && x.w.v[1] > 0 ? esc(x.w.n) : "–", x.r == null ? "–" : `${Math.round(x.r)}%`]), { foot: `Inches through ${DY(d)}. Typical is the middle station.` }), "Each state page lists every station for 24 hours, 7 days, 30 days, the month and the year."],
+    ["cities", "Rainfall totals by city", relList(CODES.filter((c) => CITIES[c]).flatMap((c) => CITIES[c].map(([z, t]) => [`${path}${ST[c].slug}/${z}/`, `${t}, ${c}`]))), "Each city page has the last 24 hours, 30 days of daily rain, normals and records."],
     ["day", `Most rain on ${D(d)}`, tbl(["STATE", "INCHES", "STATION"], dayTop.filter((x) => x.day.v[0] >= 0.01).map((x) => [lnk(x), cell(x.day.v[0]), esc(x.day.n)]), { cls: "minw" }), "The top station in each of the ten wettest states."],
     ["now", "How the year is going", prose(`<p>${wetter} states are running at least 10% wetter than normal in ${y} and ${drier} at least 10% drier. The highest 7-day total is ${inch(wkTop[0].w.v[1])} at ${esc(wkTop[0].w.n)}, ${wkTop[0].s.name}.</p><p>Rain against normal is only half of the picture for a farm. Timing, heat and what was already in the soil decide whether a crop feels it. The ${link(DROUGHT, "drought monitor by state")} puts those together each week. For long-term numbers, see ${link("/learn/soil-weather/average-rainfall-by-state/", "average rainfall by state")}.</p>`)],
     ["read", "How to read the totals", prose(`<p>A day's total runs from midnight to midnight and shows up here the next morning. One inch of rain on one acre is about 27,154 gallons of water, a figure the ${out("https://www.usgs.gov/special-topics/water-science-school/science/rain-and-precipitation", "U.S. Geological Survey")} also uses. An inch in a slow soaker does more for a field than an inch in twenty minutes, because fast rain runs off.</p><p>If you want your own numbers, our guide shows ${link("/learn/soil-weather/how-to-measure-rainfall/", "how to measure rainfall")} with a simple gauge.</p>`)],
     ["faq", "Questions", faq(qs)],
-    ["related", "Drought, soil and price pages", relList([[DROUGHT, "US drought monitor map by state"], ["/learn/soil-weather/soil-temperature-for-planting/", "Soil temperature for planting"], ["/hay-prices/", "Hay prices by state"], ["/grain-prices/", "Grain prices by state"]])],
+    ["related", "Drought, soil and price pages", relList([[DROUGHT, "US drought monitor map by state"], [SOIL, "Soil temperature map"], ["/learn/soil-weather/soil-temperature-for-planting/", "Soil temperature for planting"], ["/hay-prices/", "Hay prices by state"], ["/grain-prices/", "Grain prices by state"]])],
     ["sources", "Sources and method", prose(`<p>Daily totals and 1991 to 2020 normals from National Weather Service and cooperative stations, through the ${out("https://www.rcc-acis.org/", "Applied Climate Information System")} of NOAA's Regional Climate Centers. We track ${n0(n)} stations in all 50 states. Recent values are preliminary.</p>`)],
   ];
   const cr = [["Home", "/"], ["Rainfall totals", path]];

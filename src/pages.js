@@ -34,11 +34,21 @@ const HUBS = {
   "/livestock-auctions/oklahoma/": "hub_astate",
   "/livestock-auctions/missouri/": "hub_astate",
   "/livestock-auctions/iowa/": "hub_astate",
+  "/livestock-auctions/tennessee/": "hub_astate",
+  "/livestock-auctions/kentucky/": "hub_astate",
+  "/livestock-auctions/georgia/": "hub_astate",
+  "/livestock-auctions/mississippi/": "hub_astate",
+  "/livestock-auctions/north-carolina/": "hub_astate",
+  "/livestock-auctions/virginia/": "hub_astate",
+  "/livestock-auctions/florida/": "hub_astate",
+  "/livestock-auctions/south-dakota/": "hub_astate",
+  "/livestock-auctions/nebraska/": "hub_astate",
+  "/livestock-auctions/colorado/": "hub_astate",
   ...GRAIN_HUBS,
   ...SG_HUBS,
 };
 // State livestock auction pages (slug -> state code).
-const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC", oklahoma: "OK", missouri: "MO", iowa: "IA" };
+const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC", oklahoma: "OK", missouri: "MO", iowa: "IA", tennessee: "TN", kentucky: "KY", georgia: "GA", mississippi: "MS", "north-carolina": "NC", virginia: "VA", florida: "FL", "south-dakota": "SD", nebraska: "NE", colorado: "CO" };
 const SITEMAP = "/image-sitemap.xml";
 const PAGE_SITEMAP = "/sitemap.xml";
 const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices", hub_states: "cattle and hay prices by state", hub_near: "livestock auction near me", hub_astate: "livestock auctions" };
@@ -233,7 +243,7 @@ export async function renderPages(env, changed) {
     `INSERT OR IGNORE INTO pages (path, dirty)
      SELECT DISTINCT s.page, 1 FROM sources s WHERE s.active = 1 AND s.last_report_date IS NOT NULL`
   ).run();
-  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 AND COALESCE(kind, '') NOT IN ('drought','hub_drought','rain','hub_rain') LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
+  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 AND COALESCE(kind, '') NOT IN ('drought','hub_drought','rain','hub_rain','rain_city','soil','hub_soil') LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
   const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP && !isWeather(p));
   const done = [];
   for (const path of leaf) {
@@ -649,13 +659,13 @@ async function renderBarn(env, path, sources, strip) {
   const pts = main.ss.map((x) => ({ d: x.date, v: benchVal(bench, x.rows) })).filter((x) => x.v != null);
   const bNow = pts.at(-1), bPrev = pts.at(-2);
   const sd = saleDays(main.ss.map((x) => x.date)); if (sd) sd.dates0 = main.ss[0].date;
-  const yrPct = pct(latest.receipts, latest.yr);
+  const yrPct = pct(lastSale.receipts, lastSale.yr);
 
   const factsHtml = facts([
     ["LAST SALE", fmtD(lastDate), `${dow(lastDate)}${lastSale.receipts ? " · " + n0(lastSale.receipts) + " head" : ""}`, false],
     bench && bNow ? [bench.short, "$" + n2(bNow.v), bPrev ? `${chg(bNow.v - bPrev.v)[0]} on the last sale` : "per cwt", true] : null,
-    latest.wk ? ["VS LAST SALE", (latest.receipts - latest.wk >= 0 ? "+" : "−") + n0(Math.abs(latest.receipts - latest.wk)), `head, ${n0(latest.wk)} last time`, false] : null,
-    yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", `head sold, ${n0(latest.yr)} a year ago`, false] : sd && sd.next ? ["NEXT SALE", fmtD(sd.next), `${sd.day.slice(0, 3)} · expected`, false] : null,
+    lastSale.wk ? ["VS LAST SALE", (lastSale.receipts - lastSale.wk >= 0 ? "+" : "−") + n0(Math.abs(lastSale.receipts - lastSale.wk)), `head, ${n0(lastSale.wk)} last time`, false] : null,
+    yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", `head sold, ${n0(lastSale.yr)} a year ago`, false] : sd && sd.next ? ["NEXT SALE", fmtD(sd.next), `${sd.day.slice(0, 3)} · expected`, false] : null,
   ]);
 
   const trend = pts.length >= 3 ? lineChart("ch1", `${bench.label}, weighted average by sale`, pts.map((x) => fmtD(x.d)), [[bench.label, pts.map((x) => +x.v.toFixed(2))]], { note: "Move across the chart to read each sale." }) : "";
@@ -729,7 +739,7 @@ async function renderBarn(env, path, sources, strip) {
   const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, mainEntityOfPage: DOM + path }, faqLd(qs)];
   const barnImgs = imageSet(sg ? "barn_sg" : "barn", path, st, kmid(kw));
   const html = page({
-    title: fit60([`${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} ${sg ? "Sheep & Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} Prices | BarnTicker`, `${kcap(kw)} Prices`]),
+    title: fit60([...(/cattle prices/i.test(kw) ? [`${kcap(kw)} by Weight and Class | BarnTicker`, `${kcap(kw)} by Weight | BarnTicker`] : []), `${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} ${sg ? "Sheep & Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} Prices | BarnTicker`, `${kcap(kw)} Prices`]),
     desc: fit160([`${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`, `${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts and sale days.`, `${ksent(kw)} report from USDA: ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts.`]),
     path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
   });

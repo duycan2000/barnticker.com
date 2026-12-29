@@ -1,0 +1,352 @@
+{
+"CA": [
+[
+"bay-area",
+"Bay Area"
+],
+[
+"fresno",
+"Fresno"
+],
+[
+"los-angeles",
+"Los Angeles"
+],
+[
+"modesto",
+"Modesto"
+],
+[
+"orange-county",
+"Orange County"
+],
+[
+"redding",
+"Redding"
+],
+[
+"riverside",
+"Riverside"
+],
+[
+"sacramento",
+"Sacramento"
+],
+[
+"san-diego",
+"San Diego"
+],
+[
+"san-francisco",
+"San Francisco"
+],
+[
+"san-jose",
+"San Jose"
+],
+[
+"san-luis-obispo",
+"San Luis Obispo"
+],
+[
+"santa-barbara",
+"Santa Barbara"
+],
+[
+"santa-cruz",
+"Santa Cruz"
+],
+[
+"santa-rosa",
+"Santa Rosa"
+],
+[
+"ventura-county",
+"Ventura County"
+]
+],
+"TX": [
+[
+"abilene",
+"Abilene"
+],
+[
+"amarillo",
+"Amarillo"
+],
+[
+"austin",
+"Austin"
+],
+[
+"corpus-christi",
+"Corpus Christi"
+],
+[
+"dallas-fort-worth",
+"Dallas-Fort Worth"
+],
+[
+"houston",
+"Houston"
+],
+[
+"lubbock",
+"Lubbock"
+],
+[
+"san-angelo",
+"San Angelo"
+],
+[
+"san-antonio",
+"San Antonio"
+],
+[
+"waco",
+"Waco"
+],
+[
+"wichita-falls",
+"Wichita Falls"
+]
+],
+"IL": [
+[
+"chicago",
+"Chicago"
+]
+],
+"AZ": [
+[
+"phoenix",
+"Phoenix"
+],
+[
+"tucson",
+"Tucson"
+]
+],
+"IA": [
+[
+"ames",
+"Ames"
+],
+[
+"cedar-rapids",
+"Cedar Rapids"
+],
+[
+"davenport",
+"Davenport"
+],
+[
+"des-moines",
+"Des Moines"
+],
+[
+"waterloo",
+"Waterloo"
+]
+],
+"WI": [
+[
+"madison",
+"Madison"
+],
+[
+"milwaukee",
+"Milwaukee"
+]
+],
+"WA": [
+[
+"seattle",
+"Seattle"
+]
+],
+"OR": [
+[
+"eugene",
+"Eugene"
+],
+[
+"portland",
+"Portland"
+]
+],
+"KS": [
+[
+"olathe",
+"Olathe"
+],
+[
+"salina",
+"Salina"
+],
+[
+"topeka",
+"Topeka"
+],
+[
+"wichita",
+"Wichita"
+]
+],
+"NE": [
+[
+"grand-island",
+"Grand Island"
+],
+[
+"lincoln",
+"Lincoln"
+],
+[
+"omaha",
+"Omaha"
+]
+],
+"SD": [
+[
+"sioux-falls",
+"Sioux Falls"
+]
+],
+"ND": [
+[
+"bismarck",
+"Bismarck"
+],
+[
+"fargo",
+"Fargo"
+]
+],
+"MN": [
+[
+"minneapolis",
+"Minneapolis"
+]
+],
+"OK": [
+[
+"oklahoma-city",
+"Oklahoma City"
+],
+[
+"tulsa",
+"Tulsa"
+]
+],
+"MO": [
+[
+"kansas-city",
+"Kansas City"
+],
+[
+"st-louis",
+"St. Louis"
+]
+],
+"NC": [
+[
+"charlotte",
+"Charlotte"
+],
+[
+"greensboro",
+"Greensboro"
+],
+[
+"raleigh",
+"Raleigh"
+]
+],
+"PA": [
+[
+"philadelphia",
+"Philadelphia"
+]
+],
+"NY": [
+[
+"new-york-city",
+"New York City"
+]
+],
+"TN": [
+[
+"knoxville",
+"Knoxville"
+],
+[
+"nashville",
+"Nashville"
+]
+],
+"NV": [
+[
+"las-vegas",
+"Las Vegas"
+]
+],
+"FL": [
+[
+"sarasota",
+"Sarasota"
+],
+[
+"tampa",
+"Tampa"
+]
+],
+"OH": [
+[
+"cincinnati",
+"Cincinnati"
+],
+[
+"columbus",
+"Columbus"
+],
+[
+"dayton",
+"Dayton"
+]
+],
+"GA": [
+[
+"atlanta",
+"Atlanta"
+]
+],
+"CO": [
+[
+"denver",
+"Denver"
+],
+[
+"fort-collins",
+"Fort Collins"
+]
+],
+"IN": [
+[
+"indianapolis",
+"Indianapolis"
+]
+],
+"VA": [
+[
+"richmond",
+"Richmond"
+]
+],
+"MA": [
+[
+"boston",
+"Boston"
+]
+]
+}

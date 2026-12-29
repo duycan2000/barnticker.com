@@ -7,6 +7,8 @@
 
 import { renderPages, servePage, stripInfo } from "./pages.js";
 import { runWeather } from "./weather.js";
+import { runCities } from "./raincity.js";
+import { runSoil } from "./soil.js";
 
 const API = "https://marsapi.ams.usda.gov/services/v1.2";
 const CATALOG_MAX_AGE_DAYS = 7;   // refresh the report list weekly
@@ -45,6 +47,10 @@ async function run(env, cron) {
   try {
     const w = await runWeather(env, await stripInfo(env));
     if (w) await note(env, cron, "weather: " + w);
+    const c = await runCities(env, await stripInfo(env));
+    if (c) await note(env, cron, "weather: " + c);
+    const s = await runSoil(env, await stripInfo(env));
+    if (s) await note(env, cron, "weather: " + s);
   } catch (e) {
     await note(env, cron, "weather error: " + (e && e.message));
   }
@@ -93,6 +99,8 @@ async function refreshCatalog(env) {
 // passed AND its next report could be out (gap_days after the last report
 // date: 5 for weekly sales, 10 for weekly state summaries, 12 for biweekly
 // direct hay, 1 for daily grain bids, which go first because they age fastest).
+// Barns on or just after their usual sale weekday go before other barns, so a
+// long holiday gap at many barns does not hold up fresh reports.
 // A weekly safety refetch catches USDA corrections. So most
 // runs call USDA only for the few markets that just held a sale.
 async function fetchDueSources(env) {
@@ -103,7 +111,9 @@ async function fetchDueSources(env) {
        OR ((julianday('now') - julianday(last_fetch)) * 24 >= min_hours
            AND (last_report_date IS NULL OR date('now') >= date(last_report_date, '+' || gap_days || ' days')))
        OR (julianday('now') - julianday(last_fetch)) >= 7)
-     ORDER BY last_fetch IS NOT NULL, kind != 'state_grain', last_fetch LIMIT ?`
+     ORDER BY last_fetch IS NOT NULL, kind != 'state_grain',
+       (kind = 'barn' AND CAST(julianday(date('now')) - julianday(COALESCE(last_report_date, date('now'))) AS INTEGER) % 7 > 1),
+       last_fetch LIMIT ?`
   ).bind(MAX_SOURCES_PER_RUN).all();
   if (!results.length) return { note: "", changed: new Set() };
   const end = new Date();

@@ -127,6 +127,12 @@
  if(cc){const f=()=>{const t=['k-fe','k-se','k-pe','k-ot','k-la'].reduce((n,id)=>n+num(id,0),0),y=num('k-yi',0),p=num('k-pr',0),d=Math.round(y*p-t);
    $('k-tc').textContent='$'+int(t);$('k-re').textContent='$'+int(y*p);$('k-bp').textContent=y>0?'$'+(t/y).toFixed(2)+'/bu':'–';$('k-by').textContent=p>0?int(t/p)+' bu':'–';$('k-out').textContent=(d<0?'-$':'$')+int(Math.abs(d));};
   cc.addEventListener('input',f);noSubmit(cc);f();}
+ /* soil temperature by ZIP code */
+ const sz=$('soilzip');
+ if(sz){const st=JSON.parse($('soilst').textContent),box=$('z-out'),z=$('z-zip'),say=(a,b)=>{box.replaceChildren();a.forEach((r,i)=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=r[0];d.textContent=r[1];if(b&&!i){t.className='tot';d.className='tot';}box.append(t,d);});},cache={},r=Math.PI/180;
+  const go=()=>{const v=z.value.trim();if(!/^\d{5}$/.test(v))return;const k=v[0];(cache[k]=cache[k]||fetch('/data/zip/'+k+'.json').then(x=>x.json())).then(m=>{if(z.value.trim()!==v)return;const p=m[v];if(!p)return say([['We do not have that ZIP code. Try one next to it','–']]);
+   say(st.map(s=>{const h=Math.sin((s[2]-p[0])*r/2)**2+Math.cos(p[0]*r)*Math.cos(s[2]*r)*Math.sin((s[3]-p[1])*r/2)**2;return[s,7918*Math.asin(Math.sqrt(h))];}).sort((a,b)=>a[1]-b[1]).slice(0,3).map(([s,q])=>[s[0]+', '+s[1]+' ('+Math.round(q)+' mi)',s[4]+'°F']),1);}).catch(()=>{delete cache[k];say([['Could not load the ZIP list. Please try again','–']]);});};
+  z.addEventListener('input',go);sz.addEventListener('submit',e=>{e.preventDefault();go();});go();}
  /* demo forms */
  $$('form[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Template only: nothing was sent.';}));
 })();

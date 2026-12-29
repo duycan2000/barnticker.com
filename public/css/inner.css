@@ -76,7 +76,7 @@
 
 /* report narrative */
 .narr{margin:0;padding:18px 20px;border-left:3px solid var(--hot);background:var(--panel);border-radius:0 6px 6px 0}
-.narr p{margin:0 0 10px;font-size:17px;line-height:1.6;color:var(--ink)}
+.narr p{margin:0 0 10px;font-size:17px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
 .narr p:last-of-type{margin-bottom:0}
 .narr footer{margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--mute)}
 .mix{display:flex;height:34px;border-radius:4px;overflow:hidden;margin:16px 0 8px}
@@ -343,6 +343,13 @@ div.tbl.fit>table{min-width:100%}
 .wmap .r3{fill:#7fb7c4;background:#7fb7c4}
 .wmap .r4{fill:#1f6f8b;background:#1f6f8b}
 .wmap .rx{fill:var(--panel);background:var(--panel)}
+.wmap .t0{fill:#b9d0ea;background:#b9d0ea}
+.wmap .t1{fill:#cfe4e4;background:#cfe4e4}
+.wmap .t2{fill:#e3ecc0;background:#e3ecc0}
+.wmap .t3{fill:#f6dc8c;background:#f6dc8c}
+.wmap .t4{fill:#f1b364;background:#f1b364}
+.wmap .t5{fill:#e08a58;background:#e08a58}
+.wmap .tdot text{fill:#1c1a14;font-weight:700;font-family:inherit;pointer-events:none}
 .wkey{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 10px;padding:0;font-size:14px;color:var(--soft)}
 .wkey li{display:flex;align-items:center;gap:7px}
 .wkey i,.wd{display:inline-block;width:14px;height:14px;border:1px solid var(--line2);border-radius:3px;flex:none}

@@ -76,7 +76,7 @@
 
 /* report narrative */
 .narr{margin:0;padding:18px 20px;border-left:3px solid var(--hot);background:var(--panel);border-radius:0 6px 6px 0}
-.narr p{margin:0 0 10px;font-size:17px;line-height:1.6;color:var(--ink)}
+.narr p{margin:0 0 10px;font-size:17px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
 .narr p:last-of-type{margin-bottom:0}
 .narr footer{margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--mute)}
 .mix{display:flex;height:34px;border-radius:4px;overflow:hidden;margin:16px 0 8px}

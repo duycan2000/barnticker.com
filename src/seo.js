@@ -3,7 +3,7 @@
 import KW from "./content/keywords.json";
 import { esc } from "./html.js";
 
-const UP = new Set(["ky", "il", "ia", "sd", "mn", "ne", "tx", "ok", "mo", "usda", "ams", "okc"]);
+const UP = new Set(["ky", "il", "ia", "sd", "mn", "ne", "tx", "ok", "mo", "usda", "ams", "okc", "ga", "nc"]);
 const SMALL = new Set(["in", "of", "and", "a", "the", "per", "for"]);
 
 // State names keep their capitals in running text.

@@ -8,6 +8,7 @@
 import { renderPages, servePage, stripInfo } from "./pages.js";
 import { runWeather } from "./weather.js";
 import { runCities } from "./raincity.js";
+import { runSoil } from "./soil.js";
 
 const API = "https://marsapi.ams.usda.gov/services/v1.2";
 const CATALOG_MAX_AGE_DAYS = 7;   // refresh the report list weekly
@@ -48,6 +49,8 @@ async function run(env, cron) {
     if (w) await note(env, cron, "weather: " + w);
     const c = await runCities(env, await stripInfo(env));
     if (c) await note(env, cron, "weather: " + c);
+    const s = await runSoil(env, await stripInfo(env));
+    if (s) await note(env, cron, "weather: " + s);
   } catch (e) {
     await note(env, cron, "weather error: " + (e && e.message));
   }

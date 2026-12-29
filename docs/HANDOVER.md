@@ -532,6 +532,14 @@ INSERT INTO sources (slug_id, page, label, kind, active, min_hours, gap_days) VA
 ON CONFLICT(slug_id) DO NOTHING;
 ```
 
+### 8.17 Nhiệt độ đất (29/12/2026, cùng PR với đợt 8)
+
+- `/soil-temperature/` (bản đồ 50 bang, tra theo ZIP) và 16 trang bang: Iowa, Minnesota, Ohio, Kansas, Nebraska, Georgia, Oklahoma, Michigan, Illinois, North Carolina, Missouri, Indiana, Wisconsin, North Dakota, South Dakota, Texas. Mã ở `src/soil.js`, gọi trong `run()` sau `runCities`. Loại trang `soil` và `hub_soil`.
+- Nguồn, không cần API key: USDA SCAN (AWDB REST), NOAA USCRN (tệp ngày), mạng của Iowa State qua Iowa Environmental Mesonet. Mỗi lượt 12 yêu cầu, chạy ở lượt 14:20 và 22:20 UTC (lượt sau để lấy trạm báo muộn). Một dòng `reports` với `slug_id` là `soil`. **Không cần SQL sau khi merge.** Một nguồn hỏng thì hai nguồn kia vẫn chạy; dưới 150 trạm thì giữ trang cũ.
+- `public/data/soil-stations.json`: trạm, mức trung bình theo tuần, ngày đạt 50°F và 60°F, tính từ số liệu 2011 đến 27/12/2026. Nên làm lại mỗi tháng 1. `public/data/zip/{số đầu}.json`: tọa độ ZIP của Census 2024.
+- Chữ riêng từng bang: `src/content/places/soil-states.json`. New Jersey nhiều người tìm nhưng không có trạm nào trong ba mạng này nên không làm trang.
+- SCAN ghi số đọc cuối ngày, hai mạng kia ghi trung bình ngày; trang có nói rõ.
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

@@ -68,6 +68,7 @@ const TOPICS = {
 // Weather pages: every state gets three of these, one from each list.
 const WEATHER = {
   drought: [["drought-cracked-soil", "dry-creek-bed-kansas"], ["dry-stock-pond-ranch", "drought-stressed-corn"], ["drought-stressed-corn", "dry-stock-pond-ranch", "drought-cracked-soil", "dry-creek-bed-kansas"]],
+  soil: [["soil-thermometer-dial", "soil-temperature-probe"], ["soil-clods-in-hand", "soil-in-hands", "soil-profile-pit"], ["corn-planter-in-field", "soybean-planter-no-till", "corn-belt-contour-rows", "corn-field-fertilizer"]],
   rain: [["rancher-rain-gauge", "tipping-bucket-rain-gauge", "rain-over-kansas-highway"], ["rain-clouds-over-grassland", "supercell-storm-kansas", "rain-over-kansas-highway"], ["cow-rain-puddles-montana", "corn-plant-flooded-river", "home-rain-gauge"]],
 };
 

@@ -419,5 +419,22 @@
   "/livestock-auctions/florida/": "florida livestock auctions",
   "/livestock-auctions/south-dakota/": "south dakota livestock auctions",
   "/livestock-auctions/nebraska/": "nebraska livestock auctions",
-  "/livestock-auctions/colorado/": "colorado livestock auctions"
+  "/livestock-auctions/colorado/": "colorado livestock auctions",
+  "/soil-temperature/": "soil temperature map",
+  "/soil-temperature/iowa/": "iowa soil temperature",
+  "/soil-temperature/minnesota/": "minnesota soil temperature",
+  "/soil-temperature/ohio/": "ohio soil temperature",
+  "/soil-temperature/kansas/": "kansas soil temperature",
+  "/soil-temperature/nebraska/": "nebraska soil temperature",
+  "/soil-temperature/georgia/": "georgia soil temperature",
+  "/soil-temperature/oklahoma/": "oklahoma soil temperature",
+  "/soil-temperature/michigan/": "michigan soil temperature",
+  "/soil-temperature/illinois/": "illinois soil temperature",
+  "/soil-temperature/north-carolina/": "north carolina soil temperature",
+  "/soil-temperature/missouri/": "missouri soil temperature",
+  "/soil-temperature/indiana/": "indiana soil temperature",
+  "/soil-temperature/wisconsin/": "wisconsin soil temperature",
+  "/soil-temperature/north-dakota/": "north dakota soil temperature",
+  "/soil-temperature/south-dakota/": "south dakota soil temperature",
+  "/soil-temperature/texas/": "texas soil temperature"
 }

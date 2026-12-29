@@ -343,6 +343,13 @@ div.tbl.fit>table{min-width:100%}
 .wmap .r3{fill:#7fb7c4;background:#7fb7c4}
 .wmap .r4{fill:#1f6f8b;background:#1f6f8b}
 .wmap .rx{fill:var(--panel);background:var(--panel)}
+.wmap .t0{fill:#b9d0ea;background:#b9d0ea}
+.wmap .t1{fill:#cfe4e4;background:#cfe4e4}
+.wmap .t2{fill:#e3ecc0;background:#e3ecc0}
+.wmap .t3{fill:#f6dc8c;background:#f6dc8c}
+.wmap .t4{fill:#f1b364;background:#f1b364}
+.wmap .t5{fill:#e08a58;background:#e08a58}
+.wmap .tdot text{fill:#1c1a14;font-weight:700;font-family:inherit;pointer-events:none}
 .wkey{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 10px;padding:0;font-size:14px;color:var(--soft)}
 .wkey li{display:flex;align-items:center;gap:7px}
 .wkey i,.wd{display:inline-block;width:14px;height:14px;border:1px solid var(--line2);border-radius:3px;flex:none}

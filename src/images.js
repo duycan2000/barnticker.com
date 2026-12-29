@@ -34,6 +34,7 @@ function fromPool(topic, seed, st, taken) {
 
 const FIXED = {
   home: ["cattle-auction-sale-ring", "usda-market-news-reporter", "round-hay-bales-for-sale"],
+  video: ["rancher-moving-cattle", "feeder-cattle-in-pen", "beef-cattle-feedlot"],
   hub_auctions: ["cattle-auction-sale-ring", "sale-barn-cattle-pens", "cattle-auction-bidding"],
   hub_cattle: ["hereford-heifers-pasture", "feeder-cattle-in-pen", "beef-cattle-feedlot"],
   hub_hay: ["baling-round-hay-bales", "small-square-hay-bales", "hay-field-round-bales"],

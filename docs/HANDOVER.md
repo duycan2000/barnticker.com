@@ -446,6 +446,92 @@ Code: `src/weather.js` (lấy số liệu và dựng trang), gọi từ `run()` 
 - Mỗi năm nên làm lại `drought-history.json` và kỷ lục trạm (tháng 1).
 - Lỗi lấy số liệu ghi trong `runs.note` bắt đầu bằng `weather:`; trang cũ vẫn giữ, lượt cron sau thử lại.
 
+### 8.16 Đợt 8: lượng mưa theo thành phố, 53 chợ gia súc, 10 trang chợ theo bang (29/12/2026)
+
+**Lượng mưa 74 thành phố** (`/rainfall-totals/{bang}/{thanh-pho}/`, loại trang `rain_city`, mã ở `src/raincity.js`)
+- Mỗi ngày 3 yêu cầu tới ACIS (RCC), lưu 1 dòng `reports` với slug `acis-city`. Không cần SQL. Mỗi lượt cron dựng tối đa 60 trang nên 74 trang cần 2 lượt.
+- Danh sách trạm, mức bình thường và kỷ lục nằm ở `public/data/rain-cities.json`; làm mới mỗi tháng 1 cùng `drought-history.json`. Liên kết thành phố theo bang ở `src/content/places/rain-cities.json`.
+- CA, OR, WA, NV, AZ có thêm "rain year" tính từ 1/10.
+
+**Chợ gia súc**: 53 trang, nội dung ở `src/content/places/barns-g.json`. Số liệu trong bài lấy từ báo cáo AMS giữa tháng 12/2026 và có ghi ngày; bảng giá tự cập nhật.
+- Bỏ qua có chủ ý: Mobridge SD (báo cáo cuối năm trống), Dublin VA và Weston WV (báo cáo thưa).
+- Bowling Green có ở cả MO và KY, Norwood có ở cả MO và NC nên từ khóa có mã bang.
+
+**Trang chợ theo bang mới**: Tennessee, Kentucky, Georgia, Mississippi, North Carolina, Virginia, Florida, South Dakota, Nebraska, Colorado.
+
+**Cron**: chợ vừa tới ngày bán thường lệ được lấy trước (`fetchDueSources` trong `src/index.js`), để kỳ nghỉ dài không làm chậm báo cáo mới. Vẫn 18 nguồn mỗi lượt.
+
+Chưa làm: Superior Livestock (2713). Tên cột vùng và tháng giao trong API chưa biết, cần xem dữ liệu thật rồi mới viết bộ dựng trang.
+
+Chạy một lần trong D1 **sau khi merge**:
+
+```sql
+INSERT INTO sources (slug_id, page, label, kind, active, min_hours, gap_days) VALUES
+('3484','/livestock-auctions/missouri/jackson/','Jackson cattle','barn',1,4,5),
+('1803','/livestock-auctions/missouri/jackson/','Jackson sheep and goats','barn',1,20,20),
+('1819','/livestock-auctions/missouri/kingdom-city/','Kingdom City livestock auction','barn',1,4,5),
+('1237','/livestock-auctions/missouri/unionville/','Unionville livestock auction','barn',1,4,5),
+('1622','/livestock-auctions/missouri/windsor/','Windsor livestock auction','barn',1,4,5),
+('1810','/livestock-auctions/missouri/bowling-green/','Bowling Green livestock auction','barn',1,4,5),
+('1812','/livestock-auctions/missouri/farmington/','Farmington livestock auction','barn',1,4,5),
+('3916','/livestock-auctions/missouri/exeter/','Exeter livestock auction','barn',1,4,5),
+('1814','/livestock-auctions/missouri/cuba/','Cuba livestock auction','barn',1,4,5),
+('1816','/livestock-auctions/missouri/palmyra/','Palmyra feeder and replacement cattle','barn',1,4,5),
+('1789','/livestock-auctions/missouri/palmyra/','Palmyra slaughter cattle','barn',1,4,5),
+('2093','/livestock-auctions/north-carolina/norwood/','Norwood livestock auction','barn',1,4,5),
+('2088','/livestock-auctions/north-carolina/turnersburg/','Turnersburg livestock auction','barn',1,4,5),
+('2095','/livestock-auctions/north-carolina/siler-city/','Siler City Monday sale','barn',1,4,5),
+('2087','/livestock-auctions/north-carolina/siler-city/','Siler City Friday sale','barn',1,4,5),
+('2092','/livestock-auctions/north-carolina/shelby/','Shelby livestock auction','barn',1,4,5),
+('2066','/livestock-auctions/tennessee/knoxville/','Knoxville livestock auction','barn',1,4,5),
+('2060','/livestock-auctions/tennessee/athens/','Athens livestock auction','barn',1,4,5),
+('2062','/livestock-auctions/tennessee/carthage/','Carthage livestock auction','barn',1,4,5),
+('2064','/livestock-auctions/tennessee/dickson/','Dickson livestock auction','barn',1,4,5),
+('2069','/livestock-auctions/tennessee/unionville/','Unionville livestock auction','barn',1,4,5),
+('2026','/livestock-auctions/south-dakota/sioux-falls/','Sioux Falls feeder cattle','barn',1,4,5),
+('2016','/livestock-auctions/south-dakota/sioux-falls/','Sioux Falls slaughter cattle, sheep and goats','barn',1,4,5),
+('2019','/livestock-auctions/south-dakota/st-onge/','St Onge livestock auction','barn',1,20,10),
+('2024','/livestock-auctions/south-dakota/herreid/','Herreid livestock auction','barn',1,4,5),
+('2112','/livestock-auctions/mississippi/meridian/','Meridian livestock auction','barn',1,4,5),
+('2120','/livestock-auctions/mississippi/lucedale/','Lucedale livestock auction','barn',1,4,5),
+('2113','/livestock-auctions/mississippi/hattiesburg/','Hattiesburg livestock auction','barn',1,4,5),
+('2118','/livestock-auctions/mississippi/tylertown/','Tylertown livestock auction','barn',1,4,5),
+('1942','/livestock-auctions/georgia/jackson/','Jackson livestock auction','barn',1,4,5),
+('1949','/livestock-auctions/georgia/carrollton/','Carrollton livestock auction','barn',1,4,5),
+('2059','/livestock-auctions/arkansas/ash-flat/','Ash Flat livestock auction','barn',1,4,5),
+('2175','/livestock-auctions/virginia/winchester/','Winchester graded feeder cattle','barn',1,4,5),
+('3906','/livestock-auctions/virginia/winchester/','Winchester graded slaughter cattle','barn',1,20,14),
+('2184','/livestock-auctions/virginia/lynchburg/','Lynchburg livestock auction','barn',1,4,5),
+('2206','/livestock-auctions/kentucky/guthrie/','Guthrie livestock auction','barn',1,4,5),
+('2198','/livestock-auctions/kentucky/glasgow/','Glasgow livestock auction','barn',1,4,5),
+('2188','/livestock-auctions/kentucky/bowling-green/','Bowling Green livestock auction','barn',1,4,5),
+('2196','/livestock-auctions/kentucky/ledbetter/','Ledbetter livestock auction','barn',1,4,5),
+('2189','/livestock-auctions/kentucky/albany/','Albany livestock auction','barn',1,4,5),
+('2036','/livestock-auctions/utah/cedar-city/','Cedar City livestock auction','barn',1,4,5),
+('2047','/livestock-auctions/illinois/walnut/','Walnut slaughter cattle','barn',1,4,5),
+('2044','/livestock-auctions/illinois/walnut/','Walnut feeder cattle special','barn',1,20,14),
+('1974','/livestock-auctions/new-york/canandaigua/','Canandaigua livestock auction','barn',1,4,5),
+('1980','/livestock-auctions/new-york/canandaigua/','Canandaigua feeder and replacement cattle','barn',1,4,5),
+('2098','/livestock-auctions/north-dakota/napoleon/','Napoleon livestock auction','barn',1,4,5),
+('2099','/livestock-auctions/north-dakota/dickinson/','Dickinson livestock auction','barn',1,4,5),
+('3724','/livestock-auctions/texas/giddings/','Giddings livestock auction','barn',1,4,5),
+('1953','/livestock-auctions/texas/dalhart/','Dalhart livestock auction','barn',1,4,5),
+('1857','/livestock-auctions/nebraska/crawford/','Crawford livestock auction','barn',1,20,10),
+('1858','/livestock-auctions/nebraska/gordon/','Gordon livestock auction','barn',1,20,14),
+('1853','/livestock-auctions/nebraska/ericson/','Ericson livestock auction','barn',1,4,5),
+('1773','/livestock-auctions/montana/miles-city/','Miles City livestock auction','barn',1,4,5),
+('1422','/livestock-auctions/florida/arcadia/','Arcadia Wednesday sale','barn',1,4,5),
+('1609','/livestock-auctions/florida/arcadia/','Arcadia Monday sale','barn',1,4,5),
+('1419','/livestock-auctions/florida/okeechobee/','Okeechobee Tuesday sale','barn',1,4,5),
+('1608','/livestock-auctions/florida/okeechobee/','Okeechobee Monday sale','barn',1,4,5),
+('1826','/livestock-auctions/oklahoma/pawnee/','Pawnee sheep and goats','barn',1,20,10),
+('1832','/livestock-auctions/oklahoma/tulsa/','Tulsa livestock auction','barn',1,4,5),
+('2152','/livestock-auctions/iowa/sigourney/','Sigourney livestock auction','barn',1,20,14),
+('2018','/livestock-auctions/iowa/humeston/','Humeston livestock auction','barn',1,20,14),
+('1900','/livestock-auctions/colorado/sterling/','Sterling livestock auction','barn',1,20,10)
+ON CONFLICT(slug_id) DO NOTHING;
+```
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

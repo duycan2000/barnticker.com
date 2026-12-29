@@ -633,7 +633,7 @@ async function renderBarn(env, path, sources, strip) {
   const main = series[0];
   const latest = main.ss.at(-1);
   const h = latest.raw0;
-  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission"); // USDA spelling slip
+  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission").replace(/\s+-\s+[^-]+,\s*[A-Z]{2}$/, ""); // USDA spelling slip
   const town = h.market_location_city || "";
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;

@@ -75,7 +75,7 @@ const WEATHER = {
 export function pickImages(kind, path, st) {
   if (FIXED[kind]) return FIXED[kind];
   if (kind === "state_grain" && GRAIN_PICK[st]) return GRAIN_PICK[st];
-  const lists = WEATHER[kind.replace("hub_", "")];
+  const lists = WEATHER[kind.replace("hub_", "").replace("_city", "")];
   if (lists) {
     const pick = [];
     lists.forEach((l, i) => { const open = l.filter((x) => IMG[x] && !pick.includes(x)); pick.push(open[hash(path + i) % open.length]); });

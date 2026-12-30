@@ -9,7 +9,7 @@ Full project notes: [`docs/HANDOVER.md`](docs/HANDOVER.md).
 - A cron (`wrangler.jsonc`, 5 runs a day) refreshes the AMS report catalog, fetches reports that are due (max 18 per run, daily grain bids first) into D1, and pre-renders dirty pages into the `pages` table.
 - A page view is one `SELECT html FROM pages WHERE path = ?`, cached at the edge for 30 minutes.
 - Static files in `public/` (CSS, JS, images, logo, `robots.txt`, `404.html`, `_headers`) are served without running the Worker.
-- `/sitemap.xml` (all pages) and `/image-sitemap.xml` are rebuilt from D1 on every run that renders a page.
+- `/sitemap.xml` (all pages) and `/image-sitemap.xml` are rebuilt from D1 on every run that renders a page. So is `/llms.txt`, the page map for AI assistants (`src/ai.js`).
 
 ## Layout
 - `src/pages.js` – page serving, render loop, data page renderers (sale barns, state cattle, state hay, hay auctions), hubs.

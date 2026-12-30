@@ -319,7 +319,7 @@ export async function renderStateGrain(env, path, src, strip) {
   const html = page({
     title: fit60([`${kcap(kw)} Today: Corn, Soybeans, Wheat | BarnTicker`, `${kcap(kw)} Today: Corn & Soybeans | BarnTicker`, `${kcap(kw)} Today: Cash Bids | BarnTicker`, `${kcap(kw)} Today | BarnTicker`]),
     desc: fit160([`${ksent(kw)} today from the USDA cash bid report: ${listText([...new Set(ks.map((k) => (CROPS[crop(k)] || { name: k }).name.toLowerCase()))])} by region, with basis, daily change and the price trend.`, `${ksent(kw)} today from the USDA cash bid report: corn, soybeans and wheat by region, with basis, daily change and trend.`]),
-    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs,
+    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs, modified: latest.date,
   });
   const r4 = (v) => (v == null ? null : +v.toFixed(4));
   const mc = Object.fromEntries(ks.map((k) => { const { prot, ...x } = crops[k]; for (const f of ["avg", "day", "week", "month", "ya", "yad"]) x[f] = r4(x[f]); return [k, x]; }));

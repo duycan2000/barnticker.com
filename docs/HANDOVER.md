@@ -550,6 +550,22 @@ UPDATE pages SET dirty = 1 WHERE path LIKE '/livestock-auctions/tennessee/%';
 ```
 - Số điện thoại, địa chỉ của Superior gõ tay, lấy từ trang của họ tháng 12/2026.
 
+### 8.19 Kiểm SEO, GEO và AEO toàn site (30/12/2026)
+- Kết quả quét 519 trang: 0 link hỏng, Rank Math thấp nhất 88. Trang mỏng nhất là mưa theo thành phố, hạn hán, mưa theo bang và 10 trang chợ theo bang mới.
+- **Link nội bộ**: trang thời tiết nối thẳng tới trang giá cùng bang (`pricePages()`, `stateLinks()` trong `src/weather.js`), trang giá nối về mưa và nhiệt độ đất (`src/related.js`), `/states/` liệt kê trang thời tiết của đủ 50 bang.
+- **Nội dung tự tính từ dữ liệu**: mức trợ cấp hạn hán LFP, mưa mùa trồng, mưa 30 ngày so với bình thường, hạn hán theo quận của từng thành phố, so sánh thành phố, so sánh giá giữa các chợ trong bang (`spreadBlock()`).
+- **Nội dung viết tay có nguồn**: quy định bán bò ở TN, KY, MS, VA, FL, NE, CO, SD, GA, NC (`places/auction-states.json`). Kiểm lại mỗi năm: phí Nebraska 1,40 USD (từ 8/2026), phí Colorado, quy tắc LFP 4 tuần D2 (USDA, 7/2026), bỏ phiếu Georgia (3 năm một lần).
+- **Schema**: mọi trang có `WebPage` với `dateModified`; trang dữ liệu có thêm `Dataset`.
+- **`/llms.txt`**: dựng cùng lúc với sitemap, chỉ gồm trang đang mở. Không có gì bảo đảm các AI đọc file này.
+- **`robots.txt`**: sau khi ra mắt, nêu tên và cho phép các bot AI trong `AI_BOTS` (`src/ai.js`), gồm cả bot huấn luyện. Muốn chặn bot huấn luyện thì tách GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, meta-externalagent, CCBot ra nhóm `Disallow: /`.
+- **IndexNow** (`src/ai.js`): không chạy khi `LAUNCHED = false`. Sau khi ra mắt, gửi toàn bộ trang một lần, sau đó chỉ gửi trang vừa đổi. Key công khai nằm ở `public/`.
+- **Ngày ra mắt**: vào Cloudflare, mục cài đặt lưu lượng bot AI của tên miền, kiểm rằng không chặn bot AI.
+- Chạy một lần sau khi merge (nhóm thời tiết dựng lại ngay, các trang còn lại mất 3 đến 4 lượt cron):
+```sql
+UPDATE pages SET dirty = 1 WHERE path IN ('/drought-monitor/', '/rainfall-totals/', '/soil-temperature/') OR kind = 'rain_city';
+UPDATE pages SET dirty = 1 WHERE kind IN ('barn', 'state_cattle', 'state_hay', 'hay_auction', 'state_grain', 'video');
+```
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

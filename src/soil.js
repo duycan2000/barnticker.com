@@ -5,7 +5,7 @@
 // and map positions live in public/data/soil-stations.json. One `reports` row.
 import { crumbsLd, facts, hero, cols, faq, tbl, esc, n0 } from "./html.js";
 import { kwFor } from "./seo.js";
-import { ST, RAIN, DROUGHT, SOIL, MON, MONTH, at, D, DY, plus, plural, list, fit, med, link, out, sum, prose, relList, shell, mapFig, usMap, store, asset, latest, save, hasHay } from "./weather.js";
+import { ST, RAIN, DROUGHT, SOIL, MON, MONTH, at, D, DY, plus, plural, list, fit, med, link, out, sum, prose, relList, shell, mapFig, usMap, store, asset, latest, save, stateLinks, pricePages } from "./weather.js";
 import NOTES from "./content/places/soil-states.json";
 
 const SLUG = "soil", DAYS = 10;
@@ -82,7 +82,7 @@ export async function runSoil(env, strip, now = new Date()) {
     if (!data || x.d >= data.d) { data = { d: x.d, last: x.last, v: x.v }; await save(env, SLUG, x.d, JSON.stringify(data)); }
     if (x.bad.length) note = ` (${x.bad.length} source errors: ${x.bad[0]})`;
   }
-  const geo = await asset(env, "county-maps.json"), ctx = { A, geo, data, strip };
+  const geo = await asset(env, "county-maps.json"), ctx = { A, geo, data, strip, paths: await pricePages(env) };
   return `soil ${data.d}${note} ` + (await store(env, [...SOIL_STATES.map((c) => () => renderSoil(ST[c], ctx)), () => renderSoilHub(ctx)]));
 }
 
@@ -120,7 +120,7 @@ const HOW = `USDA stations report the reading at the end of the day. NOAA and Io
 
 // ---------- state ----------
 
-export function renderSoil(s, { A, geo, data, strip }) {
+export function renderSoil(s, { A, geo, data, strip, paths }) {
   const N = s.name, path = `${SOIL}${s.slug}/`, d = data.d, k = doy(d), note = NOTES[s.c], g = geo.states[s.c], kw = kwFor(path, `${N.toLowerCase()} soil temperature`);
   const S = A.states[s.c].map(([id, name, x, y, norm, dates, yrs, hi, lo]) => {
     const r = reading(data, id), n = normAt(norm, k - 3);
@@ -183,7 +183,7 @@ export function renderSoil(s, { A, geo, data, strip }) {
       + tbl(["STATION", "FIRST WEEK AT 50°F", "STAYS ABOVE 50°F", "STAYS ABOVE 60°F", "STAYS BELOW 50°F"], dt.map((x) => [esc(x.name), rng(x.dates[0], 1), rng(x.dates[1], 1), rng(x.dates[2], 1), rng(x.dates[3])]), { foot: `Middle year, with the earliest and latest below it, from the 7-day average at 4 inches. Records run from 2011 or the station's start to December 27, 2026. “First week” can be a warm spell that does not last. That is why the next column matters more.` })],
     ["normal", `Average soil temperature by month in ${N}`, cols(MON, M, { fmt: (v) => `${Math.round(v)}°`, hi: mi }) + `<p class="note">Average 4 inches down at the middle station ${area}, °F, 2011 to 2026. ${MONTH[loM]} is the coldest month and ${MONTH[hiM]} the warmest.</p>`],
     ["faq", "Questions", faq(qs)],
-    ["related", "More soil, rain and price pages", relList([[SOIL, "Soil temperature map, all states", "with ZIP lookup"], [GUIDE, "Soil temperature for planting"], ...(!AMMONIA(s.c) ? [] : [["/learn/farm-costs/anhydrous-ammonia/", "Anhydrous ammonia guide"]]), [`${RAIN}${s.slug}/`, `${N} rainfall totals`], [`${DROUGHT}${s.slug}/`, `${N} drought monitor`], ...(hasHay(s) ? [[`/hay-prices/${s.slug}/`, `${N} hay prices`]] : []), ...more.map((c) => [`${SOIL}${ST[c].slug}/`, `${ST[c].name} soil temperature`])])],
+    ["related", "More soil, rain and price pages", relList([[SOIL, "Soil temperature map, all states", "with ZIP lookup"], [GUIDE, "Soil temperature for planting"], ...(!AMMONIA(s.c) ? [] : [["/learn/farm-costs/anhydrous-ammonia/", "Anhydrous ammonia guide"]]), [`${RAIN}${s.slug}/`, `${N} rainfall totals`], [`${DROUGHT}${s.slug}/`, `${N} drought monitor`], ...stateLinks(s, paths), ...more.map((c) => [`${SOIL}${ST[c].slug}/`, `${ST[c].name} soil temperature`])])],
     ["sources", "Sources and method", prose(`<p>Readings come from the ${out("https://www.nrcs.usda.gov/resources/data-and-reports/soil-climate-analysis-network", "USDA Soil Climate Analysis Network")} and NOAA's ${out("https://www.ncei.noaa.gov/access/crn/", "U.S. Climate Reference Network")}${S.some((x) => x.id[0] === "I") ? `, plus Iowa State University's soil moisture network through the ${out("https://mesonet.agron.iastate.edu/agclimate/", "Iowa Environmental Mesonet")}` : ""}. ${HOW} They are preliminary, and the page updates once a day. NOAA measures at 5, 10 and 20 centimeters, which we list as 2, 4 and 8 inches.</p><p>${esc(note.src)} “Usual” is each station's own average for the same week, from 2011 or the station's first year on, with at least five years. Sensors that get stuck or read far off are left out.</p>`)],
   ];
   const cr = [["Home", "/"], ["Soil temperature", SOIL], [N, path]];
@@ -191,6 +191,7 @@ export function renderSoil(s, { A, geo, data, strip }) {
     upd: `<span>Through <b>${DY(d)}</b></span><span>Data: USDA, NOAA${S.some((x) => x.id[0] === "I") ? ", Iowa State" : ""}</span>`,
     factsHtml: facts([["4 INCHES, TYPICAL", deg(now), mv == null ? D(d) : Math.abs(mv) < 1 ? "near usual" : `${Math.round(Math.abs(mv))}° ${mv > 0 ? "above" : "below"} usual`, true], ["WARMEST", deg(hot.now), esc(hot.name), false], ["COLDEST", deg(cold.now), esc(cold.name), false], ["USUALLY 50°F BY", c50 === 0 ? "all winter" : c50 == null ? "–" : day(c50), c50 === 0 ? "typical station" : "in spring", false]]) });
   return shell({ path, kind: "soil", st: s.c, kw, cr, heroHtml, blocks, qs, strip, last: d,
+    data: { name: `${N} soil temperature at 4 inches`, description: `Daily soil temperature at ${S.length} stations ${area}, with 7-day averages and usual planting dates.`, place: N, based: ["https://www.nrcs.usda.gov/resources/data-and-reports/soil-climate-analysis-network", "https://www.ncei.noaa.gov/access/crn/"] },
     title: fit([`${N} Soil Temperature Today: 4-Inch Map by Station`, `${N} Soil Temperature Today: 4-Inch Map`, `${N} Soil Temperature: 4-Inch Map`], 60),
     desc: fit([`${N} soil temperature at 4 inches from ${S.length} stations, updated daily: map, 7-day average, how it compares with usual, and when soil reaches 50°F.`, `${N} soil temperature at 4 inches from ${S.length} stations, daily: map, 7-day average, and when soil reaches 50°F.`], 160) });
 }
@@ -230,6 +231,6 @@ export function renderSoilHub({ A, geo, data, strip }) {
   const heroHtml = hero({ cr, kick: `${n0(L.length)} STATIONS · 4 INCHES DOWN · DAILY`, h1: "Soil temperature map", em: `by state and ZIP code, ${D(d)}`, lede: `Soil temperature map for the whole country, 4 inches down, from ${n0(L.length)} public stations. ${sum1}. Enter a ZIP code to find the stations closest to you.`,
     upd: `<span>Through <b>${DY(d)}</b></span><span>Data: USDA, NOAA, Iowa State</span>`,
     factsHtml: facts([["WARMEST STATE", deg(warm[0].now), warm[0].s.name, true], ["COLDEST STATE", deg(warm.at(-1).now), warm.at(-1).s.name, false], ["AT 50°F OR WARMER", String(over.length), "of the lower 48", false], ["FROZEN OR CLOSE", String(froz.length), "states, typical station", false]]) });
-  return shell({ path, kind: "hub_soil", st: "", kw, cr, heroHtml, blocks, qs, strip, last: d, title: "Soil Temperature Map by State and ZIP Code, Updated Daily",
+  return shell({ path, kind: "hub_soil", st: "", kw, cr, heroHtml, blocks, qs, strip, last: d, data: { name: "U.S. soil temperature at 4 inches", description: "Daily soil temperature at public stations by state.", place: "United States", based: ["https://www.nrcs.usda.gov/resources/data-and-reports/soil-climate-analysis-network", "https://www.ncei.noaa.gov/access/crn/"] }, title: "Soil Temperature Map by State and ZIP Code, Updated Daily",
     desc: `Soil temperature map for ${DY(d)}: 4-inch readings from ${n0(L.length)} stations by state, plus a ZIP code lookup and what each temperature means for planting.` });
 }

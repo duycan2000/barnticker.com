@@ -357,3 +357,4 @@ div.tbl.fit>table{min-width:100%}
 .wd.dn{background:var(--sunk)}
 .wall{margin-top:16px}
 .wall summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--hot)}
+.lfp .r{text-align:left}

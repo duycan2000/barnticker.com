@@ -178,6 +178,6 @@ export function renderSgHub(path, kind, all, strip) {
   const imgs = imageSet(kind, path, "", kw);
   applyPlace(path, blocks, qs);
   addRelated(blocks, { path, kind, paths: new Set(), sheep: true });
-  const html = page({ title, desc, path, ld: [crumbsLd(cr), faqLd(qs)], body: heroHtml + "\n" + doc(blocks), strip, imgs });
+  const html = page({ title, desc, path, ld: [crumbsLd(cr), faqLd(qs)], body: heroHtml + "\n" + doc(blocks), strip, imgs, modified: newest });
   return { html, meta: { kind, last: newest, imgs: imgs.map((i) => i.slug) } };
 }

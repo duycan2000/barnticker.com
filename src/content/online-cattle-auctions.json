@@ -61,7 +61,7 @@
     {
       "id": "prices",
       "title": "Do cattle bring more online?",
-      "html": "<div class=\"prose\"><p>Often the price is higher, but not only because of the screen. Tennessee compared ten years of sales, 2005 to 2014. Load lots sold by video beat the weekly ring by these averages:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Cattle</th><th>Video over live, per cwt</th><th>Months video was higher</th></tr></thead><tbody><tr><td>Heifers, 700 to 800 lb</td><td>$9.42</td><td>118 of 120</td></tr><tr><td>Steers, 700 to 800 lb</td><td>$7.06</td><td>117 of 120</td></tr><tr><td>Steers, 800 to 900 lb</td><td>$9.45</td><td>120 of 120</td></tr></tbody></table></div><div class=\"prose\"><p>The author is careful about it. The video cattle came in full truckloads with a health program behind them, and barn cattle mostly sold in small groups. Buyers pay more for both of those things anywhere. If you have 12 mixed calves, putting them on a screen will not add $9.</p><p>To see what barns are paying now, open <a href=\"/cattle-prices/\">feeder cattle prices by state</a> or <a href=\"/livestock-auctions/\">the auction reports</a>. They come from the same USDA reporters who cover the video sales.</p></div>"
+      "html": "<div class=\"prose\"><p>Often the price is higher, but not only because of the screen. Tennessee compared ten years of sales, 2005 to 2014. Load lots sold by video beat the weekly ring by these averages:</p></div><div class=\"tbl fit\"><table><thead><tr><th>Cattle</th><th>Video over live, per cwt</th><th>Months video was higher</th></tr></thead><tbody><tr><td>Heifers, 700 to 800 lb</td><td>$9.42</td><td>118 of 120</td></tr><tr><td>Steers, 700 to 800 lb</td><td>$7.06</td><td>117 of 120</td></tr><tr><td>Steers, 800 to 900 lb</td><td>$9.45</td><td>120 of 120</td></tr></tbody></table></div><div class=\"prose\"><p>The author is careful about it. The video cattle came in full truckloads with a health program behind them, and barn cattle mostly sold in small groups. Buyers pay more for both of those things anywhere. If you have 12 mixed calves, putting them on a screen will not add $9.</p><p>To see what barns are paying now, open <a href=\"/cattle-prices/\">feeder cattle prices by state</a> or <a href=\"/livestock-auctions/\">the auction reports</a>. They come from the same USDA reporters who cover the video sales. For the video side, see our <a href=\"/livestock-auctions/superior-livestock-auction/\">Superior Livestock video auction prices</a> by weight, region and delivery month.</p></div>"
     },
     {
       "id": "choose",
@@ -141,5 +141,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-24",
-  "modified": "2026-12-24"
+  "modified": "2026-12-30"
 }

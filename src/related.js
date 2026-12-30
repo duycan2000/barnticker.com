@@ -5,6 +5,8 @@
 import { CONTENT } from "./content.js";
 import { esc } from "./html.js";
 import { isOpen } from "./release.js";
+import { ST } from "./weather.js";
+import SOILS from "./content/places/soil-states.json";
 
 const C = "/learn/cattle-prices/", H = "/learn/hay-prices/", A = "/learn/livestock-auctions/", S = "/learn/sheep-goat-prices/", G = "/learn/grain-prices/", W = "/learn/soil-weather/", F = "/learn/farm-costs/";
 
@@ -178,6 +180,9 @@ export async function statePaths(env, slug) {
   return new Set(results.map((r) => r.path));
 }
 
+const VIDEO = "/livestock-auctions/superior-livestock-auction/";
+const SOIL_SLUGS = new Set(Object.keys(SOILS).map((c) => ST[c].slug));
+
 // Block for a data page: same-state pages, the hub, then three guides.
 // `paths` is the set of pages that exist; `blocks` is searched so a page the
 // text already links to is not listed twice.
@@ -190,7 +195,9 @@ export function relatedBlock({ path, kind, state, slug, paths, sheep, blocks }) 
     if (paths.has(u) && fresh(u)) items.push(li(u, `${esc(state)} ${what}`));
   }
   // Every state has both weather pages.
-  if (slug) items.push(li(`/drought-monitor/${slug}/`, `${esc(state)} drought map`), ...(/hay|grain/.test(kind) ? [li(`/rainfall-totals/${slug}/`, `${esc(state)} rainfall totals`)] : []));
+  if (slug) items.push(li(`/drought-monitor/${slug}/`, `${esc(state)} drought map`), ...(kind !== "barn" ? [li(`/rainfall-totals/${slug}/`, `${esc(state)} rainfall totals`)] : []), ...(/hay|grain/.test(kind) && SOIL_SLUGS.has(slug) ? [li(`/soil-temperature/${slug}/`, `${esc(state)} soil temperature`)] : []));
+  if (/hub_astate|hub_near|hub_cattle|state_cattle/.test(kind) && fresh(VIDEO)) items.push(li(VIDEO, "Superior Livestock video auction prices"));
+  if (kind !== "barn" && fresh("/states/")) items.push(li("/states/", "All prices and weather by state"));
   if (HUB[kind] && fresh(HUB[kind][0])) items.push(li(...HUB[kind]));
   if (HUB_GUIDES[kind]) {
     const [cats, guides] = HUB_GUIDES[kind];

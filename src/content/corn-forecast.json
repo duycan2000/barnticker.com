@@ -28,7 +28,7 @@
   "h1plain": "Corn price forecast 2026/27 and a first look at 2027/28",
   "lede": "USDA's corn price forecast for the 2026/27 marketing year is $4.60 a bushel at the farm, unchanged in December 2026 and up from $4.16 the year before. For the crop to be planted in spring 2027, two early USDA projections sit at $4.70 and $4.96. This page explains those numbers, compares them with today's cash bids, and lists the reports most likely to change them.",
   "upd": [
-    "Updated <b>Dec 23, 2026</b>",
+    "Updated <b>Jan 1, 2027</b>",
     "Based on the USDA report of Dec 10, 2026",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -46,7 +46,7 @@
     {
       "id": "path",
       "title": "Where corn prices have been",
-      "html": "<div class=\"prose\"><p>USDA's <a href=\"https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.txt\" target=\"_blank\" rel=\"noopener\">monthly prices received by farmers</a> show the last two years. October 2026 is the latest month out.</p></div><div class=\"tbl\"><table><thead><tr><th>Month</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>January</td><td>$4.29</td><td>$4.12</td><td>−17¢</td></tr><tr><td>February</td><td>$4.58</td><td>$4.12</td><td>−46¢</td></tr><tr><td>March</td><td>$4.57</td><td>$4.27</td><td>−30¢</td></tr><tr><td>April</td><td>$4.62</td><td>$4.31</td><td>−31¢</td></tr><tr><td>May</td><td>$4.64</td><td>$4.48</td><td>−16¢</td></tr><tr><td>June</td><td>$4.47</td><td>$4.28</td><td>−19¢</td></tr><tr><td>July</td><td>$4.29</td><td>$4.26</td><td>−3¢</td></tr><tr><td>August</td><td>$3.96</td><td>$4.45</td><td>+49¢</td></tr><tr><td>September</td><td>$4.00</td><td>$4.81</td><td>+81¢</td></tr><tr><td>October</td><td>$3.93</td><td>$4.47</td><td>+54¢</td></tr><tr><td>November</td><td>$3.98</td><td>Not out yet</td><td>–</td></tr><tr><td>December</td><td>$4.10</td><td>Not out yet</td><td>–</td></tr></tbody></table></div><div class=\"prose\"><p>September 2026 reached $4.81 and October fell back to $4.47. Their plain average is $4.64. For the season to finish at $4.60, the remaining ten months need to average close to $4.60 as well. The forecast is saying corn stays about where it is, not that a rally is coming.</p></div>"
+      "html": "<div class=\"prose\"><p>USDA's <a href=\"https://release.nass.usda.gov/reports/agpr1226.pdf\" target=\"_blank\" rel=\"noopener\">monthly prices received by farmers</a> show the last two years. November 2026 is the latest month out.</p></div><div class=\"tbl\"><table><thead><tr><th>Month</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>January</td><td>$4.29</td><td>$4.12</td><td>−17¢</td></tr><tr><td>February</td><td>$4.58</td><td>$4.12</td><td>−46¢</td></tr><tr><td>March</td><td>$4.57</td><td>$4.27</td><td>−30¢</td></tr><tr><td>April</td><td>$4.62</td><td>$4.31</td><td>−31¢</td></tr><tr><td>May</td><td>$4.64</td><td>$4.48</td><td>−16¢</td></tr><tr><td>June</td><td>$4.47</td><td>$4.28</td><td>−19¢</td></tr><tr><td>July</td><td>$4.29</td><td>$4.26</td><td>−3¢</td></tr><tr><td>August</td><td>$3.96</td><td>$4.45</td><td>+49¢</td></tr><tr><td>September</td><td>$4.00</td><td>$4.81</td><td>+81¢</td></tr><tr><td>October</td><td>$3.93</td><td>$4.47</td><td>+54¢</td></tr><tr><td>November</td><td>$3.98</td><td>$4.32</td><td>+34¢</td></tr><tr><td>December</td><td>$4.10</td><td>Not out yet</td><td>–</td></tr></tbody></table></div><div class=\"prose\"><p>September 2026 reached $4.81, then October fell back to $4.47 and November to $4.32. Their plain average is $4.53. For the season to finish at $4.60, the remaining nine months need to average about $4.62. That is 30 cents above November's price, so the forecast needs corn to recover some of what it lost this fall.</p></div>"
     },
     {
       "id": "next-crop",
@@ -76,7 +76,7 @@
     {
       "id": "calendar",
       "title": "USDA reports to watch",
-      "html": "<div class=\"tbl\"><table><thead><tr><th>When</th><th>Report</th><th>Why it matters</th></tr></thead><tbody><tr><td>January 2027</td><td>Crop Production annual summary, Grain Stocks and WASDE</td><td>Final 2026 yield and acres</td></tr><tr><td>January 14, 2027</td><td>ERS Feed Outlook</td><td>Explains the WASDE changes</td></tr><tr><td>Late March</td><td>Prospective Plantings</td><td>First survey of 2027 corn acres</td></tr><tr><td>May</td><td>WASDE</td><td>First official 2027/28 forecast</td></tr><tr><td>Late June</td><td>Acreage</td><td>What farmers really planted</td></tr></tbody></table></div><div class=\"prose\"><p>We review this page after the January WASDE.</p></div>"
+      "html": "<div class=\"tbl\"><table><thead><tr><th>When</th><th>Report</th><th>Why it matters</th></tr></thead><tbody><tr><td>January 12, 2027</td><td>Crop Production annual summary, Grain Stocks and WASDE</td><td>Final 2026 yield and acres</td></tr><tr><td>January 14, 2027</td><td>ERS Feed Outlook</td><td>Explains the WASDE changes</td></tr><tr><td>March 31, 2027</td><td>Prospective Plantings</td><td>First survey of 2027 corn acres</td></tr><tr><td>May</td><td>WASDE</td><td>First official 2027/28 forecast</td></tr><tr><td>Late June</td><td>Acreage</td><td>What farmers really planted</td></tr></tbody></table></div><div class=\"prose\"><p>We review this page after the January WASDE.</p></div>"
     }
   ],
   "faq": [
@@ -129,8 +129,8 @@
       "note": "fall 2027 cash bids and returns"
     },
     {
-      "name": "USDA NASS, Agricultural Prices (November 2026)",
-      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.txt",
+      "name": "USDA NASS, Agricultural Prices (December 30, 2026)",
+      "url": "https://release.nass.usda.gov/reports/agpr1226.pdf",
       "note": "monthly prices received by farmers"
     },
     {
@@ -146,5 +146,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-23",
-  "modified": "2026-12-23"
+  "modified": "2027-01-01"
 }

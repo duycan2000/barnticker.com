@@ -28,7 +28,7 @@
   "h1plain": "Cattle on Feed report latest numbers and how to read them",
   "lede": "The latest Cattle on Feed report counted 11.53 million cattle in US feedlots on December 1, 2026, 2 percent fewer than a year earlier. November placements fell 5 percent to 1.51 million head, the fewest for any November since the series began in 1996. Here are the numbers by state and weight, what each term means, and how to use the report when you sell calves.",
   "upd": [
-    "Updated <b>Dec 23, 2026</b>",
+    "Updated <b>Jan 1, 2027</b>",
     "Based on the USDA report of Dec 18, 2026",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -71,7 +71,7 @@
     {
       "id": "when",
       "title": "When does the next report come out?",
-      "html": "<div class=\"prose\"><p>Once a month, usually on the third or fourth Friday, at 3 p.m. Eastern. That is after the futures market closes for the week, so traders have the weekend to think. The next one is due in January 2027 and will show cattle on feed on January 1.</p><p>USDA often revises the month before by a few thousand head. The January, April, July and October issues also show how many heifers are on feed. That share is a good early clue to whether ranchers are rebuilding herds.</p><p>Smaller feedlots are not in the monthly count. USDA covers them in its Cattle inventory report at the end of January, along with beef cows and heifers held for breeding. Read the two together. The inventory tells you how many calves will be born, and the monthly count tells you how many have already gone on feed.</p><p>If you want one habit to keep, write down three figures each month: the total on feed, placements and marketings, each as a percent of last year. After six months the trend is easier to see than in any headline.</p></div>"
+      "html": "<div class=\"prose\"><p>Once a month, usually on the third or fourth Friday, at 3 p.m. Eastern. That is after the futures market closes for the week, so traders have the weekend to think. The next one is due on January 22, 2027 and will show cattle on feed on January 1.</p><p>USDA often revises the month before by a few thousand head. The January, April, July and October issues also show how many heifers are on feed. That share is a good early clue to whether ranchers are rebuilding herds.</p><p>Smaller feedlots are not in the monthly count. USDA covers them in its Cattle inventory report, due on January 29, 2027, along with beef cows and heifers held for breeding. Read the two together. The inventory tells you how many calves will be born, and the monthly count tells you how many have already gone on feed.</p><p>If you want one habit to keep, write down three figures each month: the total on feed, placements and marketings, each as a percent of last year. After six months the trend is easier to see than in any headline.</p></div>"
     }
   ],
   "faq": [
@@ -126,5 +126,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-23",
-  "modified": "2026-12-23"
+  "modified": "2027-01-01"
 }

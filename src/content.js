@@ -245,7 +245,7 @@ export function renderContent(spec0, D) {
   if (s.person) ld.push({ "@type": "ProfilePage", url: DOM + s.path, dateCreated: s.published, dateModified: s.modified, mainEntity: { "@type": "Person", "@id": DOM + s.path + "#person", url: DOM + s.path, image: DOM + "/img/" + s.portrait.lg[0], description: s.lede, worksFor: { "@id": ORG["@id"] }, ...s.person } }, ORG);
   else if (s.schema === "ProfilePage" && SITE.author) ld.push({ "@type": "ProfilePage", url: DOM + s.path, mainEntity: SITE.author.type === "Organization" ? { "@type": "Organization", name: SITE.author.name, url: DOM + SITE.author.path, parentOrganization: pub } : { "@type": "Person", name: SITE.author.name, jobTitle: SITE.author.role, worksFor: pub, sameAs: SITE.author.sameAs || [] } });
   if (s.faq && s.faq.length) ld.push(faqLd(s.faq));
-  const html = page({ title: s.title, desc: s.desc, path: s.path, ld, body, imgs, strip: D.__strip });
+  const html = page({ title: s.title, desc: s.desc, path: s.path, ld, body, imgs, strip: D.__strip, modified: s.modified, article: s.schema === "Article" ? s.published : undefined });
   return { html, meta: { kind: s.kind, kw: s.kw, imgs: [...(s.portrait ? [s.portrait.lg[0]] : []), ...(s.images || [])], content: true } };
 }
 

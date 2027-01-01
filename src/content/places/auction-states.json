@@ -547,5 +547,634 @@
     "https://www.ams.usda.gov/mnreports/ams_2167.pdf"
    ]
   ]
+ },
+ "/livestock-auctions/tennessee/": {
+  "sections": [
+   {
+    "id": "tn-week",
+    "h": "Tennessee livestock auctions through the week",
+    "html": "<p>Tennessee livestock auctions run nearly every day from Monday to Saturday. That matters in a state of small herds: it had 818,000 beef cows on January 1, 2026, and most of their calves reach town a few at a time.</p><ul><li><b>Monday:</b> <a href=\"/livestock-auctions/tennessee/dickson/\">Dickson</a> and <a href=\"/livestock-auctions/tennessee/unionville/\">Unionville</a>, with McMinnville too.</li><li><b>Tuesday:</b> <a href=\"/livestock-auctions/tennessee/athens/\">Athens</a>, Huntingdon, Fayetteville, Pulaski and <a href=\"/livestock-auctions/tennessee/knoxville/\">Knoxville</a>.</li><li><b>Wednesday:</b> Sweetwater, Savannah and Trenton.</li><li><b>Saturday:</b> <a href=\"/livestock-auctions/tennessee/carthage/\">Carthage</a>, Crossville and Greeneville.</li></ul><p>Days come from the state agriculture department's market list and USDA report dates. They shift around holidays.</p>"
+   },
+   {
+    "id": "tn-graded",
+    "h": "Graded, alliance and video sales",
+    "html": "<p>Besides the weekly rings, USDA reports special sales where calves from many farms are graded and pooled. Greeneville hosts the East Tennessee Cattle Alliance preconditioned sale. Sweetwater has graded feeder sales and a Holstein steer sale. Columbia has the TLP Beef Alliance sale and a graded sheep and goat sale.</p><p>Loads that sell by video are reported apart from the ring for Dickson, Knoxville, Newport and others. If you can fill a truck, compare both kinds before you choose.</p>"
+   },
+   {
+    "id": "tn-mix",
+    "h": "Heifers, bulls and grade",
+    "html": "<p>Read the class mix before the price. In mid-December 2026 steers were 16% of the feeders at Knoxville and 47% at Dickson. A state average hides that. <a href=\"/cattle-prices/tennessee/\">Tennessee cattle prices</a> has the weekly summary, and <a href=\"/learn/livestock-auctions/how-to-sell-cattle-at-auction/\">how to sell cattle at auction</a> covers the fees and paperwork.</p>"
+   },
+   {
+    "id": "te-rules",
+    "h": "What comes off a Tennessee check",
+    "html": "<p>Tennessee takes a state beef assessment of 50 cents for each head of cattle sold, at a market or in a private sale. It is on top of the national beef checkoff of $1 a head. The buyer holds the money back and sends it to the Tennessee Beef Promotion Board, so it shows up as a deduction on your sales slip next to commission and yardage.</p><p>On a load of 20 calves the two add up to $30. The state part can be refunded, but only if you ask for the form and send it with a copy of the sales slip within 90 days. The national dollar cannot be claimed back that way.</p><p>One form can cover several sales, as long as the oldest is still inside the 90 days.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many livestock auctions are in Tennessee?",
+    "The Tennessee Department of Agriculture lists 22 markets. USDA reports on most of the larger ones, shown in the table on this page."
+   ],
+   [
+    "Which Tennessee auction sells sheep and goats?",
+    "USDA reports a graded sheep and goat sale at Columbia. Some weekly barns sell small stock without a USDA report."
+   ],
+   [
+    "What day are most Tennessee cattle sales?",
+    "Monday, Tuesday and Wednesday are busiest. Carthage, Crossville and Greeneville sell on Saturday."
+   ],
+   [
+    "What is the Tennessee beef assessment?",
+    "50 cents a head on cattle sold in Tennessee, on top of the $1 national checkoff. The state part is refundable within 90 days if you apply with your sales slip."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Livestock market contact information, Tennessee Department of Agriculture",
+    "https://www.tn.gov/agriculture/farms/news/markets.html"
+   ],
+   [
+    "Beef checkoff rules, 7 CFR 1260.172",
+    "https://www.law.cornell.edu/cfr/text/7/1260.172"
+   ],
+   [
+    "Tennessee Beef Promotion Program, Tennessee Department of Agriculture",
+    "https://www.tn.gov/agriculture/department/business-development-division/livestock---genetics/livestock-marketing-resources-rd/beef/tennessee-beef-promotion-program.html"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/kentucky/": {
+  "sections": [
+   {
+    "id": "ky-size",
+    "h": "Kentucky livestock auctions and one of the East's biggest cow herds",
+    "html": "<p>Kentucky livestock auctions sell calves from one of the largest cow herds east of the Mississippi. USDA counted 862,000 beef cows on January 1, 2026, just behind Florida's 872,000 and ahead of Tennessee's 818,000. Few of the calves are fed out at home, so most move west.</p><p>Farm Bureau reported in 2012 that Blue Grass Stockyards alone sold about half of the cattle traded at the state's yards. It runs barns at <a href=\"/livestock-auctions/kentucky/lexington/\">Lexington</a>, <a href=\"/livestock-auctions/kentucky/albany/\">Albany</a>, Stanford, Campbellsville, Richmond and Mt. Sterling.</p>"
+   },
+   {
+    "id": "ky-days",
+    "h": "Where to sell on which day",
+    "html": "<ul><li><b>Monday:</b> Lexington, Stanford, <a href=\"/livestock-auctions/kentucky/glasgow/\">Glasgow</a>, <a href=\"/livestock-auctions/kentucky/paris/\">Paris</a>, Owensboro and Harned.</li><li><b>Tuesday:</b> Lexington, <a href=\"/livestock-auctions/kentucky/bowling-green/\">Bowling Green</a>, <a href=\"/livestock-auctions/kentucky/ledbetter/\">Ledbetter</a> and Flemingsburg.</li><li><b>Wednesday:</b> Albany, Campbellsville, Hopkinsville, Russell Springs and Mt. Sterling.</li><li><b>Thursday:</b> <a href=\"/livestock-auctions/kentucky/guthrie/\">Guthrie</a>, Paris and Stanford.</li><li><b>Friday and Saturday:</b> Richmond on Friday, Somerset and Campbellsville on Saturday.</li></ul><p>These follow the dates on USDA's December 2026 reports. Phone the barn before you haul.</p>"
+   },
+   {
+    "id": "ky-goats",
+    "h": "Graded sheep and goat sales",
+    "html": "<p>Kentucky is also strong in small stock. USDA reports graded sheep and goat sales at Bowling Green, Paris, Richmond, Springfield and Mayfield, most of them once a month. Animals are graded, sorted and sold in even groups, which suits a farm with ten kids to sell.</p><p>See <a href=\"/goat-prices/\">goat prices</a> for what the grades bring and <a href=\"/cattle-prices/kentucky/\">Kentucky cattle prices</a> for the cattle summary.</p>"
+   },
+   {
+    "id": "ke-rules",
+    "h": "Checkoff: $2 a head in Kentucky",
+    "html": "<p>Kentucky sellers pay two beef checkoffs. The national one is $1 a head. Producers voted in November 2014 to add a state dollar, 1,816 votes to 1,423, and it has been collected since April 1, 2015. A pen of 15 calves therefore loses $30 before commission.</p><p>The state dollar can be refunded. You have to write to the Kentucky Cattlemen's Association within 30 days of the sale, which is a much shorter window than in some neighboring states. Tennessee allows 90 days for its 50 cents.</p><p>When you compare two barns on opposite sides of the state line, take these fixed amounts out first. They matter little on a $2,000 steer and more on a $300 baby calf.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the largest livestock auction in Kentucky?",
+    "Blue Grass Stockyards is the largest company, with barns across the state. Kentucky Farm Bureau said in 2012 that it sold about half of the cattle traded at Kentucky stockyards."
+   ],
+   [
+    "Which Kentucky auctions sell goats?",
+    "USDA reports graded sheep and goat sales at Bowling Green, Paris, Richmond, Springfield and Mayfield."
+   ],
+   [
+    "Why do Kentucky calves go west?",
+    "The state has many cows and few feedlots. Calves are finished where corn and feedyards are, mainly in the Plains and Corn Belt."
+   ],
+   [
+    "How much is the beef checkoff in Kentucky?",
+    "$2 a head in all: the $1 national checkoff and a $1 state assessment that began on April 1, 2015. The state dollar is refundable if you ask in writing within 30 days."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Blue Grass Livestock Marketing Group is thriving, Kentucky Farm Bureau, 2012",
+    "https://kyfb.com/federation/newsroom/cattle-driven-blue-grass-livestock-marketing-group-is-thriving"
+   ],
+   [
+    "Beef checkoff rules, 7 CFR 1260.172",
+    "https://www.law.cornell.edu/cfr/text/7/1260.172"
+   ],
+   [
+    "Kentucky beef producers approve state check off, Kentucky Farm Bureau",
+    "https://www.kyfb.com/federation/newsroom/kentucky-beef-producers-approve-state-check-off"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/georgia/": {
+  "sections": [
+   {
+    "id": "ga-week",
+    "h": "Georgia livestock auctions by day",
+    "html": "<p>Georgia livestock auctions are easy to plan around, because the state agriculture department keeps a calendar with days, times and phone numbers. Many barns sell sheep and goats as well as cattle.</p><ul><li><b>Monday:</b> <a href=\"/livestock-auctions/georgia/carrollton/\">Carrollton</a> at noon, Greensboro at noon, Eastanollee at 12:30 and Fitzgerald at 1.</li><li><b>Tuesday:</b> Calhoun, Carnesville, Hawkinsville, Oak Park, Thomasville, Thomaston and Washington.</li><li><b>Wednesday:</b> Athens, <a href=\"/livestock-auctions/georgia/jackson/\">Jackson</a>, Ashburn and Donalsonville.</li></ul><p>Barnesville sells poultry, caged animals, goats and sheep on Friday evening.</p>"
+   },
+   {
+    "id": "ga-bulls",
+    "h": "Why Georgia prices look low",
+    "html": "<p>The state had 441,000 beef cows on January 1, 2026, spread over thousands of small herds. Many calves come to town light and uncut. In mid-December bulls were 62% of the feeders at Carrollton and 65% at Jackson.</p><p>Buyers discount those calves for good reason. They have to be castrated, weaned and vaccinated by someone, and some will get sick on the way. A farm that does the work first and tells the barn about it has something to show for the higher bid. Even with eight or ten calves, sort them so that each group matches in size and sex.</p><p>So a Georgia headline price often describes a light bull calf with 1,000 miles of freight ahead of it. Compare the same sex, grade and weight before you decide that Georgia pays less.</p>"
+   },
+   {
+    "id": "ga-board",
+    "h": "Board and video sales for full loads",
+    "html": "<p>USDA also reports board sales, where farms list truckloads and buyers bid without the cattle in the ring. Athens and Blakely had recent ones. Farms with enough even cattle can avoid the shrink of a trip to town.</p><p>For the state average see <a href=\"/cattle-prices/georgia/\">Georgia cattle prices</a>, and <a href=\"/learn/livestock-auctions/online-cattle-auctions/\">online cattle auctions</a> for how a slide changes the final check.</p>"
+   },
+   {
+    "id": "ge-rules",
+    "h": "What comes off a Georgia check",
+    "html": "<p>Georgia collects $1 a head on all cattle sold for beef in the state. Producers vote on it every three years. In the June 2023 vote, 82% were in favor. The money goes to the Georgia Beef Commission for research, teaching and promotion. The national beef checkoff takes another $1.</p><p>So a trailer with ten calves gives up $20 before the barn's commission. That is the same for a 300 lb bull calf and an 800 lb steer, one more reason light calves are the costly ones to sell.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What day are most Georgia livestock auctions?",
+    "Tuesday has the most sales on the state calendar, followed by Monday and Wednesday."
+   ],
+   [
+    "Where can I sell goats in Georgia?",
+    "The state calendar lists goats and sheep at Carrollton, Athens, Calhoun, Carnesville, Greensboro, Hawkinsville, Thomaston, Washington and others. Eastanollee has a goat sale with a USDA report."
+   ],
+   [
+    "Are there dairy cattle auctions in Georgia?",
+    "The state calendar lists dairy cattle at Jackson on the second and fourth Wednesdays."
+   ],
+   [
+    "How much is the Georgia beef checkoff?",
+    "$1 a head for the Georgia Beef Commission, on top of the $1 national checkoff. Producers voted to renew it in June 2023."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Livestock sales and events calendar, Georgia Department of Agriculture",
+    "https://agr.georgia.gov/livestock-sales-and-events-calendar"
+   ],
+   [
+    "Beef checkoff rules, 7 CFR 1260.172",
+    "https://www.law.cornell.edu/cfr/text/7/1260.172"
+   ],
+   [
+    "Georgia Beef Commission, Georgia Department of Agriculture",
+    "https://agr.georgia.gov/georgia-beef-commission"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/mississippi/": {
+  "sections": [
+   {
+    "id": "ms-map",
+    "h": "Mississippi livestock auctions, south to north",
+    "html": "<p>Mississippi livestock auctions cover the whole state, and USDA reports a dozen of them. The state had 800,000 cattle and calves on January 1, 2026.</p><ul><li><b>South:</b> <a href=\"/livestock-auctions/mississippi/hattiesburg/\">Hattiesburg</a>, <a href=\"/livestock-auctions/mississippi/lucedale/\">Lucedale</a>, <a href=\"/livestock-auctions/mississippi/tylertown/\">Tylertown</a> and Brookhaven.</li><li><b>Center and east:</b> <a href=\"/livestock-auctions/mississippi/meridian/\">Meridian</a>, Forest, Philadelphia, Kosciusko and Macon.</li><li><b>North:</b> West Point, Winona, Grenada, Houston and Como.</li></ul><p>Booneville, in the northeast corner, has a sheep and goat sale with its own report.</p>"
+   },
+   {
+    "id": "ms-light",
+    "h": "Light calves and ryegrass",
+    "html": "<p>Calves here are sold young. In mid-December 2026 only 13 to 23% of the feeders at the four southern and eastern barns we follow weighed over 600 lb. Mild winters let farms grow ryegrass, so local stockers compete with out-of-state buyers for those calves.</p><p>That gives a small seller a choice: sell in fall when everyone does, or graze through winter and sell a heavier calf in spring. Watch the price gap between weights, not only the average.</p>"
+   },
+   {
+    "id": "ms-cows",
+    "h": "Good places to buy cows",
+    "html": "<p>Southern Mississippi barns sell many bred cows and pairs. At Hattiesburg and Meridian breeding stock was 20 to 23% of the run in one December week. <a href=\"/cattle-prices/mississippi/\">Mississippi cattle prices</a> has the state summary. If you are new to this, start with <a href=\"/learn/cattle-prices/how-to-start-a-beef-cattle-business/\">how to start a beef cattle business</a>.</p>"
+   },
+   {
+    "id": "mi-rules",
+    "h": "Selling by the load without hauling first",
+    "html": "<p>Mississippi State University Extension explains another way to sell calves here: the board sale. Cattle stay on the farm while buyers bid on a photo or video and a written description. Loads can be sold for later delivery, and calves from several farms can be put together by region and type to fill a truck.</p><p>The reason to bother is shrink. Extension warns that calves can lose up to 10% of their weight overnight before a sale. On a 500 lb calf that is as much as 50 lb you raised and did not get paid for.</p><p>A board sale has its own fine print. The contract sets a pay weight and a price slide. Extension's example is a $90 load averaging 700 lb that drops to $89.95 if it weighs 701. So weigh a few calves before you guess the average.</p><p>There is no minimum at a regular auction market. For a farm with six calves, the weekly barn is still the simple choice.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "How many Mississippi sale barns does USDA report?",
+    "About a dozen towns had reports in December 2026. The table on this page lists each one."
+   ],
+   [
+    "What day are Mississippi cattle sales?",
+    "Many are on Monday or Tuesday. Lucedale sells on Wednesday. The table shows the day for each barn."
+   ],
+   [
+    "Where can I sell goats in Mississippi?",
+    "USDA reports a sheep and goat auction at Booneville. Hattiesburg also sells goats on Mondays before the cattle."
+   ],
+   [
+    "How much weight do calves lose before a sale?",
+    "Mississippi State University Extension says calves can shrink up to 10% overnight. A short haul and a quick sale keep the loss down."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Feeder calf board sales, Mississippi State University Extension",
+    "https://extension.msstate.edu/agriculture/livestock/beef/feeder-calf-board-sales"
+   ],
+   [
+    "Marketing feeder calves, Mississippi State University Extension",
+    "https://extension.msstate.edu/publications/marketing-feeder-calves"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/north-carolina/": {
+  "sections": [
+   {
+    "id": "nc-few",
+    "h": "North Carolina livestock auctions: fewer barns, bigger sales",
+    "html": "<p>North Carolina livestock auctions have consolidated. The state agriculture department listed nine stockyards in 2019, and the owner of the Siler City yard said trade had moved to a few places. The state had 690,000 cattle and calves on January 1, 2026, down 4% in a year.</p><p>Sellers therefore drive farther, and the barns that remain draw more buyers.</p>"
+   },
+   {
+    "id": "nc-list",
+    "h": "Where they are",
+    "html": "<ul><li><b>Piedmont:</b> <a href=\"/livestock-auctions/north-carolina/siler-city/\">Siler City</a> on Monday and Friday, <a href=\"/livestock-auctions/north-carolina/norwood/\">Norwood</a> on Wednesday, <a href=\"/livestock-auctions/north-carolina/turnersburg/\">Turnersburg</a> on Monday.</li><li><b>Foothills and mountains:</b> <a href=\"/livestock-auctions/north-carolina/shelby/\">Shelby</a> on Tuesday, North Wilkesboro, and Canton on Monday.</li><li><b>East:</b> Smithfield and Chadbourn.</li></ul><p>Smithfield also has a separate sheep and goat report, and North Wilkesboro a seasonal replacement cattle sale.</p>"
+   },
+   {
+    "id": "nc-bulls",
+    "h": "Read the bull rows",
+    "html": "<p>Bull calves are common in every ring here: 35% of feeders at Turnersburg, 38% at Norwood and 40% at Shelby in mid-December 2026. Use the bull rows if that is what you have to sell. <a href=\"/cattle-prices/north-carolina/\">North Carolina cattle prices</a> lists steers, heifers and bulls together by weight.</p>"
+   },
+   {
+    "id": "nc-haul",
+    "h": "Is a longer haul worth it?",
+    "html": "<p>With fewer yards open, many farms have a choice between a barn 20 miles away and one 80 miles away. Put numbers on it. A 500 lb calf that loses 2% more weight on the longer trip gives up 10 lb, and fuel for a small trailer is spread over only a few head.</p><p>Against that, a sale with 900 cattle draws buyers who need full loads, and more bidders on each lot. Compare the same class and weight at both barns over three or four reports. If the gap is only a few dollars per hundredweight, stay close to home.</p><p>Goats, lambs and hogs change the answer, because not every ring has regular buyers for them. Ask what sold last week and to how many bidders.</p>"
+   },
+   {
+    "id": "nc-rules",
+    "h": "What comes off a North Carolina check",
+    "html": "<p>North Carolina has a state cattle assessment of $1 a head, on top of the national $1. Producers voted in October 2024 to keep it for another six years. It pays for youth programs, research, teaching and promotion, and part of it goes to the dairy side. Anyone who does not want to take part can ask for a full refund of the state dollar within 60 days of the sale, with proof of sale. The national dollar has no such refund.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the biggest livestock auction in North Carolina?",
+    "Carolina Stockyards in Siler City. Business North Carolina called it the largest in the state in 2011."
+   ],
+   [
+    "Where can I sell sheep and goats in North Carolina?",
+    "USDA reports them at Siler City and Smithfield. Turnersburg and Norwood also sell small numbers."
+   ],
+   [
+    "Is the Canton livestock market open?",
+    "USDA had a cattle report for Canton dated December 14, 2026."
+   ],
+   [
+    "How much is the cattle assessment in North Carolina?",
+    "$1 a head for the state, refundable within 60 days of the sale, plus the $1 national checkoff."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Siler City stockyard, Chatham News + Record via Chapelboro, 2019",
+    "https://chapelboro.com/?p=279507"
+   ],
+   [
+    "Beef checkoff rules, 7 CFR 1260.172",
+    "https://www.law.cornell.edu/cfr/text/7/1260.172"
+   ],
+   [
+    "Cattle industry assessment, North Carolina Cattlemen's Association",
+    "https://www.nccattle.com/cattle-industry-assessment"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/virginia/": {
+  "sections": [
+   {
+    "id": "va-graded",
+    "h": "Virginia livestock auctions and the state graded sale",
+    "html": "<p>Virginia livestock auctions are unusual for one thing: many feeder sales are graded by the state. Staff from the Department of Agriculture and Consumer Services apply USDA feeder standards, and calves of one grade and weight sell together even when they come from different farms.</p><p>It is built for a state of small herds. Virginia had 575,000 beef cows on January 1, 2026 and is not among the feeding states USDA lists one by one, so most calves are sold to buyers elsewhere.</p>"
+   },
+   {
+    "id": "va-where",
+    "h": "Where the graded sales are",
+    "html": "<ul><li><b>Shenandoah Valley:</b> <a href=\"/livestock-auctions/virginia/winchester/\">Winchester</a>, Front Royal, Harrisonburg and Staunton.</li><li><b>Northern Piedmont:</b> Marshall, Culpeper and Radiant.</li><li><b>Central and Southside:</b> <a href=\"/livestock-auctions/virginia/lynchburg/\">Lynchburg</a>, Blackstone and Moneta.</li><li><b>Southwest:</b> Dublin, Roanoke, Wytheville and Abingdon.</li></ul>"
+   },
+   {
+    "id": "va-board",
+    "h": "Board, video and lamb sales",
+    "html": "<p>Farms with truckloads use board sales, reported for Winchester, Harrisonburg, Radiant, Abingdon and others. Graded sheep and goat sales are held at Winchester, Radiant and Monterey.</p><p>The state also publishes a directory with sale days and phone numbers. For prices by weight see <a href=\"/cattle-prices/virginia/\">Virginia cattle prices</a>, and <a href=\"/learn/cattle-prices/how-to-read-cattle-market-report/\">how to read a cattle market report</a> for what the frame and muscle codes mean.</p>"
+   },
+   {
+    "id": "vi-rules",
+    "h": "What the VQA label asks of a calf",
+    "html": "<p>Some Virginia feeder sales offer calves in the Virginia Quality Assured program, called VQA. The guidelines Virginia Cooperative Extension posted for 2022 show what the label covers:</p><ul><li>Weaned, away from the cows, for at least 45 days.</li><li>Vaccinated against blackleg and the respiratory viruses before weaning, with boosters and a Mannheimia shot at weaning.</li><li>Shots finished at least 21 days before delivery, plus deworming.</li><li>An electronic tag from the Extension agent, $2 at the time. Steers wear it in the right ear and heifers in the left.</li></ul><p>Forty-five days of feed is a real cost. Work it out against the price gap between weaned and unweaned calves in the same report, and count the weight the calf gains in that time. Ask your agent for the current rules before you buy tags, because programs change.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is a state graded feeder cattle sale?",
+    "A sale where state graders sort calves by frame, muscle and weight, then sell them in even groups that can mix several farms."
+   ],
+   [
+    "Where can I sell lambs in Virginia?",
+    "USDA reports graded sheep and goat sales at Winchester, Radiant and Monterey."
+   ],
+   [
+    "What days are Virginia cattle auctions?",
+    "Winchester and Lynchburg sell on Monday at 1 p.m. The state's directory lists the days for every market."
+   ],
+   [
+    "What is VQA for Virginia cattle?",
+    "Virginia Quality Assured, a feeder calf program. The 2022 guidelines asked for 45 days of weaning, set vaccinations and an electronic tag from the Extension agent."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Virginia livestock auction directory, VDACS",
+    "https://www.vdacs.virginia.gov/markets-and-finance-market-news-livestock-auctions-directory.shtml"
+   ],
+   [
+    "Graded feeder cattle sales, VDACS",
+    "https://www.vdacs.virginia.gov/inspection-and-grading-livestock-marketing-graded-feeder-cattle-sales.shtml"
+   ],
+   [
+    "VQA guidelines 2022, 45-day wean, Virginia Cooperative Extension",
+    "https://russell.ext.vt.edu/content/dam/russell_ext_vt_edu/files/anr-files/VQA%20Guidelines%202022%20-%2045%20day%20wean.pdf"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/florida/": {
+  "sections": [
+   {
+    "id": "fl-map",
+    "h": "Florida livestock auctions, from the Panhandle to the prairie",
+    "html": "<p>Florida livestock auctions follow the grass. The state had 872,000 beef cows on January 1, 2026, a little more than Kentucky, and the big ranches lie north and west of Lake Okeechobee.</p><ul><li><b>South:</b> <a href=\"/livestock-auctions/florida/okeechobee/\">Okeechobee</a> on Monday and Tuesday, <a href=\"/livestock-auctions/florida/arcadia/\">Arcadia</a> on Monday and Wednesday.</li><li><b>Central:</b> <a href=\"/livestock-auctions/florida/lakeland/\">Lakeland</a>.</li><li><b>North:</b> Lake City and Madison.</li></ul><p>USDA has stopped publishing reports for Ocala, Webster and Ellisville. That does not mean the barns are closed, so call them if they are near you.</p>"
+   },
+   {
+    "id": "fl-light",
+    "h": "Why Florida calves sell so light",
+    "html": "<p>Almost no Florida calf stays to be finished. At Arcadia on December 16, 2026 none of the feeders weighed over 600 lb. Calves are weaned, sold and shipped to grass or feedyards in other states, and the freight comes out of the bid.</p><p>Cows are the other half of the trade. Slaughter cattle, most of them cows, were 14 to 23% of the December runs we follow, so those rows usually have enough head behind them to trust.</p>"
+   },
+   {
+    "id": "fl-first",
+    "h": "Before you haul",
+    "html": "<p>Heat is a real cost here. Load early, do not crowd the trailer, and ask what hours the barn takes cattle in. A calf that loses 4% of its weight on a hot road costs more than any difference between two markets.</p><p>Compare <a href=\"/cattle-prices/florida/\">Florida cattle prices</a> with the state next door on <a href=\"/cattle-prices/georgia/\">Georgia cattle prices</a>. The <a href=\"/drought-monitor/florida/\">Florida drought map</a> shows which ranches may be selling early.</p>"
+   },
+   {
+    "id": "fl-rules",
+    "h": "Which Florida cattle need an official tag",
+    "html": "<p>Florida has its own rule on identification, and it applies even if the cattle never leave the state. Cattle 18 months or older must carry official individual identification when they move. That means most cull cows and bulls on the way to a sale.</p><p>There are three exceptions:</p><ul><li>Cattle going straight to a recognized slaughter plant, including through one approved livestock market on the way.</li><li>Cattle going straight to an approved tagging site.</li><li>Cattle moving between your own places, as long as they stay under one owner and do not mix with anybody else's.</li></ul><p>Calves under 18 months are outside the rule for moves inside Florida. Buyers in other states have rules of their own, so the paperwork usually starts when a load is sold north. If you cull older cows, ask the market whether it tags on arrival and what it charges.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the largest cattle auction in Florida?",
+    "The Florida Agricultural Hall of Fame describes the Okeechobee Livestock Market as the state's largest."
+   ],
+   [
+    "What days are the Florida cattle auctions?",
+    "Okeechobee sells Monday and Tuesday, Arcadia Monday and Wednesday. The table on this page shows the others."
+   ],
+   [
+    "Does Florida have feedlots?",
+    "Very few. Calves are shipped to other states after weaning."
+   ],
+   [
+    "Do cattle need ear tags to be sold in Florida?",
+    "Cattle 18 months or older need official individual identification to move within Florida, with exceptions for direct slaughter, approved tagging sites and moves under the same owner."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Pete Clemons, Florida Agricultural Hall of Fame",
+    "https://floridaaghalloffame.org/?p=744"
+   ],
+   [
+    "Florida rule 5C-31.005, required identification for intrastate movement",
+    "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5C-31-005"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/south-dakota/": {
+  "sections": [
+   {
+    "id": "sd-scale",
+    "h": "South Dakota livestock auctions and big calf runs",
+    "html": "<p>South Dakota livestock auctions serve 1.45 million beef cows, about three for every two people in the state. USDA counted 435,000 cattle on feed here on January 1, 2026, so some calves stay, and thousands more move south and east each fall.</p><ul><li><b>East:</b> <a href=\"/livestock-auctions/south-dakota/sioux-falls/\">Sioux Falls Regional at Worthing</a>, <a href=\"/livestock-auctions/south-dakota/mitchell/\">Mitchell</a> and <a href=\"/livestock-auctions/south-dakota/hub-city/\">Aberdeen</a>.</li><li><b>Missouri River:</b> <a href=\"/livestock-auctions/south-dakota/fort-pierre/\">Fort Pierre</a>, Mobridge and <a href=\"/livestock-auctions/south-dakota/herreid/\">Herreid</a>.</li><li><b>West:</b> <a href=\"/livestock-auctions/south-dakota/philip/\">Philip</a>, <a href=\"/livestock-auctions/south-dakota/st-onge/\">St. Onge</a> and the Newell sheep yards.</li></ul>"
+   },
+   {
+    "id": "sd-season",
+    "h": "A season, not a weekly habit",
+    "html": "<p>West of the river, sales follow the ranch calendar. USDA adds seasonal calf auctions in October at Fort Pierre, Mobridge and St. Onge, then coverage thins out. In the east, Worthing and Mitchell sell cattle most of the year.</p><p>If you sell in that window, book early. Ranches often list their calves with the barn weeks ahead so that buyers know what is coming, and a consignment with its weaning date and vaccine list in the advertisement gets more attention than a surprise load. Outside the window, ask when the next regular cattle day is before you gather anything.</p><p>Volume tells you where you are in the season. At Worthing it went from 6,995 head on December 14, 2026 to 3,320 a week later.</p>"
+   },
+   {
+    "id": "sd-sheep",
+    "h": "Sheep country too",
+    "html": "<p>The state is a major sheep producer, and two of its reports matter well beyond its borders: the Newell sheep yards in the west and the Wednesday sale at Worthing, which handled more than 3,500 slaughter sheep and lambs on December 16.</p><p>See <a href=\"/sheep-prices/\">sheep prices</a> for lambs and <a href=\"/cattle-prices/south-dakota/\">South Dakota cattle prices</a> for cattle by weight.</p>"
+   },
+   {
+    "id": "sd-rules",
+    "h": "Brand papers west of the river",
+    "html": "<p>South Dakota draws its line at the Missouri River. Everything west of it is the livestock ownership inspection area, where the State Brand Board checks cattle, horses and mules. The fee on the board's list is $1 a head. Some open markets east of the river have inspectors as well, because west river cattle are sold there.</p><p>To take cattle out of the inspection area you need papers, such as a local ownership inspection certificate or a livestock market clearance. That is worth planning if you ranch near Philip and want to sell at Worthing. Call the inspector before you load.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the largest livestock auction in South Dakota?",
+    "Runs differ by season. Worthing had close to 7,000 feeder cattle on December 14, 2026, and other barns post similar numbers in fall."
+   ],
+   [
+    "When are South Dakota calf sales?",
+    "October to January is the main season, when ranches wean. Fort Pierre, Mobridge and St. Onge add midweek calf auctions in October."
+   ],
+   [
+    "Where can I sell sheep in South Dakota?",
+    "USDA reports sheep and lambs at Newell and at Worthing."
+   ],
+   [
+    "Do I need a brand inspection in South Dakota?",
+    "West of the Missouri River, yes. That is the state's ownership inspection area. The Brand Board lists a fee of $1 a head."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Inspection fees, South Dakota State Brand Board",
+    "https://sdbrandboard.sd.gov/inspections/fees.aspx"
+   ],
+   [
+    "Ownership inspections, South Dakota State Brand Board",
+    "https://sdbrandboard.sd.gov/inspections/ownershipinspections.aspx"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/nebraska/": {
+  "sections": [
+   {
+    "id": "ne-feed",
+    "h": "Nebraska livestock auctions in the top feeding state",
+    "html": "<p>Nebraska livestock auctions have an advantage few states can match: buyers and sellers live in the same place. USDA counted 1.56 million beef cows and 2.8 million cattle on feed on January 1, 2026. Ranches in the Sandhills raise the calf, and a feedlot on the Platte or in the northeast may finish it.</p><ul><li><b>Sandhills and north:</b> <a href=\"/livestock-auctions/nebraska/bassett/\">Bassett</a>, <a href=\"/livestock-auctions/nebraska/burwell/\">Burwell</a>, <a href=\"/livestock-auctions/nebraska/valentine/\">Valentine</a> and <a href=\"/livestock-auctions/nebraska/ericson/\">Ericson</a>.</li><li><b>Panhandle:</b> <a href=\"/livestock-auctions/nebraska/crawford/\">Crawford</a> and <a href=\"/livestock-auctions/nebraska/gordon/\">Gordon</a>.</li><li><b>Platte Valley:</b> <a href=\"/livestock-auctions/nebraska/ogallala/\">Ogallala</a>, <a href=\"/livestock-auctions/nebraska/north-platte/\">North Platte</a>, <a href=\"/livestock-auctions/nebraska/lexington/\">Lexington</a> and <a href=\"/livestock-auctions/nebraska/kearney/\">Kearney</a>.</li><li><b>Northeast:</b> <a href=\"/livestock-auctions/nebraska/west-point/\">West Point</a>.</li></ul>"
+   },
+   {
+    "id": "ne-study",
+    "h": "What a sale barn means to a town",
+    "html": "<p>University of Nebraska researchers studied four of the state's barns in 2024, with 145 survey answers and 16 interviews. They found Bassett selling 130,000 to 140,000 cattle a year and Ogallala, described as the largest in the state, about 150,000. Sale day brings trade to cafes, stores and banks.</p><p>The history is long. Bassett held its first livestock-only sale in October 1931, and Ogallala started in 1935.</p>"
+   },
+   {
+    "id": "ne-pick",
+    "h": "Choosing between them",
+    "html": "<p>For calves by the load, the northern barns in October to January are hard to beat. For slaughter cows and mixed lots, look at the barns that sell every week. Some, such as Gordon, get USDA coverage only in the fall run.</p><p>Check <a href=\"/cattle-prices/nebraska/\">Nebraska cattle prices</a> for the weighted average and <a href=\"/hay-prices/nebraska/\">Nebraska hay prices</a> if you are thinking of holding calves over.</p>"
+   },
+   {
+    "id": "ne-rules",
+    "h": "Brand inspection and what it costs",
+    "html": "<p>Nebraska splits in two for paperwork. The Nebraska Brand Committee inspects cattle in the brand area, which takes in the ranch country in the west and center of the state. Inspectors check that the seller owns the cattle before the money changes hands.</p><p>The fee went to $1.40 a head on August 1, 2026, with a $30 surcharge for each stop when an inspector has to come to you and $50 more if you call with less than 48 hours of notice. For 100 calves the inspection alone is $140, the same as 35 lb of calf at $400 per cwt.</p><p>Bring what proves ownership: your brand registration, or the bill of sale and earlier inspection papers if you bought the cattle. A calf with someone else's brand and no papers can hold up your check. If you are not sure which side of the line your farm is on, ask the Brand Committee before sale day.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "What is the largest livestock auction in Nebraska?",
+    "University of Nebraska researchers describe Ogallala as the largest, with about 150,000 head a year."
+   ],
+   [
+    "When are the big Nebraska calf sales?",
+    "October through January, when Sandhills ranches wean and sell."
+   ],
+   [
+    "How many cattle are on feed in Nebraska?",
+    "2.8 million on January 1, 2026, according to USDA."
+   ],
+   [
+    "How much is brand inspection in Nebraska?",
+    "$1.40 a head since August 1, 2026, plus a $30 surcharge per stop, according to the Nebraska Brand Committee."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "The social value of sale barns, University of Nebraska-Lincoln",
+    "https://cap.unl.edu/salebarns/intro/"
+   ],
+   [
+    "Livestock Brand Act, Nebraska Revised Statute 54-1,111",
+    "https://nebraskalegislature.gov/laws/statutes.php?statute=54-1%2C111"
+   ],
+   [
+    "Fees, Nebraska Brand Committee, read December 2026",
+    "https://nbc.nebraska.gov/fees"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
+ },
+ "/livestock-auctions/colorado/": {
+  "sections": [
+   {
+    "id": "co-plains",
+    "h": "Colorado livestock auctions line the eastern plains",
+    "html": "<p>Colorado livestock auctions are nearly all on the plains, close to feedyards. The state had 620,000 beef cows on January 1, 2026 and 920,000 cattle on feed, down 15% from 1.08 million a year earlier.</p><ul><li><b>Northeast:</b> <a href=\"/livestock-auctions/colorado/brush/\">Brush</a> and <a href=\"/livestock-auctions/colorado/sterling/\">Sterling</a>.</li><li><b>Front Range:</b> <a href=\"/livestock-auctions/colorado/centennial/\">Centennial at Fort Collins</a>.</li><li><b>Southeast:</b> two barns at La Junta, <a href=\"/livestock-auctions/colorado/la-junta/\">Winter Livestock</a> and <a href=\"/livestock-auctions/colorado/la-junta-livestock-commission/\">La Junta Livestock Commission</a>.</li></ul><p>Ranches in the mountains haul down to these sales or ship straight to buyers.</p>"
+   },
+   {
+    "id": "co-specials",
+    "h": "Stock cows, dairy calves and lambs",
+    "html": "<p>The barns have split the work. La Junta holds stock cow and pair specials. Sterling's December 2026 report was mostly bred cows and heifers. Fort Collins has a monthly dairy feeder sale and a regular sheep and goat report, one of the few in the mountain states.</p><p>January is different: USDA reports special sales around the National Western Stock Show in Denver.</p>"
+   },
+   {
+    "id": "co-feed",
+    "h": "Fewer cattle on feed",
+    "html": "<p>The drop in cattle on feed is worth watching. Fewer cattle in the yards can mean pens to fill, which helps calf sellers, or feedlots that lost money and are holding back. The weekly <a href=\"/cattle-prices/colorado/\">Colorado cattle prices</a> report shows which.</p><p>Dry weather also drives sales here. Check the <a href=\"/drought-monitor/colorado/\">Colorado drought map</a> and <a href=\"/hay-prices/colorado/\">Colorado hay prices</a>.</p>"
+   },
+   {
+    "id": "co-rules",
+    "h": "No sale without a brand inspection",
+    "html": "<p>Colorado checks ownership on every cattle sale. The state agriculture department requires a brand inspection:</p><ul><li>before cattle are sold at a licensed livestock market;</li><li>before any other change of owner, even a gift;</li><li>before a trip of more than 75 miles inside the state;</li><li>before cattle leave Colorado, however short the trip;</li><li>before slaughter, unless a current certificate comes with the animal.</li></ul><p>Notice that a long haul to the sale can need an inspection at home first. A ranch in the mountains taking cows to Brush or La Junta may be over the 75 miles before it reaches the plains.</p><p>The department asks for two to three days of notice, and the seller or an agent has to be there. The inspection fees went up in fall 2026 for the first time since 2016, so check the current list before you work out your costs.</p>"
+   }
+  ],
+  "faq": [
+   [
+    "Where are the cattle auctions in Colorado?",
+    "USDA reports sales at Brush, Sterling, Fort Collins and La Junta, all on or near the eastern plains."
+   ],
+   [
+    "Does Colorado have a sheep and goat auction?",
+    "Yes. USDA publishes a sheep and goat report for Centennial Livestock in Fort Collins."
+   ],
+   [
+    "How many cattle are on feed in Colorado?",
+    "920,000 on January 1, 2026, down from 1.08 million a year earlier, according to USDA."
+   ],
+   [
+    "Do I need a brand inspection to sell cattle in Colorado?",
+    "Yes. The state requires one before sale at a licensed market, before any change of owner, before a haul of more than 75 miles and before cattle leave the state."
+   ]
+  ],
+  "sources": [
+   [
+    "Cattle, released January 30, 2026, USDA NASS",
+    "https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt"
+   ],
+   [
+    "Brands fee and assessment increase, Colorado Department of Agriculture",
+    "https://ag.colorado.gov/brands/brands-fee-and-assessment-increase"
+   ],
+   [
+    "Livestock inspection, Colorado Department of Agriculture",
+    "https://ag.colorado.gov/brands/livestock-inspection"
+   ],
+   [
+    "Market News report catalog, USDA AMS",
+    "https://mymarketnews.ams.usda.gov/"
+   ]
+  ]
  }
 }

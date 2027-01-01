@@ -34,7 +34,7 @@
   ],
   "sections": [
     {
-      "id": "main",
+      "id": "soil-types",
       "title": "What are the main types of soil?",
       "html": "<div class=\"prose\"><p>Soil is made of mineral particles in three sizes. The names say nothing about color or richness, only size. <a href=\"https://extension.colostate.edu/resource/estimating-soil-texture-sandy-loamy-or-clayey/\" target=\"_blank\" rel=\"noopener\">Colorado State University Extension</a> gives these limits:</p></div><div class=\"tbl\"><table><thead><tr><th>Particle</th><th>Size</th><th>How it feels wet</th></tr></thead><tbody><tr><td>Sand</td><td>0.05 to 2.0 mm</td><td>Gritty, falls apart</td></tr><tr><td>Silt</td><td>0.002 to 0.05 mm</td><td>Smooth like flour, not sticky</td></tr><tr><td>Clay</td><td>Under 0.002 mm</td><td>Sticky, rolls into a ribbon</td></tr></tbody></table></div><div class=\"prose\"><p>Hardly any field is all one size. A soil gets its name from the blend, and USDA recognizes 12 blends, called textural classes. Loam sits in the middle of the chart. It has enough sand to drain, enough silt to hold water plants can use, and enough clay to hold nutrients.</p><p>Clay has more pull than its share suggests. Colorado State says about 20 percent clay is enough to make a soil act clayey, while it takes roughly 45 to 60 percent sand before a soil acts sandy. That is why a “clay loam” can be only about a third clay and still stick to your boots.</p></div>"
     },

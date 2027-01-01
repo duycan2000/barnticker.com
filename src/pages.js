@@ -2,7 +2,7 @@
 // serves them. Rendering runs in the cron, only for pages whose data changed,
 // so a page view costs one D1 read and no USDA call.
 import {
-  page, crumbsLd, facts, doc, hero, lineChart, cols, faq, faqLd, tbl, chg, tabs, calcBlock,
+  page, crumbsLd, facts, doc, hero, lineChart, cols, faq, faqLd, tbl, chg, tabs, calcBlock, dataset,
   esc, n0, n2, DOM, ORG,
 } from "./html.js";
 import { renderHome } from "./home.js";
@@ -11,9 +11,12 @@ import { CONTENT, MOVED, contentData, renderContentPath } from "./content.js";
 import { kwFor, kcap, ksent, kmid, kbarn, reportLinks } from "./seo.js";
 import { applyPlace } from "./place.js";
 import { addRelated, statePaths } from "./related.js";
-import { isWeather } from "./weather.js";
+import { isWeather, ST } from "./weather.js";
+import SOILS from "./content/places/soil-states.json";
+import { AI_BOTS, llmsTxt } from "./ai.js";
 import { GRAIN_HUBS, renderStateGrain, renderGrainHub } from "./grain.js";
 import { LAUNCHED, HOST, isOpen, opensOn } from "./release.js";
+import { renderVideo } from "./video.js";
 import { SG_HUBS, sgRows, renderSgHub } from "./sheepgoat.js";
 
 const MAX_PAGES_PER_RUN = 60;
@@ -34,13 +37,24 @@ const HUBS = {
   "/livestock-auctions/oklahoma/": "hub_astate",
   "/livestock-auctions/missouri/": "hub_astate",
   "/livestock-auctions/iowa/": "hub_astate",
+  "/livestock-auctions/tennessee/": "hub_astate",
+  "/livestock-auctions/kentucky/": "hub_astate",
+  "/livestock-auctions/georgia/": "hub_astate",
+  "/livestock-auctions/mississippi/": "hub_astate",
+  "/livestock-auctions/north-carolina/": "hub_astate",
+  "/livestock-auctions/virginia/": "hub_astate",
+  "/livestock-auctions/florida/": "hub_astate",
+  "/livestock-auctions/south-dakota/": "hub_astate",
+  "/livestock-auctions/nebraska/": "hub_astate",
+  "/livestock-auctions/colorado/": "hub_astate",
   ...GRAIN_HUBS,
   ...SG_HUBS,
 };
 // State livestock auction pages (slug -> state code).
-const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC", oklahoma: "OK", missouri: "MO", iowa: "IA" };
+const AUCTION_STATES = { montana: "MT", texas: "TX", arkansas: "AR", alabama: "AL", "south-carolina": "SC", oklahoma: "OK", missouri: "MO", iowa: "IA", tennessee: "TN", kentucky: "KY", georgia: "GA", mississippi: "MS", "north-carolina": "NC", virginia: "VA", florida: "FL", "south-dakota": "SD", nebraska: "NE", colorado: "CO" };
 const SITEMAP = "/image-sitemap.xml";
 const PAGE_SITEMAP = "/sitemap.xml";
+const LLMS = "/llms.txt";
 const HUB_KW = { hub_auctions: "livestock auction reports", hub_cattle: "cattle prices by state", hub_hay: "hay prices by state", hub_alfalfa: "alfalfa hay prices", hub_goat: "sheep and goat prices", hub_states: "cattle and hay prices by state", hub_near: "livestock auction near me", hub_astate: "livestock auctions" };
 const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -54,7 +68,7 @@ export async function servePage(request, env) {
   if (url.hostname === "www." + HOST || (live && url.protocol === "http:")) return Response.redirect(`https://${HOST}${path}${url.search}`, 301);
   const index = live && LAUNCHED;
   if (path === "/robots.txt") {
-    return new Response(index ? `User-agent: *\nAllow: /\n\nSitemap: ${DOM}${PAGE_SITEMAP}\nSitemap: ${DOM}${SITEMAP}\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=300" } });
+    return new Response(index ? `User-agent: *\nAllow: /\n\n# Search and answer engines are welcome to read and cite these pages.\n${AI_BOTS.map((b) => `User-agent: ${b}`).join("\n")}\nAllow: /\n\nSitemap: ${DOM}${PAGE_SITEMAP}\nSitemap: ${DOM}${SITEMAP}\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=300" } });
   }
   if ((request.method === "GET" || request.method === "HEAD") && !(live && !isOpen(path) && !Object.hasOwn(MOVED, path))) {
     if (!path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path)) {
@@ -72,7 +86,7 @@ export async function servePage(request, env) {
     if (row) {
       return new Response(request.method === "HEAD" ? null : row.html, {
         headers: {
-          "content-type": path.endsWith(".xml") ? "application/xml; charset=utf-8" : "text/html; charset=utf-8",
+          "content-type": path.endsWith(".xml") ? "application/xml; charset=utf-8" : path.endsWith(".txt") ? "text/plain; charset=utf-8" : "text/html; charset=utf-8",
           "cache-control": "public, max-age=300, s-maxage=1800",
           ...(index ? {} : { "x-robots-tag": "noindex, nofollow" }),
           "last-modified": new Date(row.updated_at).toUTCString(),
@@ -233,8 +247,8 @@ export async function renderPages(env, changed) {
     `INSERT OR IGNORE INTO pages (path, dirty)
      SELECT DISTINCT s.page, 1 FROM sources s WHERE s.active = 1 AND s.last_report_date IS NOT NULL`
   ).run();
-  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 AND COALESCE(kind, '') NOT IN ('drought','hub_drought','rain','hub_rain') LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
-  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP && !isWeather(p));
+  const { results } = await env.DB.prepare("SELECT path FROM pages WHERE dirty = 1 AND COALESCE(kind, '') NOT IN ('drought','hub_drought','rain','hub_rain','rain_city','soil','hub_soil') LIMIT ?").bind(MAX_PAGES_PER_RUN).all();
+  const leaf = results.map((r) => r.path).filter((p) => !HUBS[p] && p !== "/" && p !== SITEMAP && p !== PAGE_SITEMAP && p !== LLMS && !isWeather(p));
   const done = [];
   for (const path of leaf) {
     try {
@@ -301,12 +315,17 @@ export async function renderPages(env, changed) {
       `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
        ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
     ).bind(PAGE_SITEMAP, pageSitemap(all.filter((r) => !MOVED[r.path] && isOpen(r.path)).map((r) => ({ ...r, updated_at: contentDate(r.path) || r.updated_at }))), new Date().toISOString()).run();
+    // The same open pages as a plain text map for AI assistants.
+    await env.DB.prepare(
+      `INSERT INTO pages (path, html, meta, kind, updated_at, dirty) VALUES (?,?,NULL,'sitemap',?,0)
+       ON CONFLICT(path) DO UPDATE SET html=excluded.html, updated_at=excluded.updated_at, dirty=0`
+    ).bind(LLMS, llmsTxt(all.map((r) => r.path).filter((p) => !MOVED[p] && isOpen(p))), new Date().toISOString()).run();
   }
   return done.length ? `rendered ${done.length}: ${done.join(", ")}${pending.n ? ` | ${pending.n} left` : ""}` : "";
 }
 
 // Content pages are rebuilt on every run, so their build date says nothing.
-function contentDate(path) {
+export function contentDate(path) {
   const s = CONTENT[path];
   if (!s || !s.modified) return null;
   const o = opensOn(path);
@@ -331,6 +350,7 @@ async function renderLeaf(env, path) {
   if (kind === "state_cattle") return renderStateCattle(env, path, sources[0], strip);
   if (kind === "state_hay" || kind === "hay_auction") return renderHay(env, path, sources, kind, strip);
   if (kind === "state_grain") return renderStateGrain(env, path, sources[0], strip);
+  if (kind === "video") return renderVideo(env, path, sources, strip);
   return null;
 }
 
@@ -611,6 +631,13 @@ function specialsBlock(ss) {
 export const fit60 = (a) => a.find((t) => t.length <= 60) || a.at(-1);
 export const fit160 = (a) => a.find((t) => t.length <= 160) || a.at(-1).slice(0, 157) + "...";
 
+// USDA barn names come with a spelling slip, sale days, a repeated town and
+// state, or only the town ("Brush"), which says nothing in a page heading.
+export function barnName(raw, kw) {
+  const n = raw.replace("Commision", "Commission").replace(/\s+-\s+[^-]+,\s*[A-Z]{2}$/, "").replace(/\s*\((mon|tue|wed|thu|fri|sat|sun)[a-z]*\)$/i, "").replace(/^Winter - /, "Winter Livestock - ").trim();
+  return /livestock|stock ?yards?|auction|commission|market|exchange|barn|yards|sales?\b|stables/i.test(n) ? n : `${n} Livestock ${/commission/.test(kw || "") ? "Commission" : "Auction"}`;
+}
+
 async function renderBarn(env, path, sources, strip) {
   const series = [];
   for (const s of sources) {
@@ -623,7 +650,7 @@ async function renderBarn(env, path, sources, strip) {
   const main = series[0];
   const latest = main.ss.at(-1);
   const h = latest.raw0;
-  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission"); // USDA spelling slip
+  const name = barnName(h.market_location_name || main.title.split(" - ")[0], kwFor(path, ""));
   const town = h.market_location_city || "";
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;
@@ -649,13 +676,13 @@ async function renderBarn(env, path, sources, strip) {
   const pts = main.ss.map((x) => ({ d: x.date, v: benchVal(bench, x.rows) })).filter((x) => x.v != null);
   const bNow = pts.at(-1), bPrev = pts.at(-2);
   const sd = saleDays(main.ss.map((x) => x.date)); if (sd) sd.dates0 = main.ss[0].date;
-  const yrPct = pct(latest.receipts, latest.yr);
+  const yrPct = pct(lastSale.receipts, lastSale.yr);
 
   const factsHtml = facts([
     ["LAST SALE", fmtD(lastDate), `${dow(lastDate)}${lastSale.receipts ? " · " + n0(lastSale.receipts) + " head" : ""}`, false],
     bench && bNow ? [bench.short, "$" + n2(bNow.v), bPrev ? `${chg(bNow.v - bPrev.v)[0]} on the last sale` : "per cwt", true] : null,
-    latest.wk ? ["VS LAST SALE", (latest.receipts - latest.wk >= 0 ? "+" : "−") + n0(Math.abs(latest.receipts - latest.wk)), `head, ${n0(latest.wk)} last time`, false] : null,
-    yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", `head sold, ${n0(latest.yr)} a year ago`, false] : sd && sd.next ? ["NEXT SALE", fmtD(sd.next), `${sd.day.slice(0, 3)} · expected`, false] : null,
+    lastSale.wk ? ["VS LAST SALE", (lastSale.receipts - lastSale.wk >= 0 ? "+" : "−") + n0(Math.abs(lastSale.receipts - lastSale.wk)), `head, ${n0(lastSale.wk)} last time`, false] : null,
+    yrPct != null ? ["VS YEAR AGO", sgn(yrPct) + "%", `head sold, ${n0(lastSale.yr)} a year ago`, false] : sd && sd.next ? ["NEXT SALE", fmtD(sd.next), `${sd.day.slice(0, 3)} · expected`, false] : null,
   ]);
 
   const trend = pts.length >= 3 ? lineChart("ch1", `${bench.label}, weighted average by sale`, pts.map((x) => fmtD(x.d)), [[bench.label, pts.map((x) => +x.v.toFixed(2))]], { note: "Move across the chart to read each sale." }) : "";
@@ -726,12 +753,12 @@ async function renderBarn(env, path, sources, strip) {
   ];
   applyPlace(path, blocks, qs);
   addRelated(blocks, { path, kind: "barn", state: stateName, slug: stSl, paths: await statePaths(env, stSl), sheep: sg });
-  const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, mainEntityOfPage: DOM + path }, faqLd(qs)];
+  const ld = [crumbsLd(crumbsArr), { "@type": "LocalBusiness", "@id": DOM + path + "#barn", name, address: { "@type": "PostalAddress", addressLocality: town, addressRegion: st, addressCountry: "US" }, mainEntityOfPage: DOM + path }, dataset({ path, name: `${name} sale prices`, description: `${sg ? "Sheep and goat" : "Cattle"} prices by class and weight from each USDA-reported sale at ${name} in ${town}, ${stateName}.`, place: `${town}, ${stateName}`, from: main.ss[0].date, modified: lastDate, based: series.map((s) => `https://mymarketnews.ams.usda.gov/viewReport/${s.src.slug_id}`) }), faqLd(qs)];
   const barnImgs = imageSet(sg ? "barn_sg" : "barn", path, st, kmid(kw));
   const html = page({
-    title: fit60([`${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} ${sg ? "Sheep & Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} Prices | BarnTicker`, `${kcap(kw)} Prices`]),
+    title: fit60([...(/cattle prices/i.test(kw) ? [`${kcap(kw)} by Weight and Class | BarnTicker`, `${kcap(kw)} by Weight | BarnTicker`] : []), `${kcap(kw)} Report & ${sg ? "Sheep and Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} ${sg ? "Sheep & Goat" : "Cattle"} Prices | BarnTicker`, `${kcap(kw)} Prices | BarnTicker`, `${kcap(kw)} Prices`]),
     desc: fit160([`${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices at ${name} in ${town}, ${st} by class and weight, with head counts, trend and sale days.`, `${ksent(kw)} report from USDA: latest ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts and sale days.`, `${ksent(kw)} report from USDA: ${sg ? "sheep and goat" : "cattle"} prices in ${town}, ${st} by class and weight, with head counts.`]),
-    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs,
+    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: barnImgs, modified: lastDate,
   });
   return { html, meta: { imgs: barnImgs.map((i) => i.slug), kind: "barn", name, town, state: st, last: lastDate, head: latest.receipts, bench: bNow ? { label: bench.label, key: bench.key, v: bNow.v, chg: bPrev ? bNow.v - bPrev.v : null } : null, goat: series.some((s) => s.ss.at(-1).rows.some((r) => /goat|sheep/i.test(r.com))), sg: sgPrice(latest.rows, prevSale && prevSale.rows), sgr: sgRows(series.map((s) => s.ss.at(-1))), board: boardRows(latest.rows, prevSale && prevSale.rows), sday: sd ? sd.day : null, next: sd ? sd.next : null } };
 }
@@ -843,7 +870,7 @@ async function renderStateCattle(env, path, src, strip) {
   addRelated(blocks, { path, kind: "state_cattle", state: stName, slug: stateSlug(stName), paths: await statePaths(env, stateSlug(stName)) });
   const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: ORG, dateModified: latest.date }, faqLd(qs)];
   const scImgs = imageSet("state_cattle", path, st, kmid(kw));
-  const html = page({ title: (() => { const t = `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`; return t.length <= 60 ? t : `${kcap(kw)} This Week | BarnTicker`; })(), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs });
+  const html = page({ title: (() => { const t = `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`; return t.length <= 60 ? t : `${kcap(kw)} This Week | BarnTicker`; })(), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs, modified: latest.date });
   return { html, meta: { imgs: scImgs.map((i) => i.slug), kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78,
     narr: String(latest.narrative || "").slice(0, 700), wk: latest.wk,
     series: ss.map((x) => ({ d: x.date, rc: x.receipts, s56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), s78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Steers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), h56: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 500 && r.wbh <= 600 && /1/.test(r.mg) && /large/i.test(r.fr)), h78: bq(x.rows, (r) => perCwt(r) && /feeder/i.test(r.com) && r.cls === "Heifers" && r.wbl >= 700 && r.wbh <= 800 && /1/.test(r.mg) && /large/i.test(r.fr)), cl: bq(x.rows, BOARD[4][1]), bu: bq(x.rows, BOARD[5][1]) })) } };
@@ -1070,7 +1097,7 @@ async function renderHay(env, path, srcs, kind, strip) {
   const html = page({
     title: isAuction ? `${kcap(kw)} Results & Hay Prices | BarnTicker` : fit60([`${kcap(kw)} This Week: Alfalfa & Grass | BarnTicker`, `${kcap(kw)} This Week, Alfalfa & Grass`]),
     desc: isAuction ? `${ksent(kw)} results from USDA: alfalfa and grass hay prices per ton by bale type and quality, tons sold, sale days and the price trend.` : `${ksent(kw)} this week from the USDA direct hay report: alfalfa, grass and mixed hay per ton by quality and bale type, with the price trend.`,
-    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: hayImgs,
+    path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: hayImgs, modified: latest.date,
   });
   return { html, meta: { imgs: hayImgs.map((i) => i.slug), kind, name: isAuction ? name : stName, town: isAuction ? town : "", state: st, last: latest.date, alfalfa: aAvg, grass: gAvg, alfBale: aBale, grassBale: gBale, tons: lv && lv.tons, alfRows: alfalfa.slice(0, 40).map((r) => [r.q, r.pkg, r.p, r.pu]), grassRows: grass.slice(0, 30).map((r) => [r.q, r.pkg, r.p, r.pu]), narr: String(narr || "").slice(0, 500), prevAlf: prev ? (() => { const a = prev.rows.filter((r) => /alfalfa/i.test(r.cls) && /ton/i.test(r.pu)); return a.length ? wavg(a, "p", "qty") ?? a[0].p : null; })() : null } };
 }
@@ -1119,6 +1146,23 @@ async function amsAuctions(env) {
 }
 const TYPE_ORDER = ["Cattle", "Sheep & goats", "Special sale", "Board sale", "Video"];
 
+// How far apart the state's barns were on the same class at their last sales.
+function spreadBlock(stName, ourB, sc) {
+  const by = new Map();
+  for (const o of ourB) if (o.m.bench && o.m.head >= 50) { const k = o.m.bench.label; if (!by.has(k)) by.set(k, []); by.get(k).push(o); }
+  const best = [...by.entries()].sort((a, b) => b[1].length - a[1].length)[0];
+  if (!best) return null;
+  const newest = best[1].map((o) => o.m.last).sort().at(-1), cut = addDays(newest, -10);
+  const xs = best[1].filter((o) => o.m.last >= cut).sort((a, b) => b.m.bench.v - a.m.bench.v);
+  if (xs.length < 2) return null;
+  const hi = xs[0], lo = xs.at(-1), gap = hi.m.bench.v - lo.m.bench.v, label = lc(best[0]), a = (o) => `<a href="${o.path}">${esc(o.m.name)}</a>`;
+  const w = /(\d[\d,]*)\D+(\d[\d,]*) lb/.exec(best[0]), mid = w ? (Number(w[1].replace(",", "")) + Number(w[2].replace(",", ""))) / 2 : null;
+  const big = [...ourB].filter((o) => o.m.head).sort((p, q) => q.m.head - p.m.head)[0];
+  const up = xs.filter((o) => o.m.bench.chg > 0.5).length, dn = xs.filter((o) => o.m.bench.chg < -0.5).length;
+  const bench = sc?.m.bench && sc.m.bench.label === best[0] ? sc.m.bench.v : null, over = bench ? xs.filter((o) => o.m.bench.v > bench).length : 0;
+  return ["spread", `How ${stName} barns compare right now`, `<div class="prose"><p>For ${esc(label)}, ${a(hi)} had the highest average among the ${xs.length} barns we follow that sold them between ${fmtD(xs.map((o) => o.m.last).sort()[0])} and ${fmtD(newest)}, at $${n2(hi.m.bench.v)} per cwt. ${a(lo)} had the lowest, at $${n2(lo.m.bench.v)}. ${gap < 1 ? "That is almost no gap at all." : `That is a gap of $${n2(gap)} per cwt${mid ? `, or about $${n0((gap * mid) / 100)} on a ${n0(mid)} lb calf` : ""}.`} ${bench ? `${over === 0 ? "None" : over === xs.length ? "All" : `${over} of ${xs.length}`} came in above the state average of $${n2(bench)}.` : ""}</p><p>${up || dn ? `Prices rose at ${up} of these barns and fell at ${dn} compared with their sale before. ` : ""}${big ? `The biggest run was at ${a(big)}, with ${n0(big.m.head)} head on ${fmtD(big.m.last)}. ` : ""}A gap between barns is not all profit. Grade, flesh, group size and the day's weather differ, so look at the same weight and grade on each barn's page and take off the extra haul.</p></div>`];
+}
+
 // ---------- hubs ----------
 
 export async function renderHub(env, path, kind) {
@@ -1151,7 +1195,7 @@ export async function renderHub(env, path, kind) {
     blocks = [
       ["latest", "Latest sales at livestock auctions", tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "CHANGE"], barns.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." }), "Newest report first."],
       ["days", "Sale barns by sale day", (() => { const by = new Map(); for (const o of barns) { const d = o.m.sday || dow(o.m.last); if (!by.has(d)) by.set(d, []); by.get(d).push(o); } const order = DAY.filter((d) => by.has(d)); return order.length ? tbl(["DAY", "SALE BARNS", "NEXT EXPECTED"], order.map((d) => [`<b>${d}</b>`, by.get(d).map((o) => `<a href="${o.path}">${esc(o.m.name)}</a> <span style="display:inline">${esc(o.m.state)}</span>`).join("<br>"), by.get(d).map((o) => (o.m.next ? fmtD(o.m.next) : "–")).join("<br>")]), { foot: "Sale day worked out from each barn's USDA report dates. Holiday weeks often skip a sale." }) : ""; })(), "Find a sale on the day you can haul."],
-      ["states", "Sale barns by state", `<p class="note">Looking for a sale close to home? <a href="/livestock-auctions/near-me/">Find a livestock auction near you</a>, with every USDA-reported auction by state.</p><ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${AUCTION_STATES[stateSlug(s)] ? `<a href="/livestock-auctions/${stateSlug(s)}/">${esc(s)}</a>` : esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ") || "USDA-reported auction list"}</small></li>`).join("")}</ul>`],
+      ["states", "Sale barns by state", `<p class="note">Looking for a sale close to home? <a href="/livestock-auctions/near-me/">Find a livestock auction near you</a>, with every USDA-reported auction by state. Selling by the load? See the latest <a href="/livestock-auctions/superior-livestock-auction/">Superior Livestock Auction</a> video sale.</p><ul class="rel">${[...byState.entries()].sort().map(([s, xs]) => `<li>${AUCTION_STATES[stateSlug(s)] ? `<a href="/livestock-auctions/${stateSlug(s)}/">${esc(s)}</a>` : esc(s)}<small>${xs.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`).join(" · ") || "USDA-reported auction list"}</small></li>`).join("")}</ul>`],
       ["sources", "Sources and method", '<div class="prose"><p>Each barn page is built from the <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> report for that barn. Averages are weighted by head count.</p></div>'],
     ];
   } else if (kind === "hub_cattle") {
@@ -1227,6 +1271,7 @@ export async function renderHub(env, path, kind) {
       e.barns.length ? String(e.barns.length) : "–",
       e.hayA.length ? String(e.hayA.length) : "–",
     ]; });
+    const weather = (c) => { const s = ST[c]; return s ? [`<a href="/drought-monitor/${s.slug}/">${esc(s.name)} drought map</a>`, `<a href="/rainfall-totals/${s.slug}/">${esc(s.name)} rainfall totals</a>`, SOILS[c] ? `<a href="/soil-temperature/${s.slug}/">${esc(s.name)} soil temperature</a>` : ""].filter(Boolean) : []; };
     const list = codes.map((c) => { const e = by.get(c); const links = [
       e.cattle ? `<a href="${e.cattle.path}">${nm(c)} cattle prices</a>` : "",
       e.hay ? `<a href="${e.hay.path}">${nm(c)} hay prices</a>` : "",
@@ -1234,10 +1279,11 @@ export async function renderHub(env, path, kind) {
       AUCTION_STATES[stateSlug(STATES[c] || c)] ? `<a href="/livestock-auctions/${stateSlug(STATES[c])}/">${nm(c)} livestock auctions</a>` : "",
       ...e.barns.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
       ...e.hayA.map((o) => `<a href="${o.path}">${esc(o.m.name)}</a>`),
-    ].filter(Boolean); return `<li>${nm(c)}<small>${links.join(" · ")}</small></li>`; }).join("");
+    ].filter(Boolean); return `<li>${nm(c)}<small>${[...links, ...weather(c)].join(" · ")}</small></li>`; }).join("")
+      + Object.keys(ST).filter((c) => !by.has(c)).map((c) => `<li>${esc(ST[c].name)}<small>${weather(c).join(" · ")}</small></li>`).join("");
     blocks = [
       ["bystate", "Latest prices in each state", tbl(["STATE", "FEEDER STEERS", "HAY", "CORN", "SALE BARNS", "HAY AUCTIONS"], rows, { foot: "Feeder steers: medium and large 1, 500–600 lb, head-weighted weekly state average. Hay: all grades, weighted by quantity, from the latest USDA report. Corn: average country elevator cash bid. A dash means we have no page of that kind for the state yet." }), "States in alphabetical order. Select a price for the state's full page."],
-      ["pages", "Every page by state", `<ul class="rel">${list}</ul>`, "Cattle, hay, grain, sale barn and hay auction pages for each state."],
+      ["pages", "Every page by state", `<ul class="rel">${list}</ul>`, "Cattle, hay, grain, sale barn and hay auction pages for each state, plus drought and rainfall for all 50."],
       ["what", "How cattle and hay prices by state are reported", `<div class="prose"><p><b>Cattle prices by state</b> come from the USDA weekly cattle auction summary for that state: feeder steers and heifers by weight, slaughter cows and bulls, and the week's head count. <b>Hay prices by state</b> come from the USDA direct hay report: alfalfa and grass hay by quality grade and bale type, per ton. <b>Sale barn pages</b> show one barn's latest USDA-reported sale, and <b>hay auction pages</b> show one hay auction's latest sale.</p><p>Not every state has every kind of report. USDA publishes weekly cattle summaries and hay reports for some states and not others, so a state can have a hay page and no cattle page, or the other way round.</p></div>`],
       ["sources", "Sources and method", '<div class="prose"><p>All figures come from <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a> reports. We refresh each page when USDA publishes a new report. See <a href="/about/data/">our data</a> for how we calculate averages.</p></div>'],
     ];
@@ -1303,6 +1349,7 @@ export async function renderHub(env, path, kind) {
       blocks = [
         ["list", `${stName} sale barns with USDA reports`, tbl(["AUCTION", "SELLS", "SALE DAY", "LAST REPORT", "HEADLINE PRICE"], mine.map((a) => amsRow(a, false)), { foot }), "Alphabetical by town."],
         ourB.length ? ["latest", `Latest sales at ${stName} barns we track`, tbl(["SALE BARN", "LAST SALE", "HEAD", "HEADLINE PRICE", "CHANGE"], ourB.map(barnRow), { foot: "Headline price: feeder steers 500–600 lb where reported, else the main class. $/cwt." })] : null,
+        spreadBlock(stName, ourB, sc),
         ["prices", `${stName} cattle and hay prices`, `<ul class="rel">${priceLinks}</ul>`],
         ["sources", "Sources and method", `<div class="prose"><p>The auction list comes from the report catalog of <a href="https://mymarketnews.ams.usda.gov/" target="_blank" rel="noopener">USDA AMS Market News</a>. A ${esc(stName)} barn without a USDA reporter is not listed, so the list is not every sale barn in the state.</p></div>`],
       ].filter(Boolean);
@@ -1330,7 +1377,7 @@ export async function renderHub(env, path, kind) {
     const sl = path.split("/")[2];
     addRelated(blocks, { path, kind, state: STATES[AUCTION_STATES[sl]], slug: sl, paths: await statePaths(env, sl) });
   } else if (kind !== "hub_states") addRelated(blocks, { path, kind, paths: new Set(), sheep: kind === "hub_goat" });
-  const html = page({ title, desc, path, ld: [crumbsLd(cr), placeLd].filter(Boolean), body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs });
+  const html = page({ title, desc, path, ld: [crumbsLd(cr), placeLd].filter(Boolean), body: heroHtml + "\n" + doc(blocks), strip, imgs: hubImgs, modified: newest });
   return { html, meta: { kind, last: newest, imgs: hubImgs.map((i) => i.slug) } };
 }
 

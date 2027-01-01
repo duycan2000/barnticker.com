@@ -19,9 +19,17 @@ const strip = (s) => unesc(String(s).replace(/<[^>]+>/g, ""));
 export const n0 = (v) => Math.round(v).toLocaleString("en-US");
 export const n2 = (v) => Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
+// One WebPage node per page: who publishes it, which site it is part of and how
+// fresh it is. Pages that carry their own page type (about, profile, topic lists) skip it.
+const PAGE_TYPES = new Set(["WebPage", "AboutPage", "ContactPage", "ProfilePage", "CollectionPage"]);
+const webPage = (title, desc, path, modified) => ({ "@type": "WebPage", "@id": DOM + path + "#webpage", url: DOM + path, name: title, description: desc, inLanguage: "en-US", isPartOf: { "@type": "WebSite", "@id": DOM + "/#website", name: "BarnTicker", url: DOM + "/" }, publisher: ORG, ...(modified ? { dateModified: modified } : {}) });
+// Dataset node for a page built on public figures.
+export const dataset = ({ path, name, description, place, from, modified, based }) => ({ "@type": "Dataset", "@id": DOM + path + "#data", name, description, url: DOM + path, isAccessibleForFree: true, creator: ORG, isBasedOn: based, ...(place ? { spatialCoverage: { "@type": "Place", name: place === "United States" ? place : `${place}, United States` } } : {}), ...(from && modified ? { temporalCoverage: `${from}/${modified}` } : {}), ...(modified ? { dateModified: modified } : {}) });
+
+export function page({ title, desc, path, ld, body, strip: stripInfo, imgs, modified, article }) {
   const im = imgs || [];
-  const g = { "@context": "https://schema.org", "@graph": [...ld, ...imagesLd(path, im)] };
+  const own = ld.some((x) => x && PAGE_TYPES.has(x["@type"]));
+  const g = { "@context": "https://schema.org", "@graph": [...ld, ...(own ? [] : [webPage(title, desc, path, modified)]), ...imagesLd(path, im)] };
   body = placeImages(gate(body), im);
   const s = stripInfo || {};
   const stripHtml = s.html || "";
@@ -36,7 +44,7 @@ export function page({ title, desc, path, ld, body, strip: stripInfo, imgs }) {
 <link rel="canonical" href="${DOM}${path}">
 <meta name="theme-color" content="#F2EDE0" id="tc">
 <meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${article ? "article" : "website"}">${article ? `\n<meta property="article:published_time" content="${article}">\n<meta property="article:modified_time" content="${modified}">` : ""}
 <meta property="og:site_name" content="BarnTicker">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">

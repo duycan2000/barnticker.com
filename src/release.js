@@ -8,7 +8,7 @@
 // - A guide that is in neither list stays closed, so add new guides here.
 export const LAUNCHED = true;
 export const HOST = "barnticker.com";
-const LAUNCH_DAY = "2026-12-30";
+const LAUNCH_DAY = "2027-01-01";
 
 const LAUNCH = [
   "hay-prices/how-much-does-a-round-bale-of-hay-weigh",

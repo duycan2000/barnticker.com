@@ -6,9 +6,9 @@
 //   the domain, stays out of the sitemaps, and links to it are taken out of
 //   every page. The workers.dev preview always shows it, so it can be checked.
 // - A guide that is in neither list stays closed, so add new guides here.
-export const LAUNCHED = false;
+export const LAUNCHED = true;
 export const HOST = "barnticker.com";
-const LAUNCH_DAY = "2026-12-30";
+const LAUNCH_DAY = "2027-01-01";
 
 const LAUNCH = [
   "hay-prices/how-much-does-a-round-bale-of-hay-weigh",

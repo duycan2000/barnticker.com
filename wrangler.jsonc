@@ -19,10 +19,12 @@
   // morning and weekly summaries). A run only calls USDA for sources whose
   // next report could be out, so most runs make a handful of requests.
   "triggers": { "crons": ["20 0,2,4,14,22 * * *"] },
+  // Routes, not custom domains: the zone keeps its own proxied A and www records,
+  // which a custom domain refuses to replace. Do not delete those two records.
   // The Worker sends www to the bare domain.
   "routes": [
-    { "pattern": "barnticker.com", "custom_domain": true },
-    { "pattern": "www.barnticker.com", "custom_domain": true }
+    { "pattern": "barnticker.com/*", "zone_name": "barnticker.com" },
+    { "pattern": "www.barnticker.com/*", "zone_name": "barnticker.com" }
   ],
   "workers_dev": true,
   "preview_urls": false,

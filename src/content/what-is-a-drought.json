@@ -28,8 +28,8 @@
   "h1plain": "What is a drought? Causes, types and the D0 to D4 scale",
   "lede": "What is a drought? It is a long stretch with much less rain or snow than a place normally gets, long enough that water runs short for crops, livestock, rivers or people. The word “normally” matters. Four dry weeks in Iowa in July is serious, and the same four weeks in Arizona is just June. This page covers the causes, the types, how the weekly US drought map works, and what farmers and ranchers do when the map turns red.",
   "upd": [
-    "Updated <b>Dec 24, 2026</b>",
-    "Drought Monitor conditions as of December 22, 2026",
+    "Updated <b>Jan 1, 2027</b>",
+    "Drought Monitor conditions as of December 29, 2026",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
   "sections": [
@@ -56,7 +56,7 @@
     {
       "id": "now",
       "title": "Where is the US in drought now?",
-      "html": "<div class=\"prose\"><p>As of <a href=\"https://droughtmonitor.unl.edu/Summary.aspx\" target=\"_blank\" rel=\"noopener\">the map for December 22, 2026</a>, drought covers much less ground than it did in the fall. It peaked at nearly 60 percent of the lower 48 states in late September. A strong El Niño has since brought relief to the Southwest, the southern Plains and parts of the East.</p></div><div class=\"prose\"><ul><li><b>Still bad:</b> Arkansas and the lower Mississippi Valley, with areas from D2 up to D4. Parts of Colorado and Wyoming also have D4.</li><li><b>Getting worse:</b> northeast Texas and Hawaii.</li><li><b>Improving:</b> western Oregon and Washington, New England, southwest Florida.</li></ul><p>This changes weekly. Our <a href=\"/drought-monitor/\">drought monitor map by state</a> is redrawn every Thursday, with a county map for each state.</p></div>"
+      "html": "<div class=\"prose\"><p>As of <a href=\"https://droughtmonitor.unl.edu/Summary.aspx\" target=\"_blank\" rel=\"noopener\">the map for December 29, 2026</a>, drought covers much less ground than it did in the fall. It peaked at nearly 60 percent of the lower 48 states in late September. A strong El Niño has since brought relief to the Southwest and much of the East.</p></div><div class=\"prose\"><ul><li><b>Still bad:</b> Arkansas and the lower Mississippi Valley. The storms of late December mostly missed them, and D4 spread in southeast Arkansas.</li><li><b>Getting worse:</b> eastern Texas, southeast Oklahoma, parts of Colorado and Hawaii.</li><li><b>Improving:</b> the Northeast, Virginia and coastal North Carolina, southern Alabama, western Washington and Oregon, and northern California.</li></ul><p>This changes weekly. Our <a href=\"/drought-monitor/\">drought monitor map by state</a> is redrawn every Thursday, with a county map for each state.</p></div>"
     },
     {
       "id": "history",
@@ -121,7 +121,7 @@
     {
       "name": "U.S. Drought Monitor, weekly summary",
       "url": "https://droughtmonitor.unl.edu/Summary.aspx",
-      "note": "conditions on December 22, 2026"
+      "note": "conditions on December 29, 2026"
     },
     {
       "name": "U.S. Drought Monitor, What is the USDM",
@@ -171,5 +171,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-24",
-  "modified": "2026-12-27"
+  "modified": "2027-01-01"
 }

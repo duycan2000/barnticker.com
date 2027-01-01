@@ -24,7 +24,7 @@
   "h1plain": "Farm costs guide: fertilizer, land and insurance per acre",
   "lede": "Farm costs are easier to judge per acre and per bushel than per ton or per year. This page puts three of the bigger bills on a corn acre side by side: fertilizer, cash rent and crop insurance. Then it links the guides that explain each one, with the source and date of every price.",
   "upd": [
-    "Updated <b>Dec 24, 2026</b>",
+    "Updated <b>Jan 1, 2027</b>",
     "From USDA, DTN and university sources",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -32,17 +32,17 @@
     {
       "id": "acre",
       "title": "Farm costs per acre: an Illinois corn example",
-      "html": "<div class=\"tbl\"><table><thead><tr><th>Cost</th><th>Per acre</th><th>Where the figure comes from</th></tr></thead><tbody><tr><td>Fertilizer</td><td>$167</td><td>150 lb of nitrogen as ammonia and DAP, plus phosphate and potash, at <a href=\"https://www.ams.usda.gov/mnreports/ams_3195.pdf\" target=\"_blank\" rel=\"noopener\">USDA October 2026 prices</a></td></tr><tr><td>Cash rent</td><td>$261</td><td>Illinois average for cropland in 2026, from USDA</td></tr><tr><td>Crop insurance</td><td>$14.59</td><td>85 percent Revenue Protection in McLean County, <a href=\"https://farmdocdaily.illinois.edu/2026/02/comparing-crop-insurance-scenarios-with-sco-and-eco-for-2026.html\" target=\"_blank\" rel=\"noopener\">University of Illinois</a></td></tr><tr><td><b>These three</b></td><td><b>$442.59</b></td><td>Our own sum</td></tr></tbody></table></div><div class=\"prose\"><p>At $4.75 a bushel, the 2026 harvest price for crop insurance, those three bills take about 93 bushels an acre. Seed, chemicals, fuel, machinery, drying and labor come on top, so this is a partial budget and not a full cost of production.</p><p>Your own numbers will differ. Rent alone runs from $40.50 an acre in Montana to $331 in California. Swap in your figures and keep the method.</p></div><div class=\"prose\"><p>Seed, machinery, spray and the rest come on top. <a href=\"/learn/farm-costs/cost-to-plant-an-acre-of-corn/\">Cost to plant an acre of corn</a> lists every line of the University of Illinois budget, with a calculator for your own numbers.</p></div>"
+      "html": "<div class=\"tbl\"><table><thead><tr><th>Cost</th><th>Per acre</th><th>Where the figure comes from</th></tr></thead><tbody><tr><td>Fertilizer</td><td>$171</td><td>150 lb of nitrogen as ammonia and DAP, plus phosphate and potash, at <a href=\"https://www.ams.usda.gov/mnreports/ams_3195.pdf\" target=\"_blank\" rel=\"noopener\">USDA December 2026 prices</a></td></tr><tr><td>Cash rent</td><td>$261</td><td>Illinois average for cropland in 2026, from USDA</td></tr><tr><td>Crop insurance</td><td>$14.59</td><td>85 percent Revenue Protection in McLean County, <a href=\"https://farmdocdaily.illinois.edu/2026/02/comparing-crop-insurance-scenarios-with-sco-and-eco-for-2026.html\" target=\"_blank\" rel=\"noopener\">University of Illinois</a></td></tr><tr><td><b>These three</b></td><td><b>$446.59</b></td><td>Our own sum</td></tr></tbody></table></div><div class=\"prose\"><p>At $4.75 a bushel, the 2026 harvest price for crop insurance, those three bills take about 94 bushels an acre. Seed, chemicals, fuel, machinery, drying and labor come on top, so this is a partial budget and not a full cost of production.</p><p>Your own numbers will differ. Rent alone runs from $40.50 an acre in Montana to $331 in California. Swap in your figures and keep the method.</p></div><div class=\"prose\"><p>Seed, machinery, spray and the rest come on top. <a href=\"/learn/farm-costs/cost-to-plant-an-acre-of-corn/\">Cost to plant an acre of corn</a> lists every line of the University of Illinois budget, with a calculator for your own numbers.</p></div>"
     },
     {
       "id": "bushels",
       "title": "Turn a cost into bushels",
-      "html": "<div class=\"prose\"><p><b>Bushels to cover a cost = cost per acre ÷ price per bushel.</b> It shows how much of the crop is spent before you sell any for yourself.</p></div><div class=\"tbl\"><table><thead><tr><th>Cost per acre</th><th>At $4.00 corn</th><th>At $4.50 corn</th><th>At $5.00 corn</th></tr></thead><tbody><tr><td>$100</td><td>25.0 bu</td><td>22.2 bu</td><td>20.0 bu</td></tr><tr><td>$167</td><td>41.8 bu</td><td>37.1 bu</td><td>33.4 bu</td></tr><tr><td>$261</td><td>65.3 bu</td><td>58.0 bu</td><td>52.2 bu</td></tr><tr><td>$400</td><td>100.0 bu</td><td>88.9 bu</td><td>80.0 bu</td></tr></tbody></table></div><div class=\"prose\"><p>Use the bid you can get, not the futures price. On {{ilGrainDate}}, USDA put the average Illinois country elevator bid for corn at {{ilCorn}}. <a href=\"/grain-prices/\">Cash grain prices</a> has the latest for other states.</p></div>"
+      "html": "<div class=\"prose\"><p><b>Bushels to cover a cost = cost per acre ÷ price per bushel.</b> It shows how much of the crop is spent before you sell any for yourself.</p></div><div class=\"tbl\"><table><thead><tr><th>Cost per acre</th><th>At $4.00 corn</th><th>At $4.50 corn</th><th>At $5.00 corn</th></tr></thead><tbody><tr><td>$100</td><td>25.0 bu</td><td>22.2 bu</td><td>20.0 bu</td></tr><tr><td>$171</td><td>42.8 bu</td><td>38.0 bu</td><td>34.2 bu</td></tr><tr><td>$261</td><td>65.3 bu</td><td>58.0 bu</td><td>52.2 bu</td></tr><tr><td>$400</td><td>100.0 bu</td><td>88.9 bu</td><td>80.0 bu</td></tr></tbody></table></div><div class=\"prose\"><p>Use the bid you can get, not the futures price. On {{ilGrainDate}}, USDA put the average Illinois country elevator bid for corn at {{ilCorn}}. <a href=\"/grain-prices/\">Cash grain prices</a> has the latest for other states.</p></div>"
     },
     {
       "id": "moves",
       "title": "What makes each cost move",
-      "html": "<div class=\"prose\"><ul><li><b>Fertilizer</b> follows natural gas, trade and the season. In mid December 2026, <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher\" target=\"_blank\" rel=\"noopener\">DTN</a> had anhydrous ammonia at $1,013 a ton, up 17 percent in a year, and potash at $508, up 4 percent.</li><li><b>Land</b> follows soil quality, water, grain and cattle prices, and interest rates. US cropland averaged $6,020 an acre in 2026, 3.3 percent more than in 2025. Cash rent slipped by a dollar to $160.</li><li><b>Crop insurance</b> follows the price USDA sets each spring, your yield history and the coverage you choose. The government pays part of the premium, from 41 to 80 percent depending on level and unit.</li></ul></div>"
+      "html": "<div class=\"prose\"><ul><li><b>Fertilizer</b> follows natural gas, trade and the season. In late December 2026, <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/30/fertilizer-prices-mostly-lower-uan28\" target=\"_blank\" rel=\"noopener\">DTN</a> had anhydrous ammonia at $1,003 a ton, up 16 percent in a year, and potash at $507, up 5 percent.</li><li><b>Land</b> follows soil quality, water, grain and cattle prices, and interest rates. US cropland averaged $6,020 an acre in 2026, 3.3 percent more than in 2025. Cash rent slipped by a dollar to $160.</li><li><b>Crop insurance</b> follows the price USDA sets each spring, your yield history and the coverage you choose. The government pays part of the premium, from 41 to 80 percent depending on level and unit.</li></ul></div>"
     },
     {
       "id": "guides",
@@ -58,7 +58,7 @@
   "faq": [
     [
       "What is the cheapest nitrogen fertilizer?",
-      "Per pound of nitrogen, anhydrous ammonia. At USDA Illinois averages from October 2026 it cost 58 cents a pound against 84 cents for urea and UAN. It needs special equipment and training."
+      "Per pound of nitrogen, anhydrous ammonia. At USDA Illinois averages from December 2026 it cost 61 cents a pound against 84 cents for urea and UAN. It needs special equipment and training."
     ],
     [
       "How much does farmland cost per acre?",
@@ -76,13 +76,13 @@
   "faqTitle": "Farm costs questions",
   "sources": [
     {
-      "name": "USDA AMS, Illinois Production Cost Report (October 16, 2026)",
+      "name": "USDA AMS, Illinois Production Cost Report (December 24, 2026)",
       "url": "https://www.ams.usda.gov/mnreports/ams_3195.pdf",
       "note": "dealer price ranges and averages"
     },
     {
-      "name": "DTN, retail fertilizer trends (December 16, 2026)",
-      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+      "name": "DTN, retail fertilizer trends (December 30, 2026)",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/30/fertilizer-prices-mostly-lower-uan28",
       "note": "national retail prices and comparisons"
     },
     {
@@ -113,7 +113,7 @@
   ],
   "schema": "CollectionPage",
   "published": "2026-12-24",
-  "modified": "2026-12-24",
+  "modified": "2027-01-01",
   "list": [
     "/learn/farm-costs/fertilizer-prices/",
     "/learn/farm-costs/anhydrous-ammonia/",

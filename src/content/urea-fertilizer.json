@@ -28,7 +28,7 @@
   "h1plain": "Urea fertilizer what it is, how it is made and how to use it",
   "lede": "Urea fertilizer is a white, dry nitrogen fertilizer with the grade 46-0-0. It holds 46 percent nitrogen, more than any other common solid, so it is cheap to ship and easy to spread. It has one weakness: left on top of warm soil, part of it turns to ammonia gas and blows away. This guide covers how it is made, how much to use, and how to keep it in the ground.",
   "upd": [
-    "Updated <b>Dec 23, 2026</b>",
+    "Updated <b>Jan 1, 2027</b>",
     "From extension and EPA sources",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
@@ -61,7 +61,7 @@
     {
       "id": "farm",
       "title": "Urea rates for corn, wheat and hay",
-      "html": "<div class=\"prose\"><p>Divide the nitrogen you need by 0.46 to get pounds of urea.</p></div><div class=\"tbl\"><table><thead><tr><th>Nitrogen wanted per acre</th><th>Urea per acre</th><th>Cost at $770 a ton</th><th>Cost at $637 a ton</th></tr></thead><tbody><tr><td>30 lb</td><td>65 lb</td><td>$25</td><td>$21</td></tr><tr><td>50 lb</td><td>109 lb</td><td>$42</td><td>$35</td></tr><tr><td>100 lb</td><td>217 lb</td><td>$84</td><td>$69</td></tr><tr><td>150 lb</td><td>326 lb</td><td>$126</td><td>$104</td></tr><tr><td>180 lb</td><td>391 lb</td><td>$151</td><td>$125</td></tr></tbody></table></div><div class=\"prose\"><p>The two prices are USDA's Illinois average in October 2026 and DTN's national average in December. Our page on <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices</a> compares urea with ammonia and liquid nitrogen.</p><p>Timing counts for corn. Over 24 years at Lamberton, Minnesota, corn yielded 97 bushels with fall urea, 102 with a spring topdress and 103 when it was sidedressed. Nitrogen put on near the time the crop needs it has less chance to leave.</p><p>On hay and pasture you cannot work it in, so aim for a cool, damp spell and rain in the forecast. <a href=\"/learn/hay-prices/how-to-grow-hay/\">Our hay growing guide</a> covers the rest of the season.</p></div>"
+      "html": "<div class=\"prose\"><p>Divide the nitrogen you need by 0.46 to get pounds of urea.</p></div><div class=\"tbl\"><table><thead><tr><th>Nitrogen wanted per acre</th><th>Urea per acre</th><th>Cost at $770 a ton</th><th>Cost at $634 a ton</th></tr></thead><tbody><tr><td>30 lb</td><td>65 lb</td><td>$25</td><td>$21</td></tr><tr><td>50 lb</td><td>109 lb</td><td>$42</td><td>$34</td></tr><tr><td>100 lb</td><td>217 lb</td><td>$84</td><td>$69</td></tr><tr><td>150 lb</td><td>326 lb</td><td>$126</td><td>$103</td></tr><tr><td>180 lb</td><td>391 lb</td><td>$151</td><td>$124</td></tr></tbody></table></div><div class=\"prose\"><p>The two prices are USDA's Illinois average and DTN's national average, both from late December 2026. Our page on <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices</a> compares urea with ammonia and liquid nitrogen.</p><p>Timing counts for corn. Over 24 years at Lamberton, Minnesota, corn yielded 97 bushels with fall urea, 102 with a spring topdress and 103 when it was sidedressed. Nitrogen put on near the time the crop needs it has less chance to leave.</p><p>On hay and pasture you cannot work it in, so aim for a cool, damp spell and rain in the forecast. <a href=\"/learn/hay-prices/how-to-grow-hay/\">Our hay growing guide</a> covers the rest of the season.</p></div>"
     },
     {
       "id": "mix",
@@ -136,5 +136,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-23",
-  "modified": "2026-12-23"
+  "modified": "2027-01-01"
 }

@@ -28,8 +28,8 @@
   "h1plain": "Anhydrous ammonia what it is, why farmers use it, and how to stay safe",
   "lede": "Anhydrous ammonia is ammonia with no water in it. It is 82 percent nitrogen, the strongest nitrogen fertilizer sold, and often the cheapest per pound of nitrogen. Farmers inject it into the soil, mainly for corn. It is stored as a liquid under pressure and turns to gas when it escapes, which is also why it can burn skin, eyes and lungs in seconds.",
   "upd": [
-    "Updated <b>Dec 24, 2026</b>",
-    "Prices for the week of Dec 7, 2026",
+    "Updated <b>Jan 1, 2027</b>",
+    "Prices for the week of Dec 21, 2026",
     "By <a href=\"/authors/barnticker-editorial-team/\">BarnTicker editorial team</a>"
   ],
   "sections": [
@@ -46,7 +46,7 @@
     {
       "id": "why",
       "title": "Why farmers use anhydrous ammonia",
-      "html": "<div class=\"prose\"><p>The short answer is price. Compare fertilizers by the pound of nitrogen, not by the ton. DTN's survey of retailers for December 7 to 11, 2026 shows the difference.</p></div><div class=\"tbl\"><table><thead><tr><th>Fertilizer</th><th>Per lb of nitrogen</th><th>Per ton</th></tr></thead><tbody><tr><td>Anhydrous ammonia</td><td>$0.62</td><td>$1,013</td></tr><tr><td>Urea</td><td>$0.69</td><td>$637</td></tr><tr><td>UAN32</td><td>$0.76</td><td>$486</td></tr><tr><td>UAN28</td><td>$0.77</td><td>$431</td></tr></tbody></table></div><div class=\"prose\"><p>It cost the most per ton and the least per pound of nitrogen, because each ton carries 1,640 lb of it. <a href=\"https://www.dtnpf.com/agriculture/web/AG/crops/article/2026/12/16/fertilizer-prices-slightly-higher\" target=\"_blank\" rel=\"noopener\">DTN reports</a> it was 17 percent dearer than a year before, when it averaged $867.</p><p>On 160 lb of nitrogen per acre, the gap between $0.62 and $0.77 is $24 an acre. On 500 acres of corn that is $12,000. The full list of products is on our <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices page</a>.</p></div><div class=\"prose\"><p>There are two other reasons:</p><ul><li>It is slower to wash away than nitrate. Ammonia sticks to clay and organic matter until soil microbes change it.</li><li>It can go on in fall in cold areas, which spreads the work out before a busy spring.</li></ul></div><div class=\"prose\"><p>The drawbacks are real too. It needs special steel equipment, a pressure tank, trained people and good soil conditions. Many smaller farms hire it done or choose urea.</p></div>"
+      "html": "<div class=\"prose\"><p>The short answer is price. Compare fertilizers by the pound of nitrogen, not by the ton. DTN's survey of retailers for December 21 to 25, 2026 shows the difference.</p></div><div class=\"tbl\"><table><thead><tr><th>Fertilizer</th><th>Per lb of nitrogen</th><th>Per ton</th></tr></thead><tbody><tr><td>Anhydrous ammonia</td><td>$0.61</td><td>$1,003</td></tr><tr><td>Urea</td><td>$0.69</td><td>$634</td></tr><tr><td>UAN32</td><td>$0.76</td><td>$486</td></tr><tr><td>UAN28</td><td>$0.77</td><td>$429</td></tr></tbody></table></div><div class=\"prose\"><p>It cost the most per ton and the least per pound of nitrogen, because each ton carries 1,640 lb of it. <a href=\"https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/30/fertilizer-prices-mostly-lower-uan28\" target=\"_blank\" rel=\"noopener\">DTN reports</a> it was 16 percent dearer than a year before, when it averaged $863.</p><p>On 160 lb of nitrogen per acre, the gap between $0.61 and $0.77 is about $25 an acre. On 500 acres of corn that is around $12,500. The full list of products is on our <a href=\"/learn/farm-costs/fertilizer-prices/\">fertilizer prices page</a>.</p></div><div class=\"prose\"><p>There are two other reasons:</p><ul><li>It is slower to wash away than nitrate. Ammonia sticks to clay and organic matter until soil microbes change it.</li><li>It can go on in fall in cold areas, which spreads the work out before a busy spring.</li></ul></div><div class=\"prose\"><p>The drawbacks are real too. It needs special steel equipment, a pressure tank, trained people and good soil conditions. Many smaller farms hire it done or choose urea.</p></div>"
     },
     {
       "id": "apply",
@@ -76,7 +76,7 @@
     ],
     [
       "How much does it cost?",
-      "About $1,013 a ton on average in the second week of December 2026, or $0.62 per pound of nitrogen, according to DTN."
+      "About $1,003 a ton on average in the last full week of December 2026, or $0.61 per pound of nitrogen, according to DTN."
     ],
     [
       "How many pounds of nitrogen are in a gallon?",
@@ -128,8 +128,8 @@
       "note": "soil temperature and where not to apply"
     },
     {
-      "name": "DTN, retail fertilizer trends (December 16, 2026)",
-      "url": "https://www.dtnpf.com/agriculture/web/AG/crops/article/2026/12/16/fertilizer-prices-slightly-higher",
+      "name": "DTN, retail fertilizer trends (December 30, 2026)",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/30/fertilizer-prices-mostly-lower-uan28",
       "note": "price per ton and per pound of nitrogen"
     },
     {
@@ -145,5 +145,5 @@
   ],
   "schema": "Article",
   "published": "2026-12-24",
-  "modified": "2026-12-24"
+  "modified": "2027-01-01"
 }

@@ -631,6 +631,13 @@ function specialsBlock(ss) {
 export const fit60 = (a) => a.find((t) => t.length <= 60) || a.at(-1);
 export const fit160 = (a) => a.find((t) => t.length <= 160) || a.at(-1).slice(0, 157) + "...";
 
+// USDA barn names come with a spelling slip, sale days, a repeated town and
+// state, or only the town ("Brush"), which says nothing in a page heading.
+export function barnName(raw, kw) {
+  const n = raw.replace("Commision", "Commission").replace(/\s+-\s+[^-]+,\s*[A-Z]{2}$/, "").replace(/\s*\((mon|tue|wed|thu|fri|sat|sun)[a-z]*\)$/i, "").replace(/^Winter - /, "Winter Livestock - ").trim();
+  return /livestock|stock ?yards?|auction|commission|market|exchange|barn|yards|sales?\b|stables/i.test(n) ? n : `${n} Livestock ${/commission/.test(kw || "") ? "Commission" : "Auction"}`;
+}
+
 async function renderBarn(env, path, sources, strip) {
   const series = [];
   for (const s of sources) {
@@ -643,7 +650,7 @@ async function renderBarn(env, path, sources, strip) {
   const main = series[0];
   const latest = main.ss.at(-1);
   const h = latest.raw0;
-  const name = (h.market_location_name || main.title.split(" - ")[0]).replace("Commision", "Commission").replace(/\s+-\s+[^-]+,\s*[A-Z]{2}$/, ""); // USDA spelling slip
+  const name = barnName(h.market_location_name || main.title.split(" - ")[0], kwFor(path, ""));
   const town = h.market_location_city || "";
   const st = h.market_location_state || "";
   const stateName = STATES[st] || st;

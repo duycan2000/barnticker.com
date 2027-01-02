@@ -566,6 +566,15 @@ UPDATE pages SET dirty = 1 WHERE path IN ('/drought-monitor/', '/rainfall-totals
 UPDATE pages SET dirty = 1 WHERE kind IN ('barn', 'state_cattle', 'state_hay', 'hay_auction', 'state_grain', 'video');
 ```
 
+### 8.20 Lỗi Dataset trong Search Console (02/01/2027)
+- Google báo `description` sai độ dài (phải từ 50 đến 5.000 ký tự) ở 30 trang giá cỏ khô và thiếu `license` ở cả 384 trang có `Dataset`.
+- Mọi `Dataset` giờ đi qua `dataset()` trong `src/html.js`, hàm này tự thêm `license` = `/terms/#reuse`. Trang mới cũng dùng hàm này và viết mô tả dài hơn 50 ký tự. Đừng đổi `id` `reuse` trong `terms.json`.
+- Chạy một lần sau khi merge. Chạy câu đầu trước để 30 trang lỗi nặng dựng lại ở lượt cron kế tiếp, câu sau chạy khi câu đầu đã xong:
+```sql
+UPDATE pages SET dirty = 1 WHERE kind IN ('state_hay', 'hay_auction', 'state_grain', 'rain_city') OR path IN ('/drought-monitor/', '/rainfall-totals/', '/soil-temperature/');
+UPDATE pages SET dirty = 1 WHERE kind IN ('barn', 'state_cattle', 'video');
+```
+
 ## 9. Giới hạn dữ liệu (đã quyết, đừng làm lại nếu DUY không đổi ý)
 
 - **Chỉ USDA AMS Market News.** Dữ liệu USDA phần lớn là public domain; ghi nguồn "U.S. Department of Agriculture", không dùng logo USDA.

@@ -3,7 +3,7 @@
 // so a page view costs one D1 read and no USDA call.
 import {
   page, crumbsLd, facts, doc, hero, lineChart, cols, faq, faqLd, tbl, chg, tabs, calcBlock, dataset,
-  esc, n0, n2, DOM, ORG,
+  esc, n0, n2, DOM,
 } from "./html.js";
 import { renderHome } from "./home.js";
 import { imageSet, imageSitemap } from "./images.js";
@@ -868,7 +868,7 @@ async function renderStateCattle(env, path, src, strip) {
   ];
   applyPlace(path, blocks, qs);
   addRelated(blocks, { path, kind: "state_cattle", state: stName, slug: stateSlug(stName), paths: await statePaths(env, stateSlug(stName)) });
-  const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, url: DOM + path, spatialCoverage: { "@type": "Place", name: `${stName}, United States` }, isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: ORG, dateModified: latest.date }, faqLd(qs)];
+  const ld = [crumbsLd(crumbsArr), dataset({ path, name: `${stName} weekly cattle auction prices`, description: `Weekly average feeder and slaughter cattle prices by weight for ${stName} livestock auctions.`, place: stName, modified: latest.date, based: "https://mymarketnews.ams.usda.gov/" }), faqLd(qs)];
   const scImgs = imageSet("state_cattle", path, st, kmid(kw));
   const html = page({ title: (() => { const t = `${kcap(kw)} This Week: Steers & Heifers | BarnTicker`; return t.length <= 60 ? t : `${kcap(kw)} This Week | BarnTicker`; })(), desc: `${ksent(kw)} this week from the USDA auction summary: feeder steer and heifer prices by weight, cull cows, head counts and the price trend.`, path, ld, body: heroHtml + "\n" + doc(blocks), strip, imgs: scImgs, modified: latest.date });
   return { html, meta: { imgs: scImgs.map((i) => i.slug), kind: "state_cattle", name: stName, state: st, last: latest.date, head: latest.receipts, bench: now56 != null ? { label: "Steers 500–600 lb", key: "st56", v: now56, chg: prev56 != null ? now56 - prev56 : null } : null, st78: now78,
@@ -1092,7 +1092,8 @@ async function renderHay(env, path, srcs, kind, strip) {
   ];
   applyPlace(path, blocks, qs);
   addRelated(blocks, { path, kind, state: stName, slug: stateSlug(stName), paths: await statePaths(env, stateSlug(stName)) });
-  const ld = [crumbsLd(crumbsArr), { "@type": "Dataset", name: isAuction ? `${name} results` : `${stName} hay prices`, url: DOM + path, description: "Hay prices from USDA AMS reports.", isBasedOn: "https://mymarketnews.ams.usda.gov/", creator: ORG, dateModified: latest.date }, faqLd(qs)];
+  const inTown = [town, stName].filter(Boolean).join(", "); // some USDA reports leave the city blank
+  const ld = [crumbsLd(crumbsArr), dataset({ path, name: isAuction ? `${name} results` : `${stName} hay prices`, description: isAuction ? `Hay prices by type, quality grade and bale from each USDA-reported sale at ${name} in ${inTown}.` : `Alfalfa, grass and mixed hay prices by quality grade and bale type in ${stName}, from the USDA AMS direct hay report.`, place: isAuction ? inTown : stName, modified: latest.date, based: srcs.map((s) => `https://mymarketnews.ams.usda.gov/viewReport/${s.slug_id}`) }), faqLd(qs)];
   const hayImgs = imageSet(kind, path, st, kmid(kw));
   const html = page({
     title: isAuction ? `${kcap(kw)} Results & Hay Prices | BarnTicker` : fit60([`${kcap(kw)} This Week: Alfalfa & Grass | BarnTicker`, `${kcap(kw)} This Week, Alfalfa & Grass`]),

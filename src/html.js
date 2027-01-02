@@ -23,8 +23,9 @@ export const n2 = (v) => Number(v).toLocaleString("en-US", { minimumFractionDigi
 // fresh it is. Pages that carry their own page type (about, profile, topic lists) skip it.
 const PAGE_TYPES = new Set(["WebPage", "AboutPage", "ContactPage", "ProfilePage", "CollectionPage"]);
 const webPage = (title, desc, path, modified) => ({ "@type": "WebPage", "@id": DOM + path + "#webpage", url: DOM + path, name: title, description: desc, inLanguage: "en-US", isPartOf: { "@type": "WebSite", "@id": DOM + "/#website", name: "BarnTicker", url: DOM + "/" }, publisher: ORG, ...(modified ? { dateModified: modified } : {}) });
-// Dataset node for a page built on public figures.
-export const dataset = ({ path, name, description, place, from, modified, based }) => ({ "@type": "Dataset", "@id": DOM + path + "#data", name, description, url: DOM + path, isAccessibleForFree: true, creator: ORG, isBasedOn: based, ...(place ? { spatialCoverage: { "@type": "Place", name: place === "United States" ? place : `${place}, United States` } } : {}), ...(from && modified ? { temporalCoverage: `${from}/${modified}` } : {}), ...(modified ? { dateModified: modified } : {}) });
+// Dataset node for a page built on public figures. Google needs a description of
+// 50 to 5,000 characters and asks for a license: ours is the reuse section of the terms.
+export const dataset = ({ path, name, description, place, from, modified, based }) => ({ "@type": "Dataset", "@id": DOM + path + "#data", name, description, url: DOM + path, isAccessibleForFree: true, license: DOM + "/terms/#reuse", creator: ORG, isBasedOn: based, ...(place ? { spatialCoverage: { "@type": "Place", name: place === "United States" ? place : `${place}, United States` } } : {}), ...(from && modified ? { temporalCoverage: `${from}/${modified}` } : {}), ...(modified ? { dateModified: modified } : {}) });
 
 export function page({ title, desc, path, ld, body, strip: stripInfo, imgs, modified, article }) {
   const im = imgs || [];
